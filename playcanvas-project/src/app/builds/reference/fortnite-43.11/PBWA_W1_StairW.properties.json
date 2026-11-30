@@ -1,0 +1,213 @@
+[
+  {
+    "Type": "BaseBuildingStaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BaseBuildingStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "PBWA_W1_StairW_C'Default__PBWA_W1_StairW_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.2"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'PBW_W1_StairW'",
+        "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.1"
+      },
+      "bReceivesDecals": false,
+      "CanCharacterStepUpOn": "ECanBeCharacterBase::ECB_Yes",
+      "ExcludeFromHLODLevels": 1,
+      "BodyInstance": {
+        "bAutoWeld": false
+      },
+      "bCanEverAffectNavigation": true
+    }
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "PBWA_W1_StairW_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW",
+    "Properties": {
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'PBWA_W1_StairW_C:SimpleConstructionScript_35'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.4"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'BuildingStairs'",
+      "ObjectPath": "/Script/FortniteGame"
+    },
+    "ClassFlags": "CLASS_Config | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Game",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "PBWA_W1_StairW_C'Default__PBWA_W1_StairW_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.2"
+    },
+    "EditorTags": {
+      "BlueprintType": "BPTYPE_Normal"
+    }
+  },
+  {
+    "Type": "PBWA_W1_StairW_C",
+    "Name": "Default__PBWA_W1_StairW_C",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.PBWA_W1_StairW_C'",
+    "Package": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW",
+    "Properties": {
+      "RailingType": "EBuildingStairsRailing::None",
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'PBW_W1_StairW'",
+        "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.1"
+      },
+      "ResourceType": "EFortResourceType::Wood",
+      "StaticMeshComponent": {
+        "ObjectName": "BaseBuildingStaticMeshComponent'Default__PBWA_W1_StairW_C:StaticMeshComponent0'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.0"
+      },
+      "ConstructedEffect": {
+        "ObjectName": "ParticleSystem'P_PBW_W_Sparkle_StairW'",
+        "ObjectPath": "/Game/Effects/Fort_Effects/PBW/Build_Sparkle/P_PBW_W_Sparkle_StairW.36"
+      },
+      "AnimatingMaterialMappings": [
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Floor'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Floor.0"
+          }
+        },
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static_mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Mobile.0"
+          }
+        }
+      ],
+      "DamagedButNotAnimatingMaterialMappings": [
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Damaged'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Damaged.0"
+          }
+        },
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static_mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Damaged_Mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Damaged_Mobile.0"
+          }
+        }
+      ],
+      "bDestroyFoliageWhenPlaced": false,
+      "bIsPlayerBuildable": true,
+      "bSpawnIntoGridSublevel": true,
+      "StaticGameplayTags": [
+        "Building.Type.Player.Stair",
+        "Building.Type.All.Floor",
+        "Building.Type.All.Stair"
+      ],
+      "HotSpotConfig": {
+        "ObjectName": "BuildingActorHotSpotConfig'BuildingActorHotSpot_RoofSStairW'",
+        "ObjectPath": "/Game/AI/HotSpots/BuildingActorHotSpot_RoofSStairW.0"
+      },
+      "RootComponent": {
+        "ObjectName": "BaseBuildingStaticMeshComponent'Default__PBWA_W1_StairW_C:StaticMeshComponent0'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.0"
+      }
+    },
+    "SerializedSparseClassDataStruct": "UScriptClass'BuildingStairsActorClassData'",
+    "SerializedSparseClassData": {
+      "NumFrameSubObjects": 4,
+      "AnimatingSubObjects": 29.0,
+      "BuildingPlacementDistance": {
+        "X": 512.0,
+        "Y": 512.0,
+        "Z": 384.0
+      },
+      "EditModePatternData": {
+        "ObjectName": "BuildingEditModeMetadata_Stair'EMP_Stair_StairW'",
+        "ObjectPath": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairW.0"
+      },
+      "BlueprintMICs": [
+        {
+          "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+          "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+        },
+        {
+          "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+          "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+        }
+      ],
+      "bUseDynamicDestructionMaterial": false,
+      "AttributeInitKeys": {
+        "AttributeInitCategory": "PlayerBuildingWood1",
+        "AttributeInitSubCategory": "Size7"
+      },
+      "AttributeInitKeys[1]": {
+        "AttributeInitCategory": "AthenaPlayerBuildingWood1",
+        "AttributeInitSubCategory": "Size7"
+      },
+      "AttributeInitLevelSource": "EAttributeInitLevelSource::PlayerBuildingSkill",
+      "NavigationLinkSoftClass": {
+        "AssetPathName": "/Game/Building/ActorBlueprints/Navigation/NavLink_StairW.NavLink_StairW_C",
+        "SubPathString": ""
+      },
+      "MaximumBuildingLevel": 2
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_1707",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SCS_Node'",
+    "Outer": {
+      "ObjectName": "SimpleConstructionScript'PBWA_W1_StairW_C:SimpleConstructionScript_35'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.4"
+    },
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": null,
+      "VariableGuid": "4D3A059E-00000000-00000000-00000000",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_35",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'PBWA_W1_StairW_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.1"
+    },
+    "Properties": {
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'PBWA_W1_StairW_C:SimpleConstructionScript_35.SCS_Node_1707'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.3"
+      }
+    }
+  }
+]

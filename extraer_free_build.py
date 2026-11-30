@@ -102,6 +102,7 @@ def main():
         rows = json.load(file)["archivos"]
     origin = args.origen
     client = None
+    connection_error = None
     tried = {}
     missing = []
     counts = Counter()
@@ -114,13 +115,20 @@ def main():
                 counts["ya presentes"] += 1
                 continue
             if not valid_file(source) and row.get("unreal") and not args.solo_organizar:
-                if client is None:
-                    client = FortnitePorting(args.url)
-                    status = client.call("fortnite_status", {})
-                    if not status["fortnite"]["ready"]:
-                        raise RuntimeError("Fortnite Porting todavía está cargando los datos")
-                    origin = Path(status["exportTargets"]["assetsFolder"]["path"])
-                    source = origin / local
+                if client is None and connection_error is None:
+                    try:
+                        candidate = FortnitePorting(args.url)
+                        status = candidate.call("fortnite_status", {})
+                        if not status["fortnite"]["ready"]:
+                            raise RuntimeError("Fortnite Porting no tiene una fuente de datos cargada")
+                        origin = Path(status["exportTargets"]["assetsFolder"]["path"])
+                    except (OSError, RuntimeError, ValueError, KeyError) as exc:
+                        connection_error = str(exc)
+                    else:
+                        client = candidate
+                if connection_error is not None:
+                    raise RuntimeError(connection_error)
+                source = origin / local
                 asset = row["unreal"]
                 if not valid_file(source) and asset not in tried:
                     try:

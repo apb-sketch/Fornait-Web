@@ -1,7 +1,15 @@
 import {
-    AppBase, AnimComponentSystem, AppOptions, CameraComponentSystem, ContainerHandler,
-    FILLMODE_FILL_WINDOW, LightComponentSystem, RenderComponentSystem,
-    RESOLUTION_AUTO, TextureHandler, createGraphicsDevice
+    AppBase,
+    AnimComponentSystem,
+    AppOptions,
+    CameraComponentSystem,
+    ContainerHandler,
+    FILLMODE_FILL_WINDOW,
+    LightComponentSystem,
+    RenderComponentSystem,
+    RESOLUTION_AUTO,
+    TextureHandler,
+    createGraphicsDevice
 } from 'playcanvas';
 
 import { createScene } from './app/engine/scene';
@@ -26,4 +34,5 @@ const resize = () => app.resizeCanvas();
 window.addEventListener('resize', resize);
 app.on('destroy', () => window.removeEventListener('resize', resize));
 
-await createScene(app, canvas);
+const pretests = new URLSearchParams(window.location.search).get('scene') === 'prepruebas';
+await createScene(app, canvas, pretests);

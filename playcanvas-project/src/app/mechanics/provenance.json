@@ -4,10 +4,10 @@
     "entries": [
         {
             "file": "keys/defaults.ts",
-            "bytes": 3111,
-            "sha256": "e000a8cf5224ced93d2fc0c3fa50276b5557da9133ebdffd259b43dd7f2867d0",
+            "bytes": 3016,
+            "sha256": "a79e965034e0738e4c1533a4cf5b1e66745534e68ffe1c882e26f684a80795dc",
             "status": "local_project_or_tooling",
-            "parameters": ["Local default controls, validated browser-local overrides and reset to defaults."]
+            "parameters": ["Local default controls, validated preset overrides and reset to defaults."]
         },
         {
             "file": "wall-edit/patterns.ts",

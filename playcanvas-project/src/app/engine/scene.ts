@@ -9,10 +9,14 @@ import { createEditInput } from '../builds/edit-mode/edit-input';
 import { enableCameraMovement } from '../camera/camera';
 import { configureEnvironment } from '../entorno/entorno';
 import { createMap } from '../entorno/map/map';
+import { createPretestsCourse } from '../entorno/map/pretests-course';
 import { createFpsCounter } from '../HUD/fps';
+import { createPlayerHud } from '../HUD/player-hud';
 import { createReticle } from '../HUD/reticle';
 import { createSettings } from '../HUD/settings';
 import { enableEquipmentMode } from '../player/equipment-mode';
+import { attachPretestPulseTool } from '../player/pretest-pulse-tool';
+import { attachPretestStriker } from '../player/pretest-striker';
 import { followCharacterRig } from '../skins/character-rig';
 import accessoryUrl from '../skins/F_MED_ShoneStays/accessory.glb?url';
 import bodyUrl from '../skins/F_MED_ShoneStays/body.glb?url';
@@ -44,7 +48,7 @@ function enableShadowCasting(entity: Entity): void {
     for (const child of entity.children) enableShadowCasting(child as Entity);
 }
 
-export async function createScene(app: AppBase, canvas: HTMLCanvasElement): Promise<void> {
+export async function createScene(app: AppBase, canvas: HTMLCanvasElement, pretests = false): Promise<void> {
     createFpsCounter(app);
     createReticle(app, canvas);
     const camera = new Entity('camera');
@@ -52,33 +56,37 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement): Prom
     camera.setPosition(0, 1.5, 3.6);
     camera.setEulerAngles(-7, 0, 0);
     app.root.addChild(camera);
-    createMap(app);
+    const ground = createMap(app);
 
     const character = new Entity('character');
     app.root.addChild(character);
     configureEnvironment(app, character);
     let animation: ReturnType<typeof createCharacterAnimationController> | undefined = undefined;
-    const groundHeight = app.root.findByName('ground')!.getPosition().y;
-    const collisions = await createBuildCollisions(app, character, groundHeight);
+    const collisions = await createBuildCollisions(app, character, ground);
     const input = createEditInput(app, camera, collisions);
-    const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air) => {
-        animation?.setLocomotion(x, z, air);
+    const restartPretest = pretests ? createPretestsCourse(app, character, collisions, input) : undefined;
+    const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air, speed) => {
+        animation?.setLocomotion(x, z, air, speed);
     });
-    const equipment = enableEquipmentMode(app, controls.isPlayerMode, input);
-    const settings = createSettings(app, canvas, controls, () => animation?.playDance());
+    if (pretests) controls.setMode('player');
+    const equipment = enableEquipmentMode(app, controls.isPlayerMode, input, pretests);
+    const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);
+    createPlayerHud(app, controls, equipment, pretests);
 
-    const galleryReady = createBuildGallery(
-        app,
-        camera,
-        character,
-        controls.isPlayerMode,
-        collisions,
-        input,
-        equipment,
-        loadContainer
-    ).catch((error: unknown) => {
-        console.error('Could not create the build gallery', error);
-    });
+    const galleryReady = pretests
+        ? undefined
+        : createBuildGallery(
+              app,
+              camera,
+              character,
+              controls.isPlayerMode,
+              collisions,
+              input,
+              equipment,
+              loadContainer
+          ).catch((error: unknown) => {
+              console.error('Could not create the build gallery', error);
+          });
     const [bodyResource, danceResource, head, accessory, pack] = await Promise.all([
         loadContainer(app, 'body', bodyUrl),
         loadContainer(app, 'dance', danceUrl),
@@ -114,6 +122,10 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement): Prom
         controls.isPlayerMode,
         layers
     );
+    if (pretests) {
+        attachPretestPulseTool(app, body, character, camera, collisions, input, equipment, controls.isPlayerMode);
+        attachPretestStriker(app, body, character, camera, collisions, input, equipment, controls.isPlayerMode);
+    }
     settings.enableDance();
     await galleryReady;
 }

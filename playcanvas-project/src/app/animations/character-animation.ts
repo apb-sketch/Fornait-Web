@@ -8,6 +8,8 @@ import { getJogTransitionOffset, getMovementAnimationName, getPackJogCycle, move
 import type { JogCycleMarkers, MovementState } from './movement/movement';
 
 const POV_PREFIX = 'pov-';
+// Speed used for the viewer's original jog-cycle measurements.
+const JOG_REFERENCE_SPEED = 4;
 
 function findTrack(resource: ContainerResource, name: string, index?: number): AnimTrack {
     const animations = resource.animations as Asset<'animation', AnimTrack>[];
@@ -56,11 +58,15 @@ export function createCharacterAnimationController(
     layer.play(getBaseState());
 
     let air: AnimationInputs['air'] = 'grounded';
-    const setLocomotion = (x: number, z: number, nextAir: AnimationInputs['air']) => {
+    const setLocomotion = (x: number, z: number, nextAir: AnimationInputs['air'], speed: number) => {
         air = nextAir;
         nextLocomotion = getMovementAnimationName(x, z);
         const current = layer.activeState;
         const next = getBaseState();
+        animation.speed =
+            isPlayerMode() && nextLocomotion !== 'idle' && (air === 'grounded' || air === 'landed')
+                ? speed / JOG_REFERENCE_SPEED
+                : 1;
         if (current === next || (current === 'Dance' && nextLocomotion === 'idle')) return;
         const currentIsPov = current.startsWith(POV_PREFIX);
         const nextIsPov = next.startsWith(POV_PREFIX);
@@ -77,6 +83,7 @@ export function createCharacterAnimationController(
     };
 
     const playDance = () => {
+        animation.speed = 1;
         if (layer.activeState === 'Dance') {
             layer.activeStateCurrentTime = 0;
         } else {

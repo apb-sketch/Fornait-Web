@@ -1,7 +1,10 @@
 import type { AppBase } from 'playcanvas';
 import { BLEND_NORMAL, Color, Entity, Mesh, MeshInstance, PRIMITIVE_LINES, StandardMaterial } from 'playcanvas';
 
-const GROUND_SIZE = 10000;
+// Delilah's CachedPlayableBoundsForClients.BoxExtent, mapped from Unreal XY cm to PlayCanvas XZ m.
+const GROUND_HALF_X = 83748.375 / 100;
+const GROUND_HALF_Z = 84242.375 / 100;
+const GROUND_HEIGHT = -0.01;
 const GRID_SIZE = 120;
 const GRID_DIVISIONS = 240;
 const GRID_OPACITY = 0.12;
@@ -50,7 +53,9 @@ function createGrid(app: AppBase, ground: Entity): void {
     app.once('destroy', () => material.destroy());
 }
 
-export function createMap(app: AppBase): void {
+export type MapGround = { halfX: number; halfZ: number; height: number };
+
+export function createMap(app: AppBase): MapGround {
     const material = new StandardMaterial();
     material.diffuse.fromString('#3c344a');
     material.useMetalness = true;
@@ -66,9 +71,10 @@ export function createMap(app: AppBase): void {
         castShadows: false,
         receiveShadows: true
     });
-    ground.setLocalScale(GROUND_SIZE, 1, GROUND_SIZE);
-    ground.setPosition(0, -0.01, 0);
+    ground.setLocalScale(2 * GROUND_HALF_X, 1, 2 * GROUND_HALF_Z);
+    ground.setPosition(0, GROUND_HEIGHT, 0);
     app.root.addChild(ground);
     createGrid(app, ground);
     app.once('destroy', () => material.destroy());
+    return { halfX: GROUND_HALF_X, halfZ: GROUND_HALF_Z, height: GROUND_HEIGHT };
 }

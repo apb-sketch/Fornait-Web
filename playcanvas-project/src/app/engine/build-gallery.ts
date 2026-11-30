@@ -217,7 +217,9 @@ function createGuide(app: AppBase, camera: Entity, isPlayerMode: () => boolean, 
             none: '',
             build: 'Modo de construcción',
             edit: 'Editando estructura',
-            pickaxe: 'Pico seleccionado'
+            pickaxe: 'Pico seleccionado',
+            pulse: 'Emisor seleccionado',
+            striker: 'Percutor seleccionado'
         }[mode];
         if (modeHint.textContent !== status) modeHint.textContent = status;
         for (const { hint, action } of hints) {

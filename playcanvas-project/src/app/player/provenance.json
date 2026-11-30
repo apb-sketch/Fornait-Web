@@ -3,21 +3,53 @@
     "folder": "src/app/player",
     "entries": [
         {
-            "file": "equipment-mode.ts",
-            "bytes": 1287,
-            "sha256": "a79b677329c1e31f057b9e69f5e36a87b99f5463c0ef3910d035e3087fcd4432",
+            "file": "sprint-energy.ts",
+            "bytes": 1752,
+            "sha256": "e65f71313a5ed94f70baf264ac900d525c29aa79c6578a2347b2e92484325fab",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Local POV equipment selection and construction toggle. The active editor temporarily overrides the visible status."
+                "Local energy depletion, recharge, jump cost and airborne sprint grace using Battle Royale Build curves."
+            ]
+        },
+        {
+            "file": "vitals-reference.json",
+            "bytes": 359,
+            "sha256": "7fb2173ad7f76000391e9b1ad5b6377990b7575604dcc82d52e6c63284dae205",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "HUD starts with the Epic Creative example vitals. Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json."
+            ]
+        },
+        {
+            "file": "pretest-striker.ts",
+            "bytes": 4461,
+            "sha256": "4cf7101af77d5cfa22ec73da4bd91c42839221b0f8dd1f737aaceb88a6f283a1",
+            "status": "local_project_or_tooling",
+            "parameters": ["Original test fixture model, piston stroke, contact and feedback"]
+        },
+        {
+            "file": "pretest-pulse-tool.ts",
+            "bytes": 5532,
+            "sha256": "62b6b5ffc0e3e85e142df23b24081027adc5189e678b720c85c1c3f8bb8844a5",
+            "status": "local_project_or_tooling",
+            "parameters": ["Original pretests prop geometry, materials, hand placement and visibility"]
+        },
+        {
+            "file": "equipment-mode.ts",
+            "bytes": 1891,
+            "sha256": "b7bbb85dfb8d579d64abb9ec2fba3f5254c0a2acd441405d879c0134e85ae51e",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Shared keyboard and HUD selection of available POV equipment. The active editor temporarily overrides the visible status."
             ]
         },
         {
             "file": "movement.ts",
-            "bytes": 2063,
-            "sha256": "7459bf4fb0c2096e41c819ca71c141d56d7ac26c2f6e715f050bc6c52ffbc264",
+            "bytes": 3319,
+            "sha256": "dd5b6bd9ccd60b50011cf879fa5d7748c5f892a060bb6f243090e61a5e30cc73",
             "status": "local_project_or_tooling",
             "parameters": [
-                "MOVE_SPEED",
+                "RUN_SPEED and SPRINT_SPEED converted from pcBattleRoyaleSpeedCmPerSec in builds/reference/provenance.json",
                 "JUMP_SPEED",
                 "GRAVITY",
                 "camera-relative WASD axes",
@@ -25,12 +57,13 @@
                 "kinematic movement against the shared world and variant collision"
             ],
             "literalConstants": {
-                "MOVE_SPEED": 4.0,
+                "RUN_SPEED": 3.5,
+                "SPRINT_SPEED": 5.5,
                 "JUMP_SPEED": 5.5,
                 "GRAVITY": 28.0
             },
             "note": "Local viewer locomotion. The Windows source provides the capsule dimensions, jump speed and base gravity.",
-            "currentViewerBehavior": "Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Uses the existing collision result to register landing."
+            "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact."
         },
         {
             "file": "collision-reference.json",

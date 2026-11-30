@@ -4,16 +4,18 @@
   "entries": [
     {
       "file": "map.ts",
-      "bytes": 2774,
-      "sha256": "db2cf24f447c1dd6f43f4fa45d61edc99e3fd4ac9e57bb72bdd2b02abfec573a",
+      "bytes": 3136,
+      "sha256": "cab83fa4b3a83e64355e26ad43b3fcba5902542069544aba8ebf8bcc6927b639",
       "status": "local_project_or_tooling",
       "parameters": [
-        "GROUND_SIZE",
+        "Delilah playable half extents mapped to the local X/Z plane",
         "floor color and roughness",
         "grid size, divisions, colors, height and opacity"
       ],
       "literalConstants": {
-        "GROUND_SIZE": 10000.0,
+        "GROUND_HALF_X": 837.48375,
+        "GROUND_HALF_Z": 842.42375,
+        "GROUND_HEIGHT": -0.01,
         "GRID_SIZE": 120.0,
         "GRID_DIVISIONS": 240.0,
         "GRID_OPACITY": 0.12,
@@ -39,10 +41,24 @@
           "gridOpacity": 0.34,
           "gridHeight": 0.002
         },
-        "adaptation": "Retains the 10000-unit fixed PlayCanvas plane. The line mesh uses linear vertex colors converted from the source sRGB colors. PlayCanvas grid opacity 0.12 matches the reference contrast more closely and the height 0.024 prevents depth overlap with the larger plane."
+        "adaptation": "The line mesh uses linear vertex colors converted from the prototype sRGB colors, opacity 0.12, and height 0.024."
       }
+    },
+    {
+      "file": "pretests-course.ts",
+      "bytes": 7001,
+      "sha256": "31170274c7ca8a6d56ee7707e64846bd6bd19852e150c311c0f476a7f3699098",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Original procedural QA obstacle geometry and materials",
+        "Course and fixture meshes use the same coordinates as their convex collision",
+        "Editable QA gate exercises shared edit entry, cancellation and collider replacement",
+        "Inert pickaxe-test object, target and occlusion wall",
+        "Original spawn and marked QA course bounds",
+        "Restart reloads the current route to restore all scene state"
+      ]
     }
   ],
-  "childManifests": [],
-  "note": "The fixed PlayCanvas floor uses the palette and grid settings from the local Three.js prototype."
+  "childManifests": ["reference/fortnite-43.11/provenance.json"],
+  "note": "The floor uses the horizontal half extents from reference/fortnite-43.11/Delilah_Terrain.bounds.properties.json, converted from Unreal centimetres to PlayCanvas metres and centred locally. The palette and grid settings come from the local Three.js prototype."
 }

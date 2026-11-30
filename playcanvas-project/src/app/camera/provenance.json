@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 6877,
-            "sha256": "d9f2ca509a64574ba96f2bc21a09913bfac6a66af737dbbef15497b6a112afe2",
+            "bytes": 7931,
+            "sha256": "c4e10cc54518b376768c3dd3b674d73840799ece33c4dd733271fa82d02031d5",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
@@ -18,14 +18,14 @@
                 "pitch clamps",
                 "Shared movement key bindings in mechanics/keys/defaults.ts.",
                 "Mouse sensitivity is adjustable as a percentage of the previous viewer gain in both camera modes.",
-                "Player orbit follows pitch and yaw; floor limit uses the active camera near clip."
+                "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane."
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
                 "MOUSE_SENSITIVITY": 0.15,
                 "PLAYER_CAMERA_HEIGHT": 1.3
             },
-            "currentViewerBehavior": "Reports resolved horizontal input, vertical motion and the frame of contact to the animation controller.",
+            "currentViewerBehavior": "Reports resolved movement to the animation controller and exposes the current sprint energy to the player HUD.",
             "cameraReferenceValues": {
                 "distanceMeters": 2.8,
                 "shoulderRightMeters": 0.45,

@@ -4,16 +4,18 @@
     "entries": [
         {
             "file": "build-collisions.ts",
-            "bytes": 6199,
-            "sha256": "914302b9992d690a21a175dd044efe7a07f7977a75334b7240d91f10d3d638eb",
+            "bytes": 8169,
+            "sha256": "26e538db559d8416301029356f1b5380d93b3777827dac5e3d72be047158a7a9",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Windows 43.10 cooked per-variant convex hulls in reference/provenance.json#wallCollisionStudy",
                 "Inherited Athena CollisionCylinder in ../player/collision-reference.json",
                 "Unreal asset-local X,Y,Z centimetres to viewer X,Z,Y metres",
-                "Local Rapier character sweep, slide, and autostep. Offset is 0.002 m. Autostep clears the cooked 0.16 m entry lip plus the rise of a 384/512 slope across one capsule radius."
+                "Local Rapier character sweep, slide, and autostep. Offset is 0.002 m. Autostep clears the cooked 0.16 m entry lip plus the rise of a 384/512 slope across one capsule radius.",
+                "QA fixtures provide local PlayCanvas-axis convex vertices in metres through the existing collider registration.",
+                "Local Player POV sphere sweep against the shared collision world uses the existing contact margin and excludes the pawn collider."
             ],
-            "currentViewerBehavior": "Reports meaningful travel along the requested horizontal direction using the existing contact margin."
+            "currentViewerBehavior": "The ground uses a two-triangle collider sized from the scene map. Horizontal capsule movement stays inside the floor. Reports actual travel using the contact margin and retains elevation gained while entering a walkable slope from the ground."
         },
         {
             "file": "build-placement.ts",

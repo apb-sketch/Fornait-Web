@@ -1,0 +1,17 @@
+{
+    "spawn": {
+        "health": 100,
+        "maxHealth": 100,
+        "shield": 0,
+        "maxShield": 100
+    },
+    "sprint": {
+        "maxEnergy": 115,
+        "minEnergyToStart": 10,
+        "costPerSecond": 15,
+        "costOnJump": 18,
+        "rechargePerSecond": 45,
+        "rechargeDelaySeconds": 2,
+        "fallingGraceSeconds": 0.5
+    }
+}

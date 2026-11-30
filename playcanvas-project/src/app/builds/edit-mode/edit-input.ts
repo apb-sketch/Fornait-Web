@@ -10,7 +10,6 @@ type Editor = {
     down(): void;
     up(): void;
     update(dt: number): void;
-    toggleWithEditKey?: boolean;
 };
 
 export function createEditInput(app: AppBase, camera: Entity, collisions: BuildCollisions) {
@@ -62,12 +61,9 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
             return;
         }
         if (event.code !== bindings.edit) return;
-        if (active?.toggleWithEditKey) {
-            active.cancel();
-            event.preventDefault();
-        } else if (!active && begin()) {
-            event.preventDefault();
-        }
+        if (active) cancel();
+        else if (!begin()) return;
+        event.preventDefault();
     }
 
     function onWheel(event: WheelEvent) {

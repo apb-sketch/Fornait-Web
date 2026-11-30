@@ -1,0 +1,277 @@
+{
+    "fortniteBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "buildVersionEvidence": "C:/Fortnite/Cloud/cloudcontent.json",
+    "units": {
+        "unreal": "cm; X/Y horizontales, Z vertical",
+        "playCanvas": "m en la escala del proyecto; X/Z horizontales, Y vertical"
+    },
+    "fortnitePlayableWorld": {
+        "map": "/Delilah/Maps/Delilah_Terrain",
+        "sourceFile": "Delilah_Terrain.bounds.properties.json",
+        "object": "DefaultMapInfo_UAID_387C76492A41C48602_1816847533",
+        "property": "Properties.CachedPlayableBoundsForClients",
+        "centerM": [
+            173.24805,
+            186.65162,
+            299.98465
+        ],
+        "minM": [
+            -664.2357,
+            -655.77213,
+            -200.01535
+        ],
+        "maxM": [
+            1010.7318,
+            1029.07537,
+            799.98465
+        ],
+        "sizeM": [
+            1674.9675,
+            1684.8475,
+            1000.0
+        ],
+        "horizontalBoundingRectangleKm2": 2.82206480495625,
+        "scope": "Caja jugable cacheada para clientes de Battle Royale. La superficie de tierra firme y la extensión total del paisaje quedan sin medir."
+    },
+    "playCanvasWorld": {
+        "renderedFloorSizeM": [
+            1674.9675,
+            1684.8475
+        ],
+        "renderedFloorAreaKm2": 2.82206480495625,
+        "floorCenterM": [
+            0,
+            -0.01,
+            0
+        ],
+        "floorHorizontalBoundsM": {
+            "minXz": [
+                -837.48375,
+                -842.42375
+            ],
+            "maxXz": [
+                837.48375,
+                842.42375
+            ]
+        },
+        "decorativeGridSizeM": [
+            120.0,
+            120.0
+        ],
+        "decorativeGridStepM": 0.5,
+        "cameraFarClipM": 1000.0,
+        "floorCollider": "Malla Rapier de dos triángulos con la misma huella horizontal que el plano visible.",
+        "horizontalPlayerBoundary": "La cápsula se queda dentro del suelo, con su radio y el margen de contacto. Este límite es una regla local del visor.",
+        "renderedFloorToPlayableBoxRatiosXy": [
+            1,
+            1
+        ]
+    },
+    "buildGrid": {
+        "sourceBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
+        "sourceFile": "src/app/builds/reference/build-placement-evidence.json",
+        "unrealStepCmXyz": [
+            512,
+            512,
+            384
+        ],
+        "playCanvasStepMByAxis": {
+            "X": 5.12,
+            "Y": 3.84,
+            "Z": 5.12
+        },
+        "playCanvasSource": "src/app/builds/build-placement.ts",
+        "playCanvasPlacement": {
+            "candidateReachM": 10.24,
+            "guideDistanceM": {
+                "wall": 2.56,
+                "floor": 5.12,
+                "ramp": 5.12,
+                "cone": 5.12
+            },
+            "yawStepDegrees": 90
+        },
+        "epicReference": "https://dev.epicgames.com/documentation/fortnite/architectural-modeling-guidelines-in-unreal-editor-for-fortnite",
+        "scope": "Coincidencia del paso nominal. Los campos BuildingPlacementDistance son valores serializados por actor. Las cajas de los GLB describen vértices visuales en reposo."
+    },
+    "woodenPieces": {
+        "wall": {
+            "actorPropertiesFile": "../../../../builds/reference/fortnite-43.11/PBWA_W1_Solid.properties.json",
+            "actorBuildingPlacementDistanceUnrealCmXyz": {
+                "X": 128.0,
+                "Y": 128.0,
+                "Z": 384.0
+            },
+            "unrealMeshEntry": {
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset",
+                "bytes": 44915,
+                "sha256": "44024c46d6147f728cb20705a93b780f2f10dca60ee884e7d3a460b1155d5bfa",
+                "matchesRecorded4310EntrySha256": true
+            },
+            "playCanvasGlb": {
+                "file": "src/app/builds/wood/PBW_W1_Solid.glb",
+                "sha256": "1d3e038782ca4ddc8deeec201cc6f9c291a98056435dffcb7e7c4ecc5ce8bbe4",
+                "aabbM": {
+                    "min": [
+                        -2.5633,
+                        0,
+                        -0.2277
+                    ],
+                    "max": [
+                        2.5608,
+                        3.9189,
+                        0.2527
+                    ]
+                },
+                "sizeM": [
+                    5.1241,
+                    3.9189,
+                    0.4804
+                ],
+                "centerM": [
+                    -0.0013,
+                    1.9594,
+                    0.0125
+                ]
+            }
+        },
+        "floor": {
+            "actorPropertiesFile": "../../../../builds/reference/fortnite-43.11/PBWA_W1_Floor.properties.json",
+            "actorBuildingPlacementDistanceUnrealCmXyz": {
+                "X": 384.0,
+                "Y": 384.0,
+                "Z": 192.0
+            },
+            "unrealMeshEntry": {
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+                "bytes": 36135,
+                "sha256": "586aa01b28fa9a6c98ff5ac43f4c6cb2f0257f69ed7c5d474a09084b36d418f6",
+                "matchesRecorded4310EntrySha256": true
+            },
+            "playCanvasGlb": {
+                "file": "src/app/builds/wood/PBW_W1_Floor.glb",
+                "sha256": "0a154ee6016ad3b85ffafc90e71886a82d2bc65e1dbcbb792ea7ed9ae31b83fe",
+                "aabbM": {
+                    "min": [
+                        -2.6016,
+                        -0.1037,
+                        -0.0706
+                    ],
+                    "max": [
+                        2.5713,
+                        0.1773,
+                        5.1516
+                    ]
+                },
+                "sizeM": [
+                    5.1729,
+                    0.2809,
+                    5.2222
+                ],
+                "centerM": [
+                    -0.0151,
+                    0.0368,
+                    2.5405
+                ]
+            }
+        },
+        "ramp": {
+            "actorPropertiesFile": "../../../../builds/reference/fortnite-43.11/PBWA_W1_StairW.properties.json",
+            "actorBuildingPlacementDistanceUnrealCmXyz": {
+                "X": 512.0,
+                "Y": 512.0,
+                "Z": 384.0
+            },
+            "unrealMeshEntry": {
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+                "bytes": 47231,
+                "sha256": "82cc4d236092acc05e014c70911eb5c9b0b9e982159e8f7d02a2cd112b131f66",
+                "matchesRecorded4310EntrySha256": true
+            },
+            "playCanvasGlb": {
+                "file": "src/app/builds/wood/PBW_W1_StairW.glb",
+                "sha256": "14538add51f8ec5aba65578fea154414c8bfcf1d4e988769f55fc081ad9d3d5c",
+                "aabbM": {
+                    "min": [
+                        -2.5591,
+                        -0.1204,
+                        -0.1401
+                    ],
+                    "max": [
+                        2.5903,
+                        3.909,
+                        5.1029
+                    ]
+                },
+                "sizeM": [
+                    5.1494,
+                    4.0295,
+                    5.243
+                ],
+                "centerM": [
+                    0.0156,
+                    1.8943,
+                    2.4814
+                ]
+            }
+        },
+        "cone": {
+            "actorPropertiesFile": "../../../../builds/reference/fortnite-43.11/PBWA_W1_RoofC.properties.json",
+            "actorBuildingPlacementDistanceUnrealCmXyz": {
+                "X": 512.0,
+                "Y": 512.0,
+                "Z": 384.0
+            },
+            "unrealMeshEntry": {
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+                "bytes": 36396,
+                "sha256": "c27955e89ce13fd0fd8d09d2e99a6250a19ede4f9725a0ddcfe4b2c2285765d6",
+                "matchesRecorded4310EntrySha256": true
+            },
+            "playCanvasGlb": {
+                "file": "src/app/builds/wood/PBW_W1_RoofC.glb",
+                "sha256": "8fa76b224dcc427de004865af66f33327342f43824ff1ab04acbead1f7207444",
+                "aabbM": {
+                    "min": [
+                        -2.5091,
+                        -0.0974,
+                        -0.0114
+                    ],
+                    "max": [
+                        2.6099,
+                        1.7949,
+                        5.1314
+                    ]
+                },
+                "sizeM": [
+                    5.119,
+                    1.8923,
+                    5.1428
+                ],
+                "centerM": [
+                    0.0504,
+                    0.8488,
+                    2.56
+                ]
+            }
+        }
+    },
+    "previousPlayCanvasWorld": {
+        "renderedFloorSizeM": [
+            10000.0,
+            10000.0
+        ],
+        "renderedFloorAreaKm2": 100.0,
+        "decorativeGridSizeM": [
+            120.0,
+            120.0
+        ],
+        "decorativeGridStepM": 0.5,
+        "cameraFarClipM": 1000.0,
+        "floorCollider": "Rapier HalfSpace; se extiende más allá del plano visible",
+        "renderedFloorToPlayableBoxRatiosXy": [
+            5.9702650946958675,
+            5.935255267910004
+        ]
+    }
+}

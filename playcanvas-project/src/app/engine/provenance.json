@@ -4,23 +4,23 @@
     "entries": [
         {
             "file": "scene.ts",
-            "bytes": 4948,
-            "sha256": "e3e34ac99d19e2b267791747a83f294238f608b096ad21837806b8fcfd1b5055",
+            "bytes": 5772,
+            "sha256": "9f0833997a21d23442c4697181bf1a8d63388fe47b795e248cd3c12904fe5d23",
             "status": "local_project_or_tooling",
             "parameters": [
                 "viewer camera spawn",
                 "far clip",
                 "clear color",
                 "asset assembly",
-                "build gallery assembly",
+                "build gallery and pretests course assembly",
                 "Attach the local reticle to the pointer-locked camera view."
             ],
-            "currentViewerBehavior": "Loads the same-origin animation pack and exposes the camera controller’s Player POV state to its layers."
+            "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Loads the same-origin animation pack and exposes Player POV to its layers. Assembles the original QA course and connects its restart action on the pretests route. Connects the equipment and sprint state to the player HUD."
         },
         {
             "file": "build-gallery.ts",
-            "bytes": 26419,
-            "sha256": "67d5fc8459a84b69fc3c633aba01ce885762740c8d8af16bf421572c59b71503",
+            "bytes": 26507,
+            "sha256": "d299dde3ee4885f72c47854c419db7d03478ca770a00f5374c0c4e838eccfd0d",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Display-only presentation and placement of verified builds/wood/PBW_W1_*.glb exports",

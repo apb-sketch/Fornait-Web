@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "character-animation.ts",
-            "bytes": 4800,
-            "sha256": "5c923e7364147c043c8ac4af66cad0f94f269fd0f333eb13457c875ccb8248ed",
+            "bytes": 5132,
+            "sha256": "865d1cd91fa47cc9060abb0d4e10655e8c5b09d065f357c1b25083e4262bd2d9",
             "status": "local_project_or_tooling",
             "parameters": ["transition durations", "P binding", "one-shot dance", "locomotion interruption"],
             "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state."
@@ -22,8 +22,8 @@
         },
         {
             "file": "layer-graph.ts",
-            "bytes": 11323,
-            "sha256": "bdd3f6b27d9de432382e633ac335aabad37e0fbc919c74cfb8e1c1812a477d2e",
+            "bytes": 11343,
+            "sha256": "ad3b4ffab256339f75199d0fdade611d3f72eb6f1be754b1b953bf34e000d92e",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Viewer-defined states, transition conditions, timings and interruption rules for animation packs."

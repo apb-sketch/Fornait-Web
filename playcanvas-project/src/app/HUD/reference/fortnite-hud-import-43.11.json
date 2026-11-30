@@ -1,0 +1,506 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "packages": {
+        "UIScene_BRGameUI_PlayerHitPointInfo": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_PlayerHitPointInfo.uasset",
+            "originalEntryBytes": 6780,
+            "originalEntrySha256": "800f130a35c9298f871f024f01b3a47b0560348ad763ed468193a2c3480b119d",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_PlayerHitPointInfo.uasset"
+        },
+        "UIScene_BRGameUI_QuickBar": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_QuickBar.uasset",
+            "originalEntryBytes": 6415,
+            "originalEntrySha256": "5d46d1f04b7b5963ad94227fdd1863c9a3de34d2b16ce70f48866c6d6e37e15e",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_QuickBar.uasset"
+        },
+        "WBP_BRGameUI_LocalPlayerHitPointInfo": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo.uasset",
+            "originalEntryBytes": 21735,
+            "originalEntrySha256": "98045d83159ad54147423360496247aa185757c8aee0ee8b67d95bf2babb8844",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo.uasset"
+        },
+        "WBP_BRGameUI_PlayerVitalBar": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset",
+            "originalEntryBytes": 73454,
+            "originalEntrySha256": "eb854e8e96ab54b5bd02558bdb3e78947e5499048216127bd0f51b5eb3f7b3fb",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset"
+        },
+        "WBP_BRGameUI_SprintMeter": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+            "originalEntryBytes": 74552,
+            "originalEntrySha256": "402edecfa21c3147aff56128efcc7e8b56c8cf2b85168e436be13e099849f52e",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset"
+        },
+        "WBP_BRGameUI_QuickbarPrimary": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarPrimary.uasset",
+            "originalEntryBytes": 59016,
+            "originalEntrySha256": "3330c24ffc0b543cd3d7bc90eda9e0cacaf150d03bd0792db00e5f1a6b0a6ab0",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarPrimary.uasset"
+        },
+        "WBP_BRGameUI_QuickbarSlot_Primary": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarSlot_Primary.uasset",
+            "originalEntryBytes": 107304,
+            "originalEntrySha256": "284ecfe36564100ad15d0fd91a160e8e7c3811cddb07d32437d4c5bf73776c8a",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarSlot_Primary.uasset"
+        },
+        "M_QuickBarItemCard": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset",
+            "originalEntryBytes": 28228,
+            "originalEntrySha256": "682abfd95687fa14588ca7df79e8e13d8d8359a3ea709f101bb0f0f6185122ce",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset"
+        },
+        "M_UI_HealthBar_Master": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+            "originalEntryBytes": 28593,
+            "originalEntrySha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset"
+        },
+        "MI_UI_ShieldBar": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
+            "originalEntryBytes": 944,
+            "originalEntrySha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset"
+        },
+        "M_UI_StaminaBar": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset",
+            "originalEntryBytes": 22563,
+            "originalEntrySha256": "4d5ba557324f06afb48fd3527f435bbcdf2835d00ef761995106dd593a8516c6",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset"
+        },
+        "M_UI_SprintIcon": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset",
+            "originalEntryBytes": 18100,
+            "originalEntrySha256": "a9ff9f4c0f0b5531ca1a32979dbb991aceb5533b005bac8804d4ae322bee953b",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset"
+        },
+        "M_UI_PlayerVitals_Icon_Master": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_PlayerVitals_Icon_Master.uasset",
+            "originalEntryBytes": 21396,
+            "originalEntrySha256": "290befb3f6b73e92015a390ce3325b68810dd18e86807878099711655ee92c42",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_PlayerVitals_Icon_Master.uasset"
+        },
+        "MI_UI_PlayerVitals_Icon_Health": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Health.uasset",
+            "originalEntryBytes": 700,
+            "originalEntrySha256": "2e37c8433b48351cc5e0b3b353c6600360214e82466d530e64c891e271b5cd13",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Health.uasset"
+        },
+        "MI_UI_PlayerVitals_Icon_Shields": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Shields.uasset",
+            "originalEntryBytes": 17350,
+            "originalEntrySha256": "b980f9d38390c09eff81052446c8dd00d6d2fe76a70bac03fe31112a24594adf",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Shields.uasset"
+        },
+        "Pickaxe_ID_190_GolfClub": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Cosmetics/Pickaxes/Pickaxe_ID_190_GolfClub.uasset",
+            "originalEntryBytes": 1144,
+            "originalEntrySha256": "b261d02ed28d326a7da5d940fc9cd3db8c7dd3ea37ec26c57493efb5576671d1",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Cosmetics/Pickaxes/Pickaxe_ID_190_GolfClub.uasset"
+        },
+        "WID_Harvest_Pickaxe_GolfClub": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+            "originalEntryBytes": 6537,
+            "originalEntrySha256": "ec6d4acb75bc9ee3179235267158012fef9bf557cb0bf3edaf1e4ec1497e3cae",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset"
+        },
+        "Burbank": {
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/Burbank.uasset",
+            "originalEntryBytes": 3857,
+            "originalEntrySha256": "970f388fc3525d9fc1c13d3eca56ec9eb69184257936e5edd9d5781f8115ab4a",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/FortUILibrary/Content/Fonts/Burbank.uasset"
+        },
+        "BurbankSmall": {
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankSmall.uasset",
+            "originalEntryBytes": 3832,
+            "originalEntrySha256": "e9629e88aba689f1531a99e8075ebfcc42db0a26cc2bb299e1902aaaef20ce03",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankSmall.uasset"
+        }
+    },
+    "desktopVitalConstraint": {
+        "widget": {
+            "AssetPathName": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo.WBP_BRGameUI_LocalPlayerHitPointInfo_C",
+            "SubPathString": ""
+        },
+        "constraint": {
+            "ObjectName": "DynamicUIConstraintAlignment'UIScene_BRGameUI_PlayerHitPointInfo:DynamicUIConstraintAlignment_1'",
+            "ObjectPath": "/BattleRoyaleGameUI/Scenes/UIScene_BRGameUI_PlayerHitPointInfo.1"
+        },
+        "serializedProperties": {
+            "HorizontalAlignment": "EHorizontalAlignment::HAlign_Left",
+            "VerticalAlignment": "EVerticalAlignment::VAlign_Bottom",
+            "Anchor": "EDynamicUIAnchor::BottomLeft",
+            "MaxAspectRatio": {
+                "bUseGlobalMaxAspectRatio": true,
+                "AspectRatio": "EDynamicUIAspectRatioType::AspectRatio_16_9",
+                "CustomAspectRatio": 1.7777778
+            },
+            "bUseMaxAspectRatio": true,
+            "Offset": {
+                "X": 40.0,
+                "Y": -54.0
+            },
+            "bUseOffset": true
+        }
+    },
+    "desktopQuickbarConstraint": {
+        "widget": {
+            "AssetPathName": "/BattleRoyaleGameUI/HUD/QuickBar/WBP_BRGameUI_QuickbarPrimary.WBP_BRGameUI_QuickbarPrimary_C",
+            "SubPathString": ""
+        },
+        "constraint": {
+            "ObjectName": "DynamicUIConstraintAlignment'UIScene_BRGameUI_QuickBar:DynamicUIConstraintAlignment_0'",
+            "ObjectPath": "/BattleRoyaleGameUI/Scenes/UIScene_BRGameUI_QuickBar.0"
+        },
+        "serializedProperties": {
+            "HorizontalAlignment": "EHorizontalAlignment::HAlign_Right",
+            "VerticalAlignment": "EVerticalAlignment::VAlign_Bottom",
+            "Anchor": "EDynamicUIAnchor::BottomRight",
+            "MaxAspectRatio": {
+                "bUseGlobalMaxAspectRatio": true,
+                "AspectRatio": "EDynamicUIAspectRatioType::AspectRatio_16_9",
+                "CustomAspectRatio": 1.7777778
+            },
+            "bUseMaxAspectRatio": true,
+            "Offset": {
+                "X": -32.0,
+                "Y": -8.0
+            },
+            "bUseOffset": true
+        }
+    },
+    "widgetSizes": [
+        {
+            "object": "SizeBox_Bar",
+            "properties": {
+                "WidthOverride": 344.0,
+                "HeightOverride": 40.0
+            }
+        },
+        {
+            "object": "SizeBox_0",
+            "properties": {
+                "WidthOverride": 208.0,
+                "HeightOverride": 8.0
+            }
+        },
+        {
+            "object": "SizeBox_TileContents",
+            "properties": {
+                "WidthOverride": 95.0,
+                "HeightOverride": 110.0
+            }
+        }
+    ],
+    "materialParameters": {
+        "M_UI_HealthBar_Master": {
+            "scalar": {
+                "BackgroundOpacity": 0.75,
+                "MarkerWidth": 0.025,
+                "MarkerAngle": 0.025,
+                "FillShadowOpacity": 0.2,
+                "DamageProgress": 0.0,
+                "MarkerSmoothing": 0.0,
+                "Progress": 1.0,
+                "IsDBNO": 0.0,
+                "ShadowWidth": 0.005,
+                "MarkerShadowOpacity": 0.125,
+                "MarkerShadowSmoothing": 0.0125,
+                "FillHighlightOpacity": 0.3,
+                "MarkerIntensity": 0.0,
+                "IsShieldDMG": 0.0,
+                "IsVehicleDMG": 0.0,
+                "ProgressFill_DropShadowSize": 0.1,
+                "SeparatorGapPosition": 0.8,
+                "SeparatorGapWIdth": 0.0125,
+                "ShowSeparatorGap": 0.0,
+                "UseSquadHealthBarCriticalColor": 0.0,
+                "Param": 1.0,
+                "Param_1": -0.25,
+                "Anim_DMGGlow": 0.0
+            },
+            "vector": {
+                "MarkerColor": {
+                    "R": 0.93011117,
+                    "G": 1.0,
+                    "B": 0.010329823,
+                    "A": 1.0,
+                    "Hex": "F7FF1A"
+                },
+                "FillColorEnd": {
+                    "R": 0.32230505,
+                    "G": 0.75,
+                    "B": 0.016808689,
+                    "A": 1.0,
+                    "Hex": "9AE123"
+                },
+                "FillColorStart": {
+                    "R": 0.00303527,
+                    "G": 0.60382754,
+                    "B": 0.043735027,
+                    "A": 1.0,
+                    "Hex": "0ACC3B"
+                },
+                "DamageColor": {
+                    "R": 1.0,
+                    "G": 0.012983,
+                    "B": 0.093059,
+                    "A": 1.0,
+                    "Hex": "FF1E56"
+                },
+                "DBNOFlashingColor": {
+                    "R": 0.019382358,
+                    "G": 0.002428216,
+                    "B": 0.0060488326,
+                    "A": 1.0,
+                    "Hex": "260812"
+                },
+                "DBNOFillColorEnd": {
+                    "R": 0.60382754,
+                    "G": 0.005181516,
+                    "B": 0.09084171,
+                    "A": 1.0,
+                    "Hex": "CC1055"
+                },
+                "DBNOFillColorStart": {
+                    "R": 0.318547,
+                    "G": 0.008568,
+                    "B": 0.066626,
+                    "A": 1.0,
+                    "Hex": "991749"
+                },
+                "DBNOMarkerColor": {
+                    "R": 1.0,
+                    "G": 0.12534481,
+                    "B": 0.099080145,
+                    "A": 1.0,
+                    "Hex": "FF6358"
+                },
+                "Source": {
+                    "R": 0.212,
+                    "G": 0.212,
+                    "B": 0.212,
+                    "A": 1.0,
+                    "Hex": "7F7F7F"
+                }
+            }
+        },
+        "MI_UI_ShieldBar": [
+            {
+                "ParameterInfo": {
+                    "Name": "FillColorStart",
+                    "Association": "EMaterialParameterAssociation::GlobalParameter",
+                    "Index": -1
+                },
+                "ParameterValue": {
+                    "R": 0.0,
+                    "G": 0.348333,
+                    "B": 0.95,
+                    "A": 1.0,
+                    "Hex": "009FFA"
+                },
+                "ExpressionGUID": "A777ADB4-46ACB00F-422BC39B-38E00949"
+            },
+            {
+                "ParameterInfo": {
+                    "Name": "FillColorEnd",
+                    "Association": "EMaterialParameterAssociation::GlobalParameter",
+                    "Index": -1
+                },
+                "ParameterValue": {
+                    "R": 0.001518,
+                    "G": 0.502887,
+                    "B": 0.89627,
+                    "A": 1.0,
+                    "Hex": "05BCF3"
+                },
+                "ExpressionGUID": "CED72710-4B6E465A-3DE28C95-C6FAC1F4"
+            },
+            {
+                "ParameterInfo": {
+                    "Name": "MarkerColor",
+                    "Association": "EMaterialParameterAssociation::GlobalParameter",
+                    "Index": -1
+                },
+                "ParameterValue": {
+                    "R": 0.625,
+                    "G": 1.0,
+                    "B": 0.8125,
+                    "A": 1.0,
+                    "Hex": "CFFFE9"
+                },
+                "ExpressionGUID": "7A9B90E7-4DEF2752-A8E2C79A-F6690A7F"
+            }
+        ],
+        "M_UI_StaminaBar": {
+            "scalar": {
+                "FillOpacity": 1.0,
+                "MarkerWidth": 0.02,
+                "MarkerAngle": 0.0125,
+                "DeltaProgress": 0.0,
+                "MarkerSmoothing": 0.0,
+                "BarPadding": 0.0,
+                "Progress": 0.6,
+                "DeltaShadowOpacity": 0.1,
+                "FillTranslucency": 1.0,
+                "HighlightProgress": 0.0,
+                "BackgroundOpacity": 0.75,
+                "ProgressFill_DropShadowSize": 0.25,
+                "MarkerShadowAmount": 0.125,
+                "Fill_ColorWhiteMix": 0.25,
+                "GlowSmoothing": 0.5,
+                "GlowThreshold": -0.25,
+                "GlowCornerRoundess": 0.5,
+                "GlowOpacity": 0.5
+            },
+            "vector": {
+                "DeltaColor": {
+                    "R": 0.93011117,
+                    "G": 0.086500466,
+                    "B": 0.018500218,
+                    "A": 1.0,
+                    "Hex": "F75325"
+                },
+                "HighlightColor": {
+                    "R": 0.187821,
+                    "G": 0.64448,
+                    "B": 0.014444,
+                    "A": 1.0,
+                    "Hex": "78D220"
+                },
+                "Source": {
+                    "R": 0.212,
+                    "G": 0.212,
+                    "B": 0.212,
+                    "A": 1.0,
+                    "Hex": "7F7F7F"
+                }
+            }
+        },
+        "M_UI_PlayerVitals_Icon_Master": {
+            "scalar": {
+                "Subtract_Edge": 0.25,
+                "Multiply_Edge": 8.0,
+                "UseOutline": 1.0,
+                "Outline_Subtract_Edge": 0.0,
+                "Outline_Multiply_Edge": 1.0,
+                "Outline_Alpha": 0.5,
+                "EmptyAlpha": 0.75,
+                "Scale": 1.0,
+                "Rotation": 0.0,
+                "IconScale": 0.85,
+                "Alpha": 0.95,
+                "Progress": 0.6,
+                "Anim_Color": 0.0,
+                "IsShieldDMG": 0.0,
+                "IsVehicleDMG": 0.0
+            },
+            "vector": {
+                "Source": {
+                    "R": 0.212,
+                    "G": 0.212,
+                    "B": 0.212,
+                    "A": 1.0,
+                    "Hex": "7F7F7F"
+                },
+                "Color": {
+                    "R": 1.0,
+                    "G": 0.85,
+                    "B": 0.100000024,
+                    "A": 1.0,
+                    "Hex": "FFEE59"
+                }
+            }
+        }
+    },
+    "runtimeBoundary": "Local browser port. Original textures and SFNT payloads are used only on loopback in Vite development mode.",
+    "browserRendering": "The vital icons use channel masks from the packed textures and named distance field parameters. Native material paths, dynamic effects, Slate postprocessing, and the custom BacchusDPICustomScalingRule are not executed in the browser.",
+    "textures": {
+        "T_UI_HitPoint_Type_Icon.png": {
+            "file": "local-fortnite-43.11/source/T_UI_HitPoint_Type_Icon.png",
+            "bytes": 5036,
+            "sha256": "384d07a1f03ab6830421e8778ab9cf12c0904341f638907c89391afaed8046bf",
+            "fortnitePortingExportPath": "Game/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.png",
+            "dimensions": [
+                64,
+                64
+            ],
+            "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
+            "originalEntryBytes": 4624,
+            "originalEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474"
+        },
+        "T_UI_SprintIcon.png": {
+            "file": "local-fortnite-43.11/source/T_UI_SprintIcon.png",
+            "bytes": 1291,
+            "sha256": "96611878ad294e9f99d7b0a2097628ba6dac1d2debe6a551d7491d08a61e90e8",
+            "fortnitePortingExportPath": "BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.png",
+            "dimensions": [
+                64,
+                64
+            ],
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.uasset",
+            "originalEntryBytes": 4632,
+            "originalEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2"
+        },
+        "T-Icon-Pickaxes-GolfClub-Pickaxe.png": {
+            "file": "local-fortnite-43.11/T-Icon-Pickaxes-GolfClub-Pickaxe.png",
+            "bytes": 5760,
+            "sha256": "71cc75cb72ee042c5344715b196fb39f08f1ce0693c2f781463adca4ef8c9f92",
+            "fortnitePortingExportPath": "BRCosmetics/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-GolfClub-Pickaxe.png",
+            "dimensions": [
+                128,
+                128
+            ],
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-GolfClub-Pickaxe.uasset",
+            "container": "pakchunk100iad-WindowsClient_OnDemand.utoc",
+            "hashScope": "PNG export only. The original on-demand archive entry was unavailable to the offline reader."
+        }
+    },
+    "iconDerivatives": [
+        {
+            "file": "local-fortnite-43.11/health.png",
+            "bytes": 736,
+            "sha256": "a5dad452b154e40422e440e93c8078fa5228a350dc79dfd56d30fb508d9e8051",
+            "derivedFrom": "T_UI_HitPoint_Type_Icon.png",
+            "channel": "G",
+            "transform": "Alpha = clamp((G / 255 - 0.25) * 8.0, 0, 1)"
+        },
+        {
+            "file": "local-fortnite-43.11/shield.png",
+            "bytes": 799,
+            "sha256": "2e8a17724d7f4e0eaada54486a22553afe9e8be7dbcba7dcf56509f367bcc892",
+            "derivedFrom": "T_UI_HitPoint_Type_Icon.png",
+            "channel": "R",
+            "transform": "Alpha = clamp((R / 255 - 0.25) * 8.0, 0, 1)"
+        },
+        {
+            "file": "local-fortnite-43.11/sprint.png",
+            "bytes": 932,
+            "sha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
+            "derivedFrom": "T_UI_SprintIcon.png",
+            "channel": "G",
+            "transform": "Copy source channel to alpha"
+        }
+    ],
+    "fonts": [
+        {
+            "file": "local-fortnite-43.11/BurbankBigRegular-Black.ttf",
+            "bytes": 219036,
+            "sha256": "d6b11b862a1e6542e34caa7043c3eda6a0a5c4458bed126b912c74f68dfd7231",
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankBigRegular-Black.ufont",
+            "originalEntryBytes": 219060,
+            "originalEntrySha256": "98451f27041ed7a08faeff06a3cf6eeb8530a5d9d179257cf582b35c752dcdbd",
+            "sliceOffset": 4,
+            "sliceLength": 219036
+        },
+        {
+            "file": "local-fortnite-43.11/burbanksmall-black.ttf",
+            "bytes": 157676,
+            "sha256": "59cd040fc47097ff9a2bdc21834fc03b64a8e7e08e64bd03adf509b8956dd3c0",
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/burbanksmall-black.ufont",
+            "originalEntryBytes": 157700,
+            "originalEntrySha256": "9dca852cc0264ec4922a8130e2e6fe521d42fd75db7ffd6a847574d14f0476c2",
+            "sliceOffset": 4,
+            "sliceLength": 157676
+        }
+    ]
+}

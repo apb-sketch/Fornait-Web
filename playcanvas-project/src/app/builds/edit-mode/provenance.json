@@ -838,8 +838,8 @@
         {
             "file": "structure-edit-study.ts",
             "status": "local_project_or_tooling",
-            "bytes": 10365,
-            "sha256": "62de2c9f790845523db9fbd1a1be7635e0debf22039415139b9c6b247962fc6e",
+            "bytes": 10340,
+            "sha256": "b12cd7659d520270df83bd88d9dc6388f48d39cc5f934c5ff7a80721580e44ff",
             "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW. Collision changes with the confirmed shape and retains its rotation or mirror."
         },
         {
@@ -954,12 +954,12 @@
         },
         {
             "file": "edit-input.ts",
-            "bytes": 4471,
-            "sha256": "1defe09ec6db1c03f1051743712df5e249e9adf69a6ba4dedd0b9674f24a9fd5",
+            "bytes": 4342,
+            "sha256": "9b86fd9a9e7e8b1ed32013c0c6fa33b78245a78c545741ca02e804862c321073",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Nearest committed convex-hull ray intersection across editable structures",
-                "Single active editor and shared downward-wheel enter/reset behavior",
+                "Single active editor. The edit binding enters and cancels editing for every piece. Downward-wheel enter/reset uses the shared input handler.",
                 "Updates collision when a variant is confirmed, with overlap validation against the player"
             ]
         }

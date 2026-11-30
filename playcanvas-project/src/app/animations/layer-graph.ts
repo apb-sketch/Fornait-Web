@@ -50,7 +50,7 @@ type Pack = {
     pickaxe?: PickaxeAttachment;
 };
 const inputValues: Record<keyof AnimationInputs, readonly string[]> = {
-    equipment: ['none', 'build', 'edit', 'pickaxe'],
+    equipment: ['none', 'build', 'edit', 'pickaxe', 'pulse', 'striker'],
     locomotion: movementStates,
     air: ['grounded', 'rising', 'falling', 'landed']
 };

@@ -1,0 +1,64 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/builds/reference/fortnite-43.11",
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "entries": [
+        {
+            "file": "PBWA_W1_Solid.properties.json",
+            "bytes": 8625,
+            "sha256": "e05a17b8a6cfdbedf5fd2b2e8859a446012e004a31e2f3e293e06146e04be20b",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "originalEntry": {
+                "bytes": 3000,
+                "sha256": "8f08f0398d8967247caec548731aef2d3854f08fedd3bb5f782e75e67481a84e"
+            },
+            "matchesRecorded4310EntrySha256": true,
+            "content": "complete CUE4Parse package properties"
+        },
+        {
+            "file": "PBWA_W1_Floor.properties.json",
+            "bytes": 8426,
+            "sha256": "6c554348c38fdcf8d59363fc3905e38e2c5f968a7600671f7bd5a3561b93794f",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "originalEntry": {
+                "bytes": 2944,
+                "sha256": "29492ae0ab8e2dcc93e5a8daa2af77c153b878f11f9efd6e291035362f86e515"
+            },
+            "matchesRecorded4310EntrySha256": true,
+            "content": "complete CUE4Parse package properties"
+        },
+        {
+            "file": "PBWA_W1_StairW.properties.json",
+            "bytes": 8608,
+            "sha256": "fa2a66a267a279ccaf86c8d04774e11ab6cdaa652d7119c1c0e527afc1219ada",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "originalEntry": {
+                "bytes": 2996,
+                "sha256": "d480bd12fbb9c16809cf138243bc4a2429a4e0b513b2416833a729ca6ec50901"
+            },
+            "matchesRecorded4310EntrySha256": true,
+            "content": "complete CUE4Parse package properties"
+        },
+        {
+            "file": "PBWA_W1_RoofC.properties.json",
+            "bytes": 8427,
+            "sha256": "41e72b87b0b801d883a88cefab33b40cb7b29b60b297e5d45865f84a847d5fe4",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_RoofC.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "originalEntry": {
+                "bytes": 2942,
+                "sha256": "68d57ae95e1e2bd5503e97d9aaeaddea6086826576e93568417be6f839a7ceda"
+            },
+            "matchesRecorded4310EntrySha256": true,
+            "content": "complete CUE4Parse package properties"
+        }
+    ],
+    "childManifests": []
+}

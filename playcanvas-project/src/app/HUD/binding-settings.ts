@@ -10,20 +10,27 @@ const groups: Record<string, Partial<Record<BindableAction, string>>> = {
         cone: 'Colocar cono',
         floor: 'Colocar suelo'
     },
-    Equipo: { pickaxe: 'Sacar pico' },
+    Equipo: {
+        pickaxe: 'Sacar pico',
+        pulseTool: 'Equipar emisor de prepruebas',
+        strikeTool: 'Equipar percutor de prepruebas',
+        pulseReload: 'Recargar emisor de prepruebas'
+    },
     Movimiento: {
         forward: 'Avanzar',
         left: 'Ir a la izquierda',
         backward: 'Retroceder',
         right: 'Ir a la derecha',
-        jump: 'Saltar'
+        jump: 'Saltar',
+        sprint: 'Esprintar'
     },
     Visor: { hitboxes: 'Mostrar u ocultar hitboxes', dance: 'Caderas fiesteras' }
 };
 
-export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () => void) {
+export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () => void, saveChanges: () => void) {
     const section = dialog.querySelector<HTMLDetailsElement>('.settings-bindings')!;
     const status = section.querySelector<HTMLElement>('[role="status"]')!;
+    const reset = section.querySelector<HTMLButtonElement>('.settings-bindings-reset')!;
     const fields = new Map<BindableAction, { button: HTMLButtonElement; label: string }>();
     let pending: BindableAction | undefined;
 
@@ -59,6 +66,7 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
         }
         pending = undefined;
         status.textContent = label + ' · ' + bindingLabel(code);
+        saveChanges();
         render();
     }
 
@@ -115,9 +123,10 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
         },
         { passive: false }
     );
-    section.querySelector('button.settings-bindings-reset')!.addEventListener('click', () => {
+    reset.addEventListener('click', () => {
         pending = undefined;
         restoreBindings();
+        saveChanges();
         status.textContent = 'Atajos predeterminados restaurados.';
         render();
     });
@@ -128,9 +137,23 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
         event.preventDefault();
         if (event.repeat) return true;
         if (event.code === 'Escape') cancel();
-        else if (!event.ctrlKey && !event.altKey && !event.metaKey && !event.shiftKey) assign(event.code);
+        else if (
+            !event.ctrlKey &&
+            !event.altKey &&
+            !event.metaKey &&
+            (!event.shiftKey || (pending === 'sprint' && (event.code === 'ShiftLeft' || event.code === 'ShiftRight')))
+        )
+            assign(event.code);
         return true;
     }
 
-    return { cancel, capture };
+    function setEditable(editable: boolean) {
+        pending = undefined;
+        status.textContent = '';
+        for (const { button } of fields.values()) button.disabled = !editable;
+        reset.disabled = !editable;
+        render();
+    }
+
+    return { cancel, capture, setEditable };
 }

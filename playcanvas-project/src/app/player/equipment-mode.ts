@@ -3,12 +3,26 @@ import type { AppBase } from 'playcanvas';
 import type { EditInput } from '../builds/edit-mode/edit-input';
 import { bindings } from '../mechanics/keys/defaults';
 
-export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, input: EditInput) {
-    let selected: 'none' | 'build' | 'pickaxe' = 'none';
+export type EquipableItem = 'pickaxe' | 'pulse' | 'striker';
+
+export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, input: EditInput, pretests = false) {
+    let selected: 'none' | 'build' | EquipableItem = 'none';
+
+    function equip(item: EquipableItem) {
+        if (!isPlayerMode() || (item !== 'pickaxe' && !pretests)) return;
+        input.cancel();
+        selected = item;
+    }
 
     function onKey(event: KeyboardEvent) {
         const { code } = event;
-        if (!code || (code !== bindings.buildMode && code !== bindings.pickaxe)) return;
+        if (
+            !code ||
+            (code !== bindings.buildMode &&
+                code !== bindings.pickaxe &&
+                !(pretests && (code === bindings.pulseTool || code === bindings.strikeTool)))
+        )
+            return;
         if (
             event.defaultPrevented ||
             event.repeat ||
@@ -21,15 +35,20 @@ export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, i
             return;
 
         event.preventDefault();
-        input.cancel();
-        if (code === bindings.pickaxe) selected = 'pickaxe';
-        else selected = selected === 'build' ? 'none' : 'build';
+        if (code === bindings.pickaxe) equip('pickaxe');
+        else if (pretests && code === bindings.pulseTool) equip('pulse');
+        else if (pretests && code === bindings.strikeTool) equip('striker');
+        else {
+            input.cancel();
+            selected = selected === 'build' ? 'none' : 'build';
+        }
     }
 
     window.addEventListener('keydown', onKey);
     app.once('destroy', () => window.removeEventListener('keydown', onKey));
 
     return {
+        equip,
         current: () => (input.busy() ? ('edit' as const) : selected),
         enterBuildMode() {
             selected = 'build';

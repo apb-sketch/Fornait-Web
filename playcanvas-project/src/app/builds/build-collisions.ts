@@ -1,13 +1,15 @@
 import RAPIER from '@dimforge/rapier3d-compat';
 import type { AppBase, Entity } from 'playcanvas';
-import { Vec3 } from 'playcanvas';
+import { math, Vec3 } from 'playcanvas';
 
+import type { MapGround } from '../entorno/map/map';
 import capsuleSource from '../player/collision-reference.json';
 
 import { getCollisionHulls } from './edit-mode/collision-study';
 import { extendedBuildResearch } from './reference/provenance.json';
 
-export type BuildVolume = { node: Entity; name: string };
+type Vertex = readonly [number, number, number];
+export type BuildVolume = { node: Entity; name: string } | { node: Entity; vertices: readonly Vertex[] };
 
 const capsuleHalfHeight = capsuleSource.capsuleHalfHeightCm / 100;
 const capsuleRadius = capsuleSource.capsuleRadiusCm / 100;
@@ -15,15 +17,27 @@ const contactOffset = 0.002;
 const rotation = { x: 0, y: 0, z: 0, w: 1 };
 const [, cellDepth, levelHeight] = extendedBuildResearch.androidPieceGrid.stepCmXyz;
 
-export async function createBuildCollisions(app: AppBase, player: Entity, groundSurface: number) {
+export async function createBuildCollisions(
+    app: AppBase,
+    player: Entity,
+    { halfX, halfZ, height: groundSurface }: MapGround
+) {
     await RAPIER.init();
     const world = new RAPIER.World(Vec3.ZERO);
+    const floorVertices = new Float32Array([-halfX, 0, -halfZ, -halfX, 0, halfZ, halfX, 0, halfZ, halfX, 0, -halfZ]);
     const ground = world.createCollider(
-        new RAPIER.ColliderDesc(new RAPIER.HalfSpace(Vec3.UP)).setTranslation(0, groundSurface, 0)
+        RAPIER.ColliderDesc.trimesh(
+            floorVertices,
+            new Uint32Array([0, 1, 2, 0, 2, 3]),
+            RAPIER.TriMeshFlags.FIX_INTERNAL_EDGES
+        ).setTranslation(0, groundSurface, 0)
     );
+    const playerLimitX = halfX - capsuleRadius - contactOffset;
+    const playerLimitZ = halfZ - capsuleRadius - contactOffset;
     const character = world.createCollider(
         RAPIER.ColliderDesc.capsule(capsuleHalfHeight - capsuleRadius, capsuleRadius)
     );
+    const cameraProbe = new RAPIER.Ball(1);
     const controller = world.createCharacterController(contactOffset);
     // Clear the cooked 16 cm entry lip and the ramp rise across one capsule radius.
     const rampStep = 0.16 + (levelHeight / cellDepth) * capsuleRadius + 2 * contactOffset;
@@ -33,6 +47,7 @@ export async function createBuildCollisions(app: AppBase, player: Entity, ground
     const point = new Vec3();
     const center = new Vec3();
     const feet = new Vec3();
+    const boundedDisplacement = new Vec3();
     let dirty = true;
 
     function characterCenter() {
@@ -41,21 +56,26 @@ export async function createBuildCollisions(app: AppBase, player: Entity, ground
     }
 
     function buildShapes(volumes: readonly BuildVolume[]) {
-        return volumes.flatMap(({ node, name }) => {
+        return volumes.flatMap((volume) => {
+            const { node } = volume;
             const origin = node.getPosition();
             const matrix = node.getWorldTransform();
-            const hulls = getCollisionHulls(name);
-            if (!hulls) throw new Error('Missing cooked build collision: ' + name);
-            return hulls.map(({ vertices }) => {
+            const makeHull = (vertices: readonly (readonly number[])[], cooked = false) => {
                 const points = new Float32Array(vertices.length * 3);
                 vertices.forEach(([x, y, z], i) => {
-                    matrix.transformPoint(point.set(x / 100, z / 100, y / 100), point).sub(origin);
+                    if (cooked) point.set(x / 100, z / 100, y / 100);
+                    else point.set(x, y, z);
+                    matrix.transformPoint(point, point).sub(origin);
                     points.set([point.x, point.y, point.z], i * 3);
                 });
                 const shape = RAPIER.ColliderDesc.convexHull(points);
-                if (!shape) throw new Error('Invalid convex build collision: ' + name);
+                if (!shape) throw new Error('Invalid convex build collision: ' + node.name);
                 return shape.setTranslation(origin.x, origin.y, origin.z);
-            });
+            };
+            if ('vertices' in volume) return [makeHull(volume.vertices)];
+            const hulls = getCollisionHulls(volume.name);
+            if (!hulls) throw new Error('Missing cooked build collision: ' + volume.name);
+            return hulls.map(({ vertices }) => makeHull(vertices, true));
         });
     }
 
@@ -101,29 +121,58 @@ export async function createBuildCollisions(app: AppBase, player: Entity, ground
         };
     }
 
+    function cameraTravelFraction(origin: Vec3, offset: Vec3, radius: number) {
+        refreshQueries();
+        cameraProbe.radius = radius;
+        const hit = world.castShape(
+            origin,
+            rotation,
+            offset,
+            cameraProbe,
+            contactOffset,
+            1,
+            true,
+            undefined,
+            undefined,
+            character
+        );
+        return hit?.time_of_impact ?? 1;
+    }
+
     function move(displacement: Vec3) {
         refreshQueries();
+        const start = player.getPosition();
+        boundedDisplacement.set(
+            math.clamp(start.x + displacement.x, -playerLimitX, playerLimitX) - start.x,
+            displacement.y,
+            math.clamp(start.z + displacement.z, -playerLimitZ, playerLimitZ) - start.z
+        );
         character.setTranslation(characterCenter());
-        controller.computeColliderMovement(character, displacement);
+        controller.computeColliderMovement(character, boundedDisplacement);
         const movement = controller.computedMovement();
-        feet.copy(player.getPosition()).add(point.set(movement.x, movement.y, movement.z));
+        feet.set(
+            math.clamp(start.x + movement.x, -playerLimitX, playerLimitX),
+            start.y + movement.y,
+            math.clamp(start.z + movement.z, -playerLimitZ, playerLimitZ)
+        );
         let grounded = controller.computedGrounded();
         if (displacement.y <= 0 && feet.y <= groundSurface + contactOffset) {
             feet.y = groundSurface + contactOffset;
             grounded = true;
-        } else if (displacement.y <= 0 && grounded) {
-            // Rapier can stop at different distances from the half-space depending on the frame step.
+        } else if (displacement.y <= 0 && grounded && movement.y <= 0) {
+            // Rapier can stop at different distances from the ground depending on the frame step.
+            // Preserve elevation gained when it also encounters a walkable slope.
             for (let i = 0; i < controller.numComputedCollisions(); i++) {
                 if (controller.computedCollision(i)?.collider?.handle !== ground.handle) continue;
                 feet.y = groundSurface + contactOffset;
                 break;
             }
         }
-        const verticalTravel = feet.y - player.getPosition().y;
-        player.setPosition(feet);
+        const verticalTravel = feet.y - start.y;
         // Ignore contact corrections smaller than the controller's own separation margin.
         const horizontalRequest = Math.hypot(displacement.x, displacement.z);
-        const progress = movement.x * displacement.x + movement.z * displacement.z;
+        const progress = (feet.x - start.x) * displacement.x + (feet.z - start.z) * displacement.z;
+        player.setPosition(feet);
         return {
             grounded,
             y: verticalTravel,
@@ -134,6 +183,7 @@ export async function createBuildCollisions(app: AppBase, player: Entity, ground
     app.once('destroy', () => world.free());
     return {
         cast,
+        cameraTravelFraction,
         move,
         replace,
         overlapsPlayer: (volumes: readonly BuildVolume[]) => intersectsPlayer(buildShapes(volumes)),

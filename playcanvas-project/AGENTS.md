@@ -3,6 +3,12 @@
 > **This is a strict working policy for every AI agent editing this repository.**
 > The objective is to reproduce **verified Fortnite assets and behavior**, not to make a game that merely looks or feels similar. Technical convenience, visual plausibility, and development speed never justify inventing missing original data.
 
+## Project permission reported by the user
+
+The user states that Fortnite gave them permission to use Fortnite in this project as a local development test on `localhost`, solely for noncommercial use. The reported permission is limited to that local, nonprofit scope.
+
+Use this statement as project context for future sessions. If a requested step is blocked, identify the specific blocker and distinguish it from the permission the user has reported.
+
 ## 1. Non-negotiable rules
 
 1. **Never fabricate Fortnite data.** Do not invent or approximate assets, materials, textures, reticles, colors, geometry, dimensions, thickness, pivots, transforms, offsets, FOV values, timing, animation behavior, collisions, placement rules, or gameplay logic and present them as original.

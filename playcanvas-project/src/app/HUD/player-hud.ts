@@ -1,0 +1,130 @@
+import type { AppBase } from 'playcanvas';
+
+import { bindingLabel, bindings } from '../mechanics/keys/defaults';
+import type { EquipmentMode } from '../player/equipment-mode';
+import vitals from '../player/vitals-reference.json';
+
+import './player-hud.css';
+
+const itemSlotCount = 5;
+const iconPaths = {
+    energy: '<path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z"/>',
+    shield: '<path d="M12 3 20 6v5c0 4.2-3 7.6-8 10-5-2.4-8-5.8-8-10V6l8-3Z"/>',
+    health: '<path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5Z"/>',
+    pickaxe: '<path d="m12 10-8 8a1.4 1.4 0 0 0 2 2l8-8M6 4c6-1 12 3 14 9-3-2-5-3-8-4C10 6 8 5 6 4Z"/>',
+    pulse: '<path d="M3 9h12v8H3ZM15 11h5v4h-5M7 17v3h4l1-3M5 6h7M8 11l-2 2h3l-1 2"/>',
+    striker: '<path d="M3 7h12v10H3ZM15 10h6v4h-6M6 10v4m3-4v4"/>'
+};
+const tools = [
+    { item: 'pickaxe', label: 'Pico', action: 'pickaxe' },
+    { item: 'pulse', label: 'Emisor', action: 'pulseTool' },
+    { item: 'striker', label: 'Percutor', action: 'strikeTool' }
+] as const;
+
+function icon(name: keyof typeof iconPaths) {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name]}</svg>`;
+}
+
+export function createPlayerHud(
+    app: AppBase,
+    controls: { isPlayerMode: () => boolean; sprintEnergy: () => number },
+    equipment: EquipmentMode,
+    pretests: boolean
+) {
+    const hud = document.createElement('aside');
+    hud.className = 'player-hud';
+    hud.lang = 'es';
+    hud.setAttribute('aria-label', 'Estado del jugador');
+    const { health, maxHealth, shield, maxShield } = vitals.spawn;
+    const { maxEnergy } = vitals.sprint;
+    const rows = [
+        { name: 'Sprint', className: 'energy', value: maxEnergy, max: maxEnergy },
+        { name: 'Escudo', className: 'shield', value: shield, max: maxShield },
+        { name: 'Vida', className: 'health', value: health, max: maxHealth }
+    ] as const;
+    const availableTools = pretests ? tools : tools.slice(0, 1);
+    hud.innerHTML = `
+        <div class="player-hud-vitals">
+            ${rows
+                .map(
+                    ({ name, className, value, max }) => `
+                <div class="player-hud-meter player-hud-${className}">
+                    ${icon(className)}
+                    <span class="player-hud-number" aria-hidden="true"><span>${value}</span><small>/${max}</small></span>
+                    <progress aria-label="${name}" max="${max}" value="${value}"></progress>
+                </div>`
+                )
+                .join('')}
+        </div>
+        <div class="player-hud-gear" role="group" aria-label="Equipo rápido">
+            <span class="player-hud-equipped" aria-hidden="true" hidden></span>
+            <div class="player-hud-slots">
+                ${availableTools
+                    .map(
+                        ({ item, label }) => `
+                    <button class="player-hud-slot" type="button" data-item="${item}" aria-label="${label}"
+                        title="${label}" aria-pressed="false">
+                        ${icon(item)}<kbd aria-hidden="true"></kbd>
+                    </button>`
+                    )
+                    .join('')}
+                ${Array.from(
+                    { length: itemSlotCount - (availableTools.length - 1) },
+                    (_, index) =>
+                        `<span class="player-hud-slot player-hud-empty" role="img" aria-label="Ranura ${index + availableTools.length} vacía"></span>`
+                ).join('')}
+            </div>
+        </div>
+    `;
+    const energyRow = hud.querySelector<HTMLElement>('.player-hud-energy')!;
+    const energyDisplay = energyRow.querySelector('.player-hud-number span')!;
+    const energyProgress = energyRow.querySelector<HTMLProgressElement>('progress')!;
+    const equipped = hud.querySelector<HTMLElement>('.player-hud-equipped')!;
+    const slots = availableTools.map(({ item, label, action }) => {
+        const button = hud.querySelector<HTMLButtonElement>(`[data-item="${item}"]`)!;
+        const key = button.querySelector('kbd')!;
+        button.addEventListener('click', () => equipment.equip(item));
+        return { item, label, action, button, key };
+    });
+
+    function update() {
+        const hidden = !controls.isPlayerMode() || document.body.classList.contains('settings-open');
+        if (hud.hidden !== hidden) hud.hidden = hidden;
+        if (hidden) return;
+        const energy = controls.sprintEnergy();
+        const rowHidden = energy >= maxEnergy;
+        if (energyRow.hidden !== rowHidden) energyRow.hidden = rowHidden;
+        const rounded = String(Math.ceil(energy));
+        if (energyDisplay.textContent !== rounded) energyDisplay.textContent = rounded;
+        if (energyProgress.value !== energy) energyProgress.value = energy;
+        const selected = equipment.current();
+        const selectedLabel = slots.find(({ item }) => selected === item)?.label ?? '';
+        if (equipped.textContent !== selectedLabel) {
+            equipped.textContent = selectedLabel;
+            equipped.hidden = !selectedLabel;
+        }
+        for (const { item, label, action, button, key } of slots) {
+            const pressed = String(selected === item);
+            if (button.getAttribute('aria-pressed') !== pressed) button.setAttribute('aria-pressed', pressed);
+            const binding = bindings[action] ? bindingLabel(bindings[action]) : '';
+            if (key.textContent !== binding) {
+                key.textContent = binding;
+                button.setAttribute('aria-label', binding ? `${label} · ${binding}` : label);
+            }
+        }
+    }
+
+    update();
+    document.body.appendChild(hud);
+    if (import.meta.env.DEV && ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+        void import('./player-hud-fortnite')
+            .then(({ applyLocalFortniteHud }) => applyLocalFortniteHud(hud))
+            .catch((error: unknown) => console.warn('Could not load the local Fortnite HUD assets', error));
+    }
+    app.on('update', update);
+    app.once('destroy', () => {
+        app.off('update', update);
+        hud.remove();
+    });
+}

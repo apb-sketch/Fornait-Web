@@ -3,11 +3,65 @@
     "folder": "src/app/HUD",
     "entries": [
         {
-            "file": "binding-settings.ts",
-            "bytes": 5376,
-            "sha256": "2754f25ab6761c1666167daf8a60a5b1f88653f3e60af8bbb49fe754e6a6ce8b",
+            "file": "player-hud-fortnite.ts",
+            "bytes": 1700,
+            "sha256": "7fb7ef1ef43123ab95151eb6c16ff9566601842350a4b98031a48c8d80aa5f1e",
             "status": "local_project_or_tooling",
-            "parameters": ["Escape menu binding groups, input capture, conflict handling and restore defaults."]
+            "parameters": [
+                "Loads material texture exports and embedded Burbank font payloads only in local Vite development mode."
+            ]
+        },
+        {
+            "file": "player-hud-fortnite.css",
+            "bytes": 4460,
+            "sha256": "03a48b1fbaa5b98ff5770ad19eb23c520603ca57e497bdca1e63a6e3c2d3fb97",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport."
+            ]
+        },
+        {
+            "file": "reference/fortnite-hud-import-43.11.json",
+            "bytes": 25205,
+            "sha256": "dc1cdc338b7fa521f879ff4e7e2835a2487d4a3b46915027973abbd4467537ad",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion."
+            ]
+        },
+        {
+            "file": "player-hud.ts",
+            "bytes": 6167,
+            "sha256": "8d6dd281e10b74eadc058ac9e6cfda7e907415465fe49e0b7ecc0a8126d41168",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and original icons for selectable quick equipment."
+            ]
+        },
+        {
+            "file": "player-hud.css",
+            "bytes": 3874,
+            "sha256": "be2b84e1f4b1334763e1b88cf5d7d2d30f9939a1b99749dbee6371b0510e55db",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."
+            ]
+        },
+        {
+            "file": "reference/fortnite-hud-43.11.json",
+            "bytes": 48018,
+            "sha256": "6a3c1c2dfed5d7d6131ef7a080da00bdc4e60851c69e6a9e8edfbbc814b8c707",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Cooked widget, inventory and tactical sprint data with hashes. Epic Creative starting vitals documented independently."
+            ]
+        },
+        {
+            "file": "binding-settings.ts",
+            "bytes": 6107,
+            "sha256": "5ef16c609cae669418f2e7242c9e0428e0305297f4531b092c75e146f9e710c5",
+            "status": "local_project_or_tooling",
+            "parameters": ["Escape menu binding groups, input capture, conflict handling and reset for the editable profile."]
         },
         {
             "file": "fps.ts",
@@ -17,9 +71,16 @@
             "parameters": ["refresh interval", "frame count"]
         },
         {
+            "file": "settings-presets.ts",
+            "bytes": 2458,
+            "sha256": "8208f080cd056c42a74f268351b893b949b3ba6350931346d9c51ed6e83532da",
+            "status": "local_project_or_tooling",
+            "parameters": ["Preserves the imported PlayCanvas default sensitivity of 50 percent and the current project default key map. Migrates browser-local sensitivity and controls to Ajustes de Samuelita."]
+        },
+        {
             "file": "settings.ts",
-            "bytes": 6107,
-            "sha256": "7e79513975905cd186ec9cc58bde81bf6d22131a7f68831dba114824e26bd8ed",
+            "bytes": 8615,
+            "sha256": "aaffde1c43317dac7600671e4f0c56be80b08e0ac34eccaaeb17a3d997b62579",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Esc",
@@ -27,7 +88,8 @@
                 "Player POV",
                 "Baile",
                 "Caderas fiesteras",
-                "Escape menu exposes local mouse sensitivity and configurable controls with browser-local persistence."
+                "Escape menu selects the two browser-local presets and applies their sensitivity and key bindings to the viewer.",
+                "Restart action is available in the QA course only."
             ]
         },
         {

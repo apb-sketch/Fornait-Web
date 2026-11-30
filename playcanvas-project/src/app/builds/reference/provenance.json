@@ -12464,7 +12464,7 @@
             "sha256": "1cb3028d5a95afdf3e5a7dc3133d64108b734c304aeda4102403dabf1022bf8c"
         }
     },
-    "childManifests": ["shader-evidence/provenance.json"],
+    "childManifests": ["shader-evidence/provenance.json", "fortnite-43.11/provenance.json"],
     "androidManualWallEditTool": {
         "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
         "editToolActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultEditingTool.DefaultEditingTool_C",

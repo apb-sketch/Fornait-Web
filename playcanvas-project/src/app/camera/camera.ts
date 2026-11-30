@@ -25,47 +25,51 @@ export function enableCameraMovement(
     player: Entity,
     canvas: HTMLCanvasElement,
     collisions: BuildCollisions,
-    setMovement: (x: number, z: number, air: AirMotion | 'landed') => void
+    setMovement: (x: number, z: number, air: AirMotion | 'landed', speed: number) => void
 ) {
     const held = new Set<string>();
     const direction = new Vec3();
     const position = new Vec3();
+    const cameraPivot = new Vec3();
+    const cameraOffset = new Vec3();
     const movePlayer = createPlayerMovement(player, collisions);
     let previousAir = movePlayer.airMotion();
-    function reportMovement(x: number, z: number) {
+    function reportMovement(x: number, z: number, speed = 0) {
         const air = movePlayer.airMotion();
-        setMovement(x, z, air === 'grounded' && previousAir !== 'grounded' ? 'landed' : air);
+        setMovement(x, z, air === 'grounded' && previousAir !== 'grounded' ? 'landed' : air, speed);
         previousAir = air;
     }
-    let mouseSpeed = MOUSE_SENSITIVITY;
+    let mouseSpeedX = MOUSE_SENSITIVITY;
+    let mouseSpeedY = MOUSE_SENSITIVITY;
     let mode: CameraMode = 'free';
     let yaw = 0;
     let pitch = -7;
     let playerYaw = 0;
     let playerPitch = 0;
     const cameraComponent = camera.camera!;
-    const ground = app.root.findByName('ground');
     const freeFov = cameraComponent.fov;
     const freeHorizontalFov = cameraComponent.horizontalFov;
 
     const placePlayerCamera = () => {
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
-        const forward = camera.forward;
-        const right = camera.right;
-        const playerPosition = player.getPosition();
-        const pivotY = playerPosition.y + PLAYER_CAMERA_HEIGHT;
-        let distance = PLAYER_CAMERA_DISTANCE;
-        if (ground && forward.y > 0) {
-            // Shorten the orbit before the viewer's floor clips the camera.
-            const heightAboveFloor = pivotY - ground.getPosition().y - cameraComponent.nearClip;
-            distance = Math.min(distance, Math.max(0, heightAboveFloor / forward.y));
-        }
-        camera.setPosition(
-            playerPosition.x - forward.x * distance + right.x * PLAYER_CAMERA_SHOULDER,
-            pivotY - forward.y * distance,
-            playerPosition.z - forward.z * distance + right.z * PLAYER_CAMERA_SHOULDER
+        cameraPivot.copy(player.getPosition());
+        cameraPivot.y += PLAYER_CAMERA_HEIGHT;
+        cameraOffset
+            .copy(camera.forward)
+            .mulScalar(-PLAYER_CAMERA_DISTANCE)
+            .addScaled(camera.right, PLAYER_CAMERA_SHOULDER);
+
+        // Enclose the near-plane corners while sweeping the full shoulder offset.
+        const { nearClip, aspectRatio, fov, horizontalFov } = cameraComponent;
+        const halfField = nearClip * Math.tan((fov * Math.PI) / 360);
+        const otherHalf = horizontalFov ? halfField / aspectRatio : halfField * aspectRatio;
+        const fraction = collisions.cameraTravelFraction(
+            cameraPivot,
+            cameraOffset,
+            Math.hypot(nearClip, halfField, otherHalf)
         );
+        camera.setPosition(cameraOffset.mulScalar(fraction).add(cameraPivot));
     };
 
     const setMode = (nextMode: CameraMode) => {
@@ -99,7 +103,10 @@ export function enableCameraMovement(
             if (!event.repeat) movePlayer.jump();
             return;
         }
-        if (movementActions.some((action) => bindings[action] === event.code)) {
+        if (
+            movementActions.some((action) => bindings[action] === event.code) ||
+            (mode === 'player' && bindings.sprint === event.code)
+        ) {
             event.preventDefault();
             held.add(event.code);
         }
@@ -109,6 +116,14 @@ export function enableCameraMovement(
     const capturePointer = async () => {
         if (document.body.classList.contains('settings-open') || document.pointerLockElement === canvas) return;
         try {
+            if (mode === 'player') {
+                try {
+                    await canvas.requestPointerLock({ unadjustedMovement: true });
+                    return;
+                } catch (error) {
+                    if (!(error instanceof DOMException) || error.name !== 'NotSupportedError') throw error;
+                }
+            }
             await canvas.requestPointerLock();
         } catch {
             // Some embedded browsers reject pointer lock. WASD can still work.
@@ -116,14 +131,15 @@ export function enableCameraMovement(
     };
     const look = (event: MouseEvent) => {
         if (document.pointerLockElement !== canvas) return;
-        yaw -= event.movementX * mouseSpeed;
-        pitch = Math.max(-75, Math.min(60, pitch - event.movementY * mouseSpeed));
+        yaw -= event.movementX * mouseSpeedX;
+        pitch = Math.max(-75, Math.min(60, pitch - event.movementY * mouseSpeedY));
         if (mode === 'player') placePlayerCamera();
         else camera.setEulerAngles(pitch, yaw, 0);
     };
     const move = (dt: number) => {
         if (document.body.classList.contains('settings-open')) {
             held.clear();
+            movePlayer.recoverSprint(dt);
             reportMovement(0, 0);
             return;
         }
@@ -145,8 +161,12 @@ export function enableCameraMovement(
             return;
         }
 
-        const moving = movePlayer.move(moveX, moveZ, yaw, dt);
-        reportMovement(moving ? moveX : 0, moving ? moveZ : 0);
+        const sprinting = moveZ > 0 && held.has(bindings.sprint);
+        const { x, z } = player.getPosition();
+        const moving = movePlayer.move(moveX, moveZ, yaw, dt, sprinting);
+        const nextPosition = player.getPosition();
+        const speed = moving ? Math.hypot(nextPosition.x - x, nextPosition.z - z) / dt : 0;
+        reportMovement(moving ? moveX : 0, moving ? moveZ : 0, speed);
         placePlayerCamera();
     };
 
@@ -166,8 +186,15 @@ export function enableCameraMovement(
         app.off('update', move);
     });
 
-    const setMouseSensitivity = (percent: number) => {
-        mouseSpeed = (MOUSE_SENSITIVITY * percent) / 100;
+    const setMouseSensitivity = (horizontal: number, vertical: number) => {
+        mouseSpeedX = (MOUSE_SENSITIVITY * horizontal) / 100;
+        mouseSpeedY = (MOUSE_SENSITIVITY * vertical) / 100;
     };
-    return { setMode, capturePointer, setMouseSensitivity, isPlayerMode: () => mode === 'player' };
+    return {
+        setMode,
+        capturePointer,
+        setMouseSensitivity,
+        isPlayerMode: () => mode === 'player',
+        sprintEnergy: movePlayer.sprintEnergy
+    };
 }

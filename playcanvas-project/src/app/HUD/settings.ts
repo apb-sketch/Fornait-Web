@@ -4,39 +4,64 @@ import type { CameraMode } from '../camera/camera';
 import { bindingLabel, bindings } from '../mechanics/keys/defaults';
 
 import { addBindingSettings } from './binding-settings';
+import {
+    defaultPreset,
+    loadSettingsPresets,
+    maximumSensitivity,
+    minimumSensitivity,
+    saveSettingsPresets
+} from './settings-presets';
 
-const sensitivityKey = 'playcanvas.mouseSensitivity';
-const defaultSensitivity = 50;
-const minimumSensitivity = 5;
-const maximumSensitivity = 150;
+const sensitivityAxes = [
+    { id: 'x', label: 'Sensibilidad horizontal (X)' },
+    { id: 'y', label: 'Sensibilidad vertical (Y)' }
+] as const;
 
 export function createSettings(
     app: AppBase,
     canvas: HTMLCanvasElement,
     controls: {
+        isPlayerMode: () => boolean;
         setMode: (mode: CameraMode) => void;
         capturePointer: () => Promise<void>;
-        setMouseSensitivity: (percent: number) => void;
+        setMouseSensitivity: (horizontal: number, vertical: number) => void;
     },
-    playDance: () => void
+    playDance: () => void,
+    restartPretest?: () => void
 ) {
     const dialog = document.createElement('dialog');
     dialog.className = 'settings-panel';
     dialog.setAttribute('aria-labelledby', 'settings-title');
     dialog.innerHTML = `
             <h1 id="settings-title">Settings</h1>
+            <div class="settings-preset" lang="es">
+                <label for="settings-preset">Perfil de ajustes</label>
+                <select id="settings-preset" class="settings-option" aria-describedby="settings-preset-hint">
+                    <option value="default">Por defecto</option>
+                    <option value="samuelita">Ajustes de Samuelita</option>
+                </select>
+                <small id="settings-preset-hint"></small>
+            </div>
             <div class="settings-options" aria-label="Camera mode">
-                <button class="settings-option" type="button" data-camera-mode="free" aria-pressed="true">
+                <button class="settings-option" type="button" data-camera-mode="free" aria-pressed="${!controls.isPlayerMode()}">
                     <span>Free camera</span><small>Free movement</small>
                 </button>
-                <button class="settings-option" type="button" data-camera-mode="player" aria-pressed="false">
+                <button class="settings-option" type="button" data-camera-mode="player" aria-pressed="${controls.isPlayerMode()}">
                     <span>Player POV</span><small>Move and build as the character</small>
                 </button>
             </div>
-            <div class="settings-option" lang="es">
-                <label for="settings-sensitivity">Sensibilidad del ratón</label>
-                <output for="settings-sensitivity"></output>
-                <input id="settings-sensitivity" type="range" min="${minimumSensitivity}" max="${maximumSensitivity}" step="1">
+            <div class="settings-options" lang="es" role="group" aria-label="Sensibilidad del ratón">
+                ${sensitivityAxes
+                    .map(
+                        ({ id, label }) => `
+                    <div class="settings-option">
+                        <label for="settings-sensitivity-${id}">${label}</label>
+                        <output for="settings-sensitivity-${id}"></output>
+                        <input id="settings-sensitivity-${id}" type="range" min="${minimumSensitivity}" max="${maximumSensitivity}" step="1">
+                    </div>
+                `
+                    )
+                    .join('')}
             </div>
             <details class="settings-bindings" lang="es">
                 <summary>Controles</summary>
@@ -47,40 +72,71 @@ export function createSettings(
             <button class="settings-option settings-dance" type="button" lang="es" disabled>
                 <span>Caderas fiesteras</span><kbd></kbd>
             </button>
+            ${
+                restartPretest
+                    ? '<button class="settings-option settings-restart-pretest" type="button" lang="es">Reiniciar preprueba</button>'
+                    : ''
+            }
             <button class="settings-resume" type="button">Continue</button>
     `;
     document.body.appendChild(dialog);
 
+    const presets = loadSettingsPresets();
+    const presetPicker = dialog.querySelector<HTMLSelectElement>('#settings-preset')!;
+    const presetHint = dialog.querySelector<HTMLElement>('#settings-preset-hint')!;
     const options = [...dialog.querySelectorAll<HTMLButtonElement>('[data-camera-mode]')];
     const danceButton = dialog.querySelector<HTMLButtonElement>('.settings-dance')!;
-    const bindingSettings = addBindingSettings(dialog, () => {
-        danceButton.querySelector('kbd')!.textContent = bindingLabel(bindings.dance);
-    });
-    const sensitivity = dialog.querySelector<HTMLInputElement>('#settings-sensitivity')!;
-    const percentage = dialog.querySelector<HTMLOutputElement>('output')!;
-    let savedSensitivity = defaultSensitivity;
-    try {
-        const stored = localStorage.getItem(sensitivityKey);
-        const parsed = stored === null ? NaN : Number(stored);
-        if (Number.isFinite(parsed))
-            savedSensitivity = Math.min(maximumSensitivity, Math.max(minimumSensitivity, parsed));
-    } catch {
-        // The current session still supports adjustment if storage is disabled.
-    }
-    sensitivity.value = String(savedSensitivity);
-    function applySensitivity() {
-        controls.setMouseSensitivity(sensitivity.valueAsNumber);
-        percentage.value = `${sensitivity.value}%`;
-    }
-    applySensitivity();
-    sensitivity.addEventListener('input', () => {
-        applySensitivity();
-        try {
-            localStorage.setItem(sensitivityKey, sensitivity.value);
-        } catch {
-            // In-memory sensitivity is already applied.
+    const bindingSettings = addBindingSettings(
+        dialog,
+        () => {
+            danceButton.querySelector('kbd')!.textContent = bindingLabel(bindings.dance);
+        },
+        () => {
+            presets.samuelita.bindings = { ...bindings };
+            saveSettingsPresets(presets);
         }
+    );
+    const fields = sensitivityAxes.map(({ id }) => {
+        const input = dialog.querySelector<HTMLInputElement>(`#settings-sensitivity-${id}`)!;
+        const output = dialog.querySelector<HTMLOutputElement>(`output[for="${input.id}"]`)!;
+        return { id, input, output };
     });
+    const [horizontal, vertical] = fields;
+    function applySensitivity() {
+        controls.setMouseSensitivity(horizontal.input.valueAsNumber, vertical.input.valueAsNumber);
+        for (const { input, output } of fields) output.value = `${input.value}%`;
+    }
+    function applyPreset() {
+        const editable = presets.selected === 'samuelita';
+        const preset = editable ? presets.samuelita : defaultPreset;
+        presetPicker.value = presets.selected;
+        presetHint.textContent = editable
+            ? 'Los cambios se guardan en este navegador.'
+            : 'Personaliza el ratón y los atajos en Samuelita.';
+        for (const { id, input } of fields) {
+            input.value = String(preset[id]);
+            input.disabled = !editable;
+        }
+        applySensitivity();
+        Object.assign(bindings, preset.bindings);
+        bindingSettings.setEditable(editable);
+    }
+
+    presetPicker.addEventListener('focus', bindingSettings.cancel);
+    presetPicker.addEventListener('change', () => {
+        presets.selected = presetPicker.value === 'samuelita' ? 'samuelita' : 'default';
+        applyPreset();
+        saveSettingsPresets(presets);
+    });
+    applyPreset();
+    for (const { id, input } of fields) {
+        input.addEventListener('input', () => {
+            if (input.disabled) return;
+            applySensitivity();
+            presets.samuelita[id] = input.valueAsNumber;
+            saveSettingsPresets(presets);
+        });
+    }
     let wasLocked = document.pointerLockElement === canvas;
     const open = () => {
         if (dialog.open) return;
@@ -90,7 +146,7 @@ export function createSettings(
             document.exitPointerLock();
         }
         dialog.showModal();
-        sensitivity.focus();
+        presetPicker.focus();
     };
 
     const close = () => {
@@ -135,6 +191,7 @@ export function createSettings(
         playDance();
     });
     dialog.querySelector('.settings-resume')?.addEventListener('click', resume);
+    if (restartPretest) dialog.querySelector('.settings-restart-pretest')?.addEventListener('click', restartPretest);
     window.addEventListener('keydown', keydown);
     document.addEventListener('pointerlockchange', pointerLockChanged);
     app.once('destroy', () => {

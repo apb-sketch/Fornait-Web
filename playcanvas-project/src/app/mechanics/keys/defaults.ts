@@ -3,6 +3,9 @@ export const defaultBindings = {
     select: 'Mouse0',
     reset: 'WheelDown',
     pickaxe: 'KeyF',
+    pulseTool: 'Digit1',
+    strikeTool: 'Digit2',
+    pulseReload: 'KeyR',
     buildMode: 'KeyQ',
     wall: 'KeyZ',
     ramp: 'KeyX',
@@ -13,52 +16,48 @@ export const defaultBindings = {
     backward: 'KeyS',
     right: 'KeyD',
     jump: 'Space',
+    sprint: 'ShiftLeft',
     hitboxes: 'KeyH',
     dance: 'KeyP'
 };
 
 export type BindableAction = keyof typeof defaultBindings;
-const storageKey = 'playcanvas.bindings';
+export type Bindings = Record<BindableAction, string>;
 const actions = Object.keys(defaultBindings) as BindableAction[];
 
 export function supportsBinding(action: BindableAction, code: unknown): code is string {
     if (typeof code !== 'string') return false;
     if (/^(Key[A-Z]|Digit[0-9]|Numpad[0-9]|Arrow(Up|Down|Left|Right)|Space)$/.test(code)) return true;
+    if (action === 'sprint' && (code === 'ShiftLeft' || code === 'ShiftRight')) return true;
     if (action === 'reset' && (code === 'WheelDown' || code === 'WheelUp')) return true;
     return action === 'select' && /^Mouse[0-4]$/.test(code);
 }
 
-function loadBindings() {
+export function resolveBindings(value: unknown): Bindings {
     const result = { ...defaultBindings };
-    try {
-        const saved = JSON.parse(localStorage.getItem(storageKey) ?? 'null') as Partial<
-            Record<BindableAction, unknown>
-        > | null;
-        if (!saved) return result;
-        const taken = new Set<string>();
-        const unset = actions.filter((action) => {
-            const code = saved[action];
-            if (code === '') {
-                result[action] = '';
-                return false;
-            }
-            if (!supportsBinding(action, code) || taken.has(code)) return true;
-            result[action] = code;
-            taken.add(code);
+    if (!value || typeof value !== 'object') return result;
+    const saved = value as Partial<Record<BindableAction, unknown>>;
+    const taken = new Set<string>();
+    const unset = actions.filter((action) => {
+        const code = saved[action];
+        if (code === '') {
+            result[action] = '';
             return false;
-        });
-        for (const action of unset) {
-            const code = defaultBindings[action];
-            result[action] = taken.has(code) ? '' : code;
-            if (result[action]) taken.add(code);
         }
-    } catch {
-        // Storage can be disabled or contain an older format.
+        if (!supportsBinding(action, code) || taken.has(code)) return true;
+        result[action] = code;
+        taken.add(code);
+        return false;
+    });
+    for (const action of unset) {
+        const code = defaultBindings[action];
+        result[action] = taken.has(code) ? '' : code;
+        if (result[action]) taken.add(code);
     }
     return result;
 }
 
-export const bindings = loadBindings();
+export const bindings = { ...defaultBindings };
 
 export function setBinding(action: BindableAction, code: string) {
     const conflict = actions.find((other) => other !== action && bindings[other] === code);
@@ -67,20 +66,10 @@ export function setBinding(action: BindableAction, code: string) {
         bindings[conflict] = bindings[action];
     }
     bindings[action] = code;
-    save();
 }
 
 export function restoreBindings() {
     Object.assign(bindings, defaultBindings);
-    save();
-}
-
-function save() {
-    try {
-        localStorage.setItem(storageKey, JSON.stringify(bindings));
-    } catch {
-        // Changes still apply during this session.
-    }
 }
 
 const labels: Record<string, string> = {
@@ -92,6 +81,8 @@ const labels: Record<string, string> = {
     WheelDown: 'Rueda ↓',
     WheelUp: 'Rueda ↑',
     Space: 'Espacio',
+    ShiftLeft: 'Mayús izquierda',
+    ShiftRight: 'Mayús derecha',
     ArrowUp: '↑',
     ArrowDown: '↓',
     ArrowLeft: '←',

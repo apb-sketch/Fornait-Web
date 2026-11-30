@@ -1,5 +1,7 @@
 # Catálogo de recursos
 
+Para iterar en el visor de PlayCanvas, consulta el [flujo de desarrollo y uso de Fortnite Porting](Documentos/workflow-desarrollo.md).
+
 Abre `Abrir catálogo.cmd` con doble clic en Windows. La aplicación usa Python 3.10 o posterior con Tkinter y no requiere paquetes adicionales.
 
 1. Añade una **carpeta** para buscar también en sus subcarpetas o añade uno o varios **ZIP** de recursos que puedas utilizar.

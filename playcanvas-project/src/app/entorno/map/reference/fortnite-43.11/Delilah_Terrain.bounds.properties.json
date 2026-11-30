@@ -1,0 +1,470 @@
+[
+    {
+        "Type": "BoxComponent",
+        "Name": "BoxComponent0",
+        "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'BoxComponent'",
+        "Outer": {
+            "ObjectName": "LevelBounds'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_387C76498DCEAFCF02_1362346355'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3579"
+        },
+        "Properties": {
+            "BodyInstance": {
+                "MaxAngularVelocity": 3599.9998
+            },
+            "RelativeLocation": {
+                "X": 3791.6335,
+                "Y": 0.00096900016,
+                "Z": 28000.0
+            },
+            "RelativeScale3D": {
+                "X": 20398400.0,
+                "Y": 20398400.0,
+                "Z": 10000000.0
+            }
+        }
+    },
+    {
+        "Type": "BoxComponent",
+        "Name": "BoxComponent0",
+        "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'BoxComponent'",
+        "Outer": {
+            "ObjectName": "LevelBounds'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_E04F43E619DDD61301_1893089887'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3580"
+        },
+        "Properties": {
+            "BodyInstance": {
+                "MaxAngularVelocity": 3599.9998
+            },
+            "RelativeLocation": {
+                "X": 3791.6335,
+                "Y": 0.00096900016,
+                "Z": 28000.0
+            },
+            "RelativeScale3D": {
+                "X": 20398400.0,
+                "Y": 20398400.0,
+                "Z": 10000000.0
+            }
+        }
+    },
+    {
+        "Type": "DefaultMapInfo_C",
+        "Name": "DefaultMapInfo_UAID_387C76492A41C48602_1816847533",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "BlueprintGeneratedClass'/Game/Athena/Balance/MapInfos/DefaultMapInfo.DefaultMapInfo_C'",
+        "Outer": {
+            "ObjectName": "Level'Delilah_Terrain:PersistentLevel'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3578"
+        },
+        "Template": {
+            "ObjectName": "DefaultMapInfo_C'Default__DefaultMapInfo_C'",
+            "ObjectPath": "/Game/Athena/Balance/MapInfos/DefaultMapInfo.1"
+        },
+        "Properties": {
+            "LlamaClass": null,
+            "AircraftClass": {
+                "ObjectName": "BlueprintGeneratedClass'RockstarEggnogAircraft_C'",
+                "ObjectPath": "/RockstarEggnog_BattleBus/BattleBus/RockstarEggnogAircraft.0"
+            },
+            "AircraftDropVolume": {
+                "ObjectName": "TriggerVolume'Delilah_Terrain:PersistentLevel.TriggerVolume_UAID_387C764928FB7D0803_1264501288'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5329"
+            },
+            "AircraftDropVolumeProjectionFailsafeExtent_X": {
+                "Value": 1.0,
+                "Curve": {
+                    "CurveTable": {
+                        "ObjectName": "CurveTable'AthenaGameData'",
+                        "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                    },
+                    "RowName": "Asteria.Aircraft.DropVolumeFailsafeExtent.X"
+                }
+            },
+            "AircraftDropVolumeProjectionFailsafeExtent_Y": {
+                "Value": 1.0,
+                "Curve": {
+                    "CurveTable": {
+                        "ObjectName": "CurveTable'AthenaGameData'",
+                        "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                    },
+                    "RowName": "Asteria.Aircraft.DropVolumeFailsafeExtent.Y"
+                }
+            },
+            "VehicleMapBoundarySpline": {
+                "ObjectName": "Delilah_FlyingVehicleBoundarySpline_C'Delilah_Terrain:PersistentLevel.Delilah_FlyingVehicleBoundarySpline_C_UAID_387C764928FB790803_1130038584'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.991"
+            },
+            "CachedPlayableBoundsForClients": {
+                "Origin": {
+                    "X": 17324.805,
+                    "Y": 18665.162,
+                    "Z": 29998.465
+                },
+                "BoxExtent": {
+                    "X": 83748.375,
+                    "Y": 84242.375,
+                    "Z": 50000.0
+                },
+                "SphereRadius": 128881.99611281218
+            },
+            "PlayableBoundsVolume": null,
+            "SafeZoneVolumeDefinitions": [
+                {
+                    "Volume": {
+                        "ObjectName": "TriggerVolume'Delilah_Terrain:PersistentLevel.TriggerVolume_UAID_387C764928FB7D0803_1264501288'",
+                        "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5329"
+                    },
+                    "RejectionChance": {
+                        "Value": 1.0,
+                        "Curve": {
+                            "CurveTable": {
+                                "ObjectName": "CurveTable'AthenaGameData'",
+                                "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                            },
+                            "RowName": "Default.SafeZone.Volume.00.RejectionChance"
+                        },
+                        "RegistryType": {
+                            "Name": "None"
+                        }
+                    }
+                },
+                {
+                    "Volume": {
+                        "ObjectName": "TriggerVolume'Delilah_Terrain:PersistentLevel.TriggerVolume_UAID_387C764928FB7D0803_1264501288'",
+                        "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5329"
+                    },
+                    "RejectionChance": {
+                        "Value": 1.0,
+                        "Curve": {
+                            "CurveTable": {
+                                "ObjectName": "CurveTable'AthenaGameData'",
+                                "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                            },
+                            "RowName": "Default.SafeZone.Volume.01.RejectionChance"
+                        },
+                        "RegistryType": {
+                            "Name": "None"
+                        }
+                    }
+                },
+                {
+                    "Volume": {
+                        "ObjectName": "TriggerVolume'Delilah_Terrain:PersistentLevel.TriggerVolume_UAID_387C764928FB7D0803_1264501288'",
+                        "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5329"
+                    },
+                    "RejectionChance": {
+                        "Value": 1.0,
+                        "Curve": {
+                            "CurveTable": {
+                                "ObjectName": "CurveTable'AthenaGameData'",
+                                "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                            },
+                            "RowName": "Default.SafeZone.Volume.02.RejectionChance"
+                        },
+                        "RegistryType": {
+                            "Name": "None"
+                        }
+                    }
+                },
+                {
+                    "Volume": {
+                        "ObjectName": "TriggerVolume'Delilah_Terrain:PersistentLevel.TriggerVolume_UAID_387C764928FB7D0803_1264501288'",
+                        "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5329"
+                    },
+                    "RejectionChance": {
+                        "Value": 1.0,
+                        "Curve": {
+                            "CurveTable": {
+                                "ObjectName": "CurveTable'AthenaGameData'",
+                                "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                            },
+                            "RowName": "Default.SafeZone.Volume.03.RejectionChance"
+                        },
+                        "RegistryType": {
+                            "Name": "None"
+                        }
+                    }
+                }
+            ],
+            "SafeZoneDefinition": {
+                "Count": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.Count"
+                    }
+                },
+                "Radius": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.Radius"
+                    }
+                },
+                "ForceDistanceMin": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.ForceDistanceMin"
+                    }
+                },
+                "ForceDistanceMax": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.ForceDistanceMax"
+                    }
+                },
+                "RejectRadius": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.RejectRadius"
+                    }
+                },
+                "RejectOuterDistance": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.RejectOuterDistance"
+                    }
+                },
+                "WaitTime": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.WaitTime"
+                    }
+                },
+                "ShrinkTime": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.ShrinkTime"
+                    }
+                },
+                "MegaStormGridCellThickness": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.MegaStormGridThickness"
+                    }
+                },
+                "PlayerCapSolo": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.PlayerCap.Solo"
+                    }
+                },
+                "PlayerCapDuo": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.PlayerCap.Duo"
+                    }
+                },
+                "PlayerCapSquad": {
+                    "Value": 1.0,
+                    "Curve": {
+                        "CurveTable": {
+                            "ObjectName": "CurveTable'AthenaGameData'",
+                            "ObjectPath": "/Game/Athena/Balance/DataTables/AthenaGameData.0"
+                        },
+                        "RowName": "Default.SafeZone.PlayerCap.Squad"
+                    }
+                }
+            },
+            "SafeZoneStorm": {
+                "ObjectName": "BP_SafeZoneStorm_C'Delilah_Terrain:PersistentLevel.BP_SafeZoneStorm_UAID_387C76492A41C48602_1907108534'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.820"
+            },
+            "RootComponent": {
+                "ObjectName": "SceneComponent'Delilah_Terrain:PersistentLevel.DefaultMapInfo_UAID_387C76492A41C48602_1816847533.RootComponent0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.4089"
+            }
+        },
+        "ActorLabel": "DefaultMapInfo",
+        "ActorInstanceGuid": {
+            "ActorGuid": "429F95F6-11733EB4-AC32EEFA-57651056",
+            "ActorInstanceGuid": "00000000-00000000-00000000-00000000"
+        }
+    },
+    {
+        "Type": "FortWorldSettings",
+        "Name": "FortWorldSettings",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'FortWorldSettings'",
+        "Outer": {
+            "ObjectName": "Level'Delilah_Terrain:PersistentLevel'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3578"
+        },
+        "Properties": {
+            "bUseProceduralFoliage": false,
+            "MinCullObjectSize": 64.0,
+            "MinCullDistance": 2800.0,
+            "MaxCullObjectSize": 1000.0,
+            "MaxCullDistance": 40000.0,
+            "AircraftPathBrush": {
+                "ImageType": "ESlateBrushImageType::FullColor",
+                "ResourceObject": {
+                    "ObjectName": "Material'M_BusPath'",
+                    "ObjectPath": "/Game/Athena/HUD/MiniMap/M_BusPath.0"
+                }
+            },
+            "AircraftMidlinePathBrush": {
+                "ImageType": "ESlateBrushImageType::FullColor",
+                "ResourceObject": {
+                    "ObjectName": "Material'M_BusPathMidLine'",
+                    "ObjectPath": "/Game/Athena/HUD/MiniMap/M_BusPathMidLine.0"
+                }
+            },
+            "AircraftPathTeamIndicatorBrush": {
+                "ImageType": "ESlateBrushImageType::FullColor",
+                "ResourceObject": {
+                    "ObjectName": "Material'M_BusPathTeamIndicator'",
+                    "ObjectPath": "/Game/Athena/HUD/MiniMap/M_BusPathTeamIndicator.0"
+                }
+            },
+            "bDeferPhysicsObjectSetup": true,
+            "WorldTimeOfDayManager": {
+                "AssetPathName": "/Delilah/TimeOfDay/DSA_BR_Delilah.DSA_BR_Delilah_C",
+                "SubPathString": ""
+            },
+            "NavMeshSupport": "ENavigationSupport::NavigationDisabled",
+            "bForceNoPrecomputedLighting": true,
+            "NavigationSystemConfig": {
+                "ObjectName": "NullNavSysConfig'Delilah_Terrain:PersistentLevel.FortWorldSettings.NullNavSysConfig_0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.4009"
+            },
+            "WorldPartition": {
+                "ObjectName": "WorldPartition'Delilah_Terrain:PersistentLevel.FortWorldSettings.WorldPartition_0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.5425"
+            },
+            "DefaultGameMode": {
+                "ObjectName": "BlueprintGeneratedClass'Athena_GameMode_C'",
+                "ObjectPath": "/Game/Athena/Athena_GameMode.2"
+            },
+            "BookmarkArray": [
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_5'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.727"
+                },
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_0'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.722"
+                },
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_1'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.723"
+                },
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_2'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.724"
+                },
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_3'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.725"
+                },
+                {
+                    "ObjectName": "BookMark'Delilah_Terrain:PersistentLevel.FortWorldSettings.BookMark_4'",
+                    "ObjectPath": "/Delilah/Maps/Delilah_Terrain.726"
+                },
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        "ActorLabel": "FortWorldSettings-1",
+        "ActorInstanceGuid": {
+            "ActorGuid": "B17C1C13-44CB391E-961F2832-32412E8F",
+            "ActorInstanceGuid": "00000000-00000000-00000000-00000000"
+        }
+    },
+    {
+        "Type": "LevelBounds",
+        "Name": "LevelBounds_UAID_387C76498DCEAFCF02_1362346355",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'LevelBounds'",
+        "Outer": {
+            "ObjectName": "Level'Delilah_Terrain:PersistentLevel'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3578"
+        },
+        "Properties": {
+            "BoxComponent": {
+                "ObjectName": "BoxComponent'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_387C76498DCEAFCF02_1362346355.BoxComponent0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.767"
+            },
+            "RootComponent": {
+                "ObjectName": "BoxComponent'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_387C76498DCEAFCF02_1362346355.BoxComponent0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.767"
+            }
+        },
+        "ActorLabel": "LevelBounds0",
+        "ActorInstanceGuid": {
+            "ActorGuid": "85331D32-A2C733FA-886A917D-6850DC2C",
+            "ActorInstanceGuid": "00000000-00000000-00000000-00000000"
+        }
+    },
+    {
+        "Type": "LevelBounds",
+        "Name": "LevelBounds_UAID_E04F43E619DDD61301_1893089887",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'LevelBounds'",
+        "Outer": {
+            "ObjectName": "Level'Delilah_Terrain:PersistentLevel'",
+            "ObjectPath": "/Delilah/Maps/Delilah_Terrain.3578"
+        },
+        "Properties": {
+            "BoxComponent": {
+                "ObjectName": "BoxComponent'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_E04F43E619DDD61301_1893089887.BoxComponent0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.768"
+            },
+            "RootComponent": {
+                "ObjectName": "BoxComponent'Delilah_Terrain:PersistentLevel.LevelBounds_UAID_E04F43E619DDD61301_1893089887.BoxComponent0'",
+                "ObjectPath": "/Delilah/Maps/Delilah_Terrain.768"
+            }
+        },
+        "ActorLabel": "LevelBounds",
+        "ActorInstanceGuid": {
+            "ActorGuid": "59954D8A-474839CB-95DC6AE7-F0F40A3F",
+            "ActorInstanceGuid": "00000000-00000000-00000000-00000000"
+        }
+    }
+]

@@ -18,15 +18,15 @@
     },
     {
       "file": "main.ts",
-      "bytes": 1108,
-      "sha256": "5b4d894adb93c39081a8258fc5547f77e6b22d4b6c0295d25a58d1ff0ec376a2",
+      "bytes": 1242,
+      "sha256": "758d534bb338a4edf82f4949c80634b23d64c00531f048cb123216d3c2322d19",
       "status": "local_project_or_tooling",
       "parameters": []
     },
     {
       "file": "starter.css",
-      "bytes": 3640,
-      "sha256": "14cba22c1a97b8fd1622b015e5a19caeba5204b373da4213fca058e9241a91b7",
+      "bytes": 4616,
+      "sha256": "87253816ed98673c71a90299b3ad58b646947da37cf229545e3cad4bdf13a8bd",
       "status": "local_project_or_tooling",
       "parameters": []
     },

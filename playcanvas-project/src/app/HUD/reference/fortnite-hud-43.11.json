@@ -1,0 +1,1126 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "buildEvidence": "C:/Fortnite/Cloud/cloudcontent.json",
+    "extraction": "CUE4Parse usando los contenedores locales y los mappings 43.11. Los SHA-256 se calcularon sobre las entradas originales de los archivos del juego.",
+    "packages": {
+        "AthenaHUD_LocalPlayerInfo": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/DynamicAthenaHUD/Content/Scenes/AthenaHUD_LocalPlayerInfo.uasset",
+            "originalEntryBytes": 1746,
+            "originalEntrySha256": "5883ea02c111ec02008110d831a2d1642a86b09dc4f0c2e501831456b847ab7d"
+        },
+        "AthenaHUD_Quickbar": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/DynamicAthenaHUD/Content/Scenes/AthenaHUD_Quickbar.uasset",
+            "originalEntryBytes": 8740,
+            "originalEntrySha256": "0e855a7ea7785139b8d9e00f7692c4a39d1902d0eb547c357520fc5dfdc6baa2"
+        },
+        "AthenaQuickbarPrimary": {
+            "archivePath": "FortniteGame/Content/Athena/HUD/AthenaQuickbarPrimary.uasset",
+            "originalEntryBytes": 52034,
+            "originalEntrySha256": "e7e65fe042fa68f1739025d3a8c9f85d78d40a05db3b11927db0db2cd1d15e05"
+        },
+        "ItemizationConfiguration_FNBR": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/Itemization/Content/BRStyle/ItemizationConfiguration_FNBR.uasset",
+            "originalEntryBytes": 480,
+            "originalEntrySha256": "a9ae39253f99d0e492d282ad97a2c5a66fee2cfd8646b5017c4c71b8ea86472f"
+        },
+        "InventoryConfiguration_Player_FNBR": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/Itemization/Content/Configuration/InventoryConfiguration_Player_FNBR.uasset",
+            "originalEntryBytes": 1884,
+            "originalEntrySha256": "e3f4618fa88e15bd1e448283b831694ea5b98155e53646153f146ff3665f14c1"
+        },
+        "DefaultPickaxe": {
+            "archivePath": "FortniteGame/Content/Athena/Items/Cosmetics/PickAxes/DefaultPickaxe.uasset",
+            "originalEntryBytes": 1499,
+            "originalEntrySha256": "aa689a0bf430e6ba17e74f675eb29a0fd5edfa0acf3cb7c1e040cb4060ff5d06"
+        },
+        "WID_Harvest_Pickaxe_Athena_C_T01": {
+            "archivePath": "FortniteGame/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_Athena_C_T01.uasset",
+            "originalEntryBytes": 7061,
+            "originalEntrySha256": "59ef7c4e9fc45ed12cf28c406faa46359713f09d9fe491faeafd74d114c2f37f"
+        },
+        "Playlist_BlastBerrySolo": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BlastBerryPlaylists/Content/BlastBerry/Playlists/Playlist_BlastBerrySolo.uasset",
+            "originalEntryBytes": 3651,
+            "originalEntrySha256": "4afd7e71c3fa21e1c59eb414666102d430784c2de596f65d01f3dfb1e8a8c43f"
+        },
+        "GameFeatureData": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/TacticalSprint/TacticalSprintGame/Content/GameFeatureData.uasset",
+            "originalEntryBytes": 5158,
+            "originalEntrySha256": "0aa1d4a4d08bda10703dc7620c59ea0c1530a6415e2bb6a4c6feff208bed0629"
+        },
+        "TacticalSprintGameData": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/TacticalSprint/TacticalSprintGame/Content/Datatables/TacticalSprintGameData.uasset",
+            "originalEntryBytes": 3026,
+            "originalEntrySha256": "e4f1a67b2b4e7d7eafb9f6b12e415d8aeaca4f66ef2f203725fa68fd204b1ef2"
+        },
+        "Ch6S3_StaminaOverrides_Composite_Build": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/TacticalSprint/TacticalSprintGame/Content/Datatables/Ch6S3Overrides/Ch6S3_StaminaOverrides_Composite_Build.uasset",
+            "originalEntryBytes": 741,
+            "originalEntrySha256": "1f4c0bc93728901e80fa8bdf950be1e2b96964f8e862751e53f1ad8b62c8e730"
+        },
+        "TacticalSprintEnergyComponent": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/TacticalSprint/TacticalSprintGame/Content/Gameplay/TacticalSprintEnergyComponent.uasset",
+            "originalEntryBytes": 1462,
+            "originalEntrySha256": "0096e5d5dd97fc9745446d167880b72be8e670ab3d0ceed9c9d20a683dca41c5"
+        },
+        "Ch5CharacterAttributes": {
+            "archivePath": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+            "originalEntryBytes": 2621,
+            "originalEntrySha256": "9131fbd8b3862567fab4c3bccb9d6a15e74990d0e61d6f9fe784eb19d5a5a6dd"
+        },
+        "AthenaLocalPlayerHitPointInfo": {
+            "archivePath": "FortniteGame/Content/Athena/HUD/AthenaLocalPlayerHitPointInfo.uasset",
+            "originalEntryBytes": 27680,
+            "originalEntrySha256": "30f0edd4f3fd54ef7b65dafc4f5905cb9b3aae8def75f3b14f33f570698ded49"
+        }
+    },
+    "hud": {
+        "vitalsLayoutConstraints": [
+            {
+                "Type": "DynamicUIConstraintAlignment",
+                "Name": "DynamicUIConstraintAlignment_0",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintAlignment'",
+                "Outer": {
+                    "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_LocalPlayerInfo:DynamicUIConstraintWidget_0'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_LocalPlayerInfo.1"
+                },
+                "Properties": {
+                    "HorizontalAlignment": "EHorizontalAlignment::HAlign_Left",
+                    "VerticalAlignment": "EVerticalAlignment::VAlign_Bottom",
+                    "Anchor": "EDynamicUIAnchor::BottomLeft",
+                    "MaxAspectRatio": {
+                        "bUseGlobalMaxAspectRatio": true,
+                        "AspectRatio": "EDynamicUIAspectRatioType::AspectRatio_16_9",
+                        "CustomAspectRatio": 1.7777778
+                    },
+                    "bUseMaxAspectRatio": true,
+                    "Offset": {
+                        "X": 80.0,
+                        "Y": -40.0
+                    },
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_0",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIScene'AthenaHUD_LocalPlayerInfo'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_LocalPlayerInfo.5"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomLeft",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/FortniteCoreUI/HUD/LTM/Playground/CreativeQuickbarHUD.CreativeQuickbarHUD_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::BottomRight",
+                    "Fallbacks": [
+                        {
+                            "ObjectName": "DynamicUIConstraintAlignment'AthenaHUD_LocalPlayerInfo:DynamicUIConstraintWidget_0.DynamicUIConstraintAlignment_0'",
+                            "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_LocalPlayerInfo.0"
+                        }
+                    ],
+                    "bUseFallbacks": true,
+                    "Offset": {
+                        "X": 40.0,
+                        "Y": -30.0
+                    },
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_1",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIScene'AthenaHUD_LocalPlayerInfo'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_LocalPlayerInfo.5"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::CenterLeft",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaLocalPlayerHitPointInfo.AthenaLocalPlayerHitPointInfo_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::CenterRight",
+                    "Offset": {
+                        "X": 170.0,
+                        "Y": 0.0
+                    },
+                    "bUseOffset": true
+                }
+            }
+        ],
+        "primaryQuickbarWidgetConstraints": [
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_2",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_Quickbar:DynamicUIConstraintWidget_0'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.8"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomLeft",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "Offset": {
+                        "X": 40.0,
+                        "Y": -20.0
+                    },
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_6",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_Quickbar:DynamicUIConstraintWidget_0'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.8"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomLeft",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "Offset": {
+                        "X": 40.0,
+                        "Y": -20.0
+                    },
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_1",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIScene'AthenaHUD_Quickbar'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.32"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::CenterRight",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::CenterLeft",
+                    "Fallbacks": [
+                        {
+                            "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_Quickbar:DynamicUIConstraintWidget_1.DynamicUIConstraintWidget_1'",
+                            "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.15"
+                        }
+                    ],
+                    "bUseFallbacks": true,
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_0",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_Quickbar:DynamicUIConstraintWidget_4'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.19"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomRight",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::TopRight",
+                    "Offset": {
+                        "X": -10.0,
+                        "Y": -20.0
+                    },
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_5",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIScene'AthenaHUD_Quickbar'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.32"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomRight",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::TopRight",
+                    "bUseOffset": true
+                }
+            },
+            {
+                "Type": "DynamicUIConstraintWidget",
+                "Name": "DynamicUIConstraintWidget_0",
+                "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+                "Class": "UScriptClass'DynamicUIConstraintWidget'",
+                "Outer": {
+                    "ObjectName": "DynamicUIConstraintWidget'AthenaHUD_Quickbar:DynamicUIConstraintWidget_6'",
+                    "ObjectPath": "/DynamicAthenaHUD/Scenes/AthenaHUD_Quickbar.23"
+                },
+                "Properties": {
+                    "Anchor": "EDynamicUIAnchor::BottomRight",
+                    "TargetWidget": {
+                        "WidgetAssetPath": {
+                            "AssetPathName": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                            "SubPathString": ""
+                        }
+                    },
+                    "TargetAnchor": "EDynamicUIAnchor::TopRight",
+                    "Offset": {
+                        "X": 0.0,
+                        "Y": -20.0
+                    },
+                    "bUseOffset": true
+                }
+            }
+        ],
+        "primaryWidgetSlots": [
+            {
+                "Name": "QuickbarSlot1",
+                "serializedSlotIndex": null,
+                "bCheckVisibilityBasedOffInventoryCapacity": null
+            },
+            {
+                "Name": "QuickbarSlot2",
+                "serializedSlotIndex": 1,
+                "bCheckVisibilityBasedOffInventoryCapacity": true
+            },
+            {
+                "Name": "QuickbarSlot3",
+                "serializedSlotIndex": 2,
+                "bCheckVisibilityBasedOffInventoryCapacity": true
+            },
+            {
+                "Name": "QuickbarSlot4",
+                "serializedSlotIndex": 3,
+                "bCheckVisibilityBasedOffInventoryCapacity": true
+            },
+            {
+                "Name": "QuickbarSlot5",
+                "serializedSlotIndex": 4,
+                "bCheckVisibilityBasedOffInventoryCapacity": true
+            },
+            {
+                "Name": "QuickbarSlot6",
+                "serializedSlotIndex": 5,
+                "bCheckVisibilityBasedOffInventoryCapacity": true
+            }
+        ],
+        "inventorySlotRecords": [
+            {
+                "InventoryName": "EquipHarvest",
+                "InventoryDisplayName": {
+                    "CultureInvariantString": null
+                },
+                "InventoryDescription": {
+                    "CultureInvariantString": null
+                },
+                "PickupPriority": 1,
+                "TotalSlotsOverride": 1,
+                "InventoryClass": {
+                    "AssetPathName": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_harvest_tool_component",
+                    "SubPathString": ""
+                }
+            },
+            {
+                "InventoryName": "EquipHotbarWeapon",
+                "InventoryDisplayName": {
+                    "CultureInvariantString": null
+                },
+                "InventoryDescription": {
+                    "CultureInvariantString": null
+                },
+                "PickupPriority": -1,
+                "TotalSlotsOverride": 0,
+                "InventoryClass": {
+                    "AssetPathName": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_weapon_hotbar_component",
+                    "SubPathString": ""
+                }
+            }
+        ],
+        "pickaxeDefinition": {
+            "WeaponDefinition": {
+                "AssetPathName": "/Game/Athena/Items/Weapons/WID_Harvest_Pickaxe_Athena_C_T01.WID_Harvest_Pickaxe_Athena_C_T01",
+                "SubPathString": ""
+            }
+        },
+        "scope": "Restricciones de widgets de escritorio y variantes. DPI, tamaño y visibilidad efectivos dependen del modo y siguen pendientes de captura en partida.",
+        "desktopVitalWidgets": [
+            {
+                "Name": "HitPointBarHealth",
+                "Properties": {
+                    "ElementTag": {
+                        "TagName": "HUD.BottomLeft"
+                    },
+                    "FlowDirectionPreference": "EFlowDirectionPreference::LeftToRight",
+                    "TextHudElementTags": [
+                        "Athena.Creative.HUDController.HideHealthNumbers"
+                    ]
+                }
+            },
+            {
+                "Name": "HitPointBarShield",
+                "Properties": {
+                    "BarType": "EHealthBarType::Shield",
+                    "ElementTag": {
+                        "TagName": "HUD.BottomLeft"
+                    },
+                    "FlowDirectionPreference": "EFlowDirectionPreference::LeftToRight",
+                    "TextHudElementTags": [
+                        "Athena.Creative.HUDController.HideShieldNumbers"
+                    ]
+                }
+            }
+        ]
+    },
+    "sprint": {
+        "playlistTagProperties": {
+            "GameplayTagContainer": [
+                "Athena.Playlist.DefaultXP",
+                "Athena.Playlist.Core",
+                "Athena.Plugin.GameMod.Gasket",
+                "Athena.Quests.NoBuild.Exclude",
+                "Plugin.Playlist.BlastBerry",
+                "Athena.Playlist.BlastBerry.Solo",
+                "Athena.Playlist.Solo",
+                "Product.BlastBerry.Build",
+                "Athena.Playlist.Sunflower"
+            ]
+        },
+        "gameFeatureMapping": {
+            "DefaultGameData": {
+                "AssetPathName": "/TacticalSprintGame/DataTables/TacticalSprintGameData.TacticalSprintGameData",
+                "SubPathString": ""
+            },
+            "PlaylistOverrideGameDataMappings": [
+                {
+                    "TagQuery": {
+                        "TokenStreamVersion": 0,
+                        "TagDictionary": [
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.NoBuildDuo"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.NoBuildSolo"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.NoBuildSquad"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.NoBuildTrio"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.NoBuildBR"
+                            },
+                            {
+                                "TagName": "Product.Figment.NoBuild"
+                            },
+                            {
+                                "TagName": "Plugin.Playlist.TacticalSprint.ExcludeBaseOverrides"
+                            }
+                        ],
+                        "QueryTokenStream": [
+                            0,
+                            1,
+                            5,
+                            2,
+                            1,
+                            6,
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            3,
+                            1,
+                            6
+                        ],
+                        "UserDescription": "No Build",
+                        "AutoDescription": " ALL(  ANY( Athena.Playlist.BlastBerry.NoBuildDuo, Athena.Playlist.BlastBerry.NoBuildSolo, Athena.Playlist.BlastBerry.NoBuildSquad, Athena.Playlist.BlastBerry.NoBuildTrio, Athena.Playlist.NoBuildBR, Product.Figment.NoBuild ),  NONE( Plugin.Playlist.TacticalSprint.ExcludeBaseOverrides ) )"
+                    },
+                    "OverrideGameData": {
+                        "AssetPathName": "/TacticalSprintGame/DataTables/Ch6S3Overrides/Ch6S3_StaminaOverrides_Composite_NoBuild.Ch6S3_StaminaOverrides_Composite_NoBuild",
+                        "SubPathString": ""
+                    }
+                },
+                {
+                    "TagQuery": {
+                        "TokenStreamVersion": 0,
+                        "TagDictionary": [
+                            {
+                                "TagName": "Athena.Playlist.Default"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.Duo"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.Solo"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.Squad"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.BlastBerry.Trio"
+                            },
+                            {
+                                "TagName": "Plugin.Playlist.Arena"
+                            },
+                            {
+                                "TagName": "Product.Figment.Build"
+                            },
+                            {
+                                "TagName": "Athena.Playlist.NoBuildBR"
+                            }
+                        ],
+                        "QueryTokenStream": [
+                            0,
+                            1,
+                            5,
+                            2,
+                            1,
+                            7,
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            3,
+                            1,
+                            7
+                        ],
+                        "UserDescription": "Build",
+                        "AutoDescription": " ALL(  ANY( Athena.Playlist.Default, Athena.Playlist.BlastBerry.Duo, Athena.Playlist.BlastBerry.Solo, Athena.Playlist.BlastBerry.Squad, Athena.Playlist.BlastBerry.Trio, Plugin.Playlist.Arena, Product.Figment.Build ),  NONE( Athena.Playlist.NoBuildBR ) )"
+                    },
+                    "OverrideGameData": {
+                        "AssetPathName": "/TacticalSprintGame/DataTables/Ch6S3Overrides/Ch6S3_StaminaOverrides_Composite_Build.Ch6S3_StaminaOverrides_Composite_Build",
+                        "SubPathString": ""
+                    }
+                }
+            ]
+        },
+        "parentTables": [
+            {
+                "ObjectName": "CurveTable'TacticalSprintGameData'",
+                "ObjectPath": "/TacticalSprintGame/DataTables/TacticalSprintGameData.0"
+            },
+            {
+                "ObjectName": "CurveTable'Ch6S3_StaminaOverrides_Base'",
+                "ObjectPath": "/TacticalSprintGame/DataTables/Ch6S3Overrides/Ch6S3_StaminaOverrides_Base.0"
+            },
+            {
+                "ObjectName": "CurveTable'Ch6S3_StaminaOverrides_Build'",
+                "ObjectPath": "/TacticalSprintGame/DataTables/Ch6S3Overrides/Ch6S3_StaminaOverrides_Build.0"
+            }
+        ],
+        "buildCurves": {
+            "Default.TacticalSprint.Enabled": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.SpeedMultiplier": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.04138
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.JumpZMultiplier": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.019
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.DurationMultiplier": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.065
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.Max": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 115.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.MinEnergyToActivate": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 10.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.EnergyMinEnergyForUsing": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.RechargeAmountPerSecond": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 45.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.RechargeDelayInSeconds": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 2.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.RechargePercentageLimit": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.AccelerationRate": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.075
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.SafetyKillTimer": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 15.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Sprint.Energy.CostPerSecond": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 15.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Sprint.Energy.CostOnJump": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 18.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Sprint.Energy.CostOnSlide": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 10.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Sprint.Energy.CostOnStart": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Sprint.TimeFallingAllowedBeforeCanceling": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.5
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Input.ToggleGracePeriod": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.5
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.UseNewAccelerationMethod": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.SpeedMultiplierTotal": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.4
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.JumpZMultiplierTotal": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.2
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.AccelerationMultiplierTotal": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 3.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.ShouldPauseEnergyUseOnFalling": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.Energy.ShouldStopEnergyRegenerationOnPaused": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.AllowWeaponHolster": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.EnableSpeedLines": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "Default.TacticalSprint.RampUpSpeed": {
+                "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+                "Keys": [
+                    {
+                        "Time": 0.0,
+                        "Value": 1.0
+                    },
+                    {
+                        "Time": 2.0,
+                        "Value": 0.0
+                    },
+                    {
+                        "Time": 21.0,
+                        "Value": 0.0
+                    }
+                ],
+                "DefaultValue": 3.4028235e+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            }
+        },
+        "baseRechargeCurve": {
+            "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+            "Keys": [
+                {
+                    "Time": 0.0,
+                    "Value": 52.0
+                },
+                {
+                    "Time": 2.0,
+                    "Value": 0.0
+                },
+                {
+                    "Time": 21.0,
+                    "Value": 0.0
+                }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+            "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+        },
+        "runtimeConfigKeys": {
+            "maxEnergy": "Energy.Max",
+            "minEnergyToStart": "Energy.MinEnergyToActivate",
+            "costPerSecond": "Sprint.Energy.CostPerSecond",
+            "costOnJump": "Sprint.Energy.CostOnJump",
+            "rechargePerSecond": "Energy.RechargeAmountPerSecond",
+            "rechargeDelaySeconds": "Energy.RechargeDelayInSeconds",
+            "fallingGraceSeconds": "Sprint.TimeFallingAllowedBeforeCanceling"
+        },
+        "scope": "Usa la composición de listas con construcción. Los parámetros de multiplicación, aceleración, holster y deslizamiento se conservan para estudio."
+    },
+    "health": {
+        "runtimeBaseline": {
+            "health": 100,
+            "maxHealth": 100,
+            "shield": 0,
+            "maxShield": 100
+        },
+        "source": "https://dev.epicgames.com/documentation/en-us/fortnite/onboarding-sample-island-in-fortnite-creative",
+        "ch5MovementRowSerialized": {
+            "MaximumHealth": 0.0,
+            "MaxShield": 0.0,
+            "SpeedRun": 350.0,
+            "SpeedSprint": 550.0
+        },
+        "scope": "Valores de inicio del visor tomados del ejemplo oficial de isla de Creative. La fila de movimiento empaquetada no determina el estado de aparición efectivo de Battle Royale."
+    }
+}

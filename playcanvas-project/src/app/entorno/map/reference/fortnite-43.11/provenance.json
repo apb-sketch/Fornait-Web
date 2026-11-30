@@ -1,0 +1,63 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/entorno/map/reference/fortnite-43.11",
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "entries": [
+        {
+            "file": "FortniteGame/Config/DefaultGame.ini",
+            "bytes": 770218,
+            "sha256": "dcc170e59aad938ee3d1eb87bd31bd1ac992a7fa03b156b0c86cae98b890de6a",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Config/DefaultGame.ini",
+            "containers": [
+                "pakchunk0-WindowsClient.pak",
+                "pakChunkEarly-WindowsClient.pak"
+            ],
+            "content": "exact_archive_entry_bytes"
+        },
+        {
+            "file": "FortniteGame/Config/DefaultEngine.ini",
+            "bytes": 929151,
+            "sha256": "e86a9a9ebc2243d614ef6f7bb08bc7ad6f616029fb27385bc2a1a3ce7eeb37f1",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Config/DefaultEngine.ini",
+            "containers": [
+                "pakchunk0-WindowsClient.pak",
+                "pakChunkEarly-WindowsClient.pak"
+            ],
+            "content": "exact_archive_entry_bytes"
+        },
+        {
+            "file": "FortniteGame/Config/BinaryConfig.ini",
+            "bytes": 14711976,
+            "sha256": "2f2ca5d080fc950064693f2244a0d43d345415fce5a6d62ff039ace13a55bc8c",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Config/BinaryConfig.ini",
+            "containers": [
+                "pakchunk0-WindowsClient.pak",
+                "pakChunkEarly-WindowsClient.pak"
+            ],
+            "content": "exact_archive_entry_bytes"
+        },
+        {
+            "file": "Delilah_Terrain.bounds.properties.json",
+            "bytes": 20781,
+            "sha256": "7cdad13e2d4afcddc65b123765a0b46ae562adcc7ae98dfabce72eb2aadd56f7",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/Delilah/Content/Maps/Delilah_Terrain.umap",
+            "container": "pakchunk50-WindowsClient.utoc",
+            "originalEntry": {
+                "bytes": 45841639,
+                "sha256": "ba551099f18a3d21b8e4cc5db5772ded2555f55be2f15b4f93c9fd72e14745ba"
+            },
+            "content": "complete selected CUE4Parse objects, reserialized JSON"
+        },
+        {
+            "file": "comparacion-escala.json",
+            "bytes": 9490,
+            "sha256": "0f8f44b5d1d39ac5dcbbd8992b0d807d727f6e749641b619cf64ade7bd99c4bd",
+            "status": "local_project_or_tooling"
+        }
+    ],
+    "childManifests": []
+}

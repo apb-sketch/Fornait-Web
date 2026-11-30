@@ -254,7 +254,7 @@ export function createEditableRamp(
     showModel(committed);
     input.register(
         ramp,
-        { begin, cancel: () => finish(), reset: () => finish(straight), down, up, update, toggleWithEditKey: true },
+        { begin, cancel: () => finish(), reset: () => finish(straight), down, up, update },
         volume(committed)
     );
     ramp.once('destroy', () => preview.destroy());

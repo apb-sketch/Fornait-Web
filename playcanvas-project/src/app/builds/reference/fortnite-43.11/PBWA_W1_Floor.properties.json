@@ -1,0 +1,210 @@
+[
+  {
+    "Type": "BaseBuildingStaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BaseBuildingStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "PBWA_W1_Floor_C'Default__PBWA_W1_Floor_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.2"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'PBW_W1_Floor'",
+        "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.1"
+      },
+      "bReceivesDecals": false,
+      "CanCharacterStepUpOn": "ECanBeCharacterBase::ECB_Yes",
+      "ExcludeFromHLODLevels": 1,
+      "BodyInstance": {
+        "bAutoWeld": false
+      },
+      "bCanEverAffectNavigation": true
+    }
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "PBWA_W1_Floor_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor",
+    "Properties": {
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'PBWA_W1_Floor_C:SimpleConstructionScript_14'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.4"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'BuildingFloor'",
+      "ObjectPath": "/Script/FortniteGame"
+    },
+    "ClassFlags": "CLASS_Config | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Game",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "PBWA_W1_Floor_C'Default__PBWA_W1_Floor_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.2"
+    },
+    "EditorTags": {
+      "BlueprintType": "BPTYPE_Normal"
+    }
+  },
+  {
+    "Type": "PBWA_W1_Floor_C",
+    "Name": "Default__PBWA_W1_Floor_C",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.PBWA_W1_Floor_C'",
+    "Package": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor",
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'PBW_W1_Floor'",
+        "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.1"
+      },
+      "ResourceType": "EFortResourceType::Wood",
+      "StaticMeshComponent": {
+        "ObjectName": "BaseBuildingStaticMeshComponent'Default__PBWA_W1_Floor_C:StaticMeshComponent0'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.0"
+      },
+      "ConstructedEffect": {
+        "ObjectName": "ParticleSystem'P_PBW_W_Sparkle_Floor'",
+        "ObjectPath": "/Game/Effects/Fort_Effects/PBW/Build_Sparkle/P_PBW_W_Sparkle_Floor.39"
+      },
+      "AnimatingMaterialMappings": [
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Floor'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Floor.0"
+          }
+        },
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static_mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Mobile.0"
+          }
+        }
+      ],
+      "DamagedButNotAnimatingMaterialMappings": [
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Damaged'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Damaged.0"
+          }
+        },
+        {
+          "Original": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Static_mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile.0"
+          },
+          "Override": {
+            "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall_Damaged_Mobile'",
+            "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall_Damaged_Mobile.0"
+          }
+        }
+      ],
+      "bIsPlayerBuildable": true,
+      "bSpawnIntoGridSublevel": true,
+      "StaticGameplayTags": [
+        "Building.Type.Player.Floor",
+        "Building.Type.All.Floor"
+      ],
+      "HotSpotConfig": {
+        "ObjectName": "BuildingActorHotSpotConfig'BuildingActorHotSpot_Floor'",
+        "ObjectPath": "/Game/AI/HotSpots/BuildingActorHotSpot_Floor.0"
+      },
+      "RootComponent": {
+        "ObjectName": "BaseBuildingStaticMeshComponent'Default__PBWA_W1_Floor_C:StaticMeshComponent0'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.0"
+      }
+    },
+    "SerializedSparseClassDataStruct": "UScriptClass'BuildingFloorActorClassData'",
+    "SerializedSparseClassData": {
+      "NumFrameSubObjects": 8,
+      "AnimatingSubObjects": 27.0,
+      "BuildingPlacementDistance": {
+        "X": 384.0,
+        "Y": 384.0,
+        "Z": 192.0
+      },
+      "EditModePatternData": {
+        "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_Floor'",
+        "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_Floor.0"
+      },
+      "BlueprintMICs": [
+        {
+          "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+          "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+        },
+        {
+          "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+          "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+        }
+      ],
+      "bUseDynamicDestructionMaterial": false,
+      "AttributeInitKeys": {
+        "AttributeInitCategory": "PlayerBuildingWood1",
+        "AttributeInitSubCategory": "Size7"
+      },
+      "AttributeInitKeys[1]": {
+        "AttributeInitCategory": "AthenaPlayerBuildingWood1",
+        "AttributeInitSubCategory": "Size7"
+      },
+      "AttributeInitLevelSource": "EAttributeInitLevelSource::PlayerBuildingSkill",
+      "NavigationLinkSoftClass": {
+        "AssetPathName": "/Game/Building/ActorBlueprints/Navigation/NavLink_Floor.NavLink_Floor_C",
+        "SubPathString": ""
+      },
+      "MaximumBuildingLevel": 2
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_1696",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SCS_Node'",
+    "Outer": {
+      "ObjectName": "SimpleConstructionScript'PBWA_W1_Floor_C:SimpleConstructionScript_14'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.4"
+    },
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": null,
+      "VariableGuid": "4D3A059E-00000000-00000000-00000000",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_14",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'PBWA_W1_Floor_C'",
+      "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.1"
+    },
+    "Properties": {
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'PBWA_W1_Floor_C:SimpleConstructionScript_14.SCS_Node_1696'",
+        "ObjectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.3"
+      }
+    }
+  }
+]
