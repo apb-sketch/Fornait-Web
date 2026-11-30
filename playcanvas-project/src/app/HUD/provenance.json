@@ -154,6 +154,36 @@
         },
         "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
         "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
+        "verifiedTextureCandidates": [
+            {
+                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
+                "vfs": "pakchunk0-WindowsClient.utoc",
+                "size": [8, 8],
+                "pixelFormat": "PF_DXT5",
+                "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581"
+            },
+            {
+                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot_new.reticle_dot_new",
+                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot_new.uasset",
+                "vfs": "pakchunk0-WindowsClient.utoc",
+                "size": [8, 8],
+                "pixelFormat": "PF_DXT5",
+                "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
+                "comparison": "The Fortnite Porting PNG export is byte-identical to the reticle_dot PNG export; the Unreal source assets have distinct LightingGuid values."
+            },
+            {
+                "objectPath": "/Game/Athena/HUD/reticles/reticle_perfect_aim_dot.reticle_perfect_aim_dot",
+                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_perfect_aim_dot.uasset",
+                "vfs": "pakchunk0-WindowsClient.utoc",
+                "size": [10, 10],
+                "pixelFormat": "PF_B8G8R8A8",
+                "convertedPngBytes": 412,
+                "convertedPngSha256": "69618313b133b5d0d48fd368cb0fb9455a98993430a4e375779b662119dff77b",
+                "comparison": "This is a distinct source texture; no queried widget or Free Build state binding identifies it as the general center reticle."
+            }
+        ],
+        "textureEvidenceScope": "FortnitePorting properties and VFS paths were verified for the 43.11 loaded registry. Original .uasset byte sizes and hashes were not exposed by file info; PNG hashes refer only to exported derivatives.",
         "reason": "The original 8x8 texture is available, and the general center-reticle widget is identified, but no verified link from that texture to the widget nor the widget's visible layout, screen position, Free Build state behavior or effective scale is exposed by the queried source. It remains a non-runtime local export."
     },
     "vitalBarsMcpVerification": {
