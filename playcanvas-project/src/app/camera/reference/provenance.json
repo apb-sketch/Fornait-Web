@@ -651,6 +651,22 @@
         "+AxisConfig=(AxisKeyName=\"MouseX\",AxisProperties=(DeadZone=0.000000,Sensitivity=0.070000,Exponent=1.000000,bInvert=False))",
         "+AxisConfig=(AxisKeyName=\"MouseY\",AxisProperties=(DeadZone=0.000000,Sensitivity=0.070000,Exponent=1.000000,bInvert=False))"
       ]
+    },
+    {
+      "file": "fortnite-local-settings-locators.json",
+      "bytes": 4063,
+      "sha256": "7908541b0c64354e7904f211c10b6db32b48e83ff7ca5344c6660984a409cecc",
+      "status": "local_project_or_tooling",
+      "parameters": [],
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-22\\trabaja-en-este-directorio-de-windows\\outputs\\fortnite-local-settings-locators.json",
+          "bytes": 4063,
+          "sha256": "7908541b0c64354e7904f211c10b6db32b48e83ff7ca5344c6660984a409cecc",
+          "bytesMatchLocalFile": true
+        }
+      ],
+      "note": "Rutas y offsets del guardado local, específicos de su SHA-256. No contiene valores personales ni demuestra la ganancia efectiva."
     }
   ],
   "childManifests": [],

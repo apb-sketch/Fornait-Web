@@ -1,23 +1,62 @@
 {
-  "schemaVersion": 1,
-  "folder": "src/app/player",
-  "entries": [
-    {
-      "file": "movement.ts",
-      "bytes": 1168,
-      "sha256": "74e1c77a0288017ada20ce165478c0425afec9788e6c3f4188d86ae5f79ded2f",
-      "status": "local_project_or_tooling",
-      "parameters": [
-        "MOVE_SPEED",
-        "camera-relative WASD axes",
-        "player orientation",
-        "per-frame displacement"
-      ],
-      "literalConstants": {
-        "MOVE_SPEED": 4.0
-      },
-      "note": "Pure extraction of existing movement behavior from the previous camera controller."
+    "schemaVersion": 1,
+    "folder": "src/app/player",
+    "entries": [
+        {
+            "file": "equipment-mode.ts",
+            "bytes": 1287,
+            "sha256": "a79b677329c1e31f057b9e69f5e36a87b99f5463c0ef3910d035e3087fcd4432",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Local POV equipment selection and construction toggle. The active editor temporarily overrides the visible status."
+            ]
+        },
+        {
+            "file": "movement.ts",
+            "bytes": 2063,
+            "sha256": "7459bf4fb0c2096e41c819ca71c141d56d7ac26c2f6e715f050bc6c52ffbc264",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "MOVE_SPEED",
+                "JUMP_SPEED",
+                "GRAVITY",
+                "camera-relative WASD axes",
+                "player orientation",
+                "kinematic movement against the shared world and variant collision"
+            ],
+            "literalConstants": {
+                "MOVE_SPEED": 4.0,
+                "JUMP_SPEED": 5.5,
+                "GRAVITY": 28.0
+            },
+            "note": "Local viewer locomotion. The Windows source provides the capsule dimensions, jump speed and base gravity.",
+            "currentViewerBehavior": "Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Uses the existing collision result to register landing."
+        },
+        {
+            "file": "collision-reference.json",
+            "bytes": 2474,
+            "sha256": "c00a17a759feefc27c222a98723d4ab7283b19dcc92d08e54357eee404a9cf5b",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Standing capsule radius and half-height copied from the Windows 43.10 CollisionCylinder inheritance chain",
+                "Raw local export and decoded report digests",
+                "Local GLB bind pose measurements are recorded separately from capsule geometry"
+            ]
+        }
+    ],
+    "childManifests": [],
+    "jumpEvidence": {
+        "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+        "sourceReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+            "bytes": 50128,
+            "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+        },
+        "sourceDataTable": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+        "sourceDataRow": "PlayerLoadout_AthenaPlayer",
+        "sourceGravityConfig": "FortniteGame/Config/BinaryConfig.ini",
+        "sourceGravitySection": "/Script/Engine.PhysicsSettings",
+        "jumpZVelocityCmPerSecond": 550,
+        "gravityZCmPerSecondSquared": -2800
     }
-  ],
-  "childManifests": []
 }

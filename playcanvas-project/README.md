@@ -30,6 +30,9 @@ También están disponibles `bun run typecheck`, `bun run lint` y `bun run build
 Los archivos `provenance.json` documentan el origen y hashes de los recursos. Los JSON
 importados en carpetas `reference/` son **referencias**, no ajustes activos del motor.
 
+Las rutas y los hashes de los archivos de construcción verificados para Fortnite 43.10
+están en [el manifiesto de construcción](src/app/builds/provenance.json).
+
 ## Controles existentes
 
 - `WASD`: desplazar la cámara libre o el personaje, según el modo elegido.

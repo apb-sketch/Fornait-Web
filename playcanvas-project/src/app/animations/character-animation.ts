@@ -1,11 +1,21 @@
 import type { AppBase, Asset, AnimTrack, ContainerResource, Entity } from 'playcanvas';
 
-import { getMovementAnimationName, MOVEMENT_CLIP_INDEX } from './movement/movement';
+import { bindings } from '../mechanics/keys/defaults';
 
-function findTrack(resource: ContainerResource, name: string, index: number): AnimTrack {
-    const animation = resource.animations[index] as Asset<'animation', AnimTrack> | undefined;
+import type { attachAnimationLayers } from './animation-pack';
+import type { AnimationInputs } from './layer-graph';
+import { getJogTransitionOffset, getMovementAnimationName, getPackJogCycle, movementStates } from './movement/movement';
+import type { JogCycleMarkers, MovementState } from './movement/movement';
+
+const POV_PREFIX = 'pov-';
+
+function findTrack(resource: ContainerResource, name: string, index?: number): AnimTrack {
+    const animations = resource.animations as Asset<'animation', AnimTrack>[];
+    const animation = index === undefined ? animations.find((clip) => clip.resource?.name === name) : animations[index];
     if (!animation?.resource) {
-        throw new Error(`Animation "${name}" was not found. Available clips: ${resource.animations.map((asset) => asset.name).join(', ')}`);
+        throw new Error(
+            `Animation "${name}" was not found. Available clips: ${resource.animations.map((asset) => asset.name).join(', ')}`
+        );
     }
     return animation.resource;
 }
@@ -14,26 +24,56 @@ export function createCharacterAnimationController(
     app: AppBase,
     character: Entity,
     characterResource: ContainerResource,
-    danceResource: ContainerResource
+    danceResource: ContainerResource,
+    equipment: () => AnimationInputs['equipment'],
+    isPlayerMode: () => boolean,
+    layers?: ReturnType<typeof attachAnimationLayers>
 ) {
     character.addComponent('anim', { activate: true });
     const animation = character.anim;
     if (!animation) throw new Error('Could not create the character animation component');
 
-    for (const [state, index] of Object.entries(MOVEMENT_CLIP_INDEX)) {
-        animation.assignAnimation(state, findTrack(characterResource, state, index), undefined, 1, true);
+    const povStates = new Map<MovementState, string>();
+    const povMarkers: JogCycleMarkers = {};
+    for (const state of movementStates) {
+        animation.assignAnimation(state, findTrack(characterResource, state), undefined, 1, true);
+        const track = layers?.getLocomotionTrack(state);
+        if (!track) continue;
+        const povState = POV_PREFIX + state;
+        animation.assignAnimation(povState, track, undefined, 1, true);
+        povStates.set(state, povState);
+        if (state !== 'idle') {
+            const cycle = getPackJogCycle(state, track.name, track.duration);
+            if (cycle) povMarkers[state] = cycle;
+        }
     }
     animation.assignAnimation('Dance', findTrack(danceResource, 'dance', 0), undefined, 1, false);
     const layer = animation.baseLayer;
     if (!layer) throw new Error('The character animation layer was not created');
-    layer.play('idle');
 
-    let nextLocomotion = 'idle';
-    const setLocomotion = (x: number, z: number) => {
+    let nextLocomotion: MovementState = 'idle';
+    const getBaseState = () => (isPlayerMode() ? (povStates.get(nextLocomotion) ?? nextLocomotion) : nextLocomotion);
+    layer.play(getBaseState());
+
+    let air: AnimationInputs['air'] = 'grounded';
+    const setLocomotion = (x: number, z: number, nextAir: AnimationInputs['air']) => {
+        air = nextAir;
         nextLocomotion = getMovementAnimationName(x, z);
-        if (layer.activeState === 'Dance' && nextLocomotion === 'idle') return;
-        if (layer.activeState === nextLocomotion) return;
-        layer.transition(nextLocomotion, 0.12);
+        const current = layer.activeState;
+        const next = getBaseState();
+        if (current === next || (current === 'Dance' && nextLocomotion === 'idle')) return;
+        const currentIsPov = current.startsWith(POV_PREFIX);
+        const nextIsPov = next.startsWith(POV_PREFIX);
+        const offset =
+            currentIsPov === nextIsPov
+                ? getJogTransitionOffset(
+                      currentIsPov ? current.slice(POV_PREFIX.length) : current,
+                      nextLocomotion,
+                      layer.activeStateCurrentTime,
+                      currentIsPov ? povMarkers : undefined
+                  )
+                : undefined;
+        layer.transition(next, 0.12, offset);
     };
 
     const playDance = () => {
@@ -44,14 +84,28 @@ export function createCharacterAnimationController(
         }
     };
     const keydown = (event: KeyboardEvent) => {
-        if (event.code !== 'KeyP' || event.repeat || document.body.classList.contains('settings-open')) return;
+        if (
+            event.code !== bindings.dance ||
+            event.defaultPrevented ||
+            event.ctrlKey ||
+            event.altKey ||
+            event.metaKey ||
+            event.repeat ||
+            document.body.classList.contains('settings-open')
+        )
+            return;
         event.preventDefault();
         playDance();
     };
-    const update = () => {
+    const update = (dt: number) => {
         if (layer.activeState === 'Dance' && layer.activeStateCurrentTime >= layer.activeStateDuration) {
-            layer.transition(nextLocomotion, 0.16);
+            layer.transition(getBaseState(), 0.16);
         }
+        layers?.update(
+            { equipment: equipment(), locomotion: nextLocomotion, air },
+            dt,
+            !isPlayerMode() || layer.activeState === 'Dance'
+        );
     };
 
     window.addEventListener('keydown', keydown);

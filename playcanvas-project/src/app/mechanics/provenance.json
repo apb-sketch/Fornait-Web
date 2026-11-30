@@ -1,0 +1,43 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/mechanics",
+    "entries": [
+        {
+            "file": "keys/defaults.ts",
+            "bytes": 3111,
+            "sha256": "e000a8cf5224ced93d2fc0c3fa50276b5557da9133ebdffd259b43dd7f2867d0",
+            "status": "local_project_or_tooling",
+            "parameters": ["Local default controls, validated browser-local overrides and reset to defaults."]
+        },
+        {
+            "file": "wall-edit/patterns.ts",
+            "bytes": 1862,
+            "sha256": "99c760d31b53f62f223ee2c77868687147e7312491086b445eb430e57a10ac4d",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Reads explicit TileData from original Windows 43.10 wall pattern packages in builds/reference/provenance.json. Only patterns with an available wood mesh are matched.",
+                "The two Brace and two RoofWall edits reuse the original Windows GLBs and their horizontal mirrors. Brace orientation places the cutout on the same side as the selected cells."
+            ]
+        },
+        {
+            "file": "wall-edit/wall-edit.ts",
+            "bytes": 7288,
+            "sha256": "3d45b836498c2dc606b98d6708c402ab0afc839a34918033895d7f885b046ce8",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Local preview, left-button drag selection locked to the initial tile state, confirmation on release, and two-step downward-wheel reset."
+            ],
+            "currentViewerBehavior": "Registers original collision hulls including a closed door leaf where applicable. Uses the shared edit picker, holds the committed collision during previews, and updates it at confirmation."
+        }
+    ],
+    "childManifests": [],
+    "sourceRecords": {
+        "androidBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
+        "windowsBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+        "grid": "../builds/reference/provenance.json#verifiedNativeGridPlacement/Android",
+        "patterns": "../builds/reference/provenance.json#wallPatternEvidence",
+        "appearances": "../builds/edit-mode/provenance.json#androidManualWallMaterials",
+        "pulse": "../builds/wood/provenance.json#manualEditWoodPreview/Android"
+    },
+    "note": "Mechanics, gallery placement and control bindings are local PlayCanvas behavior. The source geometry, textures, explicit patterns and opacity formula are the existing Fortnite 43.10 evidence."
+}

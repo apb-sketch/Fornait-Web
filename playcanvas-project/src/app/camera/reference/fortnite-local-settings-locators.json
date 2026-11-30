@@ -1,0 +1,124 @@
+{
+  "method": "Read-only local file inspection, without running Fortnite. Offsets are zero-based for this saved file only. Exact field names were checked with their length-prefixed tag and serialized type.",
+  "localSave": {
+    "environmentRelativePath": "%LOCALAPPDATA%/FortniteGame/Saved/Config/ClientSettings.Sav",
+    "bytes": 602750,
+    "sha256": "0d5f7e0e94c215635ac4520846b600a9acbd79086013dceb69a02aac3c78461e",
+    "fieldTags": [
+      {
+        "field": "MouseSensitivity",
+        "type": "FloatProperty",
+        "tagOffset": 36875,
+        "nameOffset": 36879,
+        "payloadOffset": 36923,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "MouseSensitivityX",
+        "type": "FloatProperty",
+        "tagOffset": 36927,
+        "nameOffset": 36931,
+        "payloadOffset": 36976,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "MouseSensitivityY",
+        "type": "FloatProperty",
+        "tagOffset": 36980,
+        "nameOffset": 36984,
+        "payloadOffset": 37029,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "UpgradedMouseSensitivityX",
+        "type": "FloatProperty",
+        "tagOffset": 37033,
+        "nameOffset": 37037,
+        "payloadOffset": 37090,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "UpgradedMouseSensitivityY",
+        "type": "FloatProperty",
+        "tagOffset": 37094,
+        "nameOffset": 37098,
+        "payloadOffset": 37151,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "MouseSensitivityDefaultVersion",
+        "type": "IntProperty",
+        "tagOffset": 37155,
+        "nameOffset": 37159
+      },
+      {
+        "field": "TargetingSlow",
+        "type": "FloatProperty",
+        "tagOffset": 36452,
+        "nameOffset": 36456,
+        "payloadOffset": 36497,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "ScopedSlow",
+        "type": "FloatProperty",
+        "tagOffset": 36501,
+        "nameOffset": 36505,
+        "payloadOffset": 36543,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "MouseZoomScaling",
+        "type": "EnumProperty",
+        "tagOffset": 36547,
+        "nameOffset": 36551
+      },
+      {
+        "field": "LookBuildModeMultiplier",
+        "type": "FloatProperty",
+        "tagOffset": 35157,
+        "nameOffset": 35161,
+        "payloadOffset": 35212,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "LookEditModeMultiplier",
+        "type": "FloatProperty",
+        "tagOffset": 35216,
+        "nameOffset": 35220,
+        "payloadOffset": 35270,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "GamepadMoveStickDeadZone",
+        "type": "FloatProperty",
+        "tagOffset": 35975,
+        "nameOffset": 35979,
+        "payloadOffset": 36031,
+        "payloadFormat": "float32 little-endian"
+      },
+      {
+        "field": "GamepadLookStickDeadZone",
+        "type": "FloatProperty",
+        "tagOffset": 36035,
+        "nameOffset": 36039,
+        "payloadOffset": 36091,
+        "payloadFormat": "float32 little-endian"
+      }
+    ]
+  },
+  "cloudCache": {
+    "environmentRelativePattern": "%LOCALAPPDATA%/FortniteGame/Saved/Cloud/<profile>/ClientSettings.Sav",
+    "copiesFound": 1,
+    "headers": [
+      "45434644"
+    ],
+    "scope": "Cached file presence only. No account identifiers, user values, or profile precedence recorded."
+  },
+  "ini": {
+    "environmentRelativePath": "%LOCALAPPDATA%/FortniteGame/Saved/Config/WindowsClient/GameUserSettings.ini",
+    "foundAccelerationFlag": true,
+    "candidateSettingKeysFound": []
+  },
+  "limits": "Local field presence and format are verified. Sync precedence, UI percentage conversion, active migrated mouse fields, and effective input gain are unverified."
+}

@@ -25,8 +25,8 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 3623,
-      "sha256": "a9ea3e7e9a45a42457a41d7acb23cbf42a7bf1985f9a66f63a936a39cc886716",
+      "bytes": 16188,
+      "sha256": "cac3e79d52d4f5309979664cd626c5b1adb898a64689b7d6ecf7a72389f6fa45",
       "status": "local_project_or_tooling",
       "parameters": []
     },
@@ -39,15 +39,15 @@
     },
     {
       "file": "README.md",
-      "bytes": 2050,
-      "sha256": "6d7a8f4850c2ee05595d1c556a5a7f21203724c848560387c3be0c0c00c1c1c6",
+      "bytes": 2215,
+      "sha256": "583853793a60acb74c8ec2d8fbcaea2167dfe908b46c9b26705d63fb4a5e248f",
       "status": "local_project_or_tooling",
       "parameters": []
     },
     {
       "file": "bun.lock",
-      "bytes": 106705,
-      "sha256": "5c9920be856cffeea2ebd9bdd75791a5d12fff65f26b24ec0e43f33785abd7b6",
+      "bytes": 106932,
+      "sha256": "1e89a6f7a9322056c0b001563e6876924a0f446f8cda9483a8bc1507501ff225",
       "status": "local_project_or_tooling",
       "parameters": []
     },
@@ -74,8 +74,8 @@
     },
     {
       "file": "package.json",
-      "bytes": 948,
-      "sha256": "a4ea4fcd1a28414edca6027450b1a32346f4e4185f8ee5cd79c96f7eb1d0648f",
+      "bytes": 996,
+      "sha256": "108ea8e077b5b4a0a3473e1eedc5100b4272a391f2621a124f0402ae1a94b5a3",
       "status": "local_project_or_tooling",
       "parameters": []
     },

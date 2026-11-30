@@ -1,31 +1,43 @@
 {
-  "schemaVersion": 1,
-  "folder": "src/app/HUD",
-  "entries": [
-    {
-      "file": "fps.ts",
-      "bytes": 939,
-      "sha256": "7d81a1a16699032f05ee32ad88f33da6e184fdca17ccefd9110268254e3064ad",
-      "status": "local_project_or_tooling",
-      "parameters": [
-        "refresh interval",
-        "frame count"
-      ]
-    },
-    {
-      "file": "settings.ts",
-      "bytes": 3817,
-      "sha256": "33b589a4dfee65c5efc4ef062d74a7fe7e5b668617d598b49448ccc6e43191ec",
-      "status": "local_project_or_tooling",
-      "parameters": [
-        "Esc",
-        "Free camera",
-        "Player POV",
-        "Baile",
-        "Caderas fiesteras"
-      ]
-    }
-  ],
-  "childManifests": [],
-  "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
+    "schemaVersion": 1,
+    "folder": "src/app/HUD",
+    "entries": [
+        {
+            "file": "binding-settings.ts",
+            "bytes": 5376,
+            "sha256": "2754f25ab6761c1666167daf8a60a5b1f88653f3e60af8bbb49fe754e6a6ce8b",
+            "status": "local_project_or_tooling",
+            "parameters": ["Escape menu binding groups, input capture, conflict handling and restore defaults."]
+        },
+        {
+            "file": "fps.ts",
+            "bytes": 939,
+            "sha256": "7d81a1a16699032f05ee32ad88f33da6e184fdca17ccefd9110268254e3064ad",
+            "status": "local_project_or_tooling",
+            "parameters": ["refresh interval", "frame count"]
+        },
+        {
+            "file": "settings.ts",
+            "bytes": 6107,
+            "sha256": "7e79513975905cd186ec9cc58bde81bf6d22131a7f68831dba114824e26bd8ed",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Esc",
+                "Free camera",
+                "Player POV",
+                "Baile",
+                "Caderas fiesteras",
+                "Escape menu exposes local mouse sensitivity and configurable controls with browser-local persistence."
+            ]
+        },
+        {
+            "file": "reticle.ts",
+            "bytes": 751,
+            "sha256": "532830c92e70ed8b313318055020c47d4e202cbe555b748b8a38c9465c4f1300",
+            "status": "local_project_or_tooling",
+            "parameters": ["Local centered white-circle reticle while pointer lock is active."]
+        }
+    ],
+    "childManifests": [],
+    "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }

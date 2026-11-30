@@ -1,0 +1,62 @@
+.build-gallery-guide {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 10;
+    box-sizing: border-box;
+    max-width: min(270px, calc(100vw - 32px));
+    padding: 8px 12px;
+    border: 1px solid rgb(225 235 255 / 18%);
+    border-radius: 7px;
+    background: rgb(12 18 30 / 82%);
+    color: #f4f7ff;
+    font:
+        500 12px/1.4 system-ui,
+        sans-serif;
+    pointer-events: none;
+}
+
+.build-gallery-direction span {
+    margin-left: 5px;
+    color: #c2dfff;
+    white-space: nowrap;
+}
+
+.build-gallery-guide kbd {
+    padding: 0 4px;
+    border: 1px solid rgb(225 235 255 / 26%);
+    border-radius: 3px;
+    font: inherit;
+}
+
+.build-gallery-details p {
+    margin: 5px 0 0;
+}
+
+.build-gallery-pulse {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 7px;
+}
+
+.build-gallery-alpha {
+    position: relative;
+    width: 24px;
+    height: 16px;
+    overflow: hidden;
+    border: 1px solid rgb(225 235 255 / 25%);
+    border-radius: 3px;
+    background: linear-gradient(90deg, #1b2530 50%, #7e8793 50%);
+}
+
+.build-gallery-alpha::after {
+    position: absolute;
+    inset: 0;
+    background: rgb(255 255 255 / var(--pulse-alpha, 0.375));
+    content: '';
+}
+
+.build-gallery-gap {
+    color: #b9c8d9;
+}
