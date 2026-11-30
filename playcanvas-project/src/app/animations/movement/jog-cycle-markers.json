@@ -1,0 +1,42 @@
+{
+    "N": {
+        "duration": 0.6,
+        "left": 0.033635,
+        "right": 0.331809
+    },
+    "NE": {
+        "duration": 0.6,
+        "left": 0.033635,
+        "right": 0.331809
+    },
+    "E": {
+        "duration": 0.6,
+        "left": 0.015393,
+        "right": 0.336807
+    },
+    "SE": {
+        "duration": 0.6,
+        "left": 0.597345,
+        "right": 0.269851
+    },
+    "S": {
+        "duration": 0.6,
+        "left": 0.597345,
+        "right": 0.269851
+    },
+    "SW": {
+        "duration": 0.6,
+        "left": 0.597345,
+        "right": 0.269851
+    },
+    "W": {
+        "duration": 0.6,
+        "left": 0.045805,
+        "right": 0.310787
+    },
+    "NW": {
+        "duration": 0.6,
+        "left": 0.033635,
+        "right": 0.331809
+    }
+}

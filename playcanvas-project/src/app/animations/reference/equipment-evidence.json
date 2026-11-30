@@ -1,0 +1,537 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "historicalInput": {
+        "file": {
+            "path": "C:/Users/Administrator/Downloads/How Fortnite's OG Movement Animations Actually Work.txt",
+            "bytes": 22830,
+            "sha256": "680ec0a8d5f98e266cb750b6acf3ac1878f5ec44bb98f3c229692cdae158c6b0"
+        },
+        "scope": "Historical transcript. The separate hold pose, upper-body montage, movement layers, and retargeting are research leads. No historical numeric defaults transferred."
+    },
+    "pickaxe": {
+        "reports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+                "bytes": 50128,
+                "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/config-decoded.json",
+                "bytes": 10283429,
+                "sha256": "bb830d932f16df56f00dfc814295a26eed759b675cd0a247b97fde11e9f9f07d"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/config-decoded.json",
+                "bytes": 10271,
+                "sha256": "2bc1c32e99f7d42eb19997719bf086d5c804531ded80c66932eac6b0b4860898"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/publisher-config-evidence.json",
+                "bytes": 478,
+                "sha256": "f185aa50d7d3d68ba517e1aa1cf4e97dae0145066e9538451d33bea71e48da3f"
+            }
+        ],
+        "golfClubItem": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Plugins~GameFeatures~BRCosmetics~Content~Athena~Items~Weapons~WID_Harvest_Pickaxe_GolfClub.uasset",
+                "bytes": 6537,
+                "sha256": "ec6d4acb75bc9ee3179235267158012fef9bf557cb0bf3edaf1e4ec1497e3cae"
+            },
+            "export": "WID_Harvest_Pickaxe_GolfClub",
+            "serialized": {
+                "WeaponMeshOverride": {
+                    "AssetPathName": "/BRCosmetics/Weapons/FORT_Melee/Pickaxe_GolfClub/Meshs/Golf_Club.Golf_Club",
+                    "SubPathString": ""
+                },
+                "WeaponActorClass": {
+                    "AssetPathName": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
+                    "SubPathString": ""
+                }
+            }
+        },
+        "actor": {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Weapons~FORT_Melee~Blueprints~B_Athena_Pickaxe_Generic.uasset",
+                "bytes": 52889,
+                "sha256": "0527fe999a2d43bd2a61a525fc2d142b917ead5a7cd5215c923c0e71e1f421e3"
+            },
+            "export": "Default__B_Athena_Pickaxe_Generic_C",
+            "serialized": {
+                "EquipAnimation": {
+                    "ObjectName": "AnimMontage'Melee_Equip'",
+                    "ObjectPath": "/Game/Animation/Game/MainPlayer/Montages/Melee/Melee_Equip.0"
+                },
+                "TimeToEquip": 0.331,
+                "WeaponPawnAnimSet": {
+                    "ObjectName": "FortWeaponAnimSet'Melee_AnimAsset'",
+                    "ObjectPath": "/Game/Animation/Game/MainPlayer/AnimAssets/Melee_AnimAsset.0"
+                }
+            }
+        },
+        "equipMontage": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Montages/Melee/Melee_Equip.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Montages~Melee~Melee_Equip.uasset",
+                "bytes": 2510,
+                "sha256": "c1f25e5a5a374c09b9763290ea7ed317c80f8c6b4531cd537d4f73f8a4cb70a4"
+            },
+            "export": "Melee_Equip",
+            "serialized": {
+                "BlendModeIn": "EMontageBlendMode::Inertialization",
+                "BlendIn": {
+                    "BlendTime": 0.0667
+                },
+                "BlendOut": {
+                    "BlendTime": 0.3374
+                },
+                "SlotAnimTracks": [
+                    {
+                        "SlotName": "UpperBody",
+                        "AnimTrack": {
+                            "AnimSegments": [
+                                {
+                                    "AnimReference": {
+                                        "ObjectName": "AnimSequence'Melee_WideGrip_Equip_CMM'",
+                                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.0"
+                                    },
+                                    "StartPos": 0.0,
+                                    "AnimStartTime": 0.0,
+                                    "AnimEndTime": 0.6666667,
+                                    "AnimPlayRate": 1.0,
+                                    "LoopingCount": 1
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "Notifies": [
+                    {
+                        "name": "HideWeapon_C",
+                        "triggerTimeOffset": -0.0001,
+                        "duration": 0.13441144,
+                        "linkValue": 0.0,
+                        "endLink": 0.13441144
+                    },
+                    {
+                        "name": "Player_Equip_Melee_Cue",
+                        "triggerTimeOffset": 0.0,
+                        "duration": 0.0,
+                        "linkValue": 0.014003432,
+                        "endLink": 0.0
+                    },
+                    {
+                        "name": "FortPlayReloadFX",
+                        "triggerTimeOffset": 0.0,
+                        "duration": 0.0,
+                        "linkValue": 0.025162373,
+                        "endLink": 0.0
+                    }
+                ],
+                "SequenceLength": 0.6666667
+            }
+        },
+        "equipClip": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/FortniteGame~Content~Animation~Game~MainPlayer~Combat~Melee~TwoHanded~WideGrip~Melee_WideGrip_Equip_CMM.uasset",
+                "bytes": 18030,
+                "sha256": "f2617bb372f2c580bb6e59036d1f7cf81b0e4e2d359b3a956b0a0e557cfed6ea"
+            },
+            "export": "Melee_WideGrip_Equip_CMM",
+            "serialized": {
+                "SequenceLength": 0.6666667,
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            }
+        },
+        "standingFemalePose": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Poses~Medium~Female~Pose_Melee_TwoHanded_CMF.uasset",
+                "bytes": 4007,
+                "sha256": "355aea15fcc2282c02a6a4dbb5a32a8a2cf8e91a37d47ecb04c314aad31df7f2"
+            },
+            "export": "Pose_Melee_TwoHanded_CMF",
+            "serialized": {
+                "SequenceLength": 0.033333335,
+                "RetargetSource": "SK_M_Female_Base_Skeleton",
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            }
+        },
+        "groundedLayerData": [
+            {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/DataAssets/_Default/Melee/Melee_Additive_DA.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/FortniteGame~Content~Animation~Game~MainPlayerFN~DataAssets~_Default~Melee~Melee_Additive_DA.uasset",
+                    "bytes": 465,
+                    "sha256": "bceea8baefe1ea8a25bfc391086be0e4271c5e1f8f35c47d33aedddc4b1e5fc1"
+                },
+                "export": "Melee_Additive_DA",
+                "serialized": {}
+            },
+            {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/DataAssets/_Default/Melee/Melee_Layering_DA.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/FortniteGame~Content~Animation~Game~MainPlayerFN~DataAssets~_Default~Melee~Melee_Layering_DA.uasset",
+                    "bytes": 539,
+                    "sha256": "5dffe4bd45c0ed4ca95c1b10d5c1bfdcdf373501a0d7ff197aa04cf78673cf74"
+                },
+                "export": "Melee_Layering_DA",
+                "serialized": {}
+            },
+            {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/DataAssets/_Default/Melee/Melee_Procedural_DA.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pickaxe-evidence/FortniteGame~Content~Animation~Game~MainPlayerFN~DataAssets~_Default~Melee~Melee_Procedural_DA.uasset",
+                    "bytes": 508,
+                    "sha256": "21afd2482fbcb698d7d8d19693e9f34559cf96b33319345e64c3a8816d18ccf2"
+                },
+                "export": "Melee_Procedural_DA",
+                "serialized": {}
+            }
+        ],
+        "remaining": [
+            "Golf_Club model and materials for the item in this viewer, and resolved held socket selection and transform.",
+            "Integration of the source upper-body montage, visibility notify, retarget and grounded layers with the playable rig."
+        ]
+    },
+    "blueprint": {
+        "buildingTool": {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.uasset",
+            "raw": {
+                "path": "src/app/builds/reference/DefaultBuildingTool.uasset",
+                "bytes": 4069,
+                "sha256": "274e42e39b40c59ad576c71f365b4bb272af6fd7ab21bc6055d1cb88dd3118d1"
+            },
+            "decoded": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/asset-runtime-crossrefs/DefaultBuildingTool-43.10.json",
+                "bytes": 25309,
+                "sha256": "949853e28db7bf59f2cf5ae4c1a49f79cae0d6fb68bb8cfbc71bf46b95b13da3"
+            },
+            "export": "Default__DefaultBuildingTool_C",
+            "serialized": [
+                {
+                    "selector": "Properties.BlueprintPaperMaterial",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "ArchitectTools",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintDiffuseTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_D_Wood",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintDiffuseTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_D_Stone",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintDiffuseTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_D_Metal",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintEmissiveMaskTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_E_Wood",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintEmissiveMaskTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_E_Stone",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintEmissiveMaskTextures",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "T_ArchitectTools_E_Metal",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintPaperPulseCurve",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "HandheldCharacterBlueprintGlowAnimation",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.PencilMeshComponent",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "PencilMeshComponent0",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintPaperSocket",
+                    "type": "NameProperty",
+                    "value": {
+                        "type": "FName",
+                        "value": "BluePrintPaper"
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintPencilSocket",
+                    "type": "NameProperty",
+                    "value": {
+                        "type": "FName",
+                        "value": "BluePrintPen"
+                    }
+                },
+                {
+                    "selector": "Properties.EquipAnimation",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "Blueprint_Equip",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.WeaponPawnAnimSet",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "PaperBlueprint_AnimAsset",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.ProceduralLayeringData",
+                    "type": "StructProperty",
+                    "value": {
+                        "type": "FStructFallback",
+                        "count": 1,
+                        "offset": 0,
+                        "properties": [
+                            {
+                                "name": "ProxyTable",
+                                "propertyType": "ObjectProperty",
+                                "value": {
+                                    "type": "PackageIndex",
+                                    "reference": "PaperBlueprint_PT",
+                                    "resolved": true
+                                }
+                            }
+                        ],
+                        "hasMore": false,
+                        "nextOffset": null
+                    }
+                }
+            ]
+        },
+        "editingTool": {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Blueprints/DefaultEditingTool.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/apply-discord-raw/reference/DefaultEditingTool.uasset",
+                "bytes": 3181,
+                "sha256": "f93c84366b1867c5302b2844c5d3843e8a1ecb7a1025d5b225c0cf6819cbe772"
+            },
+            "decoded": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/asset-runtime-crossrefs/DefaultEditingTool-43.10.json",
+                "bytes": 22163,
+                "sha256": "d272d577f5dee0cc2d1a32b7265b558201b0cd762a22792c4bf8aceb14d4c6cf"
+            },
+            "export": "Default__DefaultEditingTool_C",
+            "serialized": [
+                {
+                    "selector": "Properties.PencilMeshComponent",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "PencilMeshComponent0",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintPaperSocket",
+                    "type": "NameProperty",
+                    "value": {
+                        "type": "FName",
+                        "value": "BluePrintPaper"
+                    }
+                },
+                {
+                    "selector": "Properties.BlueprintPencilSocket",
+                    "type": "NameProperty",
+                    "value": {
+                        "type": "FName",
+                        "value": "BluePrintPen"
+                    }
+                },
+                {
+                    "selector": "Properties.EquipAnimation",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "Blueprint_Equip",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.WeaponPawnAnimSet",
+                    "type": "ObjectProperty",
+                    "value": {
+                        "type": "PackageIndex",
+                        "reference": "PaperBlueprint_AnimAsset",
+                        "resolved": true
+                    }
+                },
+                {
+                    "selector": "Properties.ProceduralLayeringData",
+                    "type": "StructProperty",
+                    "value": {
+                        "type": "FStructFallback",
+                        "count": 1,
+                        "offset": 0,
+                        "properties": [
+                            {
+                                "name": "ProxyTable",
+                                "propertyType": "ObjectProperty",
+                                "value": {
+                                    "type": "PackageIndex",
+                                    "reference": "PaperBlueprintEdit_PT",
+                                    "resolved": true
+                                }
+                            }
+                        ],
+                        "hasMore": false,
+                        "nextOffset": null
+                    }
+                }
+            ]
+        },
+        "sourceSkeleton": {
+            "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_Skeleton.uasset",
+                "bytes": 597139,
+                "sha256": "d444b3f23e6a3a4694a39e1f65388e0bf32d877cf6617e407f79ac67ee1984d6"
+            },
+            "socketBones": {
+                "BluePrintPaper": "weapon_l",
+                "BluePrintPen": "weapon_r"
+            }
+        },
+        "paperMesh": "/Game/Weapons/FORT_BuildingTools/Meshes/SK_Blueprint_Paper",
+        "paperVertexAnimation": "/Game/Weapons/FORT_BuildingTools/Meshes/Blueprint_Paper_VIM",
+        "pencilMesh": "/Game/Weapons/FORT_BuildingTools/Meshes/Pencil",
+        "poseContexts": {
+            "build": "/Game/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprint_PT",
+            "edit": "/Game/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprintEdit_PT"
+        },
+        "editReference": [
+            {
+                "path": "src/app/animations/reference/PaperBlueprintEdit_PT.json",
+                "bytes": 3391,
+                "sha256": "df8692bb07af99f9c980e6f754003d5fb56b6520e244a824c9d6bbefceb4bf41"
+            },
+            {
+                "path": "src/app/animations/reference/PaperBlueprintEdit_SourcePose_CT.json",
+                "bytes": 1796,
+                "sha256": "a02fb752ee2f78c2f3e7584d8b5caa3faddd59e60e94c9604fdcd0f4d8cbd8f1"
+            },
+            {
+                "path": "src/app/animations/reference/PaperBlueprint_ProceduralArmL_DA.json",
+                "bytes": 881,
+                "sha256": "59023d3b113ac2f559d339c55fe9639a03f10f93305587757c05a53f188fde96"
+            }
+        ],
+        "normalizedDumpPoseWitness": {
+            "scope": "Normalized dump row digests. They do not authenticate the original Windows package payloads.",
+            "archive": "C:/Users/Administrator/Documents/Codex/2026-11-21/anal/outputs/fortnite-texto-completo.jsonl",
+            "rows": [
+                {
+                    "line": 28760,
+                    "export": "PaperBlueprint_PT",
+                    "sha256": "23dc368e1965764265f969a136f4d5359858c7114eac702e8ca2fa7c778e653f"
+                },
+                {
+                    "line": 27625,
+                    "export": "PaperBlueprint_SourcePose_CT",
+                    "sha256": "519e1b9463777f659401221a9c600374c39f1c156f1be374c87326bf448a0339"
+                },
+                {
+                    "line": 25167,
+                    "export": "M_BluePrint_Place",
+                    "sha256": "1c3036a02a385df0b6d3445e46bc7261f834c6d40e72197dd7364a91d1419d2f"
+                },
+                {
+                    "line": 25166,
+                    "export": "M_BluePrint_Edit",
+                    "sha256": "c668887690b8b261fa4854826fc7a877abfaf90fb80ad966fbb9722485c765e5"
+                }
+            ],
+            "standingSources": {
+                "build": "M_BluePrint_Place",
+                "edit": "M_BluePrint_Edit"
+            },
+            "scopeOfSelection": "Both standing reference sequences use the male-named retarget source. Effective binding on the existing female rig remains separate."
+        },
+        "remaining": [
+            "Importable tools and original materials for the current rig.",
+            "Effective sockets, attachment transforms and how the build/edit upper-body poses are applied to the current female rig."
+        ]
+    },
+    "currentViewerRig": {
+        "body": {
+            "path": "src/app/skins/F_MED_ShoneStays/body.glb",
+            "bytes": 9004304,
+            "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+        },
+        "glbNamedNodes": {
+            "hand_l": true,
+            "hand_r": true,
+            "weapon_l": false,
+            "weapon_r": false,
+            "BluePrintPaper": false,
+            "BluePrintPen": false
+        }
+    },
+    "viewerControls": {
+        "equipment": [
+            "KeyF selects pickaxe",
+            "KeyQ switches construction mode without placing",
+            "Existing direct build bindings enter construction mode and place as before",
+            "Active editor is a temporary state; changing mode cancels its pending edit"
+        ],
+        "scope": "Logical equipment states are local viewer behavior. Verified visual assets, transformed tracks and attachments are gated separately."
+    }
+}

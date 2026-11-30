@@ -1,0 +1,716 @@
+{
+    "appliesTo": "Player POV preview using clips recovered from the local cooked Unreal Engine 5.4.4 CL 35576357 build. The Fortnite content release is unknown.",
+    "sourceSkeleton": {
+        "package": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+            "bytes": 477212,
+            "sha256": "4d1fb62280c208d9dcf1f223a5c345f143f77fb45eb0dce2c3b85ca1467390fa"
+        },
+        "decoded": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/esqueleto-compartido.json",
+            "bytes": 1106494,
+            "sha256": "13ae3fb952048186f5e012cf9385c9ca4f45b3939d8a93ee4ba0ca89ff14fa52"
+        }
+    },
+    "targetRig": {
+        "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/skins/F_MED_ShoneStays/body.glb",
+        "bytes": 9004304,
+        "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+    },
+    "selectedDerivatives": {
+        "NoWep_Stand_Idle_Loop": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Idle/NoWep_Stand_Idle_Loop.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Idle/NoWep_Stand_Idle_Loop.uasset",
+                "bytes": 81036,
+                "sha256": "f20bd2640bbd50e7ceed3a307806e5247a5e71f2fa6e34b7526505c87ba43704"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Idle/NoWep_Stand_Idle_Loop.tracks.json",
+                "bytes": 7781022,
+                "sha256": "b97d90443e7a2cc74cc1cdb899945b7cd5f03bcf0faf154cfc76e4b57a74df0b"
+            },
+            "aclOffset": 2152,
+            "aclBytes": 77741,
+            "aclVersion": 10,
+            "sourceTracks": 287,
+            "sourceSamples": 301,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_N_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_N_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_N_Core.uasset",
+                "bytes": 6239,
+                "sha256": "f06d0250b090c2ef0763350f2a05d109d017f66f21ca4f71363a0af307bad588"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_N_Core.tracks.json",
+                "bytes": 254554,
+                "sha256": "8abac7c08b5ba6e44691ff1877ca930b11245ba4a610648ef23547c8cc563614"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4531,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_NE_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NE_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NE_Core.uasset",
+                "bytes": 6229,
+                "sha256": "286c1900d180dcec9e519b304cdc7f9029d68835cc0044544fe19377ad3ddb43"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NE_Core.tracks.json",
+                "bytes": 255129,
+                "sha256": "c169291bca23825d7f63c585c195bd1b686a8275a9006c1efdf474df7fa72683"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4521,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_E_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_E_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_E_Core.uasset",
+                "bytes": 6212,
+                "sha256": "88eedd5cae3b051367c14f4c2b85c3a564f71d1607449f9bf841a7be0ac37a90"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_E_Core.tracks.json",
+                "bytes": 253464,
+                "sha256": "6154a7f3d6dea5580b70e03dd93e15214677b9c58d8395613a2c9550c0cae361"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4504,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_SE_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SE_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SE_Core.uasset",
+                "bytes": 6148,
+                "sha256": "dc48e2fbeec70e965f683b8bc90649275af526925cd8d51ce611061d5414c70d"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SE_Core.tracks.json",
+                "bytes": 254718,
+                "sha256": "840c42c37ce0c9c5937fab1ac0a5f0673bc9d6c91e9fab29f9ebeb739d747fa0"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4440,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_S_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_S_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_S_Core.uasset",
+                "bytes": 6145,
+                "sha256": "783bf1f80b52a3fe09a90afa8286e4fc64e3e0d50f5748fdb3af8b8e8ba2c45b"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_S_Core.tracks.json",
+                "bytes": 253641,
+                "sha256": "1a9b74201bf4fe59b0c124936e28464c8ab5ac3a7d5cc10798de340cb3018fe6"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4437,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_SW_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SW_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SW_Core.uasset",
+                "bytes": 6229,
+                "sha256": "19c4d89d2da7878df3db8c8544ad8985244fe86590b03a1b225e6ecbdb3962b6"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SW_Core.tracks.json",
+                "bytes": 255458,
+                "sha256": "e8840fab41dbcd3ad9bfbbedb3e9381c97607092b1b5e78576946970eeaf9774"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4521,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_W_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_W_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_W_Core.uasset",
+                "bytes": 6192,
+                "sha256": "a3dfe0d98bd032c345a4b5aba6e05f73f7dd37e147d02c01e4599e22fc43d627"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_W_Core.tracks.json",
+                "bytes": 254254,
+                "sha256": "658f199b3ff0f78c9a10b509da6effc9c3539b5a9fe205489b6627a36b3bd516"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4484,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "M_Jog_NoWep_NW_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NW_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NW_Core.uasset",
+                "bytes": 6263,
+                "sha256": "b6511001243ebfcbec741993e62853e0cabcd266281fec8496ddaf7b41a8b866"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NW_Core.tracks.json",
+                "bytes": 254611,
+                "sha256": "c462640a79e7134cc309f6296d264579a394d5c67b1137f1804dac1346727883"
+            },
+            "aclOffset": 1439,
+            "aclBytes": 4555,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 18,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "JumpUp_NoWep_CMM_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.uasset",
+                "bytes": 7079,
+                "sha256": "99500505c78b784b260f547817c0fbf7930cbd8c40a60ce8d00572a1d5732141"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.tracks.json",
+                "bytes": 98269,
+                "sha256": "a362d75ba6f58eb746412a5333e69e2ddd268d34f9579e6878abd6ddd4a0f685"
+            },
+            "aclOffset": 1201,
+            "aclBytes": 5617,
+            "aclVersion": 10,
+            "sourceTracks": 63,
+            "sourceSamples": 13,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "JumpFall_NoWep_CMM_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.uasset",
+                "bytes": 5935,
+                "sha256": "345b45c55a1ecd1227cb5a0e39496906cb04e539f73909b6d7f9bc799bd652b8"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.tracks.json",
+                "bytes": 74320,
+                "sha256": "e252d8f78a5b811b6bf8a7cd45971a9181d9cf242f8d1c9a3e9e3146834e43ca"
+            },
+            "aclOffset": 1141,
+            "aclBytes": 4533,
+            "aclVersion": 10,
+            "sourceTracks": 46,
+            "sourceSamples": 13,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "JumpApex_NoWep__Loop_CMM_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.uasset",
+                "bytes": 12122,
+                "sha256": "c2afef5da217b3a7d339aab9fa2225df0fe14ee40f4a2cbd278c69b278159d49"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.tracks.json",
+                "bytes": 260059,
+                "sha256": "26732d4f68528056ff0e73c5f9c7ef329c28de30290e8ccb82a49b619387fd00"
+            },
+            "aclOffset": 1227,
+            "aclBytes": 10634,
+            "aclVersion": 10,
+            "sourceTracks": 64,
+            "sourceSamples": 34,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "JumpLand_NoWep_CMM_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.uasset",
+                "bytes": 8899,
+                "sha256": "66c7cc464c6cf1fee97db369ccdba2201a6e21fef058a0eae6554eca0e323f7d"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.tracks.json",
+                "bytes": 141313,
+                "sha256": "2debec754f4a9a05afce663ebd19eb0f54c1de20c490cd95eed4c9d35c243b12"
+            },
+            "aclOffset": 1101,
+            "aclBytes": 7612,
+            "aclVersion": 10,
+            "sourceTracks": 44,
+            "sourceSamples": 26,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "JumpLandMoving_NoWep_CMM_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.uasset",
+                "bytes": 6752,
+                "sha256": "9c0cebe8b47029ffa530761fa8f17f2bfe1e14bca7ca9ca09c887325ce37ad4c"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.tracks.json",
+                "bytes": 111314,
+                "sha256": "837e849c23395656bc210fa1b89471933fdac45f15130bad756c8faf4078aabe"
+            },
+            "aclOffset": 1077,
+            "aclBytes": 5489,
+            "aclVersion": 10,
+            "sourceTracks": 34,
+            "sourceSamples": 26,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "JumpLand_NoWep_CMM_Additive_Core": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.uasset",
+                "bytes": 3874,
+                "sha256": "fb4535d3cb49427562f97477b1f2225b4cbb30a2f64aefbb7833302bb932e602"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.tracks.json",
+                "bytes": 82910,
+                "sha256": "effe8e243b5b600b89db931018d62f23a6e52160503164e3c026415c1439fefe"
+            },
+            "aclOffset": 1037,
+            "aclBytes": 2651,
+            "aclVersion": 10,
+            "sourceTracks": 26,
+            "sourceSamples": 26,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "M_JumpUp_ARDS_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Additive.uasset",
+                "bytes": 6043,
+                "sha256": "483edacefe2afd9003bb7640b0c397a79d472e329b3e86e2923b51c64832adfe"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Additive.tracks.json",
+                "bytes": 93399,
+                "sha256": "4c23dd14fb04e5d57cb0b47d67b9d7e7363fae591f8d72f19fe3758ea8542773"
+            },
+            "aclOffset": 1181,
+            "aclBytes": 4601,
+            "aclVersion": 10,
+            "sourceTracks": 58,
+            "sourceSamples": 13,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "M_JumpApex_ARDS_Loop_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop_Additive.uasset",
+                "bytes": 10077,
+                "sha256": "95b59f23011f21b8cb62c27186046a82f5e41b335dd1a20fa38372731eb4ef2b"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop_Additive.tracks.json",
+                "bytes": 260255,
+                "sha256": "41a9f53860533862fea2ef3743d5eaff1be9cdde111b168994e4cc27a6e368a8"
+            },
+            "aclOffset": 1235,
+            "aclBytes": 8581,
+            "aclVersion": 10,
+            "sourceTracks": 62,
+            "sourceSamples": 35,
+            "sampleRateHz": 30.882352828979492,
+            "wrapOptimized": true,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "M_JumpFall_ARDS_Additive": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Additive.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Additive.uasset",
+                "bytes": 5794,
+                "sha256": "57c4267cfb30a9ee2a62303a4e3c3016d7e77934fdc1797aad373631d97e1275"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Additive.tracks.json",
+                "bytes": 93228,
+                "sha256": "97b3986719f3e03998677a572c9dbd964f587d0aaf4f37aa767e181f732f8643"
+            },
+            "aclOffset": 1189,
+            "aclBytes": 4344,
+            "aclVersion": 10,
+            "sourceTracks": 58,
+            "sourceSamples": 13,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "Blueprint_Equip": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.uasset",
+                "bytes": 8721,
+                "sha256": "621058ba78a007f62ba0466b85cba9d88d30fe07747eba62dea687408bfd164d"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.tracks.json",
+                "bytes": 141348,
+                "sha256": "4a0c6a2e887797601eb0326af7101265faa1157ccc6beb94f2c693045cb716c6"
+            },
+            "aclOffset": 1233,
+            "aclBytes": 7227,
+            "aclVersion": 10,
+            "sourceTracks": 79,
+            "sourceSamples": 16,
+            "sampleRateHz": 28.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": true
+        },
+        "Pose_Blueprint_Place_CMF": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Place_CMF.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Place_CMF.uasset",
+                "bytes": 3883,
+                "sha256": "d189545527d8963ec8d791426d86199f5770da94924905a8ca9ee448ec21066d"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Place_CMF.tracks.json",
+                "bytes": 15343,
+                "sha256": "3fb1ee6298d449705da956d59e2d5bd19786450ef07bdbbcd7746f5cbb4fec5c"
+            },
+            "aclOffset": 1343,
+            "aclBytes": 2275,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 1,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "SK_Female_Commando_Cine",
+            "additive": false
+        },
+        "Pose_Blueprint_Edit_CMF": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Edit_CMF.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Edit_CMF.uasset",
+                "bytes": 3883,
+                "sha256": "f502c7be00ea203c3d755eb5c393ddca96b1e9a6f8a394175383eb23d972aba5"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Blueprint_Edit_CMF.tracks.json",
+                "bytes": 15336,
+                "sha256": "c8bd802c30a1cc94c061bf9ccc173b545025a90d30145ad5da718ceedf3aaa78"
+            },
+            "aclOffset": 1343,
+            "aclBytes": 2275,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 1,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "SK_Female_Commando_Cine",
+            "additive": false
+        },
+        "Melee_WideGrip_Equip_CMM": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.uasset",
+                "bytes": 11926,
+                "sha256": "fa97e8f5fdbbb20a31cbcb140720dd8b3f28efcc50ef812086bb58fc14752d77"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.tracks.json",
+                "bytes": 298943,
+                "sha256": "7586603b5d8dc3ae711355e775cc644fb1a69925bd9b84f473479d218ac74efe"
+            },
+            "aclOffset": 1327,
+            "aclBytes": 10338,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 21,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": false,
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "additive": false
+        },
+        "Pose_Melee_TwoHanded_CMF": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.uasset",
+            "extractedPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.uasset",
+                "bytes": 3871,
+                "sha256": "bf82a9f7b88415f9668b312068015cbc8d796d7450128ed339c72333a2d08980"
+            },
+            "decodedTracks": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/animaciones-acl/FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.tracks.json",
+                "bytes": 15267,
+                "sha256": "55427acb7ea3e85973322f300ab515a85e2586be09ab1afcd4e3b9da768748f2"
+            },
+            "aclOffset": 1343,
+            "aclBytes": 2263,
+            "aclVersion": 10,
+            "sourceTracks": 93,
+            "sourceSamples": 1,
+            "sampleRateHz": 30.0,
+            "wrapOptimized": true,
+            "retargetSource": "SK_M_Female_Base_Skeleton",
+            "additive": false
+        }
+    },
+    "retarget": {
+        "mappedJoints": 80,
+        "axisConversion": "UE positions (X,Z,Y)/100; rotations (-X,-Z,-Y,W)",
+        "absolutePoses": "Matching parent hierarchy; reference-relative world rotations with anatomical segment alignment, then converted back to target local space. ACL null channels inherit the named source pose.",
+        "rootMotion": "No root motion. Ground locomotion transfers the source lowest toe height above its idle contact reference onto the target foot height through the visual pelvis only. Collision and jump displacement remain the controller responsibility.",
+        "pickaxeGrip": "Cooked source wrist positions relative to the shoulder midpoint and authored weapon_r relative to hand_r. The existing two-bone transfer preserves target arm lengths.",
+        "pickaxeVisibility": "The local Melee_Equip montage has FortHideWeapon from 0 to 0.033333335 s.",
+        "blueprintEquip": "Local composition of the cooked rotation deltas onto Pose_Blueprint_Place_CMF, consistent with the deltas approaching identity at the final frame. The cooked Blueprint_Equip sequence does not serialize a reference animation import.",
+        "jump": "Player POV lower-body layers compose the recovered jumps onto the recovered neutral idle frame, selecting NoWep when hands are empty and ARDS additions while equipped, as identified in the cooked AnimAssets. Each apex uses three frames so the viewer can transition to fall during its existing short airborne phase.",
+        "loopSampling": "Restores sample zero at the omitted loop endpoint for wrap-optimized clips. Duplicates a sole sample at one tick for static poses."
+    },
+    "sourceGraphPackages": {
+        "FortPlayerDefault_AnimAsset": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/AnimAssets/FortPlayerDefault_AnimAsset.uasset",
+            "bytes": 3834,
+            "sha256": "370036605d8c5689279f6e3bd6ff91d0db482ebd632738a7a306fc72fe741082"
+        },
+        "Melee_AnimAsset": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/AnimAssets/Melee_AnimAsset.uasset",
+            "bytes": 3097,
+            "sha256": "b7edb4768037c5893b722623b13668b479cf230af692514ede026c8f59185eb2"
+        },
+        "PaperBlueprint_AnimAsset": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/AnimAssets/PaperBlueprint_AnimAsset.uasset",
+            "bytes": 2942,
+            "sha256": "2479473bb1d6826d3e5e2696f3e63e73d2b8d013f46e876de832ac6ca0fd1812"
+        },
+        "Player_Jump_AnimBP": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Characters/Player/AnimationBlueprints/LinkedAnimGraphs/Player_Jump_AnimBP.uasset",
+            "bytes": 116177,
+            "sha256": "fbd6ec358842b6a0d7e685917ff4182bd3cdc52593df411c0a45d5f026770215"
+        },
+        "Melee_Equip": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/archivos/FortniteGame/Content/Animation/Game/MainPlayer/Montages/Melee/Melee_Equip.uasset",
+            "bytes": 1914,
+            "sha256": "09ff127baea4a20403489341e3198a183050be8dd8e00d61d4a7048d7996c59d"
+        }
+    },
+    "animationRanges": {
+        "NoWep_Stand_Idle_Loop": { "source": "NoWep_Stand_Idle_Loop", "frames": 301, "durationSeconds": 10.0 },
+        "M_Jog_NoWep_N_Core": { "source": "M_Jog_NoWep_N_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_NE_Core": { "source": "M_Jog_NoWep_NE_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_E_Core": { "source": "M_Jog_NoWep_E_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_SE_Core": { "source": "M_Jog_NoWep_SE_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_S_Core": { "source": "M_Jog_NoWep_S_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_SW_Core": { "source": "M_Jog_NoWep_SW_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_W_Core": { "source": "M_Jog_NoWep_W_Core", "frames": 19, "durationSeconds": 0.6 },
+        "M_Jog_NoWep_NW_Core": { "source": "M_Jog_NoWep_NW_Core", "frames": 19, "durationSeconds": 0.6 },
+        "JumpUp_NoWep_CMM_Additive": {
+            "source": "JumpUp_NoWep_CMM_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "JumpFall_NoWep_CMM_Additive": {
+            "source": "JumpFall_NoWep_CMM_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "JumpApex_NoWep__Loop_CMM_Additive": {
+            "source": "JumpApex_NoWep__Loop_CMM_Additive",
+            "frames": 35,
+            "durationSeconds": 1.1333333333333333,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "JumpLand_NoWep_CMM_Additive": {
+            "source": "JumpLand_NoWep_CMM_Additive",
+            "frames": 26,
+            "durationSeconds": 0.8333333333333334,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "JumpLandMoving_NoWep_CMM_Additive": {
+            "source": "JumpLandMoving_NoWep_CMM_Additive",
+            "frames": 26,
+            "durationSeconds": 0.8333333333333334,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "JumpLand_NoWep_CMM_Additive_Core": {
+            "source": "JumpLand_NoWep_CMM_Additive_Core",
+            "frames": 26,
+            "durationSeconds": 0.8333333333333334,
+            "exportedAs": "Local delta compounded on target bind for the PlayCanvas additive layer"
+        },
+        "Blueprint_Equip": {
+            "source": "Blueprint_Equip",
+            "frames": 16,
+            "durationSeconds": 0.5357142857142857,
+            "composedOnFirstFrameOf": "Pose_Blueprint_Place_CMF"
+        },
+        "Pose_Blueprint_Place_CMF": {
+            "source": "Pose_Blueprint_Place_CMF",
+            "frames": 2,
+            "durationSeconds": 0.03333333333333333
+        },
+        "Pose_Blueprint_Edit_CMF": {
+            "source": "Pose_Blueprint_Edit_CMF",
+            "frames": 2,
+            "durationSeconds": 0.03333333333333333
+        },
+        "Melee_WideGrip_Equip_CMM": {
+            "source": "Melee_WideGrip_Equip_CMM",
+            "frames": 21,
+            "durationSeconds": 0.6666666666666666,
+            "sourceWristSeparationMetres": [
+                0.86951, 0.844976, 0.83533, 0.83095, 0.818802, 0.778703, 0.71108, 0.607184, 0.511163, 0.495706,
+                0.495704, 0.495707, 0.495723, 0.495702, 0.495707, 0.495697, 0.495677, 0.495695, 0.495686, 0.495678,
+                0.495687
+            ]
+        },
+        "Pose_Melee_TwoHanded_CMF": {
+            "source": "Pose_Melee_TwoHanded_CMF",
+            "frames": 2,
+            "durationSeconds": 0.03333333333333333,
+            "sourceWristSeparationMetres": [0.495656, 0.495656]
+        },
+        "POV_NoWep_JumpUp_UE54": {
+            "source": "JumpUp_NoWep_CMM_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        },
+        "POV_NoWep_JumpApex_UE54": {
+            "source": "JumpApex_NoWep__Loop_CMM_Additive",
+            "frames": 3,
+            "durationSeconds": 0.06666666666666667,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        },
+        "POV_NoWep_JumpFall_UE54": {
+            "source": "JumpFall_NoWep_CMM_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        },
+        "POV_Equipped_JumpUp_UE54": {
+            "source": "M_JumpUp_ARDS_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        },
+        "POV_Equipped_JumpApex_UE54": {
+            "source": "M_JumpApex_ARDS_Loop_Additive",
+            "frames": 3,
+            "durationSeconds": 0.06476190499718767,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        },
+        "POV_Equipped_JumpFall_UE54": {
+            "source": "M_JumpFall_ARDS_Additive",
+            "frames": 13,
+            "durationSeconds": 0.4,
+            "composedOnFirstFrameOf": "NoWep_Stand_Idle_Loop"
+        }
+    },
+    "locomotionFootMarkers": {
+        "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/extraccion-unreal-5.4/marcadores-de-pisada.json",
+        "bytes": 226362,
+        "sha256": "ca36a03d5146c1c4abb316e3f4af10c0d6dbfd3514d2577ba58d7868709ed7d6"
+    },
+    "localConversionScript": {
+        "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/animations/reference/make-pov-animation-ue54.py",
+        "bytes": 24751,
+        "sha256": "67116bdec2a1f7672c46dbe4165781a9736eb299f0c534e3f2047131ed1a37e6"
+    },
+    "runtimeOutputs": [
+        {
+            "path": "public/animations/character.json",
+            "bytes": 16062,
+            "sha256": "a1f8f3dc60f70bcf23c83e856f8caa37141327bf34595adf0ab84a64a8cb03c6"
+        },
+        {
+            "path": "public/animations/character.glb",
+            "bytes": 1091404,
+            "sha256": "4aa158ab9af72d2e4691b7b45cabc5cf503329f379740035242b7be66a6e7aec"
+        }
+    ],
+    "runtimeVerification": {
+        "url": "http://localhost:5173/",
+        "method": "Chromium with the PlayCanvas inspector hook, ordinary startup, actual Player POV selection and keyboard input, plus fixed-step pose measurements.",
+        "checked": [
+            "Automatic pack loading and track binding",
+            "Idle motion and eight directional jogs",
+            "Draw and hold Golf Club, including first-frame model visibility",
+            "Build and edit arm poses, locomotion under the upper layer",
+            "Equipped and empty-hand takeoff",
+            "Repeated jump and return to the same physical ground height at 60, 144 and 240 steps/second"
+        ],
+        "idleToeHeightAboveGroundMetres": 0.0489
+    }
+}

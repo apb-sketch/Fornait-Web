@@ -1,0 +1,375 @@
+{
+    "version": 1,
+    "clips": {
+        "RigReference": { "file": "character.glb", "animation": "RigReference" },
+        "NoWep_Stand_Idle_Loop": { "file": "character.glb", "animation": "NoWep_Stand_Idle_Loop" },
+        "M_Jog_NoWep_N_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_N_Core" },
+        "M_Jog_NoWep_NE_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_NE_Core" },
+        "M_Jog_NoWep_E_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_E_Core" },
+        "M_Jog_NoWep_SE_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_SE_Core" },
+        "M_Jog_NoWep_S_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_S_Core" },
+        "M_Jog_NoWep_SW_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_SW_Core" },
+        "M_Jog_NoWep_W_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_W_Core" },
+        "M_Jog_NoWep_NW_Core": { "file": "character.glb", "animation": "M_Jog_NoWep_NW_Core" },
+        "JumpUp_NoWep_CMM_Additive": {
+            "file": "character.glb",
+            "animation": "JumpUp_NoWep_CMM_Additive",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "JumpFall_NoWep_CMM_Additive": {
+            "file": "character.glb",
+            "animation": "JumpFall_NoWep_CMM_Additive",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "JumpApex_NoWep__Loop_CMM_Additive": {
+            "file": "character.glb",
+            "animation": "JumpApex_NoWep__Loop_CMM_Additive",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "JumpLand_NoWep_CMM_Additive": {
+            "file": "character.glb",
+            "animation": "JumpLand_NoWep_CMM_Additive",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "JumpLandMoving_NoWep_CMM_Additive": {
+            "file": "character.glb",
+            "animation": "JumpLandMoving_NoWep_CMM_Additive",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "JumpLand_NoWep_CMM_Additive_Core": {
+            "file": "character.glb",
+            "animation": "JumpLand_NoWep_CMM_Additive_Core",
+            "reference": { "clip": "RigReference", "time": 0 }
+        },
+        "Blueprint_Equip": { "file": "character.glb", "animation": "Blueprint_Equip" },
+        "Pose_Blueprint_Place_CMF": { "file": "character.glb", "animation": "Pose_Blueprint_Place_CMF" },
+        "Pose_Blueprint_Edit_CMF": { "file": "character.glb", "animation": "Pose_Blueprint_Edit_CMF" },
+        "Melee_WideGrip_Equip_CMM": { "file": "character.glb", "animation": "Melee_WideGrip_Equip_CMM" },
+        "Pose_Melee_TwoHanded_CMF": { "file": "character.glb", "animation": "Pose_Melee_TwoHanded_CMF" },
+        "POV_NoWep_JumpUp_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpUp_UE54" },
+        "POV_NoWep_JumpApex_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpApex_UE54" },
+        "POV_NoWep_JumpFall_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpFall_UE54" },
+        "POV_Equipped_JumpUp_UE54": { "file": "character.glb", "animation": "POV_Equipped_JumpUp_UE54" },
+        "POV_Equipped_JumpApex_UE54": { "file": "character.glb", "animation": "POV_Equipped_JumpApex_UE54" },
+        "POV_Equipped_JumpFall_UE54": { "file": "character.glb", "animation": "POV_Equipped_JumpFall_UE54" }
+    },
+    "layers": [
+        {
+            "name": "Salto · tren inferior",
+            "mode": "override",
+            "mask": {
+                "branches": [
+                    { "bone": "pelvis", "depth": 0 },
+                    { "bone": "spine_01", "depth": -1 }
+                ]
+            },
+            "initial": "base",
+            "states": {
+                "base": {},
+                "up-neutral": { "clip": "POV_NoWep_JumpUp_UE54", "speed": 2 },
+                "apex-neutral": { "clip": "POV_NoWep_JumpApex_UE54", "speed": 1 },
+                "fall-neutral": { "clip": "POV_NoWep_JumpFall_UE54", "speed": 2.15 },
+                "up-equipped": { "clip": "POV_Equipped_JumpUp_UE54", "speed": 2 },
+                "apex-equipped": { "clip": "POV_Equipped_JumpApex_UE54", "speed": 1 },
+                "fall-equipped": { "clip": "POV_Equipped_JumpFall_UE54", "speed": 2.15 }
+            },
+            "transitions": [
+                { "from": "*", "to": "base", "seconds": 0.075, "easing": "smoothstep", "when": { "air": "landed" } },
+                { "from": "*", "to": "base", "seconds": 0.075, "easing": "smoothstep", "when": { "air": "grounded" } },
+                {
+                    "from": "base",
+                    "to": "up-neutral",
+                    "seconds": 0.052,
+                    "easing": "smoothstep",
+                    "when": { "air": "rising", "equipment": "none" }
+                },
+                {
+                    "from": "up-neutral",
+                    "to": "apex-neutral",
+                    "seconds": 0.034,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling" }
+                },
+                {
+                    "from": "base",
+                    "to": "fall-neutral",
+                    "seconds": 0.075,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling", "equipment": "none" }
+                },
+                {
+                    "from": "apex-neutral",
+                    "to": "fall-neutral",
+                    "seconds": 0.062,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling" },
+                    "afterClip": true
+                },
+                {
+                    "from": "base",
+                    "to": "up-equipped",
+                    "seconds": 0.052,
+                    "easing": "smoothstep",
+                    "when": { "air": "rising" }
+                },
+                {
+                    "from": "up-equipped",
+                    "to": "apex-equipped",
+                    "seconds": 0.034,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling" }
+                },
+                {
+                    "from": "base",
+                    "to": "fall-equipped",
+                    "seconds": 0.075,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling" }
+                },
+                {
+                    "from": "apex-equipped",
+                    "to": "fall-equipped",
+                    "seconds": 0.062,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling" },
+                    "afterClip": true
+                }
+            ]
+        },
+        {
+            "name": "Salto · torso sin equipo",
+            "mode": "local-additive",
+            "mask": { "branches": [{ "bone": "spine_01", "depth": 0 }] },
+            "initial": "base",
+            "states": {
+                "base": {},
+                "up": { "clip": "JumpUp_NoWep_CMM_Additive", "speed": 2 },
+                "apex": { "clip": "JumpApex_NoWep__Loop_CMM_Additive", "speed": 17 },
+                "fall": { "clip": "JumpFall_NoWep_CMM_Additive", "speed": 2.2 }
+            },
+            "transitions": [
+                { "from": "*", "to": "base", "seconds": 0.085, "easing": "smoothstep", "when": { "air": "landed" } },
+                { "from": "*", "to": "base", "seconds": 0.085, "easing": "smoothstep", "when": { "air": "grounded" } },
+                {
+                    "from": "*",
+                    "to": "base",
+                    "seconds": 0.08,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" }
+                },
+                {
+                    "from": "*",
+                    "to": "base",
+                    "seconds": 0.08,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" }
+                },
+                { "from": "*", "to": "base", "seconds": 0.08, "easing": "smoothstep", "when": { "equipment": "edit" } },
+                {
+                    "from": "base",
+                    "to": "up",
+                    "seconds": 0.052,
+                    "easing": "smoothstep",
+                    "when": { "air": "rising", "equipment": "none" }
+                },
+                {
+                    "from": "up",
+                    "to": "apex",
+                    "seconds": 0.05,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling", "equipment": "none" }
+                },
+                {
+                    "from": "apex",
+                    "to": "fall",
+                    "seconds": 0.045,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling", "equipment": "none" },
+                    "afterClip": true
+                },
+                {
+                    "from": "base",
+                    "to": "fall",
+                    "seconds": 0.075,
+                    "easing": "smoothstep",
+                    "when": { "air": "falling", "equipment": "none" }
+                }
+            ]
+        },
+        {
+            "name": "Aterrizaje",
+            "mode": "local-additive",
+            "mask": { "branches": [{ "bone": "pelvis", "depth": 0 }] },
+            "initial": "base",
+            "states": {
+                "base": {},
+                "idle-land": { "clip": "JumpLand_NoWep_CMM_Additive", "speed": 2.45 },
+                "move-land": { "clip": "JumpLandMoving_NoWep_CMM_Additive", "speed": 2.45 },
+                "equipped-land": { "clip": "JumpLand_NoWep_CMM_Additive_Core", "speed": 2.45 }
+            },
+            "transitions": [
+                { "from": "*", "to": "base", "seconds": 0.045, "easing": "smoothstep", "when": { "air": "rising" } },
+                { "from": "*", "to": "base", "seconds": 0.045, "easing": "smoothstep", "when": { "air": "falling" } },
+                {
+                    "from": "base",
+                    "to": "equipped-land",
+                    "seconds": 0.03,
+                    "easing": "smoothstep",
+                    "when": { "air": "landed", "equipment": "pickaxe" }
+                },
+                {
+                    "from": "base",
+                    "to": "equipped-land",
+                    "seconds": 0.03,
+                    "easing": "smoothstep",
+                    "when": { "air": "landed", "equipment": "build" }
+                },
+                {
+                    "from": "base",
+                    "to": "equipped-land",
+                    "seconds": 0.03,
+                    "easing": "smoothstep",
+                    "when": { "air": "landed", "equipment": "edit" }
+                },
+                {
+                    "from": "base",
+                    "to": "idle-land",
+                    "seconds": 0.03,
+                    "easing": "smoothstep",
+                    "when": { "air": "landed", "locomotion": "idle" }
+                },
+                {
+                    "from": "base",
+                    "to": "move-land",
+                    "seconds": 0.03,
+                    "easing": "smoothstep",
+                    "when": { "air": "landed" }
+                },
+                { "from": "idle-land", "to": "base", "seconds": 0.085, "easing": "smoothstep", "afterClip": true },
+                { "from": "move-land", "to": "base", "seconds": 0.085, "easing": "smoothstep", "afterClip": true },
+                { "from": "equipped-land", "to": "base", "seconds": 0.085, "easing": "smoothstep", "afterClip": true }
+            ]
+        },
+        {
+            "name": "Equipo · pico, plano y edición",
+            "mode": "override",
+            "mask": { "branches": [{ "bone": "spine_02", "depth": 0 }] },
+            "initial": "base",
+            "states": {
+                "base": {},
+                "draw-pickaxe": { "clip": "Melee_WideGrip_Equip_CMM" },
+                "hold-pickaxe": { "clip": "Pose_Melee_TwoHanded_CMF" },
+                "draw-blueprint": { "clip": "Blueprint_Equip" },
+                "hold-blueprint": { "clip": "Pose_Blueprint_Place_CMF" },
+                "edit": { "clip": "Pose_Blueprint_Edit_CMF" }
+            },
+            "transitions": [
+                {
+                    "from": "*",
+                    "to": "base",
+                    "seconds": 0.135,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "none" }
+                },
+                {
+                    "from": "*",
+                    "to": "edit",
+                    "seconds": 0.105,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "edit" }
+                },
+                {
+                    "from": "edit",
+                    "to": "hold-blueprint",
+                    "seconds": 0.11,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" }
+                },
+                {
+                    "from": "base",
+                    "to": "draw-pickaxe",
+                    "seconds": 0.0667,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" }
+                },
+                {
+                    "from": "draw-blueprint",
+                    "to": "draw-pickaxe",
+                    "seconds": 0.0667,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" }
+                },
+                {
+                    "from": "hold-blueprint",
+                    "to": "draw-pickaxe",
+                    "seconds": 0.0667,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" }
+                },
+                {
+                    "from": "edit",
+                    "to": "draw-pickaxe",
+                    "seconds": 0.0667,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" }
+                },
+                {
+                    "from": "base",
+                    "to": "draw-blueprint",
+                    "seconds": 0.105,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" }
+                },
+                {
+                    "from": "draw-pickaxe",
+                    "to": "draw-blueprint",
+                    "seconds": 0.105,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" }
+                },
+                {
+                    "from": "hold-pickaxe",
+                    "to": "draw-blueprint",
+                    "seconds": 0.105,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" }
+                },
+                {
+                    "from": "draw-pickaxe",
+                    "to": "hold-pickaxe",
+                    "seconds": 0.3374,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" },
+                    "afterClip": true
+                },
+                {
+                    "from": "draw-blueprint",
+                    "to": "hold-blueprint",
+                    "seconds": 0.105,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "build" },
+                    "afterClip": true
+                }
+            ]
+        }
+    ],
+    "pickaxe": {
+        "file": "Golf_Club.glb",
+        "parent": "hand_r",
+        "node": "pov_weapon_r",
+        "draw": "Melee_WideGrip_Equip_CMM",
+        "hold": "Pose_Melee_TwoHanded_CMF",
+        "hideSeconds": 0.033333335
+    },
+    "locomotion": {
+        "idle": "NoWep_Stand_Idle_Loop",
+        "N": "M_Jog_NoWep_N_Core",
+        "NE": "M_Jog_NoWep_NE_Core",
+        "E": "M_Jog_NoWep_E_Core",
+        "SE": "M_Jog_NoWep_SE_Core",
+        "S": "M_Jog_NoWep_S_Core",
+        "SW": "M_Jog_NoWep_SW_Core",
+        "W": "M_Jog_NoWep_W_Core",
+        "NW": "M_Jog_NoWep_NW_Core"
+    }
+}

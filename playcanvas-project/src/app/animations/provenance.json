@@ -1,24 +1,86 @@
 {
-  "schemaVersion": 1,
-  "folder": "src/app/animations",
-  "entries": [
-    {
-      "file": "character-animation.ts",
-      "bytes": 2579,
-      "sha256": "9daab4a5e5f3598c6fb125b8b098f2d61652aa97edc79fe041b6bd8e616dadf9",
-      "status": "local_project_or_tooling",
-      "parameters": [
-        "transition durations",
-        "P binding",
-        "one-shot dance",
-        "locomotion interruption"
-      ]
+    "schemaVersion": 1,
+    "folder": "src/app/animations",
+    "entries": [
+        {
+            "file": "character-animation.ts",
+            "bytes": 4800,
+            "sha256": "5c923e7364147c043c8ac4af66cad0f94f269fd0f333eb13457c875ccb8248ed",
+            "status": "local_project_or_tooling",
+            "parameters": ["transition durations", "P binding", "one-shot dance", "locomotion interruption"],
+            "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state."
+        },
+        {
+            "file": "pose-layer.ts",
+            "bytes": 6271,
+            "sha256": "49f6ac6041bec82ffca75f29b09bc2669dd1b41164afc87b88e771b55f4f94ac",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Generic skeletal pose blending. Uses normalized quaternion interpolation, ordered branch masks, and local/mesh-space transform math."
+            ],
+            "currentViewerBehavior": "Generic skeletal pose math for normalized rotations, inherited branch masks, absolute poses, and local or mesh-space additive blending."
+        },
+        {
+            "file": "layer-graph.ts",
+            "bytes": 11323,
+            "sha256": "bdd3f6b27d9de432382e633ac335aabad37e0fbc919c74cfb8e1c1812a477d2e",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Viewer-defined states, transition conditions, timings and interruption rules for animation packs."
+            ],
+            "currentViewerBehavior": "Evaluates animation graph transitions and validates the optional locomotion and pickaxe attachment descriptors."
+        },
+        {
+            "file": "animation-pack.ts",
+            "bytes": 12736,
+            "sha256": "0acb23e529df8ff76968ea5e0532f9223fbbfd712057bb53117d00a03df6e203",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Resolves the installed same-origin character animation pack at ordinary startup, with an explicit query override for previews. It binds skeletal channels by full hierarchy."
+            ],
+            "currentViewerBehavior": "Loads the installed GLB animation pack and Golf Club model. Exposes the nine configured base locomotion clips and binds skeletal channels by full hierarchy. The optional prop attachment follows keyed weapon transforms and serialized initial hide timing."
+        },
+        {
+            "file": "animation-packs.md",
+            "bytes": 3652,
+            "sha256": "7d4bde6ce93d91a42cbaf328426771f522ad410454927279b5c9449d7dd2e3ba",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Authoring format, automatic default location and testing override for original or authorized animation packs."
+            ],
+            "currentViewerBehavior": "Documents the same-origin pack format, optional POV locomotion set and testing override."
+        }
+    ],
+    "childManifests": [
+        "emotes/provenance.json",
+        "movement/provenance.json",
+        "reference/provenance.json",
+        "sprays/provenance.json"
+    ],
+    "playerJumpAndEquippedLocomotion": {
+        "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+        "sourceReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+            "bytes": 50128,
+            "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+        },
+        "golfPickaxeDefinition": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+        "runtimeStatus": "former_43_10_player_pov_pack",
+        "existingClipCheck": "Both forearm rotation channels are constant within the eight embedded locomotion clips."
+    },
+    "layerEvaluationReference": {
+        "file": "reference/animation-layering-evidence.json",
+        "scope": "Publicly documented pose operations and locally verified mathematics only. Custom animation packs choose all clips, masks and transitions.",
+        "verification": [
+            "Numeric checks of branch mask order, mesh scale, mesh rotation, local and mesh additive transforms, and interrupted transitions.",
+            "A local Chromium session loaded a synthetic GLB pack through the viewer, drove keyboard controls, and sampled PlayCanvas joints during equipment, locomotion, jump and landing, edit and dance.",
+            "A synthetic track with an incompatible joint path was rejected and the base idle continued.",
+            "Chromium on the running localhost:5173 server loaded a temporary test pack without a query string, used the user-reported equipment and edit bindings, and separately verified an ordinary launch without the installed manifest.",
+            "Historical 43.10 pack: Tested the installed production-shaped pack on the unmodified localhost:5173 URL, including the user-reported POV controls and separate torso/leg motion while running or airborne.",
+            "Historical 43.10 pack: Local browser verified the installed Golf Club asset, tracked visibility before and after the authored hide window, and measured the holding pose against the extracted wrist distance.",
+            "Headless PlayCanvas verification with a synthetic pack checked frame sampling through the renamed body root, the POV idle and eight jogs, foot phase synchronization, the outside-POV base, intact layer inputs, and the emote return."
+        ],
+        "activation": "The installed public/animations/character.json activates the local custom UE 5.4.4 retarget in Player POV. A query override selects another pack.",
+        "installedRuntimeEvidence": "reference/pov-animation-ue54-evidence.json"
     }
-  ],
-  "childManifests": [
-    "emotes/provenance.json",
-    "movement/provenance.json",
-    "reference/provenance.json",
-    "sprays/provenance.json"
-  ]
 }

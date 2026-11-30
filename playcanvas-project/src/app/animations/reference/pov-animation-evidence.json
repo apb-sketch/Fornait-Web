@@ -1,0 +1,675 @@
+{
+    "appliesTo": "Local PlayCanvas Player POV. The retarget and state graph are project-specific.",
+    "sourceSkeleton": {
+        "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_Skeleton.uasset",
+        "bytes": 597139,
+        "sha256": "d444b3f23e6a3a4694a39e1f65388e0bf32d877cf6617e407f79ac67ee1984d6"
+    },
+    "targetRig": {
+        "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/skins/F_MED_ShoneStays/body.glb",
+        "bytes": 9004304,
+        "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+    },
+    "selectedDerivatives": {
+        "Blueprint_Equip": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/78e3e41bdc294c3586de8a29b4c11aba/Blueprint_Equip.ueanim",
+            "bytes": 19535,
+            "sha256": "8b4e84999fd130e699edaadc25110b55d11322076a069c550cf9e5ab3a3419ca",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.uasset"
+        },
+        "M_BluePrint_Place": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/d4c25c0697d74ff1925135f41fd69a0f/M_BluePrint_Place.ueanim",
+            "bytes": 7172,
+            "sha256": "3a5763411cefe5f5bbb2154e4a74843b0587378124ad95ffce1881b09de03c32",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Place.uasset"
+        },
+        "M_BluePrint_Edit": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/6fe897305b5c46228c52f90bd66cad1b/M_BluePrint_Edit.ueanim",
+            "bytes": 7150,
+            "sha256": "aaddc1b3efba5c1af967b02e55fd7c7cd9e1e8b4dfe2a891bd1e2bff0ac9ac7b",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Edit.uasset"
+        },
+        "NoWep_BasePose_Relaxed": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/ee19ad7073bb4744b6e9481fbd065fd5/NoWep_BasePose_Relaxed.ueanim",
+            "bytes": 7131,
+            "sha256": "5b505d365980d855c1ab264167a13ab104abb929397860adbe48666be6f92e2f",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/Poses/NoWepBasePose/NoWep_BasePose_Relaxed.uasset"
+        },
+        "M_JumpUp_ARDS_Base": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/5625cad96e364124aca0433ce8b96340/M_JumpUp_ARDS_Base.ueanim",
+            "bytes": 16401,
+            "sha256": "cbf6f94096f84a531c1b2933a025dac52f9179fd99d962d808e55a8df2c6b1ea",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Base.uasset"
+        },
+        "M_JumpApex_ARDS_Loop": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/7a3d31e5f301464084651c7caaac3110/M_JumpApex_ARDS_Loop.ueanim",
+            "bytes": 116596,
+            "sha256": "fcd0c8f0612a3531589d6c0a500cc06f76a7a11bca91425a32e67ecde380425a",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop.uasset"
+        },
+        "M_JumpFall_ARDS_Base": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/1907aab7388245c688b6f08923c075c3/M_JumpFall_ARDS_Base.ueanim",
+            "bytes": 16270,
+            "sha256": "7111b7f6393373e380dff42b250cf68db027ce5198415a390d5f2120b8f32075",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Base.uasset"
+        },
+        "Pose_Melee_TwoHanded_CMF": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/1b1b9c3126cd4f63b57ce50124b9a330/Pose_Melee_TwoHanded_CMF.ueanim",
+            "bytes": 7248,
+            "sha256": "7e18e8f0642311da3b1421e66cff511c7ec52c1c0e19e4cbb2044d60cca57936",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.uasset"
+        },
+        "NoWep_Jump_From_Idle": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/794584575cc0431a8816efc6cd7a501c/NoWep_Jump_From_Idle.ueanim",
+            "bytes": 76490,
+            "sha256": "bce69729141fd7a30135eced5cca8d3977dc0103da65e6bbe318873bd527ee80",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_From_Idle.uasset"
+        },
+        "NoWep_Jump_Start_Backward_Lfoot": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/859a828c0ce54af0ac55d577fcbc95bc/NoWep_Jump_Start_Backward_Lfoot.ueanim",
+            "bytes": 70518,
+            "sha256": "223636f6ac7e860a687a131f10d5344613f86eb3d7612f61a7ec362aa1c0b2cb",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Backward_Lfoot.uasset"
+        },
+        "NoWep_Jump_Start_Left_Lfoot": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/22d5661997a04706a793ff0c367873bb/NoWep_Jump_Start_Left_Lfoot.ueanim",
+            "bytes": 73042,
+            "sha256": "0d94e14427764b8175413ef4129951dfd1c6f9b882061e9afbeeb13eb1d745d5",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Left_Lfoot.uasset"
+        },
+        "NoWep_Jump_Start_Forward_Lfoot": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/9c9c38585600460bb5a2f28921b5e277/NoWep_Jump_Start_Forward_Lfoot.ueanim",
+            "bytes": 74502,
+            "sha256": "d9adbdde53f9e691caf80b0ede1f5e8ecd95c4a5324254a60e61d7ff876a4b1d",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.uasset"
+        },
+        "NoWep_Jump_Start_Right_Lfoot": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/07f5fb61e8f24b6aa827b6c6dcbaac2b/NoWep_Jump_Start_Right_Lfoot.ueanim",
+            "bytes": 72606,
+            "sha256": "cb8b5b7b71c708a7de7b731c3381ff3563485a35206ce32baf8404ea10936c98",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Right_Lfoot.uasset"
+        },
+        "JumpApex_NoWep__Loop_CMM_Additive": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/c0c10ade0d21456b87fabdc84a040fce/JumpApex_NoWep__Loop_CMM_Additive.ueanim",
+            "bytes": 31804,
+            "sha256": "f55b55d9a54721333579ba844053b44f3bd7e4019f3f1f4b75d7dfba056b2ec7",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.uasset"
+        },
+        "JumpFall_NoWep_CMM_Additive": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/77dd4748015c420ba37fb49c1c94fa74/JumpFall_NoWep_CMM_Additive.ueanim",
+            "bytes": 11520,
+            "sha256": "6ca37641001c650b0cbc0a8d76aee57d429242f6225ae4f4ee4bf0ee0ac2aae1",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.uasset"
+        },
+        "JumpUp_NoWep_CMM_Additive": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/de00301ef2a44c88bd69d15c7c6756af/JumpUp_NoWep_CMM_Additive.ueanim",
+            "bytes": 14336,
+            "sha256": "223db816affb748b8f1034c1f0ed1140b480e6cc94a673f65097b23544b66fcb",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.uasset"
+        },
+        "JumpLandMoving_NoWep_CMM_Additive": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/cf618868a6fe42848275b8e886a8f2cc/JumpLandMoving_NoWep_CMM_Additive.ueanim",
+            "bytes": 13948,
+            "sha256": "7c4f1648b5c65567828a208674d4922a3c9b9fb9e2b880b8424d64568e75e533",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.uasset"
+        },
+        "JumpLand_NoWep_CMM_Additive": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/f0aaaa14134a4c228b2d40825148569b/JumpLand_NoWep_CMM_Additive.ueanim",
+            "bytes": 17443,
+            "sha256": "d9a3c8edab1689124fd751fb54a3f1f98305f03b8d0dd9deb8e8b208364381b6",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.uasset"
+        },
+        "JumpLand_NoWep_CMM_Additive_Core": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/c08edcc01f6f4dacb6a3ca52004903d4/JumpLand_NoWep_CMM_Additive_Core.ueanim",
+            "bytes": 8025,
+            "sha256": "46822649401760ad24e538cc08ab0ab353a699bba3dd544c887d5947892b2243",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.uasset"
+        },
+        "Melee_WideGrip_Equip_CMM": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/a687717ec2ee4223ace353892aef4948/Melee_WideGrip_Equip_CMM.ueanim",
+            "bytes": 25683,
+            "sha256": "de31f9506c99701d3d5ebeb50aa955cba10be59c3e8538ccb0a3e885a4fbbb71",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.uasset"
+        }
+    },
+    "retarget": {
+        "sharedMappedBones": 80,
+        "anatomicalChannels": "matching parent hierarchy, bind-relative world rotations converted back to target local space",
+        "segmentAim": "Absolute limb tracks align each target bind segment with the direction between its source joints before applying the sampled rotation.",
+        "axisConversion": "position (X,Z,Y)/100; rotation (-X,-Z,-Y,W)",
+        "rootMotion": "Rotation-only POV tracks; visual root and hip height remain under the movement and locomotion layers.",
+        "pickaxeGrip": "Per-frame original wrist offsets from the shoulder midpoint transferred in metres. A two-bone solve preserves ShoneStays arm lengths and limits unreachable samples by analytical reach.",
+        "pickaxeAttachment": "Authored weapon_r position and orientation relative to hand_r per sampled frame. The GLB contains this as an extra child of hand_r.",
+        "additive": "This batch has raw delta samples for the six marked NoWep additive clips, verified against their zero scale values and pelvis deltas. Local deltas are changed to the target parent basis and compounded onto the target bind for the runtime additive solver."
+    },
+    "animationRanges": {
+        "Blueprint_Equip": {
+            "firstFrame": 0,
+            "lastFrame": 16,
+            "exportFPS": 31.874998092651367,
+            "originalFrames": 17,
+            "sampleRateUsed": 31.874998092651367,
+            "exportedAs": "absolute target values"
+        },
+        "M_BluePrint_Place": {
+            "firstFrame": 0,
+            "lastFrame": 1,
+            "exportFPS": 59.999996185302734,
+            "originalFrames": 2,
+            "sampleRateUsed": 59.999996185302734,
+            "exportedAs": "absolute target values"
+        },
+        "M_BluePrint_Edit": {
+            "firstFrame": 0,
+            "lastFrame": 1,
+            "exportFPS": 59.999996185302734,
+            "originalFrames": 2,
+            "sampleRateUsed": 59.999996185302734,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_BasePose_Relaxed": {
+            "firstFrame": 0,
+            "lastFrame": 1,
+            "exportFPS": 59.999996185302734,
+            "originalFrames": 2,
+            "sampleRateUsed": 59.999996185302734,
+            "exportedAs": "absolute target values"
+        },
+        "M_JumpUp_ARDS_Base": {
+            "firstFrame": 0,
+            "lastFrame": 12,
+            "exportFPS": 32.5,
+            "originalFrames": 13,
+            "sampleRateUsed": 32.5,
+            "exportedAs": "absolute target values"
+        },
+        "M_JumpApex_ARDS_Loop": {
+            "firstFrame": 0,
+            "lastFrame": 2,
+            "exportFPS": 30.147781372070312,
+            "originalFrames": 204,
+            "sampleRateUsed": 30.147781372070312,
+            "exportedAs": "absolute target values"
+        },
+        "M_JumpFall_ARDS_Base": {
+            "firstFrame": 0,
+            "lastFrame": 12,
+            "exportFPS": 32.5,
+            "originalFrames": 13,
+            "sampleRateUsed": 32.5,
+            "exportedAs": "absolute target values"
+        },
+        "Pose_Melee_TwoHanded_CMF": {
+            "firstFrame": 0,
+            "lastFrame": 1,
+            "exportFPS": 59.999996185302734,
+            "originalFrames": 2,
+            "sampleRateUsed": 59.999996185302734,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_Jump_From_Idle": {
+            "firstFrame": 4,
+            "lastFrame": 13,
+            "exportFPS": 30.483871459960938,
+            "originalFrames": 63,
+            "sampleRateUsed": 30.483871459960938,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_Jump_Start_Backward_Lfoot": {
+            "firstFrame": 4,
+            "lastFrame": 13,
+            "exportFPS": 30.555557250976562,
+            "originalFrames": 55,
+            "sampleRateUsed": 30.555557250976562,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_Jump_Start_Left_Lfoot": {
+            "firstFrame": 4,
+            "lastFrame": 13,
+            "exportFPS": 30.535715103149414,
+            "originalFrames": 57,
+            "sampleRateUsed": 30.535715103149414,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_Jump_Start_Forward_Lfoot": {
+            "firstFrame": 4,
+            "lastFrame": 13,
+            "exportFPS": 30.483871459960938,
+            "originalFrames": 63,
+            "sampleRateUsed": 30.483871459960938,
+            "exportedAs": "absolute target values"
+        },
+        "NoWep_Jump_Start_Right_Lfoot": {
+            "firstFrame": 4,
+            "lastFrame": 13,
+            "exportFPS": 30.5,
+            "originalFrames": 61,
+            "sampleRateUsed": 30.5,
+            "exportedAs": "absolute target values"
+        },
+        "JumpApex_NoWep__Loop_CMM_Additive": {
+            "firstFrame": 0,
+            "lastFrame": 34,
+            "exportFPS": 30.882352828979492,
+            "originalFrames": 35,
+            "sampleRateUsed": 30.882352828979492,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "JumpFall_NoWep_CMM_Additive": {
+            "firstFrame": 0,
+            "lastFrame": 12,
+            "exportFPS": 32.5,
+            "originalFrames": 13,
+            "sampleRateUsed": 32.5,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "JumpUp_NoWep_CMM_Additive": {
+            "firstFrame": 0,
+            "lastFrame": 12,
+            "exportFPS": 32.5,
+            "originalFrames": 13,
+            "sampleRateUsed": 32.5,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "JumpLandMoving_NoWep_CMM_Additive": {
+            "firstFrame": 0,
+            "lastFrame": 25,
+            "exportFPS": 31.200000762939453,
+            "originalFrames": 26,
+            "sampleRateUsed": 31.200000762939453,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "JumpLand_NoWep_CMM_Additive": {
+            "firstFrame": 0,
+            "lastFrame": 25,
+            "exportFPS": 31.200000762939453,
+            "originalFrames": 26,
+            "sampleRateUsed": 31.200000762939453,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "JumpLand_NoWep_CMM_Additive_Core": {
+            "firstFrame": 0,
+            "lastFrame": 25,
+            "exportFPS": 31.200000762939453,
+            "originalFrames": 26,
+            "sampleRateUsed": 31.200000762939453,
+            "exportedAs": "absolute target values reconstructed against target bind for raw additive layer"
+        },
+        "Melee_WideGrip_Equip_CMM": {
+            "firstFrame": 0,
+            "lastFrame": 20,
+            "exportFPS": 31.5,
+            "originalFrames": 21,
+            "sampleRateUsed": 29.99999850000008,
+            "exportedAs": "absolute target values"
+        }
+    },
+    "conversionTools": [
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/make-pov-animation-pack.py",
+            "bytes": 17767,
+            "sha256": "fb84d112662a050fb1c72d7fd6edf99bdda37c1f553b949be3a2c8f11e881b17"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/configure-pov-animation-pack.py",
+            "bytes": 5433,
+            "sha256": "58f24b9b69fa475a95651107537e568a2d6c947f3a5e837ddd6098a727b846fc"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/golf-pc-probe/Program.cs",
+            "bytes": 1945,
+            "sha256": "ebbd51f7d90fb9e5c1c1c64888c7e331dd69c926290ef53aeb6319e1f0a62f7b"
+        }
+    ],
+    "runtimeAssets": [
+        {
+            "bytes": 611712,
+            "sha256": "53f8355ac0e6bbbf50fe257e93e5a10c3cf8c974228df8d21f685d633ac09386",
+            "file": "public/animations/character.glb"
+        },
+        {
+            "bytes": 24115,
+            "sha256": "0223f54f34be4835030b7da7a12da3586ee21828d54c5272863210c698fa9242",
+            "file": "public/animations/character.json"
+        },
+        {
+            "bytes": 134080,
+            "sha256": "1e2c0294eaf91b123287f2be79b1347985274dc670534064e9c32866c8afe67d",
+            "file": "public/animations/Golf_Club.glb"
+        }
+    ],
+    "projectChoices": [
+        "Direction selects a takeoff variant while unequipped. Equipped takeoff uses the shared launch clip.",
+        "The selected jump samples, timing, landing variants and equipment transitions are the viewer design. The source clips were verified independently.",
+        "Locomotion remains the base pose. Jump legs, additive torso and contact recovery run before the equipment overlay.",
+        "The existing animated idle supplies the base; NoWep_BasePose_Relaxed is available as reference.",
+        "Pickaxe clip duration and blend intervals read from Melee_Equip; the PlayCanvas graph uses its documented smoothstep blending. Prop visibility follows the initial HideWeapon timing."
+    ],
+    "pickaxeSourceTargets": {
+        "Pose_Melee_TwoHanded_CMF": [
+            {
+                "hand_l": [0.136715, 1.046705, 0.249525],
+                "hand_r": [-0.274158, 1.164293, -0.001536],
+                "weapon_r": [-0.208437, 1.164116, 0.016323],
+                "weapon_l": [0.131375, 1.013454, 0.242613],
+                "distanceMetres": 0.495656
+            },
+            {
+                "hand_l": [0.136715, 1.046705, 0.249525],
+                "hand_r": [-0.274158, 1.164293, -0.001536],
+                "weapon_r": [-0.208437, 1.164116, 0.016323],
+                "weapon_l": [0.131375, 1.013454, 0.242613],
+                "distanceMetres": 0.495656
+            }
+        ],
+        "Melee_WideGrip_Equip_CMM": [
+            {
+                "hand_l": [0.114294, 0.944207, 0.405428],
+                "hand_r": [-0.09496, 1.630445, -0.085819],
+                "weapon_r": [-0.129117, 1.646597, -0.029156],
+                "weapon_l": [0.091147, 0.934362, 0.381993],
+                "distanceMetres": 0.869502
+            },
+            {
+                "hand_l": [0.085687, 0.967404, 0.430951],
+                "hand_r": [-0.070567, 1.593404, -0.114617],
+                "weapon_r": [-0.107113, 1.616241, -0.061881],
+                "weapon_l": [0.063537, 0.956005, 0.407257],
+                "distanceMetres": 0.844947
+            },
+            {
+                "hand_l": [0.067854, 0.984113, 0.440696],
+                "hand_r": [-0.079218, 1.591806, -0.113233],
+                "weapon_r": [-0.115019, 1.610578, -0.058424],
+                "weapon_l": [0.047423, 0.969872, 0.416995],
+                "distanceMetres": 0.835319
+            },
+            {
+                "hand_l": [0.054876, 0.997657, 0.443163],
+                "hand_r": [-0.123819, 1.608388, -0.091167],
+                "weapon_r": [-0.156541, 1.61738, -0.032119],
+                "weapon_l": [0.036458, 0.979741, 0.420321],
+                "distanceMetres": 0.830923
+            },
+            {
+                "hand_l": [0.044102, 1.00486, 0.4424],
+                "hand_r": [-0.185636, 1.616511, -0.051095],
+                "weapon_r": [-0.206514, 1.609491, 0.013349],
+                "weapon_l": [0.027604, 0.983184, 0.421425],
+                "distanceMetres": 0.8188
+            },
+            {
+                "hand_l": [0.036377, 1.003213, 0.436297],
+                "hand_r": [-0.253235, 1.586808, 0.009794],
+                "weapon_r": [-0.257435, 1.566171, 0.074561],
+                "weapon_l": [0.021756, 0.977653, 0.418553],
+                "distanceMetres": 0.778693
+            },
+            {
+                "hand_l": [0.032894, 0.995214, 0.425823],
+                "hand_r": [-0.317162, 1.501845, 0.070314],
+                "weapon_r": [-0.301602, 1.475233, 0.131042],
+                "weapon_l": [0.021082, 0.966255, 0.411547],
+                "distanceMetres": 0.711056
+            },
+            {
+                "hand_l": [0.033772, 0.985187, 0.412139],
+                "hand_r": [-0.350649, 1.346745, 0.111931],
+                "weapon_r": [-0.312319, 1.31546, 0.158732],
+                "weapon_l": [0.026626, 0.953504, 0.400866],
+                "distanceMetres": 0.607148
+            },
+            {
+                "hand_l": [0.035712, 0.966522, 0.403362],
+                "hand_r": [-0.339211, 1.183027, 0.131684],
+                "weapon_r": [-0.280747, 1.158798, 0.156847],
+                "weapon_l": [0.032871, 0.933768, 0.393306],
+                "distanceMetres": 0.511127
+            },
+            {
+                "hand_l": [0.076578, 0.911295, 0.35703],
+                "hand_r": [-0.322303, 1.099327, 0.130713],
+                "weapon_r": [-0.258076, 1.094699, 0.152887],
+                "weapon_l": [0.073256, 0.883835, 0.336614],
+                "distanceMetres": 0.495663
+            },
+            {
+                "hand_l": [0.130622, 0.956884, 0.319674],
+                "hand_r": [-0.308207, 1.069792, 0.118777],
+                "weapon_r": [-0.243384, 1.07733, 0.138253],
+                "weapon_l": [0.131928, 0.930259, 0.297963],
+                "distanceMetres": 0.49566
+            },
+            {
+                "hand_l": [0.157149, 0.982254, 0.276719],
+                "hand_r": [-0.298275, 1.062648, 0.098377],
+                "weapon_r": [-0.233392, 1.075051, 0.114949],
+                "weapon_l": [0.15951, 0.956111, 0.254518],
+                "distanceMetres": 0.495661
+            },
+            {
+                "hand_l": [0.167813, 1.000213, 0.251166],
+                "hand_r": [-0.290173, 1.068554, 0.074371],
+                "weapon_r": [-0.225688, 1.082774, 0.091037],
+                "weapon_l": [0.170965, 0.974452, 0.228619],
+                "distanceMetres": 0.495659
+            },
+            {
+                "hand_l": [0.171104, 1.014362, 0.232616],
+                "hand_r": [-0.284658, 1.082744, 0.050174],
+                "weapon_r": [-0.220284, 1.096859, 0.067349],
+                "weapon_l": [0.174366, 0.988315, 0.210416],
+                "distanceMetres": 0.495661
+            },
+            {
+                "hand_l": [0.169272, 1.029086, 0.220604],
+                "hand_r": [-0.281544, 1.10494, 0.029061],
+                "weapon_r": [-0.21691, 1.117555, 0.046427],
+                "weapon_l": [0.171856, 1.001926, 0.199685],
+                "distanceMetres": 0.495659
+            },
+            {
+                "hand_l": [0.163671, 1.038999, 0.218489],
+                "hand_r": [-0.279478, 1.126657, 0.014493],
+                "weapon_r": [-0.214332, 1.13658, 0.031691],
+                "weapon_l": [0.164693, 1.010039, 0.19999],
+                "distanceMetres": 0.49566
+            },
+            {
+                "hand_l": [0.155053, 1.04141, 0.2274],
+                "hand_r": [-0.277283, 1.14258, 0.007122],
+                "weapon_r": [-0.21165, 1.148809, 0.024202],
+                "weapon_l": [0.15369, 1.010534, 0.21234],
+                "distanceMetres": 0.495653
+            },
+            {
+                "hand_l": [0.148588, 1.039944, 0.238812],
+                "hand_r": [-0.273663, 1.150269, 0.003842],
+                "weapon_r": [-0.207858, 1.153338, 0.02112],
+                "weapon_l": [0.145039, 1.007918, 0.226825],
+                "distanceMetres": 0.49566
+            },
+            {
+                "hand_l": [0.143493, 1.035842, 0.249894],
+                "hand_r": [-0.270548, 1.151672, 0.003253],
+                "weapon_r": [-0.204764, 1.152316, 0.020867],
+                "weapon_l": [0.138177, 1.003247, 0.240339],
+                "distanceMetres": 0.495659
+            },
+            {
+                "hand_l": [0.136615, 1.032721, 0.254438],
+                "hand_r": [-0.274641, 1.150176, 0.003932],
+                "weapon_r": [-0.208911, 1.150089, 0.021759],
+                "weapon_l": [0.130779, 1.000023, 0.245566],
+                "distanceMetres": 0.495662
+            },
+            {
+                "hand_l": [0.13011, 1.031756, 0.255458],
+                "hand_r": [-0.2808, 1.149376, 0.004474],
+                "weapon_r": [-0.215075, 1.149197, 0.022319],
+                "weapon_l": [0.124201, 0.999045, 0.246683],
+                "distanceMetres": 0.495656
+            }
+        ]
+    },
+    "golfClub": {
+        "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+        "manifestChecksum": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+        "index": {
+            "path": "C:/Program Files/Epic Games/Fortnite/FortniteGame/Content/Paks/pakchunk100iad-WindowsClient.uondemandtoc",
+            "bytes": 47305740,
+            "sha256": "e4e42c54f98dc3ca9386748b65f6b52c3fa0647fb8003a574ff97b85f5900157",
+            "manifestFileSha1": "e3e9d164a7d1afe4df6c000fc9e3cbff81b8e80c"
+        },
+        "packageId": "325418594d2e503700000001",
+        "indexByteOffset": 1191400,
+        "containerToc": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/golf-ondemand/container.utoc.retrieved",
+            "bytes": 66243485,
+            "sha256": "e2c265c139197c69d833d9ec7e629be150659ae202b2e8f2e471b12a1e6bd18e",
+            "blake3Truncated160": "fb2f175a4fb00a942736adbd27e52cda862282fe"
+        },
+        "partition": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/golf-ondemand/golf.iopart.retrieved",
+            "bytes": 2093536,
+            "sha256": "097f6c1cc9c3bca498121472cd0194850767474b7944d31717b8f6d35819a12e",
+            "blake3Truncated160": "ae2e40b88aa9e6e0edaddd62f7f017014bddb89b",
+            "index": 1082,
+            "chunkOffset": 569584
+        },
+        "rawPackage": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/golf-ondemand/material-exports/Golf_Club.uasset",
+            "bytes": 16178,
+            "sha256": "1f0dd0134aeaf24ed4aa68cd6b5f476189ecbc1d81e5ccd86f9bbfd1d43234a1"
+        },
+        "decoded": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/golf-ondemand/Golf_Club-decoded.json",
+            "bytes": 21468,
+            "sha256": "8d48543fbe2783815478da8d6f148ee4b194ef91169bcef881f417a701d038cb"
+        },
+        "material": {
+            "MaterialSlotName": "Pickaxe_GolfClub",
+            "Material": {
+                "ObjectName": "MaterialInstanceConstant'MI_Pickaxe_GolfClub'",
+                "ObjectPath": "/BRCosmetics/Weapons/FORT_Melee/Pickaxe_GolfClub/Materials/MI_Pickaxe_GolfClub.0"
+            },
+            "ImportedMaterialSlotName": null,
+            "UVChannelData": {
+                "bInitialized": true,
+                "bOverrideDensities": false,
+                "LocalUVDensities": [49.05119, 0.0, 0.0, 0.0]
+            }
+        },
+        "embeddedMaps": ["T_Pickaxe_GolfClub_N", "T_Pickaxe_GolfClub_D"],
+        "triangles": 1318,
+        "serializedSockets": [
+            {
+                "SocketName": "AnimTrail_01",
+                "BoneName": "Golf_Club_pickaxe_LOD0",
+                "RelativeLocation": {
+                    "X": 0.0,
+                    "Y": 8.0,
+                    "Z": -8.0
+                }
+            },
+            {
+                "SocketName": "SwingTrailFX_01",
+                "BoneName": "Golf_Club_pickaxe_LOD0",
+                "RelativeLocation": {
+                    "X": 8.0,
+                    "Y": 0.0,
+                    "Z": 52.0
+                }
+            },
+            {
+                "SocketName": "AnimTrail_02",
+                "BoneName": "Golf_Club_pickaxe_LOD0",
+                "RelativeLocation": {
+                    "X": 8.0,
+                    "Y": 8.0,
+                    "Z": 52.0
+                }
+            },
+            {
+                "SocketName": "SwingTrailFX_02",
+                "BoneName": "Golf_Club_pickaxe_LOD0"
+            },
+            {
+                "SocketName": "AnimTrail_03",
+                "BoneName": "Golf_Club_pickaxe_LOD0",
+                "RelativeLocation": {
+                    "X": 4.0,
+                    "Y": 8.0,
+                    "Z": 36.0
+                }
+            },
+            {
+                "SocketName": "AnimTrail_04",
+                "BoneName": "Golf_Club_pickaxe_LOD0",
+                "RelativeLocation": {
+                    "X": 8.0,
+                    "Y": 8.0,
+                    "Z": 52.0
+                }
+            }
+        ],
+        "attachment": "weapon_r track relative to hand_r, original centimetres converted to metres. The glTF is rendered with the exporter material.",
+        "sourceSkeletonSockets": [
+            {
+                "SocketName": "Melee_R_Upper",
+                "BoneName": "weapon_r",
+                "RelativeLocation": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 52.0
+                }
+            },
+            {
+                "SocketName": "Melee_R_Lower",
+                "BoneName": "weapon_r",
+                "RelativeLocation": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -15.0
+                }
+            },
+            {
+                "SocketName": "weapon_r_socket",
+                "BoneName": "hand_r",
+                "RelativeLocation": {
+                    "X": 0.19749,
+                    "Y": 3.411153,
+                    "Z": -0.381067
+                }
+            },
+            {
+                "SocketName": "hand_pickaxe_l",
+                "BoneName": "hand_l",
+                "RelativeLocation": {
+                    "X": 6.0,
+                    "Y": 0.0,
+                    "Z": 2.0686185e-8
+                },
+                "RelativeRotation": {
+                    "Pitch": 90.0,
+                    "Yaw": 0.0,
+                    "Roll": 180.0
+                }
+            },
+            {
+                "SocketName": "hand_pickaxe_r",
+                "BoneName": "hand_r",
+                "RelativeLocation": {
+                    "X": -6.0,
+                    "Y": 1.8568157e-8,
+                    "Z": 9.372135e-10
+                },
+                "RelativeRotation": {
+                    "Pitch": 90.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                }
+            }
+        ]
+    }
+}

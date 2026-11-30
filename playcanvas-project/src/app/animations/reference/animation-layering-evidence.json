@@ -1,0 +1,1986 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "offlineGraphReport": {
+        "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/animation-graph-43.10.json",
+        "bytes": 542534,
+        "sha256": "35fa6797dfc6c04ebbbe28499d53b7043f12cdd93c02d2757ffef9b233748bc1"
+    },
+    "graphSources": {
+        "Fortnite_M_Avg_Player_AnimBlueprint_C": {
+            "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_AnimBlueprint.uasset",
+            "rawPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_AnimBlueprint.uasset",
+                "bytes": 291173,
+                "sha256": "00409fbf69d3b854829509bcd21b16255c03f34a2fcf48d48fa404c1ddf26c31"
+            },
+            "nodes": 690,
+            "stateMachines": [
+                "FullBody",
+                "FullBodyWithProceduralLayering",
+                "BaseLocomotion",
+                "MotionMatchingIdle",
+                "FullBodyAdditives",
+                "FireDepth&Release",
+                "MotionMatchingLocomotion"
+            ]
+        },
+        "Player_Land_Proto_AnimBP_C": {
+            "archivePath": "FortniteGame/Content/Characters/Player/AnimationBlueprints/LinkedAnimGraphs/Player_Land_Proto_AnimBP.uasset",
+            "rawPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~AnimationBlueprints~LinkedAnimGraphs~Player_Land_Proto_AnimBP.uasset",
+                "bytes": 54811,
+                "sha256": "67731133c3b32034610c7fb3ffc7c534999a69619b57e9e72531aefd7054f875"
+            },
+            "nodes": 111,
+            "stateMachines": ["Landing"]
+        },
+        "Player_OldInAir_AnimBP_C": {
+            "archivePath": "FortniteGame/Content/Characters/Player/AnimationBlueprints/LinkedAnimGraphs/Player_OldInAir_AnimBP.uasset",
+            "rawPackage": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~AnimationBlueprints~LinkedAnimGraphs~Player_OldInAir_AnimBP.uasset",
+                "bytes": 74042,
+                "sha256": "5c1fe19d00abb91f9b3152d59c13fa3a783fac38fc183371e5269be52f0478df"
+            },
+            "nodes": 151,
+            "stateMachines": ["GroundJumpStateMachine", "GroundJumpLowerBody"]
+        }
+    },
+    "engineEvidence": [
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/Engine/Private/Animation/AnimNodeBase.cpp",
+            "bytes": 19717,
+            "sha256": "bdf9bad151e16146ebd717b4aa65addca16a68cc4fc701bcd1c655bceb1684b7"
+        },
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/Engine/Private/Animation/AnimInstanceProxy.cpp",
+            "bytes": 137426,
+            "sha256": "4bd27d49a6e26a32be81a31906634785d8c6c2516acc76f0ce22d9eafef2b5ea"
+        },
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/Engine/Private/Animation/AnimationRuntime.cpp",
+            "bytes": 129278,
+            "sha256": "34c8a0c17a16e0fb3f22944072d862a5c00a20d29ec9a723fa22172357b63b65"
+        },
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/Engine/Private/Animation/AnimNode_ApplyMeshSpaceAdditive.cpp",
+            "bytes": 4176,
+            "sha256": "cfce492b6e2e06cf1109e4a8019cec5ea2a9fb67b02195992f5106782c4b56da"
+        },
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/Core/Public/Math/VectorRegister.h",
+            "bytes": 5782,
+            "sha256": "6071115ff182b208956c3f23f141ab6e1106adac25ddeb1b7a4c04acb3263d1f"
+        },
+        {
+            "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/AnimGraphRuntime/Private/AnimNodes/AnimNode_TwoWayBlend.cpp",
+            "bytes": 4673,
+            "sha256": "ceb70f3bc79619796bdac851e2a751977c3a663670e938453dcf3c374d44229d"
+        }
+    ],
+    "indexRules": {
+        "stateOrDelegate": "nodeCount - 1 - compiledIndex",
+        "poseLink": "LinkID indexes the forward property order",
+        "scope": "Serialized graph nodes and transitions. Controller values and running native class switches are separate inputs."
+    },
+    "layerWitnesses": {
+        "main": [
+            {
+                "index": 278,
+                "name": "AnimGraphNode_LinkedAnimLayer_40",
+                "struct": "Class'AnimNode_LinkedAnimLayer'",
+                "poseLinks": {
+                    "InputPoses[0]": {
+                        "index": 257,
+                        "node": "AnimGraphNode_Slot_26"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "Layer": "UpperBodyAdditivesLayer",
+                    "InputPoseNames": ["InPoseSourcePosePreAimOffsets"]
+                }
+            },
+            {
+                "index": 355,
+                "name": "AnimGraphNode_Slot_15",
+                "struct": "Class'AnimNode_Slot'",
+                "poseLinks": {
+                    "Source": {
+                        "index": 356,
+                        "node": "AnimGraphNode_UseCachedPose_70"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "SlotName": "UpperBodyInMotion"
+                }
+            },
+            {
+                "index": 445,
+                "name": "AnimGraphNode_LinkedAnimLayer_33",
+                "struct": "Class'AnimNode_LinkedAnimLayer'",
+                "poseLinks": {
+                    "InputPoses[0]": {
+                        "index": 452,
+                        "node": "AnimGraphNode_UseCachedPose_50"
+                    },
+                    "InputPoses[1]": {
+                        "index": 440,
+                        "node": "AnimGraphNode_UseCachedPose_54"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "Layer": "LowerBodyBlendLayer",
+                    "InputPoseNames": ["BasePose", "LowerBody"]
+                }
+            },
+            {
+                "index": 542,
+                "name": "AnimGraphNode_Slot_2",
+                "struct": "Class'AnimNode_Slot'",
+                "poseLinks": {
+                    "Source": {
+                        "index": 543,
+                        "node": "AnimGraphNode_UseCachedPose_24"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "SlotName": "UpperBody"
+                }
+            },
+            {
+                "index": 607,
+                "name": "AnimGraphNode_LinkedAnimLayer_24",
+                "struct": "Class'AnimNode_LinkedAnimLayer'",
+                "poseLinks": {
+                    "InputPoses[0]": {
+                        "index": 605,
+                        "node": "AnimGraphNode_BlendListByBool_4"
+                    },
+                    "InputPoses[1]": {
+                        "index": 606,
+                        "node": "AnimGraphNode_UseCachedPose_12"
+                    }
+                },
+                "references": {
+                    "Interface": {
+                        "ObjectName": "AnimBlueprintGeneratedClass'PlayerLocomotionLayerInterface_C'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/AnimLayerInterface/PlayerLocomotionLayerInterface.0"
+                    }
+                },
+                "serialized": {
+                    "Layer": "LocomotionLayer_InAir",
+                    "InputPoseNames": ["InPose_InAir", "InPose_InAirSourcePose"]
+                }
+            },
+            {
+                "index": 656,
+                "name": "AnimGraphNode_LinkedAnimLayer_10",
+                "struct": "Class'AnimNode_LinkedAnimLayer'",
+                "poseLinks": {
+                    "InputPoses[0]": {
+                        "index": 667,
+                        "node": "AnimGraphNode_UseCachedPose_4"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "Layer": "SourcePoseLayer",
+                    "InputPoseNames": ["InSourcePoseInput"]
+                }
+            }
+        ],
+        "jump": [
+            {
+                "index": 115,
+                "name": "AnimGraphNode_TwoWayBlend_2",
+                "struct": "Class'AnimNode_TwoWayBlend'",
+                "poseLinks": {
+                    "A": {
+                        "index": 117,
+                        "node": "AnimGraphNode_LayeredBoneBlend_4"
+                    },
+                    "B": {
+                        "index": 114,
+                        "node": "AnimGraphNode_IdentityPose_4"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "AlphaInputType": "EAnimAlphaInputType::Curve",
+                    "Alpha": 0.0,
+                    "AlphaCurveName": "RemoveJumpFallAdditive"
+                }
+            },
+            {
+                "index": 117,
+                "name": "AnimGraphNode_LayeredBoneBlend_4",
+                "struct": "Class'AnimNode_LayeredBoneBlend'",
+                "poseLinks": {
+                    "BasePose": {
+                        "index": 116,
+                        "node": "AnimGraphNode_LinkedAnimLayer_3"
+                    },
+                    "BlendPoses[0]": {
+                        "index": 118,
+                        "node": "AnimGraphNode_SequencePlayer_3"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "BlendMode": "ELayeredBoneBlendMode::BranchFilter",
+                    "LayerSetup": [
+                        {
+                            "BranchFilters": [
+                                {
+                                    "BoneName": "root",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "pelvis",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "thigh_r",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "thigh_l",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "spine_01",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "Ik_hand_root",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "ik_foot_root",
+                                    "BlendDepth": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "BlendWeights": [1.0],
+                    "BlendMasks": [],
+                    "bMeshSpaceRotationBlend": true,
+                    "bMeshSpaceScaleBlend": false,
+                    "bRootSpaceRotationBlend": false
+                }
+            },
+            {
+                "index": 122,
+                "name": "AnimGraphNode_TwoWayBlend_1",
+                "struct": "Class'AnimNode_TwoWayBlend'",
+                "poseLinks": {
+                    "A": {
+                        "index": 125,
+                        "node": "AnimGraphNode_LayeredBoneBlend_3"
+                    },
+                    "B": {
+                        "index": 121,
+                        "node": "AnimGraphNode_IdentityPose_3"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "AlphaInputType": "EAnimAlphaInputType::Curve",
+                    "Alpha": 0.0,
+                    "AlphaCurveName": "RemoveJumpLoopAdditive"
+                }
+            },
+            {
+                "index": 125,
+                "name": "AnimGraphNode_LayeredBoneBlend_3",
+                "struct": "Class'AnimNode_LayeredBoneBlend'",
+                "poseLinks": {
+                    "BasePose": {
+                        "index": 123,
+                        "node": "AnimGraphNode_LinkedAnimLayer_1"
+                    },
+                    "BlendPoses[0]": {
+                        "index": 124,
+                        "node": "AnimGraphNode_SequencePlayer_2"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "BlendMode": "ELayeredBoneBlendMode::BranchFilter",
+                    "LayerSetup": [
+                        {
+                            "BranchFilters": [
+                                {
+                                    "BoneName": "root",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "pelvis",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "thigh_r",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "thigh_l",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "spine_01",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "Ik_hand_root",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "ik_foot_root",
+                                    "BlendDepth": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "BlendWeights": [1.0],
+                    "BlendMasks": [],
+                    "bMeshSpaceRotationBlend": true,
+                    "bMeshSpaceScaleBlend": false,
+                    "bRootSpaceRotationBlend": false
+                }
+            },
+            {
+                "index": 129,
+                "name": "AnimGraphNode_TwoWayBlend",
+                "struct": "Class'AnimNode_TwoWayBlend'",
+                "poseLinks": {
+                    "A": {
+                        "index": 131,
+                        "node": "AnimGraphNode_LayeredBoneBlend_2"
+                    },
+                    "B": {
+                        "index": 128,
+                        "node": "AnimGraphNode_IdentityPose_2"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "AlphaInputType": "EAnimAlphaInputType::Curve",
+                    "Alpha": 0.0,
+                    "AlphaCurveName": "RemoveJumpUpAdditive"
+                }
+            },
+            {
+                "index": 131,
+                "name": "AnimGraphNode_LayeredBoneBlend_2",
+                "struct": "Class'AnimNode_LayeredBoneBlend'",
+                "poseLinks": {
+                    "BasePose": {
+                        "index": 130,
+                        "node": "AnimGraphNode_Layer"
+                    },
+                    "BlendPoses[0]": {
+                        "index": 132,
+                        "node": "AnimGraphNode_SequencePlayer_1"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "BlendMode": "ELayeredBoneBlendMode::BranchFilter",
+                    "LayerSetup": [
+                        {
+                            "BranchFilters": [
+                                {
+                                    "BoneName": "root",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "pelvis",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "thigh_r",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "thigh_l",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "spine_01",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "Ik_hand_root",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "ik_foot_root",
+                                    "BlendDepth": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "BlendWeights": [1.0],
+                    "BlendMasks": [],
+                    "bMeshSpaceRotationBlend": true,
+                    "bMeshSpaceScaleBlend": false,
+                    "bRootSpaceRotationBlend": false
+                }
+            },
+            {
+                "index": 137,
+                "name": "AnimGraphNode_ApplyAdditive_1",
+                "struct": "Class'AnimNode_ApplyAdditive'",
+                "poseLinks": {
+                    "Base": {
+                        "index": 79,
+                        "node": "AnimGraphNode_LayeredBoneBlend_5"
+                    },
+                    "Additive": {
+                        "index": 136,
+                        "node": "AnimGraphNode_BlendSpacePlayer"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "AlphaInputType": "EAnimAlphaInputType::Float",
+                    "Alpha": 1.0,
+                    "AlphaCurveName": "None"
+                }
+            },
+            {
+                "index": 144,
+                "name": "AnimGraphNode_ApplyAdditive",
+                "struct": "Class'AnimNode_ApplyAdditive'",
+                "poseLinks": {
+                    "Base": {
+                        "index": 147,
+                        "node": "AnimGraphNode_BlendListByBool_1"
+                    },
+                    "Additive": {
+                        "index": 138,
+                        "node": "AnimGraphNode_SequencePlayer"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "AlphaInputType": "EAnimAlphaInputType::Float",
+                    "Alpha": 1.0,
+                    "AlphaCurveName": "None"
+                }
+            }
+        ],
+        "landing": [
+            {
+                "index": 97,
+                "name": "AnimGraphNode_LinkedAnimLayer",
+                "struct": "Class'AnimNode_LinkedAnimLayer'",
+                "poseLinks": {},
+                "references": {},
+                "serialized": {
+                    "Layer": "FallLandAdditive",
+                    "InputPoseNames": []
+                }
+            },
+            {
+                "index": 100,
+                "name": "AnimGraphNode_LayeredBoneBlend",
+                "struct": "Class'AnimNode_LayeredBoneBlend'",
+                "poseLinks": {
+                    "BasePose": {
+                        "index": 108,
+                        "node": "AnimGraphNode_BlendListByBool"
+                    },
+                    "BlendPoses[0]": {
+                        "index": 101,
+                        "node": "AnimGraphNode_SequencePlayer_3"
+                    }
+                },
+                "references": {},
+                "serialized": {
+                    "BlendMode": "ELayeredBoneBlendMode::BranchFilter",
+                    "LayerSetup": [
+                        {
+                            "BranchFilters": [
+                                {
+                                    "BoneName": "root",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "pelvis",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "thigh_r",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "thigh_l",
+                                    "BlendDepth": 0
+                                },
+                                {
+                                    "BoneName": "spine_01",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "Ik_hand_root",
+                                    "BlendDepth": -1
+                                },
+                                {
+                                    "BoneName": "ik_foot_root",
+                                    "BlendDepth": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "BlendWeights": [1.0],
+                    "BlendMasks": [],
+                    "bMeshSpaceRotationBlend": true,
+                    "bMeshSpaceScaleBlend": false,
+                    "bRootSpaceRotationBlend": false
+                }
+            }
+        ]
+    },
+    "shonestaysBindSpace": {
+        "glb": {
+            "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/skins/F_MED_ShoneStays/body.glb",
+            "bytes": 9004304,
+            "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+        },
+        "matchedBoneCount": 136,
+        "unrealCentimetresToGlbMetres": "translation (X, Z, Y) / 100; rotation (-X, -Z, -Y, W)",
+        "localBindDifferences": [
+            {
+                "bone": "attach_backpack",
+                "translationComponentErrorMetres": 0.0001039690000000093,
+                "quaternionDotError": 6.498715787728315e-9
+            },
+            {
+                "bone": "attach_cape",
+                "translationComponentErrorMetres": 0.00012444699999999975,
+                "quaternionDotError": 6.4985327119515546e-9
+            }
+        ],
+        "maxTranslationComponentErrorMetres": 0.00012444699999999975,
+        "maxQuaternionDotError": 6.498715787728315e-9,
+        "scope": "Confirms coordinate conversion on the existing ShoneStays bind poses. Does not establish retarget from the other skeleton."
+    },
+    "originalPayloads": [
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Meshes/SK_Blueprint_Paper.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Meshes~SK_Blueprint_Paper.uasset",
+                "bytes": 4564,
+                "sha256": "63119b3c823505b7e66ac30cf6df9f36bf446cb8138693791bae7b36ea09ea9e"
+            },
+            "type": "SkeletalMesh",
+            "export": "SK_Blueprint_Paper",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "beb5c9d4199d081200000001",
+                    "ioHash160": "7b6ed5c49c2a7ef5b4c28234665044ca9842a871",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Meshes/Blueprint_Paper_VIM.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Meshes~Blueprint_Paper_VIM.uasset",
+                "bytes": 11824,
+                "sha256": "241c8f428aadffb66dbff92b6ed0e8c2a5ae2b25c917876ba13993828994a1a1"
+            },
+            "type": "AnimBlueprintGeneratedClass",
+            "export": "Blueprint_Paper_VIM",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "0d8f2d186028260500000001",
+                    "ioHash160": "fe3a9ab632da7871cce3a6692bf606c3c4c09f43",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Meshes/Pencil.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Meshes~Pencil.uasset",
+                "bytes": 7462,
+                "sha256": "f49856eff6a965ec62f534c96bc2690d9c659610cdf3c0111259e70a05ed3c81"
+            },
+            "type": "StaticMesh",
+            "export": "Pencil",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "7ed77f62bd9ac2fc00000001",
+                    "ioHash160": "5a7036409c532d4804e551bafa145c026788fb53",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Materials/ArchitectTools.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Materials~ArchitectTools.uasset",
+                "bytes": 1158,
+                "sha256": "5c2675d892a2b78122e937f9d000ab4a990ae45634db18804c49f697f5384940"
+            },
+            "type": "MaterialInstanceConstant",
+            "export": "ArchitectTools",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "b43a387123f4590500000001",
+                    "ioHash160": "aa8c2a764ae4f5edd6d186a64dfbbbab87a7632d",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_D_Wood.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Textures~T_ArchitectTools_D_Wood.uasset",
+                "bytes": 3710,
+                "sha256": "32d3b6dbe9564eddc4deff896c4c2ac1e5f4d238e6a66df796dc866de63889c4"
+            },
+            "type": "Texture2D",
+            "export": "T_ArchitectTools_D_Wood",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "15e1cd1afe54ba1a00000001",
+                    "ioHash160": "db25ef9182a7c223ebeca0afc0a30ddc75b9d027",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_E_Wood.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Weapons~FORT_BuildingTools~Textures~T_ArchitectTools_E_Wood.uasset",
+                "bytes": 3710,
+                "sha256": "72e899d847361070b23321c69fa3c761cac59acd36403c8a8cc72e2e6a7bd4a9"
+            },
+            "type": "Texture2D",
+            "export": "T_ArchitectTools_E_Wood",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "4fcd3597d8eca6f200000001",
+                    "ioHash160": "6acaa94f0ecf322f5bae4e30eee50ccf75bd254d",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Montages/Blueprint/Blueprint_Equip.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Montages~Blueprint~Blueprint_Equip.uasset",
+                "bytes": 1382,
+                "sha256": "469ccdf7a407e40b55e24e88ee8f2d5d2421ad6a94e1499404d910dcaadae06d"
+            },
+            "type": "AnimMontage",
+            "export": "Blueprint_Equip",
+            "properties": {
+                "BlendIn": {
+                    "BlendTime": 0.05
+                },
+                "BlendOut": {
+                    "BlendTime": 0.2
+                },
+                "SlotAnimTracks": [
+                    {
+                        "SlotName": "UpperBody",
+                        "AnimTrack": {
+                            "AnimSegments": [
+                                {
+                                    "AnimReference": {
+                                        "ObjectName": "AnimSequence'Blueprint_Equip'",
+                                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Building/Blueprint_Equip.0"
+                                    },
+                                    "StartPos": 0.0,
+                                    "AnimStartTime": 0.0,
+                                    "AnimEndTime": 0.533333,
+                                    "AnimPlayRate": 1.0,
+                                    "LoopingCount": 1
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "SequenceLength": 0.53333336,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "12be214ec0447b6100000001",
+                    "ioHash160": "9c4b230ead1f7466b5f0fb06b19e92797376f46a",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Building~Blueprint_Equip.uasset",
+                "bytes": 14585,
+                "sha256": "525f1a0178037ad48081a645c8a31deb0e65cee31a97c5c5d421ace1d4f89164"
+            },
+            "type": "AnimSequence",
+            "export": "Blueprint_Equip",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.53333336,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "4ff3eccb960af10400000001",
+                    "ioHash160": "a89b41bc3c77dfab9b6996c5663d874bc67e90c2",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Place.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Poses~Medium~Male~M_BluePrint_Place.uasset",
+                "bytes": 3454,
+                "sha256": "af8baeb331e16ab77cf3759ff9bf44d6d8ea75f90695d9506439b2c519bb6eb6"
+            },
+            "type": "AnimSequence",
+            "export": "M_BluePrint_Place",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.033333335,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "7fdc788302d616af00000001",
+                    "ioHash160": "ec550e1c51b1487fbafbee850d819ab4d5aa4a86",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Edit.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Poses~Medium~Male~M_BluePrint_Edit.uasset",
+                "bytes": 3451,
+                "sha256": "ebd5c612e4b689758c68e914d012acaedd938c6cb088b068bb8fe460a8f1893e"
+            },
+            "type": "AnimSequence",
+            "export": "M_BluePrint_Edit",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.033333335,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "5ee3187c63cdf72e00000001",
+                    "ioHash160": "d489211f51283e4d571ab4ea782304a5d9dc8949",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/Poses/NoWepBasePose/NoWep_BasePose_Relaxed.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayerFN~Poses~NoWepBasePose~NoWep_BasePose_Relaxed.uasset",
+                "bytes": 3423,
+                "sha256": "49a16cedf25037d465e723e6e8b9d8722054ada64f17a43f49e41b5481439212"
+            },
+            "type": "AnimSequence",
+            "export": "NoWep_BasePose_Relaxed",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.033333335,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "5250d1d90f5a07ab00000001",
+                    "ioHash160": "7aafe0dfc301f9062a4fa687c6f1f88577790b2e",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprint_PT.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayerFN~ProxyTables~_Default~PaperBlueprint_PT.uasset",
+                "bytes": 1834,
+                "sha256": "877f38dbed01b0784c80f8c6c9f2eb9772242e9f9edf107fa48faadbdba5100c"
+            },
+            "type": "ProxyTable",
+            "export": "PaperBlueprint_PT",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "b1d72abee6de57b000000001",
+                    "ioHash160": "78ae280046dcf05f94b732f7b32a2abec7a25491",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprintEdit_PT.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayerFN~ProxyTables~_Default~PaperBlueprintEdit_PT.uasset",
+                "bytes": 1846,
+                "sha256": "bbdc2decc80655eadab572310b4945e74e3aa5dbb344f529bba36fddda1df559"
+            },
+            "type": "ProxyTable",
+            "export": "PaperBlueprintEdit_PT",
+            "properties": {},
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "e882118d373a041400000001",
+                    "ioHash160": "b7b334866352582efd45f0c3c05fa9d0ce7b57e5",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Base.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~AssaultRifle~M_JumpUp_ARDS_Base.uasset",
+                "bytes": 10036,
+                "sha256": "2105c853faf27945c4abce78ee5384e652acd415bddb9053809b4a0b6b7cc0b4"
+            },
+            "type": "AnimSequence",
+            "export": "M_JumpUp_ARDS_Base",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.4,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "170e9761b38cbf2900000001",
+                    "ioHash160": "241db8bd79131a495f07882f13dd557a4a716e6c",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~AssaultRifle~M_JumpApex_ARDS_Loop.uasset",
+                "bytes": 72602,
+                "sha256": "1c08df89e11b4f93810a464b3ba223cd9d7bcb411f9cca7c08367b9ced1d73f7"
+            },
+            "type": "AnimSequence",
+            "export": "M_JumpApex_ARDS_Loop",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 6.766667,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "377e63c8c413558e00000001",
+                    "ioHash160": "974b8d973b16745bedcd83280dbcf8ded4c32588",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        },
+        {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Base.uasset",
+            "package": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~AssaultRifle~M_JumpFall_ARDS_Base.uasset",
+                "bytes": 10167,
+                "sha256": "644ceee993b2fb1362a4c04d27f60499ab138c8532d2f13534fa68df0201bdf5"
+            },
+            "type": "AnimSequence",
+            "export": "M_JumpFall_ARDS_Base",
+            "properties": {
+                "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "SequenceLength": 0.4,
+                "Skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                }
+            },
+            "checkedPublisherToc": [
+                {
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "id": "92b64c925b7298d900000001",
+                    "ioHash160": "59a5d94732ef1f625eaf9c6105c30c080b2443e3",
+                    "installed": true,
+                    "encryptedDirectory": false
+                }
+            ]
+        }
+    ],
+    "verifiedPortingExports": [
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/afb46ccee1794700a6905501918d5204/T_ArchitectTools_D_Wood.png",
+            "bytes": 219426,
+            "sha256": "f356f1d507792d5402685b155d810f429d46a0e9a8bf093a4a55df1a9e93b33d",
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_D_Wood.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/6a6e0f9aa5d64e06a606aabb81515fab/T_ArchitectTools_E_Wood.png",
+            "bytes": 83114,
+            "sha256": "0086d9ca1a36b3f09566287d188e461609238fe2296b28ac99b28e8352fb6b8f",
+            "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_E_Wood.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/78e3e41bdc294c3586de8a29b4c11aba/Blueprint_Equip.ueanim",
+            "bytes": 19535,
+            "sha256": "8b4e84999fd130e699edaadc25110b55d11322076a069c550cf9e5ab3a3419ca",
+            "formatMetadata": {
+                "name": "Blueprint_Equip",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Building/Blueprint_Equip.Blueprint_Equip",
+                "frames": 17,
+                "exportFPS": 31.874998092651367,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 1,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Building/Blueprint_Equip.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/d4c25c0697d74ff1925135f41fd69a0f/M_BluePrint_Place.ueanim",
+            "bytes": 7172,
+            "sha256": "3a5763411cefe5f5bbb2154e4a74843b0587378124ad95ffce1881b09de03c32",
+            "formatMetadata": {
+                "name": "M_BluePrint_Place",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Place.M_BluePrint_Place",
+                "frames": 2,
+                "exportFPS": 59.999996185302734,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 1,
+                "referenceFrame": 0,
+                "curveNames": ["bothhandikinhandspace"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Place.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/6fe897305b5c46228c52f90bd66cad1b/M_BluePrint_Edit.ueanim",
+            "bytes": 7150,
+            "sha256": "aaddc1b3efba5c1af967b02e55fd7c7cd9e1e8b4dfe2a891bd1e2bff0ac9ac7b",
+            "formatMetadata": {
+                "name": "M_BluePrint_Edit",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Edit.M_BluePrint_Edit",
+                "frames": 2,
+                "exportFPS": 59.999996185302734,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["bothhandikinhandspace"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Male/M_BluePrint_Edit.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/ee19ad7073bb4744b6e9481fbd065fd5/NoWep_BasePose_Relaxed.ueanim",
+            "bytes": 7131,
+            "sha256": "5b505d365980d855c1ab264167a13ab104abb929397860adbe48666be6f92e2f",
+            "formatMetadata": {
+                "name": "NoWep_BasePose_Relaxed",
+                "objectPath": "/Game/Animation/Game/MainPlayerFN/Poses/NoWepBasePose/NoWep_BasePose_Relaxed.NoWep_BasePose_Relaxed",
+                "frames": 2,
+                "exportFPS": 59.999996185302734,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayerFN/Poses/NoWepBasePose/NoWep_BasePose_Relaxed.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/5625cad96e364124aca0433ce8b96340/M_JumpUp_ARDS_Base.ueanim",
+            "bytes": 16401,
+            "sha256": "cbf6f94096f84a531c1b2933a025dac52f9179fd99d962d808e55a8df2c6b1ea",
+            "formatMetadata": {
+                "name": "M_JumpUp_ARDS_Base",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Base.M_JumpUp_ARDS_Base",
+                "frames": 13,
+                "exportFPS": 32.5,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpUp_ARDS_Base.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/7a3d31e5f301464084651c7caaac3110/M_JumpApex_ARDS_Loop.ueanim",
+            "bytes": 116596,
+            "sha256": "fcd0c8f0612a3531589d6c0a500cc06f76a7a11bca91425a32e67ecde380425a",
+            "formatMetadata": {
+                "name": "M_JumpApex_ARDS_Loop",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop.M_JumpApex_ARDS_Loop",
+                "frames": 204,
+                "exportFPS": 30.147781372070312,
+                "additiveType": 0,
+                "reference": "/Game/Animation/Game/MainPlayer/Poses/Medium/Male/AssaultRifle/AR_NonTargeted_Pose_CMM.AR_NonTargeted_Pose_CMM",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpApex_ARDS_Loop.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/1907aab7388245c688b6f08923c075c3/M_JumpFall_ARDS_Base.ueanim",
+            "bytes": 16270,
+            "sha256": "7111b7f6393373e380dff42b250cf68db027ce5198415a390d5f2120b8f32075",
+            "formatMetadata": {
+                "name": "M_JumpFall_ARDS_Base",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Base.M_JumpFall_ARDS_Base",
+                "frames": 13,
+                "exportFPS": 32.5,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/AssaultRifle/M_JumpFall_ARDS_Base.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/1b1b9c3126cd4f63b57ce50124b9a330/Pose_Melee_TwoHanded_CMF.ueanim",
+            "bytes": 7248,
+            "sha256": "7e18e8f0642311da3b1421e66cff511c7ec52c1c0e19e4cbb2044d60cca57936",
+            "formatMetadata": {
+                "name": "Pose_Melee_TwoHanded_CMF",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.Pose_Melee_TwoHanded_CMF",
+                "frames": 2,
+                "exportFPS": 59.999996185302734,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["l_knee_corrective", "r_knee_corrective"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Poses/Medium/Female/Pose_Melee_TwoHanded_CMF.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/794584575cc0431a8816efc6cd7a501c/NoWep_Jump_From_Idle.ueanim",
+            "bytes": 76490,
+            "sha256": "bce69729141fd7a30135eced5cca8d3977dc0103da65e6bbe318873bd527ee80",
+            "formatMetadata": {
+                "name": "NoWep_Jump_From_Idle",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_From_Idle.NoWep_Jump_From_Idle",
+                "frames": 63,
+                "exportFPS": 30.483871459960938,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["disablelanding", "disableslopeslidingadditive"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_From_Idle.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/859a828c0ce54af0ac55d577fcbc95bc/NoWep_Jump_Start_Backward_Lfoot.ueanim",
+            "bytes": 70518,
+            "sha256": "223636f6ac7e860a687a131f10d5344613f86eb3d7612f61a7ec362aa1c0b2cb",
+            "formatMetadata": {
+                "name": "NoWep_Jump_Start_Backward_Lfoot",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Backward_Lfoot.NoWep_Jump_Start_Backward_Lfoot",
+                "frames": 55,
+                "exportFPS": 30.555557250976562,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["disableslopeslidingadditive"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Backward_Lfoot.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/22d5661997a04706a793ff0c367873bb/NoWep_Jump_Start_Left_Lfoot.ueanim",
+            "bytes": 73042,
+            "sha256": "0d94e14427764b8175413ef4129951dfd1c6f9b882061e9afbeeb13eb1d745d5",
+            "formatMetadata": {
+                "name": "NoWep_Jump_Start_Left_Lfoot",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Left_Lfoot.NoWep_Jump_Start_Left_Lfoot",
+                "frames": 57,
+                "exportFPS": 30.535715103149414,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["disableslopeslidingadditive"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Left_Lfoot.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/9c9c38585600460bb5a2f28921b5e277/NoWep_Jump_Start_Forward_Lfoot.ueanim",
+            "bytes": 74502,
+            "sha256": "d9adbdde53f9e691caf80b0ede1f5e8ecd95c4a5324254a60e61d7ff876a4b1d",
+            "formatMetadata": {
+                "name": "NoWep_Jump_Start_Forward_Lfoot",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.NoWep_Jump_Start_Forward_Lfoot",
+                "frames": 63,
+                "exportFPS": 30.483871459960938,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["disableslopeslidingadditive"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/07f5fb61e8f24b6aa827b6c6dcbaac2b/NoWep_Jump_Start_Right_Lfoot.ueanim",
+            "bytes": 72606,
+            "sha256": "cb8b5b7b71c708a7de7b731c3381ff3563485a35206ce32baf8404ea10936c98",
+            "formatMetadata": {
+                "name": "NoWep_Jump_Start_Right_Lfoot",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Right_Lfoot.NoWep_Jump_Start_Right_Lfoot",
+                "frames": 61,
+                "exportFPS": 30.5,
+                "additiveType": 0,
+                "reference": "",
+                "basePoseType": 0,
+                "referenceFrame": 0,
+                "curveNames": ["disableslopeslidingadditive"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Right_Lfoot.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/c0c10ade0d21456b87fabdc84a040fce/JumpApex_NoWep__Loop_CMM_Additive.ueanim",
+            "bytes": 31804,
+            "sha256": "f55b55d9a54721333579ba844053b44f3bd7e4019f3f1f4b75d7dfba056b2ec7",
+            "formatMetadata": {
+                "name": "JumpApex_NoWep__Loop_CMM_Additive",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.JumpApex_NoWep__Loop_CMM_Additive",
+                "frames": 35,
+                "exportFPS": 30.882352828979492,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/77dd4748015c420ba37fb49c1c94fa74/JumpFall_NoWep_CMM_Additive.ueanim",
+            "bytes": 11520,
+            "sha256": "6ca37641001c650b0cbc0a8d76aee57d429242f6225ae4f4ee4bf0ee0ac2aae1",
+            "formatMetadata": {
+                "name": "JumpFall_NoWep_CMM_Additive",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.JumpFall_NoWep_CMM_Additive",
+                "frames": 13,
+                "exportFPS": 32.5,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/de00301ef2a44c88bd69d15c7c6756af/JumpUp_NoWep_CMM_Additive.ueanim",
+            "bytes": 14336,
+            "sha256": "223db816affb748b8f1034c1f0ed1140b480e6cc94a673f65097b23544b66fcb",
+            "formatMetadata": {
+                "name": "JumpUp_NoWep_CMM_Additive",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.JumpUp_NoWep_CMM_Additive",
+                "frames": 13,
+                "exportFPS": 32.5,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/cf618868a6fe42848275b8e886a8f2cc/JumpLandMoving_NoWep_CMM_Additive.ueanim",
+            "bytes": 13948,
+            "sha256": "7c4f1648b5c65567828a208674d4922a3c9b9fb9e2b880b8424d64568e75e533",
+            "formatMetadata": {
+                "name": "JumpLandMoving_NoWep_CMM_Additive",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.JumpLandMoving_NoWep_CMM_Additive",
+                "frames": 26,
+                "exportFPS": 31.200000762939453,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/f0aaaa14134a4c228b2d40825148569b/JumpLand_NoWep_CMM_Additive.ueanim",
+            "bytes": 17443,
+            "sha256": "d9a3c8edab1689124fd751fb54a3f1f98305f03b8d0dd9deb8e8b208364381b6",
+            "formatMetadata": {
+                "name": "JumpLand_NoWep_CMM_Additive",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.JumpLand_NoWep_CMM_Additive",
+                "frames": 26,
+                "exportFPS": 31.200000762939453,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": []
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/c08edcc01f6f4dacb6a3ca52004903d4/JumpLand_NoWep_CMM_Additive_Core.ueanim",
+            "bytes": 8025,
+            "sha256": "46822649401760ad24e538cc08ab0ab353a699bba3dd544c887d5947892b2243",
+            "formatMetadata": {
+                "name": "JumpLand_NoWep_CMM_Additive_Core",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.JumpLand_NoWep_CMM_Additive_Core",
+                "frames": 26,
+                "exportFPS": 31.200000762939453,
+                "additiveType": 1,
+                "reference": "",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": ["blendorient1", "blendparent1", "blendpoint1"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive_Core.uasset"
+        },
+        {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/derivatives/a687717ec2ee4223ace353892aef4948/Melee_WideGrip_Equip_CMM.ueanim",
+            "bytes": 25683,
+            "sha256": "de31f9506c99701d3d5ebeb50aa955cba10be59c3e8538ccb0a3e885a4fbbb71",
+            "formatMetadata": {
+                "name": "Melee_WideGrip_Equip_CMM",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.Melee_WideGrip_Equip_CMM",
+                "frames": 21,
+                "exportFPS": 31.5,
+                "additiveType": 0,
+                "reference": "/Game/Animation/Game/MainPlayer/Poses/Medium/Male/M_Melee_TwoHanded.M_Melee_TwoHanded",
+                "basePoseType": 3,
+                "referenceFrame": 0,
+                "curveNames": ["zerooutpitchweight"]
+            },
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.uasset"
+        }
+    ],
+    "evaluation": {
+        "sharedRigJointCount": 283,
+        "sourceMaskWeights": {
+            "root": 1.0,
+            "pelvis": 0.0,
+            "spine_01": 0.0,
+            "thigh_l": 1.0,
+            "thigh_r": 1.0,
+            "ik_foot_root": 1.0
+        },
+        "profileMasks": {
+            "LowerBody": {
+                "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+                "rawPackage": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_Skeleton.uasset",
+                    "bytes": 597139,
+                    "sha256": "d444b3f23e6a3a4694a39e1f65388e0bf32d877cf6617e407f79ac67ee1984d6"
+                },
+                "publisherRecord": {
+                    "path": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+                    "id": "a7ea3852d24418c100000001",
+                    "ioHash160": "e2e10c0550c7060afe3e5f9931cd5420903b2a75",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9"
+                },
+                "entries": [
+                    {
+                        "bone": "Root",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvis",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "Spine_01",
+                        "weight": 0.75
+                    },
+                    {
+                        "bone": "Spine_02",
+                        "weight": 0.5
+                    },
+                    {
+                        "bone": "Spine_03",
+                        "weight": 0.25
+                    },
+                    {
+                        "bone": "thigh_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "foot_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ball_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "foot_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ball_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "attach",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_root",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "nxRagdoll1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "upperleg_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "upperleg_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_back",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_front",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pack",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pack_jiggle",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "wrench",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvisRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvisRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "cloth_back_01",
+                        "weight": 0.25
+                    },
+                    {
+                        "bone": "belt01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt03_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt04_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt03_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_01",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_02",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_03",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB ik_foot_root_weapon_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB root_prop",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB Root_hand_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB Root_hand_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB attach_ik_hand_gun",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB VB attach_ik_hand_gun_ik_hand_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB VB attach_ik_hand_gun_ik_hand_r",
+                        "weight": 1.0
+                    }
+                ],
+                "observedWeight": {
+                    "pelvis": 1.0,
+                    "spine_01": 0.75,
+                    "spine_02": 0.5,
+                    "spine_03": 0.25
+                },
+                "referenceSkeletonEntriesFound": 65
+            },
+            "LowerBodyNoFeathering": {
+                "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+                "rawPackage": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_Skeleton.uasset",
+                    "bytes": 597139,
+                    "sha256": "d444b3f23e6a3a4694a39e1f65388e0bf32d877cf6617e407f79ac67ee1984d6"
+                },
+                "publisherRecord": {
+                    "path": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+                    "id": "a7ea3852d24418c100000001",
+                    "ioHash160": "e2e10c0550c7060afe3e5f9931cd5420903b2a75",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9"
+                },
+                "entries": [
+                    {
+                        "bone": "Root",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB Root_hand_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB root_prop",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB Root_hand_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "attach",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB attach_ik_hand_gun",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB VB attach_ik_hand_gun_ik_hand_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "VB VB attach_ik_hand_gun_ik_hand_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_root",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ik_foot_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "nxRagdoll1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvis",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_01",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_02",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "warp_point_03",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_back",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_front",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvisRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "foot_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ball_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_rConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "upperleg_twist_01_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pack",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pack_jiggle",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "wrench",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_rConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "foot_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "ball_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "calf_twist_02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lRigidBody1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_twist_01_lConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "lowerleg_twist_02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "upperleg_twist_01_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "thigh_lConstraint1",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "pelvisRigidBodyShape1Transform",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt02_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt03_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt04_r",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt02_l",
+                        "weight": 1.0
+                    },
+                    {
+                        "bone": "belt03_l",
+                        "weight": 1.0
+                    }
+                ],
+                "observedWeight": {
+                    "pelvis": 1.0,
+                    "spine_01": 0.0,
+                    "spine_02": 0.0,
+                    "spine_03": 0.0
+                },
+                "referenceSkeletonEntriesFound": 61
+            }
+        },
+        "spaceConversionTests": "Local-space and mesh-space rotation additive round-trips use the exported frames as source and target. One-target profile evaluation includes the original mesh-space scale flag.",
+        "samples": "Offline transform tests use actual skeletal frames from the locally extracted original assets. The test juxtaposes jump and paper to exercise space conversion. It does not assert that this synthetic pair runs together in Fortnite.",
+        "additiveIdentityScale": 0,
+        "additiveExports": "The exporter can compose additive clips when their reference resolves. In this batch the six marked NoWep sequences retain raw local deltas, as shown by zero additive scales and pelvis translations near zero. Their conversion for the local POV pack is recorded in pov-animation-evidence.json.",
+        "remainingRuntimeInputs": [
+            "Proof of context/retarget from the shared driver rig to ShoneStays and selection of the active airborne layer for each equipment state.",
+            "Verified render geometry for the paper and pencil and a Golf Club payload. The two building mesh readers did not emit usable render meshes.",
+            "Native layer logic including motion matching, IK and custom graph inputs."
+        ]
+    },
+    "localLookup": {
+        "archiveReports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/offline-toc-evidence.json",
+                "bytes": 6436,
+                "sha256": "5346b0130c4fdb46552c8945dee0366c26bf76bda218e4138dfbb30faa9bc36d"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/equipment-local-payloads/config-decoded.json",
+                "bytes": 159523,
+                "sha256": "fa497f94ee537e4495d33fabd4ed0df6fadd153069a1251bd5009b0e4a4177a4"
+            }
+        ],
+        "golfClub": "Exact package ID had no match in the 88 publisher TOCs of the local Windows release scope. On-demand assets are separate."
+    }
+}

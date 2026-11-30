@@ -1,0 +1,650 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "skeleton": {
+        "reports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-windows-source/config-decoded.json",
+                "bytes": 173762,
+                "sha256": "93fc5a167f622265cff083506c6620f4a459d8c253c53b066ac3a3e9717789f1"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-windows-source/publisher-config-evidence.json",
+                "bytes": 871,
+                "sha256": "d0a7408164b75cb508f97d8f68e5eae6f6b4bf7cb62704fc7b18bf0f32b76031"
+            }
+        ],
+        "mesh": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+            "packaged": {
+                "path": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+                "id": "a970affc4b2bd98300000001",
+                "ioHash160": "2cd118f7c4d00d44e9893c3912c5517a40e2ef58",
+                "toc": "pakchunk1035-WindowsClient.utoc",
+                "tocSha1": "28e3da19c86b0d95d6cffbbeab9a44b9f178375c"
+            },
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-windows-source/FortniteGame~Plugins~GameFeatures~BRCosmetics~Content~Characters~Player~Female~Medium~Bodies~F_MED_ShoneStays~Meshes~F_MED_ShoneStays.uasset",
+                "bytes": 205803,
+                "sha256": "da377d54adeedf3e6987fc75f4d0029558c8bb8814a40f01f9c7f9bf45f58ea8"
+            },
+            "skeletonReference": {
+                "ObjectName": "Skeleton'F_MED_ShoneStays_Skeleton'",
+                "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.3"
+            }
+        },
+        "original": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.uasset",
+            "packaged": {
+                "path": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.uasset",
+                "id": "25302c8461c05b7f00000001",
+                "ioHash160": "aef51ddf68b7c72eb6ce3df8c2ee64081b55487b",
+                "toc": "pakchunk1035-WindowsClient.utoc",
+                "tocSha1": "28e3da19c86b0d95d6cffbbeab9a44b9f178375c"
+            },
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-windows-source/FortniteGame~Plugins~GameFeatures~BRCosmetics~Content~Characters~Player~Female~Medium~Bodies~F_MED_ShoneStays~Meshes~F_MED_ShoneStays_Skeleton.uasset",
+                "bytes": 19093,
+                "sha256": "69b38fe855b49a13526760d96c59abc3ecf202f95b2c873719b9468dce794aff"
+            },
+            "jointCount": 137
+        },
+        "localParts": [
+            {
+                "path": "src/app/skins/F_MED_ShoneStays/body.glb",
+                "bytes": 9004304,
+                "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea",
+                "jointCount": 136
+            },
+            {
+                "path": "src/app/skins/F_MED_ShoneStays/head.glb",
+                "bytes": 2051112,
+                "sha256": "79881c7e3cb2964e94b0817974958d93aa7026cb18f0b4be03814a07f243c14a",
+                "jointCount": 100
+            },
+            {
+                "path": "src/app/skins/F_MED_ShoneStays/accessory.glb",
+                "bytes": 4607368,
+                "sha256": "96a4cfe5f108f5dd1ab6451ce235f2a5c0b29436beb8fd67d8aaf36a4f24748e",
+                "jointCount": 34
+            }
+        ],
+        "sharedAnimationSkeleton": {
+            "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+            "raw": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_Skeleton.uasset",
+                "bytes": 597139,
+                "sha256": "d444b3f23e6a3a4694a39e1f65388e0bf32d877cf6617e407f79ac67ee1984d6"
+            },
+            "jointCount": 283,
+            "commonWithSkin": 80,
+            "retargetSourcePresent": true,
+            "skinRetargetSourceCount": 0
+        },
+        "bodyComparison": {
+            "missingJoint": ["offset_neckFront_cr"],
+            "mismatchedParentCount": 0,
+            "scope": "Compares named joints and parent relationships. This does not make two skeleton assets interchangeable."
+        }
+    },
+    "grounded": {
+        "reports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/config-decoded.json",
+                "bytes": 56083,
+                "sha256": "6719b1d23a9fec79c039fb2c500b2a2c7350909f5e5c6c28400e756bf4c3a262"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/publisher-config-evidence.json",
+                "bytes": 2928,
+                "sha256": "809b3da079bc8efc1fd54c32669a20caa8642fb41b1361ed86757610b21e74d2"
+            }
+        ],
+        "jogClips": {
+            "N": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_N_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_N_Core.uasset",
+                    "id": "7758c00dc88d2fcb00000001",
+                    "ioHash160": "e765a40f9364abf3ee0646b4026c053c0b19714d",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_N_Core.uasset",
+                    "bytes": 8096,
+                    "sha256": "e1dd0e8f3c01ea7dce25cd510acf7417e3043b89e6bbb6672ff40b3f4400f275"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.033635
+                    },
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.331809
+                    }
+                ]
+            },
+            "NE": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NE_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NE_Core.uasset",
+                    "id": "761616905982bf7000000001",
+                    "ioHash160": "243bab63cdf1ac9a76e3377983d5b844ee580d85",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_NE_Core.uasset",
+                    "bytes": 8168,
+                    "sha256": "2076e44d09114c3d836f13e7435f8318d5cf10a2a506ccfee63847099fe62d58"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.033635
+                    },
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.331809
+                    }
+                ]
+            },
+            "E": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_E_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_E_Core.uasset",
+                    "id": "1d649940a4ac620200000001",
+                    "ioHash160": "21042ae04acceaa3483dd3e3a0a07ff4d07d0317",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_E_Core.uasset",
+                    "bytes": 8049,
+                    "sha256": "ce1387f182bd6408e1d795a590f219590547b3aa5317f0398351024e68664e1e"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.015393
+                    },
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.336807
+                    }
+                ]
+            },
+            "SE": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SE_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SE_Core.uasset",
+                    "id": "38055cf5218bcc1600000001",
+                    "ioHash160": "2cea5e67f7b7bca03d7fece01286d3ca7e188549",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_SE_Core.uasset",
+                    "bytes": 7965,
+                    "sha256": "3f5d71c3cbd1ad8ce5ea41bb3fd3aeb88509a8bb90da0fc825b1199663f16057"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.269851
+                    },
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.597345
+                    }
+                ]
+            },
+            "S": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_S_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_S_Core.uasset",
+                    "id": "b530bfb97ffffacf00000001",
+                    "ioHash160": "fa6042ed8bde6e2aa934ab703ab00b7c46670961",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_S_Core.uasset",
+                    "bytes": 8076,
+                    "sha256": "c66e425c4edcf53247e8f272a726c68aea7a7672af7cd7967a5a43e533763738"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.269851
+                    },
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.597345
+                    }
+                ]
+            },
+            "SW": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SW_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_SW_Core.uasset",
+                    "id": "68ba0cdb58c09c1800000001",
+                    "ioHash160": "fad81f36577369c0f842db38a39ecba6eeb7ab88",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_SW_Core.uasset",
+                    "bytes": 7979,
+                    "sha256": "418031d5458e789d5117b96d7d89dd93ba6d689e2a4ed034e0c8bcb3400cfe57"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.269851
+                    },
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.597345
+                    }
+                ]
+            },
+            "W": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_W_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_W_Core.uasset",
+                    "id": "a67ce37ab523c17200000001",
+                    "ioHash160": "dcd16d6a639ee2cc897a2e353f4c826f8cfcf312",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_W_Core.uasset",
+                    "bytes": 8117,
+                    "sha256": "71abbec212739bf05b2098b118a00e59ef832bc30effdc388dc1c61588eb4ffd"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.045805
+                    },
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.310787
+                    }
+                ]
+            },
+            "NW": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NW_Core.uasset",
+                "packaged": {
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jog/NoWeapon/M_Jog_NoWep_NW_Core.uasset",
+                    "id": "92d18c7ff276442300000001",
+                    "ioHash160": "9d848c8b2f5f4d16c7657b3d048a43f8c77b4002",
+                    "toc": "pakchunk10-WindowsClient.utoc",
+                    "tocSha1": "cd4838834a070e6fd2aa8f5091b5c85eef2d7940"
+                },
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/shonestays-motion-pc/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jog~NoWeapon~M_Jog_NoWep_NW_Core.uasset",
+                    "bytes": 8100,
+                    "sha256": "73656d232261dd13c254f7334edc8d60efd52238bcde02d8ce56ed46189b7996"
+                },
+                "sequenceLength": 0.6,
+                "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                "skeleton": {
+                    "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                    "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                },
+                "authoredSyncMarkers": [
+                    {
+                        "MarkerName": "LeftPlant",
+                        "Time": 0.033635
+                    },
+                    {
+                        "MarkerName": "RightPlant",
+                        "Time": 0.331809
+                    }
+                ]
+            }
+        },
+        "idle": "The viewer idle is the static local reference of the existing GLB. The PC main graph also contains MotionMatchingIdle."
+    },
+    "airborne": {
+        "reports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+                "bytes": 50128,
+                "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/config-decoded.json",
+                "bytes": 10283429,
+                "sha256": "bb830d932f16df56f00dfc814295a26eed759b675cd0a247b97fde11e9f9f07d"
+            }
+        ],
+        "graphsAndIdleLaunch": {
+            "Fortnite_M_Avg_Player_AnimBlueprint_C": {
+                "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_AnimBlueprint.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~Male~Male_Avg_Base~Fortnite_M_Avg_Player_AnimBlueprint.uasset",
+                    "bytes": 291173,
+                    "sha256": "00409fbf69d3b854829509bcd21b16255c03f34a2fcf48d48fa404c1ddf26c31"
+                },
+                "stateMachines": {
+                    "FullBody": ["Conduit", "Stunned", "SkyDive", "PushCannon", "PushCannonFired", "Default"],
+                    "FullBodyWithProceduralLayering": ["Conduit", "Default", "TacticalState"],
+                    "BaseLocomotion": ["Conduit", "InAir", "Default"],
+                    "MotionMatchingIdle": ["Idle", "Turns"],
+                    "FullBodyAdditives": ["IdleAdditive", "SlopeSlidingState", "Landing"],
+                    "FireDepth&Release": ["PassThrough", "FireIntro", "FireRelease"],
+                    "MotionMatchingLocomotion": ["Conduit", "InAir", "Default"]
+                }
+            },
+            "Player_Land_Proto_AnimBP_C": {
+                "archivePath": "FortniteGame/Content/Characters/Player/AnimationBlueprints/LinkedAnimGraphs/Player_Land_Proto_AnimBP.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~AnimationBlueprints~LinkedAnimGraphs~Player_Land_Proto_AnimBP.uasset",
+                    "bytes": 54811,
+                    "sha256": "67731133c3b32034610c7fb3ffc7c534999a69619b57e9e72531aefd7054f875"
+                },
+                "stateMachines": {
+                    "Landing": [
+                        "Conduit",
+                        "GroundLandState",
+                        "SwimJumpFallLoop",
+                        "SwimJumpSurfaceLoop",
+                        "SwimJumpSurfaceEnd"
+                    ]
+                }
+            },
+            "Player_OldInAir_AnimBP_C": {
+                "archivePath": "FortniteGame/Content/Characters/Player/AnimationBlueprints/LinkedAnimGraphs/Player_OldInAir_AnimBP.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Characters~Player~AnimationBlueprints~LinkedAnimGraphs~Player_OldInAir_AnimBP.uasset",
+                    "bytes": 74042,
+                    "sha256": "5c1fe19d00abb91f9b3152d59c13fa3a783fac38fc183371e5269be52f0478df"
+                },
+                "stateMachines": {
+                    "GroundJumpStateMachine": ["Conduit", "JumpStart", "FallLoop", "LandPredict"],
+                    "GroundJumpLowerBody": ["Conduit_1", "JumpStart", "FallLoop", "LandPredict"]
+                }
+            },
+            "NoWep_Jump_From_Idle": {
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_From_Idle.uasset",
+                "raw": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~Layered~NoWep_Jump_From_Idle.uasset",
+                    "bytes": 42783,
+                    "sha256": "38cfbcd2166c698329de5f0983ea98630b674b200b6ffc8c26b83b7070199630"
+                },
+                "serialized": {
+                    "bForceRootLock": true,
+                    "SequenceLength": 2.0666666,
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            }
+        },
+        "directionalJumpSamples": {
+            "source": {
+                "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/Player_Jump_Start_BS.uasset",
+                "toc": "pakchunk0-WindowsClient.utoc",
+                "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                "chunkId": "69867a8c86a2e58a00000001",
+                "blake3Truncated160": "e058162da65b055c165825dc2fa4e7cb55bd9e35",
+                "originalEntrySha256": "10f2c1831b5f63dd91b683662edb09c7b0f88325b4ae38ad971918582b2ff337",
+                "originalEntryBytes": 1343,
+                "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~Layered~Player_Jump_Start_BS.uasset"
+            },
+            "samples": [
+                {
+                    "Animation": {
+                        "ObjectName": "AnimSequence'NoWep_Jump_Start_Right_Lfoot'",
+                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Right_Lfoot.0"
+                    },
+                    "SampleValue": {
+                        "X": 90.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "RateScale": 1.0,
+                    "bMirror": false,
+                    "bUseSingleFrameForBlending": false,
+                    "FrameIndexToSample": 0
+                },
+                {
+                    "Animation": {
+                        "ObjectName": "AnimSequence'NoWep_Jump_Start_Left_Lfoot'",
+                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Left_Lfoot.0"
+                    },
+                    "SampleValue": {
+                        "X": -90.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "RateScale": 1.0,
+                    "bMirror": false,
+                    "bUseSingleFrameForBlending": false,
+                    "FrameIndexToSample": 0
+                },
+                {
+                    "Animation": {
+                        "ObjectName": "AnimSequence'NoWep_Jump_Start_Forward_Lfoot'",
+                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.0"
+                    },
+                    "SampleValue": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "RateScale": 1.0,
+                    "bMirror": false,
+                    "bUseSingleFrameForBlending": false,
+                    "FrameIndexToSample": 0
+                },
+                {
+                    "Animation": {
+                        "ObjectName": "AnimSequence'NoWep_Jump_Start_Backward_Lfoot'",
+                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Backward_Lfoot.0"
+                    },
+                    "SampleValue": {
+                        "X": -180.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "RateScale": 1.0,
+                    "bMirror": false,
+                    "bUseSingleFrameForBlending": false,
+                    "FrameIndexToSample": 0
+                },
+                {
+                    "Animation": {
+                        "ObjectName": "AnimSequence'NoWep_Jump_Start_Backward_Lfoot'",
+                        "ObjectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Backward_Lfoot.0"
+                    },
+                    "SampleValue": {
+                        "X": 180.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "RateScale": 1.0,
+                    "bMirror": false,
+                    "bUseSingleFrameForBlending": false,
+                    "FrameIndexToSample": 0
+                }
+            ]
+        },
+        "additives": {
+            "JumpUp_NoWep_CMM_Additive": {
+                "source": {
+                    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpUp_NoWep_CMM_Additive.uasset",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "f2f226a6b6e373ce00000001",
+                    "blake3Truncated160": "98ee66c20f1270ec3cdb8e2939b8ef396af31dd7",
+                    "originalEntrySha256": "41b054704f0a87cbb0b7b7be701e6ab1e16f00cd6536639b12ba56e6d12c8994",
+                    "originalEntryBytes": 12528,
+                    "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~NoWep~JumpUp_NoWep_CMM_Additive.uasset"
+                },
+                "export": "JumpUp_NoWep_CMM_Additive",
+                "properties": {
+                    "AdditiveAnimType": "EAdditiveAnimationType::AAT_LocalSpaceBase",
+                    "RefPoseType": "EAdditiveBasePoseType::ABPT_AnimFrame",
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "SequenceLength": 0.4,
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            },
+            "JumpApex_NoWep__Loop_CMM_Additive": {
+                "source": {
+                    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpApex_NoWep__Loop_CMM_Additive.uasset",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "5a8652d6d532131800000001",
+                    "blake3Truncated160": "c9c6e67d09b27728888f8f322c1bdfaeac2c18eb",
+                    "originalEntrySha256": "53c8c8c03816b47c8d1a7982ead20bcc0ad56d26fecab855118c0426989eb98f",
+                    "originalEntryBytes": 19160,
+                    "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~NoWep~JumpApex_NoWep__Loop_CMM_Additive.uasset"
+                },
+                "export": "JumpApex_NoWep__Loop_CMM_Additive",
+                "properties": {
+                    "AdditiveAnimType": "EAdditiveAnimationType::AAT_LocalSpaceBase",
+                    "RefPoseType": "EAdditiveBasePoseType::ABPT_AnimFrame",
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "SequenceLength": 1.1333333,
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            },
+            "JumpFall_NoWep_CMM_Additive": {
+                "source": {
+                    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpFall_NoWep_CMM_Additive.uasset",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "298e2ac4a5623e5000000001",
+                    "blake3Truncated160": "1eee17d7682a0035f853c0eb1b5814243da4a6e1",
+                    "originalEntrySha256": "87752e578e15493d370048373bd87c055d8bfa8e410068197716f4852a36fa2f",
+                    "originalEntryBytes": 10432,
+                    "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~NoWep~JumpFall_NoWep_CMM_Additive.uasset"
+                },
+                "export": "JumpFall_NoWep_CMM_Additive",
+                "properties": {
+                    "AdditiveAnimType": "EAdditiveAnimationType::AAT_LocalSpaceBase",
+                    "RefPoseType": "EAdditiveBasePoseType::ABPT_AnimFrame",
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "SequenceLength": 0.4,
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            },
+            "JumpLand_NoWep_CMM_Additive": {
+                "source": {
+                    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLand_NoWep_CMM_Additive.uasset",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "bc7bff2450da239f00000001",
+                    "blake3Truncated160": "da810314d1821ae3aa0f41b30e17e422fe7948b7",
+                    "originalEntrySha256": "ec46ee866e0e0df5882adb391d047e93bdf425fe725fae36998077f3e2ceb910",
+                    "originalEntryBytes": 15706,
+                    "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~NoWep~JumpLand_NoWep_CMM_Additive.uasset"
+                },
+                "export": "JumpLand_NoWep_CMM_Additive",
+                "properties": {
+                    "AdditiveAnimType": "EAdditiveAnimationType::AAT_LocalSpaceBase",
+                    "RefPoseType": "EAdditiveBasePoseType::ABPT_AnimFrame",
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "SequenceLength": 0.8333333,
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            },
+            "JumpLandMoving_NoWep_CMM_Additive": {
+                "source": {
+                    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/NoWep/JumpLandMoving_NoWep_CMM_Additive.uasset",
+                    "toc": "pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "e23d0cbe5bfb29dc00000001",
+                    "blake3Truncated160": "c30ada738679052e3e311f58c925112914ef6424",
+                    "originalEntrySha256": "fd7525e673791d269b2df467e3ec4d3023ec59c4ae48a75bfbd1fff4a0900166",
+                    "originalEntryBytes": 11753,
+                    "originalEntry": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-player-locomotion-43/FortniteGame~Content~Animation~Game~MainPlayer~Locomotion~Medium~Male~Jump~NoWep~JumpLandMoving_NoWep_CMM_Additive.uasset"
+                },
+                "export": "JumpLandMoving_NoWep_CMM_Additive",
+                "properties": {
+                    "AdditiveAnimType": "EAdditiveAnimationType::AAT_LocalSpaceBase",
+                    "RefPoseType": "EAdditiveBasePoseType::ABPT_AnimFrame",
+                    "RetargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+                    "SequenceLength": 0.8333333,
+                    "Skeleton": {
+                        "ObjectName": "Skeleton'Fortnite_M_Avg_Player_Skeleton'",
+                        "ObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127"
+                    }
+                }
+            }
+        },
+        "scope": "Source graphs contain legacy air states, movement matching and multiple landing, animation and item layers. Full active graph selection and conforming airborne tracks for this distinct GLB are still unverified."
+    },
+    "viewerPlayback": {
+        "runtimeMarkerTable": "jog-cycle-markers.json",
+        "scope": "Reuse existing 0.6 s directional GLB clips. Match the normalized phase between consecutive LeftPlant/RightPlant source markers on direction changes. Ground movement status is derived from resolved physics displacement."
+    }
+}

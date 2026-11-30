@@ -1,0 +1,50 @@
+{
+    "N": {
+        "animation": "M_Jog_NoWep_N_Core",
+        "duration": 0.6,
+        "left": 0.03363500162959099,
+        "right": 0.33180901408195496
+    },
+    "NE": {
+        "animation": "M_Jog_NoWep_NE_Core",
+        "duration": 0.6,
+        "left": 0.03363500162959099,
+        "right": 0.33180901408195496
+    },
+    "E": {
+        "animation": "M_Jog_NoWep_E_Core",
+        "duration": 0.6,
+        "left": 0.015393000096082687,
+        "right": 0.3368070125579834
+    },
+    "SE": {
+        "animation": "M_Jog_NoWep_SE_Core",
+        "duration": 0.6,
+        "left": 0.5973449945449829,
+        "right": 0.2698509991168976
+    },
+    "S": {
+        "animation": "M_Jog_NoWep_S_Core",
+        "duration": 0.6,
+        "left": 0.5973449945449829,
+        "right": 0.2698509991168976
+    },
+    "SW": {
+        "animation": "M_Jog_NoWep_SW_Core",
+        "duration": 0.6,
+        "left": 0.5973449945449829,
+        "right": 0.2698509991168976
+    },
+    "W": {
+        "animation": "M_Jog_NoWep_W_Core",
+        "duration": 0.6,
+        "left": 0.04580499976873398,
+        "right": 0.31078699231147766
+    },
+    "NW": {
+        "animation": "M_Jog_NoWep_NW_Core",
+        "duration": 0.6,
+        "left": 0.03363500162959099,
+        "right": 0.33180901408195496
+    }
+}
