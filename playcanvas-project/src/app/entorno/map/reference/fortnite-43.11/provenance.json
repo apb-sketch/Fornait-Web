@@ -57,6 +57,15 @@
             "bytes": 9490,
             "sha256": "0f8f44b5d1d39ac5dcbbd8992b0d807d727f6e749641b619cf64ade7bd99c4bd",
             "status": "local_project_or_tooling"
+        },
+        {
+            "file": "Delilah_Terrain.generated-fragment-findings.json",
+            "bytes": 3152,
+            "sha256": "8edece27ba63d8646b3af63cf2d13ef06bce9a11ea14230f541746eeb477c718",
+            "status": "source_evidence_only",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/Ascender/Content/EDL/56EFE64/Delilah/Maps/Delilah_Terrain/_Generated_/03VKI0XDQAJDXKNKHU8J0R1SU.umap",
+            "container": "pakchunk35-WindowsClient.utoc",
+            "content": "FortnitePorting object inventory, VFS metadata and export response reserialized as local JSON; not original package bytes"
         }
     ],
     "childManifests": []

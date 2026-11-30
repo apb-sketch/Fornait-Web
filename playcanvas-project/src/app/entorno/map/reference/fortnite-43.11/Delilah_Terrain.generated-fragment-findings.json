@@ -1,0 +1,75 @@
+{
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "registryWorldCandidate": {
+    "objectPath": "/Delilah/Maps/Delilah_Terrain.Delilah_Terrain",
+    "unrealClass": "World"
+  },
+  "generatedDirectory": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/Ascender/Content/EDL/56EFE64/Delilah/Maps/Delilah_Terrain/_Generated_",
+    "container": "pakchunk35-WindowsClient.utoc",
+    "reportedDirectChildCount": 59
+  },
+  "examinedPackage": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/Ascender/Content/EDL/56EFE64/Delilah/Maps/Delilah_Terrain/_Generated_/03VKI0XDQAJDXKNKHU8J0R1SU.umap",
+    "container": "pakchunk35-WindowsClient.utoc",
+    "fileInfo": "Virtual file system reports a .umap file with no child entries; original binary byte length and digest were not exposed.",
+    "exportAttempt": {
+      "target": "AssetsFolder",
+      "reportedSuccess": true,
+      "returnedAssetFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
+      "returnedConvertedFilePath": false
+    },
+    "packageObjectCount": 59,
+    "unrealClassCounts": {
+      "AudioComponent": 9,
+      "AudioParameterComponent": 3,
+      "B_Athena_Zipline_Ascender_C": 3,
+      "BodySetup": 3,
+      "CapsuleComponent": 6,
+      "FortWorldSettings": 1,
+      "Level": 1,
+      "MaterialInstanceDynamic": 6,
+      "Model": 1,
+      "NavigationSystemModuleConfig": 1,
+      "NiagaraComponent": 6,
+      "SphereComponent": 3,
+      "SplineComponent": 3,
+      "SplineMeshComponent": 3,
+      "StaticMeshComponent": 9,
+      "World": 1
+    },
+    "levelObjects": [
+      {
+        "name": "B_Athena_Zipline_Ascender_C_UAID_387C764928FB690A03_2144757896",
+        "class": "B_Athena_Zipline_Ascender_C"
+      },
+      {
+        "name": "B_Athena_Zipline_Ascender_C_UAID_387C764928FB710C03_1381201957",
+        "class": "B_Athena_Zipline_Ascender_C"
+      },
+      {
+        "name": "B_Athena_Zipline_Ascender_C_UAID_387C764928FB9C0903_1173285826",
+        "class": "B_Athena_Zipline_Ascender_C"
+      },
+      {
+        "name": "FortWorldSettings",
+        "class": "FortWorldSettings"
+      },
+      {
+        "name": "Model_0",
+        "class": "Model"
+      }
+    ],
+    "terrainIntegrationFinding": "This inspected fragment contains three Ascender zipline actors and their components. The package inventory does not expose a Landscape actor or a complete terrain surface; do not treat it as the Delilah terrain mesh."
+  },
+  "runtimeBoundary": {
+    "localGrid": "The project's 120m grid is local prototype behavior, not verified Fortnite source data.",
+    "localFloor": "Its X/Z half-extents derive from CachedPlayableBoundsForClients, but the flat plane and its material do not reproduce the source terrain.",
+    "integrationState": "No geometry from this fragment was added to the PlayCanvas runtime.",
+    "nextEvidenceRequired": [
+      "Identify the original Delilah terrain and landscape packages or data layers.",
+      "Export a complete usable terrain representation with verified source identity and coordinate mapping.",
+      "Trace terrain material and texture dependencies before runtime integration."
+    ]
+  }
+}
