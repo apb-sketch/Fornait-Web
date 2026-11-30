@@ -166,5 +166,39 @@
         "scope": "The browser HUD now applies the verified shield/health heights and health padding; Fortnite Slate rendering and its effective DPI scale still require a game capture comparison.",
         "stateDiscrepancy": "Local baseline from the official Creative sample is health 100/shield 0. The supplied visual reference shows health 100/shield 100; the target map's starting shield state is not established by the widget package."
     },
+    "healthBarMaterialMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
+        "barImage": {
+            "name": "Image_Bar",
+            "brushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master"
+        },
+        "masterMaterial": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+            "originalEntryBytes": 28593,
+            "originalEntrySha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+            "localSourceSha256Verified": true,
+            "materialDomain": "EMaterialDomain::MD_UI",
+            "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+            "mcpPackageObjects": 1,
+            "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory."
+        },
+        "shieldMaterialInstance": {
+            "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.MI_UI_ShieldBar",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
+            "originalEntryBytes": 944,
+            "originalEntrySha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
+            "localSourceSha256Verified": true,
+            "verifiedParameters": {
+                "FillColorStart": "009FFA",
+                "FillColorEnd": "05BCF3",
+                "MarkerColor": "CFFFE9",
+                "IsShieldDMG": 1,
+                "MarkerWidth": 0.01625,
+                "MarkerAngle": 0.015
+            }
+        },
+        "runtimeStatus": "The browser implementation still renders CSS progress gradients and rectangular fills. Exact source colors and bar heights do not reproduce the original material's shape, marker, shading, damage glow, or Slate output; this material remains incomplete until its graph or a verified 43.11 render is available."
+    },
     "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }
