@@ -4,11 +4,12 @@
     "entries": [
         {
             "file": "player-hud-fortnite.ts",
-            "bytes": 1700,
-            "sha256": "7fb7ef1ef43123ab95151eb6c16ff9566601842350a4b98031a48c8d80aa5f1e",
+            "bytes": 1837,
+            "sha256": "8955361cfcfd5cb85235ce9a12f077e7b6ac284844f5e74da17fbc9df68b9250",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Loads material texture exports and embedded Burbank font payloads only in local Vite development mode."
+                "Loads material texture exports and embedded Burbank font payloads only in local Vite development mode.",
+                "Resolves the exported 8x8 reticle_dot texture for the local POV reticle."
             ]
         },
         {
@@ -94,10 +95,27 @@
         },
         {
             "file": "reticle.ts",
-            "bytes": 751,
-            "sha256": "532830c92e70ed8b313318055020c47d4e202cbe555b748b8a38c9465c4f1300",
+            "bytes": 1526,
+            "sha256": "ca586c3640fa25afead940a8fd99e4a5cba8bb73c8ae27489960ffdb2ddec1f1",
             "status": "local_project_or_tooling",
-            "parameters": ["Local centered white-circle reticle while pointer lock is active."]
+            "parameters": [
+                "Uses the Fortnite Porting export of /Game/Athena/HUD/reticles/reticle_dot.reticle_dot (8x8 PNG).",
+                "Centered at the viewport midpoint and shown only while Player POV has pointer lock; this local size and visibility state still need an in-game comparison."
+            ]
+        },
+        {
+            "file": "reference/local-fortnite-43.11/reticle_dot.png",
+            "bytes": 125,
+            "sha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
+            "status": "local_only_converted_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
+                "dimensions": [8, 8],
+                "exportTarget": "Fortnite Porting AssetsFolder",
+                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+            }
         }
     ],
     "childManifests": [],

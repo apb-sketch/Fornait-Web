@@ -4,15 +4,15 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 7931,
-            "sha256": "c4e10cc54518b376768c3dd3b674d73840799ece33c4dd733271fa82d02031d5",
+            "bytes": 8017,
+            "sha256": "4693fde628e60accf1ac1dec169609c5f3fca042d62ae8edf023acb488d0fe8e",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
                 "MOVE_SPEED",
                 "MOUSE_SENSITIVITY",
                 "PLAYER_CAMERA_DISTANCE",
-                "PLAYER_CAMERA_HEIGHT",
+                "PLAYER_CAMERA_TARGET_HEIGHT",
                 "WASD",
                 "pointer lock",
                 "pitch clamps",
@@ -23,17 +23,29 @@
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
                 "MOUSE_SENSITIVITY": 0.15,
-                "PLAYER_CAMERA_HEIGHT": 1.3
+                "PLAYER_CAMERA_TARGET_HEIGHT": 0.75
             },
             "currentViewerBehavior": "Reports resolved movement to the animation controller and exposes the current sprint energy to the player HUD.",
             "cameraReferenceValues": {
                 "distanceMeters": 2.8,
                 "shoulderRightMeters": 0.45,
-                "fovDegrees": 80
+                "targetVerticalOffsetMeters": 0.75,
+                "fovDegrees": 80,
+                "fovAxis": "horizontal"
             }
         }
     ],
     "childManifests": ["reference/provenance.json"],
+    "cameraMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+        "verifiedProperties": {
+            "FOV": 80.0,
+            "CameraSpaceForwardDistance": -280.0,
+            "ViewTargetSpaceViewOffset": { "X": 0.0, "Y": 45.0, "Z": 75.0 }
+        },
+        "scope": "The viewer applies the base view-target offset relative to its character entity origin. A matching Unreal capsule pivot, pitch-dependent camera offsets, feelers and transition interpolation have not been verified or implemented."
+    },
     "playerViewInput": {
         "sourceReport": {
             "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
