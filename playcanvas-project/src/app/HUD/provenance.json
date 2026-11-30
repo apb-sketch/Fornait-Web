@@ -118,9 +118,33 @@
         "textureDimensions": [8, 8],
         "centerDotFunctionFound": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
         "centerDotFunctionScope": "The cooked MaterialFunction package is present, but Fortnite Porting exposes only its package metadata; no call site or widget binding to reticle_dot was returned.",
+        "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+        "centerReticleWidgetFinding": {
+            "elementTag": "HUD.Center.Reticle",
+            "hiddenVisibility": "ESlateVisibility::Hidden",
+            "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
+            "defaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
+            "hudElementTags": [
+                "HUD.Athena.HideOnBus",
+                "HUD.Athena.Hide.WithRCPawn",
+                "HUD.Athena.Hide.WithMap",
+                "HUD.Athena.Hide.WithInventory",
+                "Athena.Creative.HideForLoading",
+                "HUD.Hide.WhileLoading",
+                "HUD.Athena.HideforRadial",
+                "Athena",
+                "HUD.Athena.HideForPostGame",
+                "HUD.Athena.HideForConversation",
+                "HUD.Athena.HideForBetweenRounds",
+                "HUD.Athena.HideForRespawn",
+                "HUD.Visibility",
+                "Gameplay.Action.Player"
+            ],
+            "packageScope": "Fortnite Porting returns the class defaults and an empty WidgetTree export for this widget. It does not expose the native widget's paint/layout graph or a reticle_dot binding."
+        },
         "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
         "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
-        "reason": "The original texture is available, but its Free Build use, screen position, display scale and visibility conditions are not established by the queried source. It remains a non-runtime local export."
+        "reason": "The original 8x8 texture is available, and the general center-reticle widget is identified, but no verified link from that texture to the widget nor the widget's visible layout, screen position, Free Build state behavior or effective scale is exposed by the queried source. It remains a non-runtime local export."
     },
     "vitalBarsMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
