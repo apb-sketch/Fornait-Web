@@ -211,7 +211,7 @@
             "materialDomain": "EMaterialDomain::MD_UI",
             "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
             "mcpPackageObjects": 1,
-            "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory."
+            "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory. A read-only local CUE4Parse DefaultFileProvider probe also could not parse the verified 28,593-byte source as a classic loose .uasset: its first four bytes are 00000000, while that reader expected 9E2A83C1. A raw string scan found FMaterialShaderMapContent and Slate shader records, but this does not establish whether source expressions are present; parsing requires the original IoStore context."
         },
         "shieldMaterialInstance": {
             "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.MI_UI_ShieldBar",
