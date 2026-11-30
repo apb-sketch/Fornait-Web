@@ -1,0 +1,52 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Android",
+    "nativeBinary": {
+        "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/Android-60118918-libUnreal.so",
+        "sha256": "f6fbbffe703f511f976e99994e4c03b82328c36d9fcdfaa898ac6d830e110fa0"
+    },
+    "nativeAddresses": {
+        "sideCornerTable": "0x2251628",
+        "orderedTransitionTable": "0x2cde988",
+        "arrowStateFunction": "0xb4aeb50",
+        "cornerRankSetter": "0xb4ae980",
+        "selectFunction": "0xb4af700"
+    },
+    "sideCorners": [
+        [0, 1],
+        [1, 3],
+        [2, 3],
+        [0, 2]
+    ],
+    "cornerTransitionRecords": [
+        [
+            [-1, 0, 0],
+            [0, 0, 1],
+            [3, 1, 0],
+            [-1, 0, 0]
+        ],
+        [
+            [0, 1, 1],
+            [-1, 0, 0],
+            [-1, 0, 0],
+            [1, 0, 0]
+        ],
+        [
+            [3, 0, 0],
+            [-1, 0, 0],
+            [-1, 0, 0],
+            [2, 1, 1]
+        ],
+        [
+            [-1, 0, 0],
+            [1, 1, 0],
+            [2, 0, 1],
+            [-1, 0, 0]
+        ]
+    ],
+    "orientationFlags": {
+        "columns": ["sideIndex", "halfTurn", "toggleHalfTurnWhenMirrored"],
+        "noTransitionIndex": -1
+    },
+    "patternSource": "provenance.json#extendedBuildResearch/woodVariants/ramp",
+    "viewerScope": "The local editor uses the decoded neighbor table, source rank patterns and exported meshes. E enters edit and left-button release confirms a matching wood variant. An incomplete corner path or single side stays as a preview of the selection. A selected side shows gray continuation arrows from both selected endpoints to their unselected neighbors, as in the supplied visual reference. Directions use the decoded corner transition table. Blue and gray compositing follows the local viewer material."
+}

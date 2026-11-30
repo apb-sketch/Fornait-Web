@@ -1,0 +1,897 @@
+{
+    "windows": {
+        "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+        "reports": [
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/config-decoded.json",
+                "bytes": 7149018,
+                "sha256": "cea17317cfa34f4be067857c83ddd59d22edb479876f1e2287cb6a04271069b4"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/publisher-config-evidence.json",
+                "bytes": 35098,
+                "sha256": "db11502d52c860a420a3b2f81734a5b17bfd99f6f6d7426aa7fc83fb9e56a125"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/quickedit-alternatives/actor-placement-fields-43.10.json",
+                "bytes": 106953,
+                "sha256": "3343b13aca236e6556e72367eee9b2c72bc345ac5b61b3455a4a0ea11449d3f4"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/grid-reflection-public-43.10.json",
+                "bytes": 32286,
+                "sha256": "d8c21ccbc54c3b4d3995d4717af0e6b347c33f5e53bce2a92d7a3de1406cc487"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/grid-blueprint-43.10.json",
+                "bytes": 1266019,
+                "sha256": "2aa63d76bcad46b17145db634f2d4c8cf1c22298e211a85a32d16678f9835aab"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/exhaustive-43/ghidramcp-FortniteClient-Win64-Shipping-grid-placement.json",
+                "bytes": 19193,
+                "sha256": "3a6b1fe53c544641f823031539a7c7735f784d3bf6df98725238d2c93e5fd78a"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/wood-actors-43.10.json",
+                "bytes": 48810,
+                "sha256": "66e68e390003e6fb9477dc142f240a73d022cbefeee4df87742692c57eacc775"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pc-placement-reflection/pc-placement-reflection-43.10.json",
+                "bytes": 127964,
+                "sha256": "79ca611476d7d9126128de45fea5dffad84beb532cf727f34166d29a00b8d8dd"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pc-placement-reflection/pc-placement-config-43.10.json",
+                "bytes": 130409,
+                "sha256": "e334a8c23d13631745ba8ff10b09bf5de99bc33854758b80240a3e80895c2bd1"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/preview-schema/preview-schema-pc-43.10.json",
+                "bytes": 23641,
+                "sha256": "b8f8923c8ef9ab1eac1f41e943836996b192494765c056244ae8417f31772461"
+            },
+            {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/pc-placement-reflection/pc-placement-fields-43.10.json",
+                "bytes": 147408,
+                "sha256": "36042fb643d1a52258bfbd5d620d7bb20b659d36679ca61e0f5f3dc286a81291"
+            }
+        ],
+        "baseActorExports": {
+            "cone": {
+                "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_RoofC.uasset",
+                "rawEntry": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/FortniteGame~Content~Building~ActorBlueprints~Player~Wood~L1~PBWA_W1_RoofC.uasset",
+                    "bytes": 2942,
+                    "sha256": "68d57ae95e1e2bd5503e97d9aaeaddea6086826576e93568417be6f839a7ceda"
+                },
+                "object": "Default__PBWA_W1_RoofC_C",
+                "superStruct": {
+                    "ObjectName": "Class'BuildingRoof'",
+                    "ObjectPath": "/Script/FortniteGame"
+                },
+                "serializedProperties": {
+                    "bIsPlayerBuildable": true,
+                    "bSpawnIntoGridSublevel": true
+                },
+                "blueprintMICs": [
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+                    },
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+                    }
+                ],
+                "serializedSparseClassData": {
+                    "BuildingPlacementDistance": {
+                        "X": 512.0,
+                        "Y": 512.0,
+                        "Z": 384.0
+                    }
+                }
+            },
+            "ramp": {
+                "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.uasset",
+                "rawEntry": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/FortniteGame~Content~Building~ActorBlueprints~Player~Wood~L1~PBWA_W1_StairW.uasset",
+                    "bytes": 2996,
+                    "sha256": "d480bd12fbb9c16809cf138243bc4a2429a4e0b513b2416833a729ca6ec50901"
+                },
+                "object": "Default__PBWA_W1_StairW_C",
+                "superStruct": {
+                    "ObjectName": "Class'BuildingStairs'",
+                    "ObjectPath": "/Script/FortniteGame"
+                },
+                "serializedProperties": {
+                    "bIsPlayerBuildable": true,
+                    "bSpawnIntoGridSublevel": true
+                },
+                "blueprintMICs": [
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+                    },
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+                    }
+                ],
+                "serializedSparseClassData": {
+                    "BuildingPlacementDistance": {
+                        "X": 512.0,
+                        "Y": 512.0,
+                        "Z": 384.0
+                    }
+                }
+            },
+            "wall": {
+                "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.uasset",
+                "rawEntry": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/FortniteGame~Content~Building~ActorBlueprints~Player~Wood~L1~PBWA_W1_Solid.uasset",
+                    "bytes": 3000,
+                    "sha256": "8f08f0398d8967247caec548731aef2d3854f08fedd3bb5f782e75e67481a84e"
+                },
+                "object": "Default__PBWA_W1_Solid_C",
+                "superStruct": {
+                    "ObjectName": "Class'BuildingWall'",
+                    "ObjectPath": "/Script/FortniteGame"
+                },
+                "serializedProperties": {
+                    "bIsPlayerBuildable": true,
+                    "bSpawnIntoGridSublevel": true
+                },
+                "blueprintMICs": [
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+                    },
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+                    }
+                ],
+                "serializedSparseClassData": {
+                    "BuildingPlacementDistance": {
+                        "X": 128.0,
+                        "Y": 128.0,
+                        "Z": 384.0
+                    }
+                }
+            },
+            "floor": {
+                "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.uasset",
+                "rawEntry": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/FortniteGame~Content~Building~ActorBlueprints~Player~Wood~L1~PBWA_W1_Floor.uasset",
+                    "bytes": 2944,
+                    "sha256": "29492ae0ab8e2dcc93e5a8daa2af77c153b878f11f9efd6e291035362f86e515"
+                },
+                "object": "Default__PBWA_W1_Floor_C",
+                "superStruct": {
+                    "ObjectName": "Class'BuildingFloor'",
+                    "ObjectPath": "/Script/FortniteGame"
+                },
+                "serializedProperties": {
+                    "bIsPlayerBuildable": true,
+                    "bSpawnIntoGridSublevel": true
+                },
+                "blueprintMICs": [
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint.0"
+                    },
+                    {
+                        "ObjectName": "MaterialInstanceConstant'Wood_lvl1_BluePrint_Mobile'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.0"
+                    }
+                ],
+                "serializedSparseClassData": {
+                    "BuildingPlacementDistance": {
+                        "X": 384.0,
+                        "Y": 384.0,
+                        "Z": 192.0
+                    }
+                }
+            }
+        },
+        "placementDistanceScope": "Sparse data on the actor class defaults. Reader, units-to-world transformation, and interpretation for each path are separate from this serialized data.",
+        "equivalentNamedGridUtilityWitness": {
+            "archivePath": "FortniteGame/Content/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
+            "export": "ProvideSingleLocation",
+            "call": "/Script/FortniteGame.FortKismetLibrary:SnapToFortBuildingGrid",
+            "inputs": "Actor location and two zero vector literals, in the AI EQS witness.",
+            "scope": "Cooked PC witness for the named utility and its use by AI. Provides no player-builder offsets."
+        },
+        "buildingActorSchema": {
+            "bPreviewBuildingActor": 26,
+            "SnapGridSize": 142,
+            "VertSnapGridSize": 143
+        },
+        "worldPreviewMaterialSource": "../wood/provenance.json and shader-evidence/provenance.json contain the cooked blueprint material chain and compiled SM6 shader. Runtime writes to preview primitive slots and blocked-state colors have a separate verification requirement.",
+        "scriptObjects": [
+            {
+                "Name": "IsAcceptablePositionForPlacement",
+                "Outer": "BuildingActor",
+                "Id": "46DC0EF03B8165F8"
+            },
+            {
+                "Name": "IsPreviewBuildingActor",
+                "Outer": "BuildingActor",
+                "Id": "5DBADE573B69C114"
+            },
+            {
+                "Name": "SnapToFortBuildingGrid",
+                "Outer": "FortKismetLibrary",
+                "Id": "72998C37FD151818"
+            },
+            {
+                "Name": "GetBuildPreviewMarker",
+                "Outer": "FortPlayerController",
+                "Id": "76126B430216D5DD"
+            },
+            {
+                "Name": "GetTargetedBuilding",
+                "Outer": "FortPlayerController",
+                "Id": "5472232FF668CE23"
+            },
+            {
+                "Name": "ServerCreateBuildingActor",
+                "Outer": "FortPlayerController",
+                "Id": "58D20046B3CA79DD"
+            }
+        ],
+        "controllerSchemaFields": [
+            {
+                "Name": "BuildPreviewMarker",
+                "Type": "ObjectProperty",
+                "StructType": null
+            },
+            {
+                "Name": "BuildPreviewMarkerExtraPiece",
+                "Type": "ObjectProperty",
+                "StructType": null
+            },
+            {
+                "Name": "bAllowBuildingPreviewAutoRotation",
+                "Type": "BoolProperty",
+                "StructType": null
+            },
+            {
+                "Name": "bRequireTraceToExistingBuildingToSetContext",
+                "Type": "BoolProperty",
+                "StructType": null
+            },
+            {
+                "Name": "bAllowTraceToExistingBuildingToSetContextToRedirectToBlockingBuilding",
+                "Type": "BoolProperty",
+                "StructType": null
+            },
+            {
+                "Name": "bRequireTraceToExistingBuildingToSetContextExcludeCurrentContext",
+                "Type": "BoolProperty",
+                "StructType": null
+            },
+            {
+                "Name": "BuildPreviewMarkerMIDs",
+                "Type": "ArrayProperty",
+                "StructType": null
+            },
+            {
+                "Name": "BuildPreviewRotationIterations",
+                "Type": "ByteProperty",
+                "StructType": null
+            },
+            {
+                "Name": "BuildPreviewMarkerOptionalAdjustment",
+                "Type": "EnumProperty",
+                "StructType": null
+            },
+            {
+                "Name": "LastBuildPreviewGridSnapLoc",
+                "Type": "StructProperty",
+                "StructType": "Vector"
+            },
+            {
+                "Name": "LastBuildPreviewGridSnapRot",
+                "Type": "StructProperty",
+                "StructType": "Rotator"
+            },
+            {
+                "Name": "LastBuildPreviewGridSnapCentroid",
+                "Type": "StructProperty",
+                "StructType": "Vector"
+            },
+            {
+                "Name": "bBuildingPlacementTraceSkipInitialPenetrationOfBuildingSMActor",
+                "Type": "BoolProperty",
+                "StructType": null
+            },
+            {
+                "Name": "bBuildingPlacementTraceSkipInitialPenetrationOfStaticMesh",
+                "Type": "BoolProperty",
+                "StructType": null
+            }
+        ],
+        "scriptIdentityScope": "Cooked global script names and object IDs, with matching 43.10 schema fields. The object IDs are not executable function addresses.",
+        "pcExecutable": {
+            "path": "C:/Program Files/Epic Games/Fortnite/FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe",
+            "bytes": 508525216,
+            "sha256": "22b70f8ad4321b576e70fff5678eede973ab85ce885ea91052d2e1459f2aca04",
+            "scope": "Verified local file digest. The existing Ghidra report exposes no named player placement body; the entry section is separate from the large non-executable on-disk payload."
+        },
+        "equippedTool": {
+            "itemArchivePath": "FortniteGame/Content/Items/Weapons/BuildingTools/BuildingItemData_Wall.uasset",
+            "itemRawEntry": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/building-tool-track/BuildingItemData_Wall.uasset",
+                "bytes": 1128,
+                "sha256": "052de158f2147bf8727b545772770bbb6d7cca5f8a4fa961e3bbe032edeaf20e"
+            },
+            "toolArchivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.uasset",
+            "toolRawEntry": {
+                "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/building-tool-track/DefaultBuildingTool.uasset",
+                "bytes": 4069,
+                "sha256": "274e42e39b40c59ad576c71f365b4bb272af6fd7ab21bc6055d1cb88dd3118d1"
+            },
+            "weaponActorClass": {
+                "AssetPathName": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+                "SubPathString": ""
+            },
+            "scope": "Cooked equipped tool with BlueprintPaperMaterial, BlueprintPaperPulseCurve and BlueprintPaperSocket. Separate from the world actor BlueprintMICs."
+        },
+        "FortPlayerControllerPreviewSchema": [
+            {
+                "Index": 157,
+                "Name": "BuildPreviewModeInputComponent",
+                "Type": "ObjectProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 161,
+                "Name": "BuildPreviewMarker",
+                "Type": "ObjectProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 162,
+                "Name": "BuildPreviewMarkerExtraPiece",
+                "Type": "ObjectProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 163,
+                "Name": "bAllowBuildingPreviewAutoRotation",
+                "Type": "BoolProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 173,
+                "Name": "BuildPreviewMarkerMIDs",
+                "Type": "ArrayProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 174,
+                "Name": "BuildPreviewRotationIterations",
+                "Type": "ByteProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 176,
+                "Name": "BuildPreviewMarkerOptionalAdjustment",
+                "Type": "EnumProperty",
+                "StructType": null,
+                "EnumName": "EFortBuildPreviewMarkerOptionalAdjustment"
+            },
+            {
+                "Index": 203,
+                "Name": "LastBuildPreviewGridSnapLoc",
+                "Type": "StructProperty",
+                "StructType": "Vector",
+                "EnumName": null
+            },
+            {
+                "Index": 204,
+                "Name": "LastBuildPreviewGridSnapRot",
+                "Type": "StructProperty",
+                "StructType": "Rotator",
+                "EnumName": null
+            },
+            {
+                "Index": 205,
+                "Name": "LastBuildPreviewGridSnapCentroid",
+                "Type": "StructProperty",
+                "StructType": "Vector",
+                "EnumName": null
+            },
+            {
+                "Index": 209,
+                "Name": "bBuildingPlacementTraceSkipInitialPenetrationOfBuildingSMActor",
+                "Type": "BoolProperty",
+                "StructType": null,
+                "EnumName": null
+            },
+            {
+                "Index": 210,
+                "Name": "bBuildingPlacementTraceSkipInitialPenetrationOfStaticMesh",
+                "Type": "BoolProperty",
+                "StructType": null,
+                "EnumName": null
+            }
+        ],
+        "CustomControlOptions_BasePreviewSchema": [
+            {
+                "Index": 7,
+                "Name": "BuildingPlacementDistanceOffset",
+                "Type": "FloatProperty",
+                "StructType": null,
+                "EnumName": null
+            }
+        ],
+        "previewOptionalAdjustments": {
+            "0": "None",
+            "1": "FreeWallPieceOnTop",
+            "2": "FreeWallPieceOnBottom",
+            "3": "EFortBuildPreviewMarkerOptionalAdjustment_MAX"
+        },
+        "createBuildingActorData": {
+            "Name": "CreateBuildingActorData",
+            "SuperType": null,
+            "Fields": [
+                {
+                    "Name": "BuildingClassHandle",
+                    "Type": "UInt32Property",
+                    "StructType": null
+                },
+                {
+                    "Name": "BuildLoc",
+                    "Type": "StructProperty",
+                    "StructType": "Vector_NetQuantize10"
+                },
+                {
+                    "Name": "BuildRot",
+                    "Type": "StructProperty",
+                    "StructType": "Rotator"
+                },
+                {
+                    "Name": "bMirrored",
+                    "Type": "BoolProperty",
+                    "StructType": null
+                },
+                {
+                    "Name": "SyncKey",
+                    "Type": "FloatProperty",
+                    "StructType": null
+                },
+                {
+                    "Name": "BuildingClassData",
+                    "Type": "StructProperty",
+                    "StructType": "BuildingClassData"
+                }
+            ]
+        },
+        "inputDumpWitness": {
+            "localFile": {
+                "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/camera/reference/DefaultInput.ini",
+                "bytes": 418914,
+                "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4"
+            },
+            "separateBindings": {
+                "BuildConfirm": "LeftMouseButton",
+                "HotbarKeyF1": "Z",
+                "HotbarKeyF2": "X",
+                "HotbarKeyF3": "C",
+                "HotbarKeyF4": "V"
+            },
+            "scope": "Normalized project dump row. Supporting evidence of separate bindings; no exact Windows 43.10 BinaryConfig match asserted."
+        }
+    },
+    "android": {
+        "build": "++Fortnite+Release-43.10-CL-60118918-Android",
+        "grid": {
+            "function": "SnapToFortBuildingGrid",
+            "wrapper": "0xf62bd48",
+            "rounding": ["0xf62c0dc", "0xf62c150"],
+            "stepCmXyz": [512, 512, 384],
+            "halfStepCmXyz": [256, 256, 192],
+            "expression": "outputOffset + step * floor((position + inputOffset + halfStep) / step)",
+            "scope": "Each axis independently. Per-builder input/output offsets, pivots and visual-mesh protrusions are separate."
+        },
+        "binary": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/Android-60118918-libUnreal.so",
+            "sha256": "f6fbbffe703f511f976e99994e4c03b82328c36d9fcdfaa898ac6d830e110fa0"
+        },
+        "traceReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/android-build-placement-evidence.json",
+            "bytes": 7700,
+            "sha256": "1dc7972db80edcf8d76ac482ffcd478f51f9fff6b1ab7cd4611f9f42255031b1"
+        },
+        "reproductionScript": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/extract-android-build-placement.py",
+            "bytes": 6064,
+            "sha256": "448e36aac053c2287a393e8675ab1f7214b2959bf05a429d8982120ade17d9f8"
+        },
+        "nativeEvidence": {
+            "source": {
+                "build": "++Fortnite+Release-43.10-CL-60118918-Android",
+                "relativeAddressSpace": "ARM64 ELF virtual address",
+                "binary": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/Android-60118918-libUnreal.so",
+                "size": 434626368,
+                "sha256": "f6fbbffe703f511f976e99994e4c03b82328c36d9fcdfaa898ac6d830e110fa0"
+            },
+            "reflectedFunctions": [
+                {
+                    "symbol": "SnapToFortBuildingGrid",
+                    "nameAddress": "0x207ece6",
+                    "registration": "0x14b4afb0",
+                    "wrapper": "0xf62bd48"
+                },
+                {
+                    "symbol": "GetBuildPreviewMarker",
+                    "nameAddress": "0x1d1b7fa",
+                    "registration": "0x14b5b4a8",
+                    "wrapper": "0xf760de4"
+                },
+                {
+                    "symbol": "CanAddBuildingActorClassToGrid",
+                    "nameAddress": "0x207e698",
+                    "registration": "0x146a9e18",
+                    "wrapper": "0xb4e7d88"
+                },
+                {
+                    "symbol": "WouldBuildingBeStructurallySupportedByNeighbors",
+                    "nameAddress": "0x1c21df1",
+                    "registration": "0x146a9f98",
+                    "wrapper": "0xb4ee938"
+                }
+            ],
+            "axisSnap": {
+                "formula": "outputOffset + step * floor((position + inputOffset + step / 2) / step)",
+                "stepsCmXyz": [512, 512, 384],
+                "instructions": {
+                    "0xf62c0dc": "mov x8, #0x4068000000000000",
+                    "0xf62c0f0": "mov x8, #0x4078000000000000",
+                    "0xf62c104": "mov x8, #0x4070000000000000",
+                    "0xf62c114": "mov x8, #0x3f60000000000000",
+                    "0xf62c120": "mov x8, #0x4080000000000000",
+                    "0xf62c12c": "frintm v2.2d, v2.2d",
+                    "0xf62c138": "frintm d0, d0"
+                }
+            },
+            "traceLabels": [
+                {
+                    "name": "BuildingPlaceTrace",
+                    "nameAddress": "0x204bf19",
+                    "referenceSite": "0xf7ab080",
+                    "routine": "0xf7aae0c"
+                },
+                {
+                    "name": "BuildingPlaceTrace",
+                    "nameAddress": "0x204bf19",
+                    "referenceSite": "0xf7ab9a4",
+                    "routine": "0xf7ab09c"
+                },
+                {
+                    "name": "ExistingBuildingContextInfoTrace",
+                    "nameAddress": "0x204b8df",
+                    "referenceSite": "0xf7a9a08",
+                    "routine": "0xf7a7900"
+                }
+            ],
+            "directCalls": [
+                {
+                    "caller": "0xf1a7ba4",
+                    "callSite": "0xf1a7be8",
+                    "callee": "0xf7a7900"
+                },
+                {
+                    "caller": "0xf1a7ba4",
+                    "callSite": "0xf1a7c08",
+                    "callee": "0xf1a7d34"
+                },
+                {
+                    "caller": "0xf1a7d34",
+                    "callSite": "0xf1a7e58",
+                    "callee": "0xf7aa488"
+                },
+                {
+                    "caller": "0xf7a7900",
+                    "callSite": "0xf7a7b38",
+                    "callee": "0xf7a48ec"
+                },
+                {
+                    "caller": "0xf7a48ec",
+                    "callSite": "0xf7a498c",
+                    "callee": "0xf7a9bec"
+                },
+                {
+                    "caller": "0xf7a48ec",
+                    "callSite": "0xf7a49c8",
+                    "callee": "0xf7aa0ac"
+                },
+                {
+                    "caller": "0xf7aa0ac",
+                    "callSite": "0xf7aa12c",
+                    "callee": "0xf7aa488"
+                },
+                {
+                    "caller": "0xf7a9bec",
+                    "callSite": "0xf7a9e00",
+                    "callee": "0xf7aae0c"
+                },
+                {
+                    "caller": "0xf7a9bec",
+                    "callSite": "0xf7a9e64",
+                    "callee": "0xf7ab09c"
+                },
+                {
+                    "caller": "0xf7aa488",
+                    "callSite": "0xf7aa7fc",
+                    "callee": "0xf7aae0c"
+                },
+                {
+                    "caller": "0xf7aa488",
+                    "callSite": "0xf7aa9d8",
+                    "callee": "0xf7ab09c"
+                },
+                {
+                    "caller": "0xb4e7d88",
+                    "callSite": "0xb4e8670",
+                    "callee": "0xb4e86a8"
+                },
+                {
+                    "caller": "0xb4e86a8",
+                    "callSite": "0xb4e87bc",
+                    "callee": "0xb4ef954"
+                },
+                {
+                    "caller": "0xb4ef954",
+                    "callSite": "0xb4efdf8",
+                    "callee": "0xb4eee00"
+                },
+                {
+                    "caller": "0xb4ee938",
+                    "callSite": "0xb4eedd4",
+                    "callee": "0xb4eee00"
+                }
+            ],
+            "controllerMetadata": {
+                "className": "FortPlayerController",
+                "classMetadata": "0x17d8b020",
+                "nameAddress": "0x1d17a38",
+                "properties": [
+                    {
+                        "property": "bAllowBuildingPreviewAutoRotation",
+                        "nameAddress": "0x1dc3817",
+                        "metadata": "0x17d801f8"
+                    },
+                    {
+                        "property": "bRequireTraceToExistingBuildingToSetContext",
+                        "nameAddress": "0x1b16c7e",
+                        "metadata": "0x17d80270"
+                    },
+                    {
+                        "property": "bAllowTraceToExistingBuildingToSetContextToRedirectToBlockingBuilding",
+                        "nameAddress": "0x1ebdbf9",
+                        "metadata": "0x17d802e8"
+                    },
+                    {
+                        "property": "BuildPreviewRotationIterations",
+                        "nameAddress": "0x1c42aea",
+                        "metadata": "0x17d80850"
+                    },
+                    {
+                        "property": "LastBuildPreviewGridSnapLoc",
+                        "nameAddress": "0x210e616",
+                        "metadata": "0x17d81058"
+                    },
+                    {
+                        "property": "bBuildingPlacementTraceSkipInitialPenetrationOfBuildingSMActor",
+                        "nameAddress": "0x1cd7d2b",
+                        "metadata": "0x17d81370"
+                    }
+                ]
+            },
+            "sharedPreviewMarker": {
+                "controllerMemberOffset": "0x1618",
+                "instructions": {
+                    "0xf760df4": {
+                        "routine": "0xf760de4",
+                        "instruction": "ldr x8, [x0, #0x1618]"
+                    },
+                    "0xf7a7a34": {
+                        "routine": "0xf7a7900",
+                        "instruction": "ldr x8, [x19, #0x1618]"
+                    },
+                    "0xf7a9c50": {
+                        "routine": "0xf7a9bec",
+                        "instruction": "ldr x8, [x24, #0x1618]"
+                    },
+                    "0xf7aa4e8": {
+                        "routine": "0xf7aa488",
+                        "instruction": "ldr x8, [x20, #0x1618]"
+                    }
+                },
+                "scope": "The reflected getter returns this same controller object field. The context routine checks it for null, while both functions dispatching the placement trace consult it. This connects the Battle Royale placement and context paths to the preview marker without establishing the exact visual transform."
+            },
+            "scope": [
+                "The trace label ExistingBuildingContextInfoTrace and BuildingPlaceTrace are separately referenced in connected native routines. The strings are trace labels rather than reflected native function names.",
+                "Grid addition and neighboring structural support wrappers converge on the same internal function at 0xb4eee00.",
+                "Controller properties establish the existence of settings for existing-building context, initial penetration, preview rotation and last snapped position. Defaults, runtime branches and placement decisions need additional evidence.",
+                "The generic snap routine alone cannot identify the pitch/no-hit projection, final selected support cell, per-kind pivot or support decisions in a triple edit."
+            ],
+            "excludedJunoLeads": {
+                "reflectedCameraSettings": {
+                    "className": "JunoCameraMode_OrbitCam",
+                    "classMetadata": "0x194bdf20",
+                    "nameAddress": "0x1e22cf7",
+                    "properties": [
+                        {
+                            "property": "bOverrideCameraOriginDuringBuildPreview",
+                            "nameAddress": "0x1b10260",
+                            "metadata": "0x194ae1a0"
+                        }
+                    ]
+                },
+                "trace": {
+                    "symbol": "DoBuildingTrace_Native",
+                    "nameAddress": "0x1eeeddf",
+                    "registration": "0x156284a0",
+                    "wrapper": "0x12602b80"
+                },
+                "calls": [
+                    {
+                        "caller": "0x12602b80",
+                        "callSite": "0x12602e3c",
+                        "callee": "0x127cebe0"
+                    },
+                    {
+                        "caller": "0x127cebe0",
+                        "callSite": "0x127cec70",
+                        "callee": "0x127ced24"
+                    },
+                    {
+                        "caller": "0x127cebe0",
+                        "callSite": "0x127cecb8",
+                        "callee": "0x127ced24"
+                    }
+                ],
+                "reason": "The trace registration table surrounds DoBuildingTrace_Native with Juno building behavior names. The preview camera override reflected property belongs to JunoCameraMode_OrbitCam. These do not justify a Battle Royale placement rule."
+            }
+        }
+    },
+    "viewer": {
+        "source": {
+            "path": "C:/Users/Administrator/Desktop/Fornite web/playcanvas-project/src/app/builds/build-placement.ts",
+            "bytes": 4102,
+            "sha256": "8e9b5e09901c7236c589eb683e5a5be7ebf29d6a2e166862b2ad66d0f18d8e0c"
+        },
+        "coordinates": "PlayCanvas XYZ metres. Placed positions are model origins. Floor center is half a tile inward from its model origin.",
+        "method": "Chromium, local PlayCanvas, pointer lock and Player POV, fixed camera and avatar poses via the PlayCanvas inspector hook. Actual KeyboardEvent was sent through the existing build handler.",
+        "reproductionScript": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-25/respoe/work/audit-build-placement.py",
+            "bytes": 2668,
+            "sha256": "c568e23fa0e15d2b9e5eff0341ee0e0a037fcccf1c46e9ad4277ba85248ddc26"
+        },
+        "reproductions": [
+            {
+                "name": "ground threshold -7.4",
+                "position": [-51.2, 0, 0],
+                "origin": [-50.75, 1.6606276704171758, 2.776679254672653],
+                "target": [-50.75, 1.5318320738396132, 1.7850080922895626],
+                "code": "KeyV",
+                "placed": {
+                    "name": "placed-floor",
+                    "p": [-51.20000076293945, -0.009999999776482582, -12.800000190734863]
+                }
+            },
+            {
+                "name": "ground threshold -7.2",
+                "position": [-76.8, 0, 0],
+                "origin": [-76.35, 1.650933053980052, 2.777921163680538],
+                "target": [-76.35, 1.5255998204157477, 1.78580646236606],
+                "code": "KeyV",
+                "placed": {
+                    "name": "placed-floor",
+                    "p": [-76.80000305175781, -0.009999999776482582, -7.679999828338623]
+                }
+            },
+            {
+                "name": "distant ground hit",
+                "position": [0, 0, 0],
+                "origin": [0, 3, 3],
+                "target": [0, -0.01, -9.5],
+                "code": "KeyV",
+                "placed": {
+                    "name": "placed-floor",
+                    "p": [0, -0.009999999776482582, -12.800000190734863]
+                }
+            },
+            {
+                "name": "upward miss with no support",
+                "position": [25.6, 0, 0],
+                "origin": [25.6, 1.3, 2.8],
+                "target": [25.6, 11.3, -5.2],
+                "code": "KeyV",
+                "placed": {
+                    "name": "placed-floor",
+                    "p": [25.600000381469727, 7.670000076293945, -7.679999828338623]
+                }
+            },
+            {
+                "name": "ramp base",
+                "position": [51.2, 0, 0],
+                "origin": [51.2, 1.3, 2.8],
+                "target": [51.2, 1.3, -2.2],
+                "code": "KeyX",
+                "placed": {
+                    "name": "placed-ramp",
+                    "p": [51.20000076293945, -0.009999999776482582, -7.679999828338623]
+                }
+            },
+            {
+                "name": "floor near ramp exit",
+                "position": [51.2, 2.7, -6],
+                "origin": [51.2, 4.5, -3.2],
+                "target": [51.2, 3.77, -7.45],
+                "code": "KeyV",
+                "placed": null
+            },
+            {
+                "name": "cone at same aim as floor",
+                "position": [51.2, 2.7, -6],
+                "origin": [51.2, 4.5, -3.2],
+                "target": [51.2, 3.77, -7.45],
+                "code": "KeyC",
+                "placed": {
+                    "name": "placed-cone",
+                    "p": [51.20000076293945, 3.8299999237060547, -7.679999828338623]
+                }
+            },
+            {
+                "name": "cone aiming further across seam",
+                "position": [51.2, 2.7, -6],
+                "origin": [51.2, 4.5, -3.2],
+                "target": [51.2, 3.12, -8.5],
+                "code": "KeyC",
+                "placed": null
+            },
+            {
+                "name": "wall at floor / cone junction",
+                "position": [51.2, 3.84, -8],
+                "origin": [51.2, 5.14, -5.2],
+                "target": [51.2, 5.14, -11.5],
+                "code": "KeyZ",
+                "placed": null
+            }
+        ],
+        "observations": [
+            "With the avatar on the ground at Z=0, the -7.4 and -7.2 degree pitch fixtures placed floors one tile (5.12 m) apart. The terrain hit passed the radius test for the first pose and the second used the no-hit fallback.",
+            "On an empty lane an upward aim selected a floor at Y=7.67 m without an existing structure in that lane. The fallback projects the camera direction from the pawn position and rounds its Y.",
+            "Near a ramp exit the same yaw and pitch resulted in a declined floor placement and a cone placement whose footprint covered the ramp cell. This is a viewer reproduction, with no Fortnite outcome asserted for the synthetic poses.",
+            "The current key handler commits immediately. It does not maintain a world preview actor or a preview candidate shared with confirmation.",
+            "The physics cast returns the owner entity when it hits a build. The viewer placement path reads hit.position only and discards that entity identity."
+        ]
+    },
+    "runtimeIntegration": {
+        "status": "source_evidence_only",
+        "open": [
+            "PC player-builder candidate selection and per-piece post-trace offsets",
+            "PC same-cell, adjacent-cell and vertical candidate ordering at ramp, floor, roof and wall connections",
+            "PC structural-support validation and its interaction with the candidate resolver",
+            "PC preview and confirmation update sequence, visibility, material inputs and invalid-placement state"
+        ]
+    },
+    "publisherContext": {
+        "gridDimensions": "https://dev.epicgames.com/documentation/fortnite/architectural-modeling-guidelines-in-unreal-editor-for-fortnite",
+        "historicalSupportRequirement": "https://www.fortnite.com/news/building-improvements?lang=en-US",
+        "historicalWorldGhost": "https://www.fortnite.com/patch-notes/v8-00?lang=ja"
+    }
+}

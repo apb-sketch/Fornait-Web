@@ -1,0 +1,173 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "rampArrow": {
+        "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/M_Blueprint_StairsBaseShader.uasset",
+        "originalEntrySha256": "e9ec60630696a0305f6a7f90a5b0fb46305817c1fac9c7f0744ea0b4accc023e",
+        "originalEntryBytes": 9974,
+        "serializedProperties": {
+            "Parent": {
+                "ObjectName": "Material'MGreen'",
+                "ObjectPath": "/Game/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.0"
+            },
+            "ScalarParameterValues": [
+                {
+                    "ParameterInfo": {
+                        "Name": "sineOffset",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 0.0,
+                    "ExpressionGUID": "7E888572-45574723-C2940797-FFED46CC"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "isblinkingSign",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 1.0,
+                    "ExpressionGUID": "FF303526-4E8DDE99-092BA4B3-AB74CF34"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "isX",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 0.0,
+                    "ExpressionGUID": "20DD8833-4F895C2C-6CE49DB8-ACE8EE28"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "Opacity",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 0.75,
+                    "ExpressionGUID": "95C50A64-41371B93-52CD9591-D487024E"
+                }
+            ],
+            "VectorParameterValues": [
+                {
+                    "ParameterInfo": {
+                        "Name": "DirectionalArrowColor",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": {
+                        "R": 0.2314911,
+                        "G": 0.23451327,
+                        "B": 0.226222,
+                        "A": 0.0,
+                        "Hex": "848583"
+                    },
+                    "ExpressionGUID": "12FEC6DD-4F5B5A81-1B60138D-E560AA68"
+                }
+            ],
+            "TextureParameterValues": [
+                {
+                    "ParameterInfo": {
+                        "Name": "Diffuse",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": {
+                        "ObjectName": "Texture2D'GroundArrowHighlight'",
+                        "ObjectPath": "/Game/Packages/DS_Fortnite_Mesh/GroundArrowHighlight.0"
+                    },
+                    "ExpressionGUID": "24E21B13-49C3C4B0-963C65B9-FB908E7A"
+                }
+            ],
+            "StaticParametersRuntime": {
+                "StaticSwitchParameters": [
+                    {
+                        "Value": true,
+                        "ParameterInfo": {
+                            "Name": "UseDirectionalArrowPulse",
+                            "Association": "EMaterialParameterAssociation::GlobalParameter",
+                            "Index": -1
+                        },
+                        "bOverride": true,
+                        "ExpressionGUID": "0607AD9A-4CC42EEE-32DCFDA2-21FA8BB3"
+                    }
+                ]
+            }
+        }
+    },
+    "door": {
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Materials/Wood_lvl1_Door_Static.uasset",
+        "originalEntrySha256": "c37f3d593551afb8a8aa748c7ee906570d8395ec28a1cc6d2aa5e8759416ece7",
+        "originalEntryBytes": 25261,
+        "serializedProperties": {
+            "Parent": {
+                "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Wall'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall.0"
+            },
+            "TextureParameterValues": [
+                {
+                    "ParameterInfo": {
+                        "Name": "Diffuse",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": {
+                        "ObjectName": "Texture2D'T_PBW_W1_Door_D'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_Door_D.0"
+                    },
+                    "ExpressionGUID": "1AFB7D9F-43591A25-3EBF6CA7-A277B9E9"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "SpecularMasks",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": {
+                        "ObjectName": "Texture2D'T_PBW_W1_S'",
+                        "ObjectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.0"
+                    },
+                    "ExpressionGUID": "1D2904B2-40CC06C8-51044A9B-414FE786"
+                }
+            ],
+            "ScalarParameterValues": [
+                {
+                    "ParameterInfo": {
+                        "Name": "3DAnimationProgress",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 10.0,
+                    "ExpressionGUID": "08ADBF30-44F3220B-2AC82EB7-425F87EB"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "SpecRoughnessMax",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 1.0,
+                    "ExpressionGUID": "856DC2B1-440C6C48-E0B17A8B-F9D89614"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "SpecRoughnessMin",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 0.25,
+                    "ExpressionGUID": "87B260CB-459DBD8F-D2C662A9-7803D648"
+                },
+                {
+                    "ParameterInfo": {
+                        "Name": "RefractionDepthBias",
+                        "Association": "EMaterialParameterAssociation::GlobalParameter",
+                        "Index": -1
+                    },
+                    "ParameterValue": 0.0,
+                    "ExpressionGUID": "00000000-00000000-00000000-00000000"
+                }
+            ]
+        }
+    },
+    "viewerScope": "The PlayCanvas diagnostic uses the original ramp meshes, the GroundArrowHighlight green silhouette mask and the luminance of the serialized directional arrow color. It lightens the local MGreen blue or grayscale pass without replacing its hue. The door uses the original door diffuse and shared wood masks."
+}

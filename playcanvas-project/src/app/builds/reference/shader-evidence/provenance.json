@@ -1,0 +1,1433 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/builds/reference/shader-evidence",
+    "entries": [
+        {
+            "file": "Wood_lvl1_Static-559e600d1298199d3104054f0f5ba9c1058796a9c16482ac0188848cb4d4bf06.dxil",
+            "bytes": 10144,
+            "sha256": "559e600d1298199d3104054f0f5ba9c1058796a9c16482ac0188848cb4d4bf06",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 6906,
+                "groupIndex": 659,
+                "groupSha256": "0cae86c22a171cf66413cadf0d673d2898579dffc09d3adce4efc496b90a0aa9",
+                "dxilOffsetInGroup": 252,
+                "shaderMapIndex": 677,
+                "shaderCatalogHash": "0CE289BD8D92727D000000000000000000000000",
+                "materialPackage": "FortniteGame/Content/Packages/PBW/Wood/Materials/Wood_lvl1_Static.uasset",
+                "materialPackageSha256": "d1a232d4603ab54612342156a17989eeee06e1573a848441a12cf2072605d8e5",
+                "baseMaterialPackage": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Builder_2.uasset",
+                "baseMaterialPackageSha256": "7a30379841b84f5a6672d7aa8beb63d69e7f620c70907c337a978a2ee213b690"
+            }
+        },
+        {
+            "file": "Wood_lvl1_Static-6dced88f2f3b211f210ad53cbc8c4398d2d8209bf24b2ba4e8818b0c13371e80.dxil",
+            "bytes": 12672,
+            "sha256": "6dced88f2f3b211f210ad53cbc8c4398d2d8209bf24b2ba4e8818b0c13371e80",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 6908,
+                "groupIndex": 659,
+                "groupSha256": "0cae86c22a171cf66413cadf0d673d2898579dffc09d3adce4efc496b90a0aa9",
+                "dxilOffsetInGroup": 10841,
+                "shaderMapIndex": 677,
+                "shaderCatalogHash": "0F852E33B26D2A1F000000000000000000000000",
+                "materialPackage": "FortniteGame/Content/Packages/PBW/Wood/Materials/Wood_lvl1_Static.uasset",
+                "materialPackageSha256": "d1a232d4603ab54612342156a17989eeee06e1573a848441a12cf2072605d8e5",
+                "baseMaterialPackage": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Builder_2.uasset",
+                "baseMaterialPackageSha256": "7a30379841b84f5a6672d7aa8beb63d69e7f620c70907c337a978a2ee213b690",
+                "derivedShaderEvidence": {
+                    "resourcePrefixSha256": "358d5711312c9305e26c6ec3445294741178fd126d5d177cd969fe42f021d4b9",
+                    "resourcePrefixOffset": 10617,
+                    "resourcePrefixBytes": 224,
+                    "materialConstantBuffer": "cb3",
+                    "materialLayoutHash": "0x1E1B3DF2",
+                    "textureRegisters": {
+                        "SpecularMasks": "t2",
+                        "Diffuse": "t7",
+                        "NormalMap": "t8"
+                    },
+                    "roughness": {
+                        "channel": "b",
+                        "minimum": 0.1,
+                        "maximum": 0.95,
+                        "minimumRegister": "cb3[4].z",
+                        "maximumRegister": "cb3[9].w",
+                        "expression": "lerp(SpecRoughnessMin, SpecRoughnessMax, SpecularMasks.b)",
+                        "output": "SV_Target2.b",
+                        "scope": "Base material roughness before BlendToIntermediate and view override."
+                    },
+                    "metalness": {
+                        "channel": "g",
+                        "output": "SV_Target2.r",
+                        "scope": "Base material metallic before BlendToIntermediate."
+                    },
+                    "specular": {
+                        "channel": "r",
+                        "output": "SV_Target2.g",
+                        "scope": "Base material specular before BlendToIntermediate and output dithering."
+                    },
+                    "backgroundGridOscillation": {
+                        "verifiedUniforms": {
+                            "BG Grid Speed": {
+                                "default": 0.6,
+                                "bufferFloatOffset": 8
+                            },
+                            "BG Grid Brightness": {
+                                "default": 4.0,
+                                "bufferFloatOffset": 9
+                            }
+                        },
+                        "pixelShaderIndex": 6908,
+                        "shaderMapHash": "C5EDFCBD426C6765000000000000000000000000",
+                        "outputs": "The time term contributes to the deferred BaseColor and G-buffer channels. SV_Target0.a is constant zero in this pass.",
+                        "periodicGBufferAlphaOutputs": [
+                            {
+                                "target": 3,
+                                "row": 0,
+                                "value": 800,
+                                "line": 1168
+                            }
+                        ],
+                        "scope": "The input is a background-grid brightness calculation in the deferred opaque pass."
+                    }
+                }
+            }
+        },
+        {
+            "file": "M_PBW_EditMode-9137131ce6344c46eeb937b6c5d002caf0a69df7186916925bc016d13b4481ef.dxil",
+            "bytes": 5940,
+            "sha256": "9137131ce6344c46eeb937b6c5d002caf0a69df7186916925bc016d13b4481ef",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 7995,
+                "groupIndex": 782,
+                "groupSha256": "54ac76400be621c93b3d04a1e5b7b0f3ed702f63d4db4b6ab0c861796a85e835",
+                "dxilOffsetInGroup": 148
+            }
+        },
+        {
+            "file": "M_PBW_EditMode-a28af8a22396e1cc1f97496a8afec339c7ce1c0b0cf00fc8a9d9f5499b883acc.dxil",
+            "bytes": 9256,
+            "sha256": "a28af8a22396e1cc1f97496a8afec339c7ce1c0b0cf00fc8a9d9f5499b883acc",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 7996,
+                "groupIndex": 782,
+                "groupSha256": "54ac76400be621c93b3d04a1e5b7b0f3ed702f63d4db4b6ab0c861796a85e835",
+                "dxilOffsetInGroup": 6387,
+                "derivedShaderEvidence": {
+                    "compiledOutputDependencies": {
+                        "timeFlow": {
+                            "SSA": [
+                                179, 180, 187, 188, 193, 194, 198, 199, 200, 201, 202, 203, 209, 210, 211, 212, 213,
+                                214, 215, 216, 217, 404, 405, 406, 509, 510, 511, 512, 513, 514, 529, 530, 531, 534,
+                                535, 536
+                            ],
+                            "colorOutputs": [
+                                {
+                                    "target": 0,
+                                    "channel": "R",
+                                    "line": 708,
+                                    "value": 534
+                                },
+                                {
+                                    "target": 0,
+                                    "channel": "G",
+                                    "line": 709,
+                                    "value": 535
+                                },
+                                {
+                                    "target": 0,
+                                    "channel": "B",
+                                    "line": 710,
+                                    "value": 536
+                                }
+                            ],
+                            "reachesConditionalBranch": false,
+                            "reachesDiscard": false
+                        },
+                        "gradientTexture": "/Game/Global/Textures/Default/Masks_and_Gradients/T_VertGradient",
+                        "timeAndAngleUV": "u=v=0.25*View.GameTime + 0.009999999776482582 + 0.9900000095367432*max(abs(1-max(0,dot(N,V))),0.00009999999747378752)",
+                        "beforeGlobalLightingAndDiagnostic": "lerp(lerp(EmissiveColor.rgb, EmissiveColor2.rgb, T_VertGradient.r), SelectionColor.rgb, SelectionColor.a)",
+                        "scope": "El reloj del shader 7996 solo tiene dependencia de datos hasta RGB de SV_Target0. Material base opaco."
+                    }
+                }
+            }
+        },
+        {
+            "file": "M_PBW_EditMode_Blocks-988d403cd6c3ccd57137a37c75cfcaeb5198b002931505d93aee4c5436220bc4.dxil",
+            "bytes": 7500,
+            "sha256": "988d403cd6c3ccd57137a37c75cfcaeb5198b002931505d93aee4c5436220bc4",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16183,
+                "groupIndex": 1683,
+                "groupSha256": "599503dbd7e461aef1b3ab9ef45004b879f7c4773e6db5e7871cb86568564082",
+                "dxilOffsetInGroup": 196,
+                "derivedShaderEvidence": {
+                    "luminanceWeights": [0.2126390039920807, 0.7151686549186707, 0.07219231873750687],
+                    "steps": [
+                        "r = Diffuse.r",
+                        "c = lerp(BlueColor.rgb, (0.5, 0.5, 0.5), r*r)",
+                        "g = dot(c, luminanceWeights)",
+                        "d = lerp(c, (g,g,g), saturate(isX + isblinkingSign))",
+                        "rgb = lerp(2*d, SelectionColor.rgb, SelectionColor.a)"
+                    ],
+                    "scope": "Compiled color stage before subsequent pipeline operations.",
+                    "desaturationUniform": {
+                        "materialCBufferRegister": 0,
+                        "lane": "w",
+                        "wordOffset": 3,
+                        "preshaderHex": "5B080021ACC527373F3E0B00015103001380210F",
+                        "opSuffixHex": "5103001380210F",
+                        "isblinkingSignWordOffset": 19,
+                        "verifiedMapCount": 3
+                    },
+                    "alphaOutput": {
+                        "fadeInvExpression": "1 / safe(FadeDistance / safe(0.000009999999747378752))",
+                        "fadeNormalizerFloat32": 9.999999747378752e-6,
+                        "fadeInvDefaultApprox": 1.9999999494757505e-6,
+                        "customInvExpression": "1 / safe(CustomDepthDivisor)",
+                        "customInvDefaultApprox": 2e-5,
+                        "safeDivisor": {
+                            "rule": "Devuelve x si abs(x) >= epsilon. Si abs(x) < epsilon, devuelve -epsilon para x < 0 o +epsilon en otro caso.",
+                            "epsilonFloat32": 9.999999747378752e-6,
+                            "source": {
+                                "path": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\Runtime\\Engine\\Private\\Shader\\Preshader2.cpp",
+                                "matches": [
+                                    {
+                                        "pattern": "GetSafeDivisor\\(T Number\\)",
+                                        "lines": [80]
+                                    },
+                                    {
+                                        "pattern": "FMath::Abs\\(Number\\) < \\(T\\)UE_DELTA",
+                                        "lines": [82]
+                                    },
+                                    {
+                                        "pattern": "Number < 0\\) \\? -\\(T\\)UE_DELTA : \\(T\\)UE_DELTA",
+                                        "lines": [84]
+                                    },
+                                    {
+                                        "pattern": "Value\\) \\{ return \\(T\\)1 / GetSafeDivisor\\(Value\\);",
+                                        "lines": [114]
+                                    },
+                                    {
+                                        "pattern": "A, T B\\) \\{ return A / GetSafeDivisor\\(B\\);",
+                                        "lines": [126]
+                                    }
+                                ]
+                            }
+                        },
+                        "expression": "saturate(lerp(Opacity-Intersecting, OpacityB, saturate((SceneDepth - PixelDepth) * FadeInv)) * saturate(CustomDepth * CustomInv))",
+                        "physicalDepthInputs": "SceneDepth y CustomDepth se convierten de device Z a distancia lineal mediante View.InvDeviceZToWorldZTransform. PixelDepth usa la conversión de device Z en modo ortográfico y SV_Position.w en perspectiva.",
+                        "sourceDepthConversion": {
+                            "path": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Shaders\\Private\\Common.ush",
+                            "matches": [
+                                {
+                                    "pattern": "return DeviceZ \\* View.InvDeviceZToWorldZTransform",
+                                    "lines": [1376]
+                                },
+                                {
+                                    "pattern": "return select\\(IsOrthoProjection\\(ResolvedView\\), ConvertFromDeviceZ\\(ScreenPosition.z\\), ScreenPosition.w\\)",
+                                    "lines": [1402]
+                                }
+                            ]
+                        }
+                    },
+                    "alphaScope": "El modo SM6 de diagnóstico de límites puede sustituir la salida normal. El shader y los valores de recurso no establecen qué estado o componente particular activa este material, ni las condiciones del Custom Depth de la pared.",
+                    "desaturationDataflow": {
+                        "compiledMaterialRegister": "Material[0].w",
+                        "dependentOutputStores": [
+                            {
+                                "target": 0,
+                                "channel": "R",
+                                "line": 513,
+                                "ssa": 355
+                            },
+                            {
+                                "target": 0,
+                                "channel": "G",
+                                "line": 514,
+                                "ssa": 356
+                            },
+                            {
+                                "target": 0,
+                                "channel": "B",
+                                "line": 515,
+                                "ssa": 357
+                            }
+                        ],
+                        "dependentTextureOrFlowInstructions": 0,
+                        "scope": "Forward dataflow from the compiled uniform desaturation factor. In these programs the factor reaches RGB but does not reach texture resource selection, sample coordinates, conditional control or output alpha."
+                    }
+                },
+                "shaderMapHash": "F22B4333C6D7C0F4000000000000000000000000",
+                "shaderPlatform": "SP_PCD3D_SM6"
+            },
+            "parameters": ["Diffuse", "BlueColor", "isX", "SelectionColor", "isblinkingSign"]
+        },
+        {
+            "file": "MGreen-66ca6af0d2e0b87602b0a66b3a27c9a83a3b701aa83c29f11cacfd80e95b5a39.dxil",
+            "bytes": 7920,
+            "sha256": "66ca6af0d2e0b87602b0a66b3a27c9a83a3b701aa83c29f11cacfd80e95b5a39",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16451,
+                "groupIndex": 1712,
+                "groupSha256": "5c153c40671af035876257af75b108805522cd829bd07d84da4aada8e5a03879",
+                "dxilOffsetInGroup": 5759,
+                "derivedShaderEvidence": {
+                    "luminanceWeights": [0.2126390039920807, 0.7151686549186707, 0.07219231873750687],
+                    "steps": [
+                        "r = Diffuse.r",
+                        "c = lerp(BlueColor.rgb, (0.5, 0.5, 0.5), r*r)",
+                        "g = dot(c, luminanceWeights)",
+                        "d = lerp(c, (g,g,g), saturate(isX + isblinkingSign))",
+                        "rgb = lerp(2*d, SelectionColor.rgb, SelectionColor.a)"
+                    ],
+                    "scope": "Compiled color stage before subsequent pipeline operations.",
+                    "desaturationUniform": {
+                        "materialCBufferRegister": 0,
+                        "lane": "w",
+                        "wordOffset": 3,
+                        "preshaderHex": "5103000B80210F"
+                    },
+                    "opacity": {
+                        "effectiveBlendMode": "BLEND_Opaque",
+                        "serializedOverride": false,
+                        "ueDefaultInitializer": {
+                            "path": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\Runtime\\Engine\\Private\\Materials\\Material.cpp",
+                            "matches": [
+                                {
+                                    "pattern": "BlendMode = BLEND_Opaque;",
+                                    "lines": [1153, 4069, 5927]
+                                }
+                            ]
+                        },
+                        "deferredBasePassSM6": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-16451.txt",
+                            "matches": [
+                                {
+                                    "pattern": "storeOutput.f32\\(i32 5, i32 0, i32 0, i8 3, float 0.000000e\\+00\\)",
+                                    "lines": [522]
+                                }
+                            ]
+                        },
+                        "lumenCardSM6": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-16450.txt",
+                            "matches": [
+                                {
+                                    "pattern": "storeOutput.f32\\(i32 5, i32 0, i32 0, i8 3, float 1.000000e\\+00\\)",
+                                    "lines": [283]
+                                }
+                            ]
+                        },
+                        "deferredBasePassES31": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-es31-8061.txt",
+                            "matches": [
+                                {
+                                    "pattern": "mov o0.w, l\\(0\\)",
+                                    "lines": [55]
+                                }
+                            ]
+                        },
+                        "meaning": "La salida alfa de cada render target depende del pase. En este material opaco el valor alfa del GBuffer no expresa transparencia del rectángulo."
+                    },
+                    "desaturationDataflow": {
+                        "compiledMaterialRegister": "Material[0].w",
+                        "dependentOutputStores": [
+                            {
+                                "target": 0,
+                                "channel": "R",
+                                "line": 519,
+                                "ssa": 349
+                            },
+                            {
+                                "target": 0,
+                                "channel": "G",
+                                "line": 520,
+                                "ssa": 350
+                            },
+                            {
+                                "target": 0,
+                                "channel": "B",
+                                "line": 521,
+                                "ssa": 351
+                            }
+                        ],
+                        "dependentTextureOrFlowInstructions": 0,
+                        "scope": "Forward dataflow from the compiled uniform desaturation factor. In these programs the factor reaches RGB but does not reach texture resource selection, sample coordinates, conditional control or output alpha."
+                    }
+                },
+                "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
+                "shaderPlatform": "SP_PCD3D_SM6"
+            },
+            "parameters": ["Diffuse", "BlueColor", "isX", "SelectionColor", "isblinkingSign"]
+        },
+        {
+            "file": "MGreen-8c5a062de8f05cadcab883d927e5c819e0b1e061a381cf5cb1b2f8024bd55685.dxil",
+            "bytes": 5312,
+            "sha256": "8c5a062de8f05cadcab883d927e5c819e0b1e061a381cf5cb1b2f8024bd55685",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16450,
+                "groupIndex": 1712,
+                "groupSha256": "5c153c40671af035876257af75b108805522cd829bd07d84da4aada8e5a03879",
+                "dxilOffsetInGroup": 148,
+                "derivedShaderEvidence": {
+                    "luminanceWeights": [0.2126390039920807, 0.7151686549186707, 0.07219231873750687],
+                    "steps": [
+                        "r = Diffuse.r",
+                        "c = lerp(BlueColor.rgb, (0.5, 0.5, 0.5), r*r)",
+                        "g = dot(c, luminanceWeights)",
+                        "d = lerp(c, (g,g,g), saturate(isX + isblinkingSign))",
+                        "rgb = lerp(2*d, SelectionColor.rgb, SelectionColor.a)"
+                    ],
+                    "scope": "Compiled color stage before subsequent pipeline operations.",
+                    "desaturationUniform": {
+                        "materialCBufferRegister": 0,
+                        "lane": "w",
+                        "wordOffset": 3,
+                        "preshaderHex": "5103000B80210F"
+                    },
+                    "opacity": {
+                        "effectiveBlendMode": "BLEND_Opaque",
+                        "serializedOverride": false,
+                        "ueDefaultInitializer": {
+                            "path": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source\\Runtime\\Engine\\Private\\Materials\\Material.cpp",
+                            "matches": [
+                                {
+                                    "pattern": "BlendMode = BLEND_Opaque;",
+                                    "lines": [1153, 4069, 5927]
+                                }
+                            ]
+                        },
+                        "deferredBasePassSM6": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-16451.txt",
+                            "matches": [
+                                {
+                                    "pattern": "storeOutput.f32\\(i32 5, i32 0, i32 0, i8 3, float 0.000000e\\+00\\)",
+                                    "lines": [522]
+                                }
+                            ]
+                        },
+                        "lumenCardSM6": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-16450.txt",
+                            "matches": [
+                                {
+                                    "pattern": "storeOutput.f32\\(i32 5, i32 0, i32 0, i8 3, float 1.000000e\\+00\\)",
+                                    "lines": [283]
+                                }
+                            ]
+                        },
+                        "deferredBasePassES31": {
+                            "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\buen\\work\\fn-edit-runtime\\full-shader-audit\\shader-es31-8061.txt",
+                            "matches": [
+                                {
+                                    "pattern": "mov o0.w, l\\(0\\)",
+                                    "lines": [55]
+                                }
+                            ]
+                        },
+                        "meaning": "La salida alfa de cada render target depende del pase. En este material opaco el valor alfa del GBuffer no expresa transparencia del rectángulo."
+                    },
+                    "desaturationDataflow": {
+                        "compiledMaterialRegister": "Material[0].w",
+                        "dependentOutputStores": [
+                            {
+                                "target": 2,
+                                "channel": "R",
+                                "line": 288,
+                                "ssa": 148
+                            },
+                            {
+                                "target": 2,
+                                "channel": "G",
+                                "line": 289,
+                                "ssa": 149
+                            },
+                            {
+                                "target": 2,
+                                "channel": "B",
+                                "line": 290,
+                                "ssa": 150
+                            }
+                        ],
+                        "dependentTextureOrFlowInstructions": 0,
+                        "scope": "Forward dataflow from the compiled uniform desaturation factor. In these programs the factor reaches RGB but does not reach texture resource selection, sample coordinates, conditional control or output alpha."
+                    }
+                },
+                "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
+                "shaderPlatform": "SP_PCD3D_SM6"
+            },
+            "parameters": ["Diffuse", "BlueColor", "isX", "SelectionColor", "isblinkingSign"]
+        },
+        {
+            "file": "MPreviewPulse-15e9641f0e3a12eaa06f796db1571e7d7f763ebaa43ad233a03042dface387bf.dxil",
+            "bytes": 10724,
+            "sha256": "15e9641f0e3a12eaa06f796db1571e7d7f763ebaa43ad233a03042dface387bf",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 2969,
+                "groupIndex": 262,
+                "groupSha256": "6cd5e2c4c4dd9088c0797b23abce5e0e31212b65e10bf1e45431a800ff8e9793",
+                "dxilOffsetInGroup": 168,
+                "derivedShaderEvidence": {
+                    "output": "SV_Target0.a",
+                    "inputRegister": "cb0[170].z",
+                    "inputBuffer": "View",
+                    "inputByteOffset": 2728,
+                    "expression": "saturate(0.25 * (sin(3.1415927410125732 * t) + 1.5))",
+                    "alphaRange": [0.125, 0.625],
+                    "scope": "Pulsing alpha branch of compiled shader. The in-game component assignment is unverified.",
+                    "inputField": "View.GameTime",
+                    "inputIdentification": "Concordancia estructural y operacional entre shaders compilados originales 43.10 y el código fuente de Unreal Engine 5.8 instalado. El desensamblado de Fortnite conserva el registro y omite el nombre del campo.",
+                    "alphaMean": 0.375,
+                    "alphaAmplitude": 0.25,
+                    "phaseRadians": 0,
+                    "periodInGameTimeSeconds": 1.9999999443449312,
+                    "clockCrossCheck": {
+                        "globalShaderCache": {
+                            "path": "Engine/GlobalShaderCache-PCD3D_SM6.bin",
+                            "sha256": "b9ecfb5f362ac53f4e1218aec7a489d3e65432bb686ac9c1f39ff63b7c4ee816",
+                            "maps": 566,
+                            "end": 3925150,
+                            "length": 3925150
+                        },
+                        "namedShaderMaps": [
+                            {
+                                "name": "FPhysicsFieldRayMarchingCS",
+                                "mapHash": "FBEA3D078D355A6E000000000000000000000000",
+                                "typeHash": "AD9B57C927B26D68"
+                            },
+                            {
+                                "name": "FRayTracingDebugCS",
+                                "mapHash": "4CFCEA286C0678C3000000000000000000000000",
+                                "typeHash": "0502EF60DAA1D74C"
+                            }
+                        ],
+                        "source": "Unreal Engine 5.8 instalado, usado para correlacionar nombres. No es código fuente de Fortnite 43.10."
+                    },
+                    "compiledOutputDependencies": {
+                        "timeFlow": {
+                            "SSA": [205, 206, 207, 208, 735],
+                            "colorOutputs": [
+                                {
+                                    "target": 0,
+                                    "channel": "A",
+                                    "line": 956,
+                                    "value": 735
+                                }
+                            ],
+                            "reachesConditionalBranch": false,
+                            "reachesDiscard": false
+                        },
+                        "selectionColorFlow": {
+                            "SSA": [
+                                194, 195, 196, 197, 198, 199, 200, 201, 622, 623, 624, 736, 737, 738, 741, 744, 747,
+                                748, 749, 750, 751, 752, 753, 755, 756, 757, 760, 761, 762
+                            ],
+                            "colorOutputs": [
+                                {
+                                    "target": 0,
+                                    "channel": "R",
+                                    "line": 953,
+                                    "value": 760
+                                },
+                                {
+                                    "target": 0,
+                                    "channel": "G",
+                                    "line": 954,
+                                    "value": 761
+                                },
+                                {
+                                    "target": 0,
+                                    "channel": "B",
+                                    "line": 955,
+                                    "value": 762
+                                }
+                            ],
+                            "reachesConditionalBranch": false,
+                            "reachesDiscard": false
+                        }
+                    }
+                },
+                "shaderMapHash": "EEFECB6650363B27000000000000000000000000",
+                "shaderPlatform": "SP_PCD3D_SM6"
+            },
+            "parameters": ["SV_Target0.a", "cb0[170].z"]
+        },
+        {
+            "file": "PlayerBuiltWall_BluePrintShader-70a75b48d75a56d6ef902d8a9bd69678c0ff931d4a3cc4777760b22e66871c00.dxil",
+            "bytes": 10516,
+            "sha256": "70a75b48d75a56d6ef902d8a9bd69678c0ff931d4a3cc4777760b22e66871c00",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 714,
+                "groupIndex": 67,
+                "groupSha256": "25ea2074708f6a9caedd44f91b7aadf5f3e8f05f4129a51ff2c0975aba86bb4b",
+                "dxilOffsetInGroup": 9290,
+                "derivedShaderEvidence": {
+                    "compiledAlpha": {
+                        "channelSelectorParent": "Usa el vector 1, 2, 3 o 4 para intervalos U<=2, 2<U<=4, 4<U<=6 y U>6. La selección depende de UV.",
+                        "outlineSample": "c = dot(OutlineRGBA(UV), Blueprint_Outline_Texture_ChannelN). El shader móvil tiene selección de canales optimizada.",
+                        "paperSample": "r = paper2.r(UV * (2 * Blueprint_GridMultiplier)); paperWeight = r*r + 0.5*(0.5 - r*r)",
+                        "mask": "saturate(saturate(c) - 1 + 2 * CustomPrimitiveData[1].z * (1 - CustomPrimitiveData[1].y))",
+                        "nearFade": "1 - saturate(k - abs(PixelDepth)*nearScale)",
+                        "intersectionFade": "1 - saturate(k - abs(SceneDepth-PixelDepth)*intersectionScale)",
+                        "depthFade": "d = nearFade * intersectionFade; saturate((d*d)*(d*d))",
+                        "alpha": "saturate(mask * paperWeight * depthFade * OpacityMultiplier)",
+                        "k": 1.1111111640930176,
+                        "nearScale": 0.0086805559694767,
+                        "intersectionScale": 0.0694444477558136,
+                        "defaultOpacityMultiplier": 1.0
+                    },
+                    "boundResources": "SceneDepth t3, paper2 t5, outline t6",
+                    "compiledAlphaScope": "Cuatro píxeles del plano no leen el reloj aunque la opacidad puede variar con sus entradas. Los autores y valores de los campos CustomPrimitiveData en la sesión manual siguen sin establecerse.",
+                    "originalPrimitiveBindingsAndAlpha": {
+                        "shaderMapHash": "84055B5D3C15DC09000000000000000000000000",
+                        "programIndex": 714,
+                        "programSha256": "70a75b48d75a56d6ef902d8a9bd69678c0ff931d4a3cc4777760b22e66871c00",
+                        "ordinaryTranslucentBranch": {
+                            "channelSelectorParent": "Usa el vector 1, 2, 3 o 4 para intervalos U<=2, 2<U<=4, 4<U<=6 y U>6. La selección depende de UV.",
+                            "channelSelectorMobileSM6": "Sea m=TEXCOORD0.z. Usa B si m>=2 y abs(m-2)>epsilon. En los demás casos usa G si m>=1 y abs(m-1)>epsilon. Devuelve R si ambas condiciones son falsas.",
+                            "channelSelectorMobileEpsilon": 9.999999747378752e-6,
+                            "outlineSample": "c = dot(OutlineRGBA(UV), Blueprint_Outline_Texture_ChannelN). El shader móvil tiene selección de canales optimizada.",
+                            "paperSample": "r = paper2.r(UV * (2 * Blueprint_GridMultiplier)); paperWeight = r*r + 0.5*(0.5 - r*r)",
+                            "mask": "saturate(saturate(c) - 1 + 2 * CustomPrimitiveData[1].z * (1 - CustomPrimitiveData[1].y))",
+                            "nearFade": "1 - saturate(k - abs(PixelDepth)*nearScale)",
+                            "intersectionFade": "1 - saturate(k - abs(SceneDepth-PixelDepth)*intersectionScale)",
+                            "depthFade": "d = nearFade * intersectionFade; saturate((d*d)*(d*d))",
+                            "alpha": "saturate(mask * paperWeight * depthFade * OpacityMultiplier)",
+                            "k": 1.1111111640930176,
+                            "nearScale": 0.0086805559694767,
+                            "intersectionScale": 0.0694444477558136,
+                            "defaultOpacityMultiplier": 1.0,
+                            "mobileMICSerializedOpacityMultiplier": 0.7,
+                            "namedOpacityMask": "saturate(saturate(c) - 1 + 2 * code_opacity * (1 - code_BreakAnimation))"
+                        },
+                        "primitiveInputs": {
+                            "code_BreakAnimation": "primitive float 5 to alpha",
+                            "code_opacity": "primitive float 6 to alpha",
+                            "Interact": "primitive float 8 feeds RGB * (1 + Interact * PunchBrightness) before the RGB clamp, outside the ordinary alpha calculation"
+                        },
+                        "boundTextures": [
+                            {
+                                "slot": "t5",
+                                "texture": "paper2",
+                                "alphaInput": "R"
+                            },
+                            {
+                                "slot": "t6",
+                                "texture": "bluePrintOutlines1",
+                                "alphaInput": "dot(RGBA, Blueprint_Outline_Texture_ChannelN)"
+                            }
+                        ],
+                        "verifiedTimeScope": "The ordinary alpha branch has no sine in this pixel program. This map has no evaluated preshader bytecode. Runtime writes of primitive data were not recovered."
+                    }
+                }
+            }
+        },
+        {
+            "file": "Wood_lvl1_BluePrint_Mobile-1df2be79c4e7b96ee6a3594b6a5f6366921f1bd55ddf06760f028f5b2005744c.dxil",
+            "bytes": 10324,
+            "sha256": "1df2be79c4e7b96ee6a3594b6a5f6366921f1bd55ddf06760f028f5b2005744c",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16691,
+                "groupIndex": 1744,
+                "groupSha256": "c6204e5e62c9af0a46155d6955ca4b64f424753245f42369bf298e146e83dd21",
+                "dxilOffsetInGroup": 9290
+            }
+        },
+        {
+            "file": "MPreviewPulse-31cbcab471ae3c3cb13fb3d039e9cb6f1b61417d003571eff9722f9eb10eef76.dxbc",
+            "bytes": 1180,
+            "sha256": "31cbcab471ae3c3cb13fb3d039e9cb6f1b61417d003571eff9722f9eb10eef76",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 3828,
+                "groupSha256": "ea03a8c3b4da0ec3f5fa26631450c5a6af6861a623ef4f41ec35212b8c55d1a8",
+                "dxbcOffsetInGroup": 44,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MPreviewPulse.uasset",
+                "materialEntrySha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
+                "shaderMapHash": "BE42A9F03ED0DF76000000000000000000000000",
+                "catalogueShaderHash": "87053856C9B05EEE000000000000000000000000",
+                "derivedShaderEvidence": {
+                    "inputField": "View.GameTime",
+                    "inputByteOffset": 2728,
+                    "inputIdentification": "Concordancia estructural y operacional entre shaders compilados originales 43.10 y el código fuente de Unreal Engine 5.8 instalado. El desensamblado de Fortnite conserva el registro y omite el nombre del campo.",
+                    "alphaMean": 0.375,
+                    "alphaAmplitude": 0.25,
+                    "phaseRadians": 0,
+                    "periodInGameTimeSeconds": 1.9999999443449312,
+                    "clockCrossCheck": {
+                        "globalShaderCache": {
+                            "path": "Engine/GlobalShaderCache-PCD3D_SM6.bin",
+                            "sha256": "b9ecfb5f362ac53f4e1218aec7a489d3e65432bb686ac9c1f39ff63b7c4ee816",
+                            "maps": 566,
+                            "end": 3925150,
+                            "length": 3925150
+                        },
+                        "namedShaderMaps": [
+                            {
+                                "name": "FPhysicsFieldRayMarchingCS",
+                                "mapHash": "FBEA3D078D355A6E000000000000000000000000",
+                                "typeHash": "AD9B57C927B26D68"
+                            },
+                            {
+                                "name": "FRayTracingDebugCS",
+                                "mapHash": "4CFCEA286C0678C3000000000000000000000000",
+                                "typeHash": "0502EF60DAA1D74C"
+                            }
+                        ],
+                        "source": "Unreal Engine 5.8 instalado, usado para correlacionar nombres. No es código fuente de Fortnite 43.10."
+                    },
+                    "emittedAlpha": "o0.w",
+                    "expression": "(sin(3.1415927410125732 * View.GameTime) + 1.5) * 0.25",
+                    "alphaRange": [0.125, 0.625],
+                    "scope": "Pulsing alpha path in the ES3.1 compiled pixel shader."
+                }
+            },
+            "parameters": ["o0.w", "View.GameTime"]
+        },
+        {
+            "file": "MPreviewPulse-034da8f0834ac67c0fea04d1c363c9f357e679ac0400e4bae630c3bfbd0ea180.dxbc",
+            "bytes": 4432,
+            "sha256": "034da8f0834ac67c0fea04d1c363c9f357e679ac0400e4bae630c3bfbd0ea180",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 3829,
+                "groupSha256": "ea03a8c3b4da0ec3f5fa26631450c5a6af6861a623ef4f41ec35212b8c55d1a8",
+                "dxbcOffsetInGroup": 1523,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MPreviewPulse.uasset",
+                "materialEntrySha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
+                "shaderMapHash": "BE42A9F03ED0DF76000000000000000000000000",
+                "catalogueShaderHash": "864622FAC042BF93000000000000000000000000",
+                "derivedShaderEvidence": {
+                    "inputField": "View.GameTime",
+                    "inputByteOffset": 2728,
+                    "inputIdentification": "Concordancia estructural y operacional entre shaders compilados originales 43.10 y el código fuente de Unreal Engine 5.8 instalado. El desensamblado de Fortnite conserva el registro y omite el nombre del campo.",
+                    "alphaMean": 0.375,
+                    "alphaAmplitude": 0.25,
+                    "phaseRadians": 0,
+                    "periodInGameTimeSeconds": 1.9999999443449312,
+                    "clockCrossCheck": {
+                        "globalShaderCache": {
+                            "path": "Engine/GlobalShaderCache-PCD3D_SM6.bin",
+                            "sha256": "b9ecfb5f362ac53f4e1218aec7a489d3e65432bb686ac9c1f39ff63b7c4ee816",
+                            "maps": 566,
+                            "end": 3925150,
+                            "length": 3925150
+                        },
+                        "namedShaderMaps": [
+                            {
+                                "name": "FPhysicsFieldRayMarchingCS",
+                                "mapHash": "FBEA3D078D355A6E000000000000000000000000",
+                                "typeHash": "AD9B57C927B26D68"
+                            },
+                            {
+                                "name": "FRayTracingDebugCS",
+                                "mapHash": "4CFCEA286C0678C3000000000000000000000000",
+                                "typeHash": "0502EF60DAA1D74C"
+                            }
+                        ],
+                        "source": "Unreal Engine 5.8 instalado, usado para correlacionar nombres. No es código fuente de Fortnite 43.10."
+                    },
+                    "emittedAlpha": "o0.w",
+                    "expression": "(sin(3.1415927410125732 * View.GameTime) + 1.5) * 0.25",
+                    "alphaRange": [0.125, 0.625],
+                    "scope": "Pulsing alpha path in the ES3.1 compiled pixel shader."
+                }
+            },
+            "parameters": ["o0.w", "View.GameTime"]
+        },
+        {
+            "file": "MGreen-4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a.dxbc",
+            "bytes": 1192,
+            "sha256": "4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 8061,
+                "groupSha256": "6b6a2dfa663f4c3ffebd523f2ca541ba1bd8f7404d494ed6dc158defbf0f6137",
+                "dxbcOffsetInGroup": 120,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                "materialEntrySha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                "shaderMapHash": "F7BC35A084FB94FF000000000000000000000000",
+                "catalogueShaderHash": "0CB6E0392C448D2E000000000000000000000000",
+                "derivedShaderEvidence": {
+                    "rgbStage": [
+                        "r = Diffuse.r",
+                        "c = lerp(BlueColor.rgb, (0.5, 0.5, 0.5), r*r)",
+                        "g = dot(c, luminanceWeights)",
+                        "d = lerp(c, (g,g,g), saturate(isX + isblinkingSign))",
+                        "rgb = lerp(2*d, SelectionColor.rgb, SelectionColor.a)"
+                    ],
+                    "luminanceWeightsShownByDisassembler": [0.212639, 0.715169, 0.072192],
+                    "subsequentOutputStage": "rgb * View.PreExposure",
+                    "scope": "Compiled pixel shader stage for this map. Effective dynamic material assignments are unverified."
+                }
+            },
+            "parameters": ["Diffuse", "BlueColor", "isX", "isblinkingSign", "SelectionColor"]
+        },
+        {
+            "file": "MGreen-VS-140-8b343b7b94be1b7c15dc534a644789837e6620332bb11af15abea2db178a05d5.dxil",
+            "bytes": 7128,
+            "sha256": "8b343b7b94be1b7c15dc534a644789837e6620332bb11af15abea2db178a05d5",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 140,
+                "groupSha256": "cdd255d0f3c34b42e88684756dccdfbafbab8b424feceae87fdb217b867fd182",
+                "dxilOffsetInGroup": 188,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                "materialEntrySha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                "shaderTypesInMap": ["SF_Vertex"],
+                "derivedShaderEvidence": {
+                    "svPositionStores": {
+                        "0": {
+                            "line": 503,
+                            "ssa": 320
+                        },
+                        "1": {
+                            "line": 504,
+                            "ssa": 324
+                        },
+                        "2": {
+                            "line": 505,
+                            "ssa": 328
+                        },
+                        "3": {
+                            "line": 506,
+                            "ssa": 332
+                        }
+                    },
+                    "instanceSceneDataResourceSlot": "t1",
+                    "instanceDataReadsReachingSvPosition": {
+                        "1": {
+                            "ssa": 92,
+                            "line": 260,
+                            "indexSsa": 91,
+                            "address": "add i32 %71, %90",
+                            "tileShiftSsa": 67
+                        },
+                        "2": {
+                            "ssa": 103,
+                            "line": 271,
+                            "indexSsa": 102,
+                            "address": "add i32 %71, %101",
+                            "tileShiftSsa": 67
+                        }
+                    },
+                    "packedSceneResourceBindings": [
+                        {
+                            "token": "01000301",
+                            "uniformBufferIndex": 1,
+                            "uniformBufferResourceIndex": 3
+                        }
+                    ],
+                    "rhiShaderPrefixSha256": "b77c8ef31ed7dd483e7fd1b598cd28d239279c58ef1ffff63250ab6f9397bb63",
+                    "rhiPrefixOffsetInGroup": 0,
+                    "engineSourceCorrelation": {
+                        "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Shaders/Private/SceneData.ush",
+                        "sha256": "6b1ad8354a386c17cc516cf45dcaddfab7724750234291ba8bffdc610d433aa0",
+                        "engineReferenceLines": {
+                            "return SceneData.InstanceDataTileStride * TileId": [675],
+                            "RotationScale": [1146],
+                            "Translation": [1147],
+                            "InstanceData.LocalToWorld": [1164]
+                        },
+                        "scope": "Correlación de layout con el código local de UE 5.8."
+                    }
+                }
+            },
+            "parameters": ["SV_Position", "SV_InstanceID"]
+        },
+        {
+            "file": "MGreen-VS-149-2f6ac19084aa94f7ecfddb5cc2952fc8c0f77ad67a8b790e184265a6c24ee6bc.dxil",
+            "bytes": 10900,
+            "sha256": "2f6ac19084aa94f7ecfddb5cc2952fc8c0f77ad67a8b790e184265a6c24ee6bc",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 149,
+                "groupSha256": "67f482182ec1f31cb541ad9f71e3efdbb9994ec1ff56ea1c3e1c9633717a2ef9",
+                "dxilOffsetInGroup": 224,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                "materialEntrySha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                "shaderTypesInMap": ["TBasePassVSFNoLightMapPolicy"],
+                "derivedShaderEvidence": {
+                    "svPositionStores": {
+                        "0": {
+                            "line": 839,
+                            "ssa": 618
+                        },
+                        "1": {
+                            "line": 840,
+                            "ssa": 622
+                        },
+                        "2": {
+                            "line": 841,
+                            "ssa": 626
+                        },
+                        "3": {
+                            "line": 842,
+                            "ssa": 630
+                        }
+                    },
+                    "instanceSceneDataResourceSlot": "t1",
+                    "instanceDataReadsReachingSvPosition": {
+                        "1": {
+                            "ssa": 192,
+                            "line": 390,
+                            "indexSsa": 191,
+                            "address": "add i32 %131, %190",
+                            "tileShiftSsa": 127
+                        },
+                        "2": {
+                            "ssa": 203,
+                            "line": 401,
+                            "indexSsa": 202,
+                            "address": "add i32 %131, %201",
+                            "tileShiftSsa": 127
+                        }
+                    },
+                    "packedSceneResourceBindings": [
+                        {
+                            "token": "01000301",
+                            "uniformBufferIndex": 1,
+                            "uniformBufferResourceIndex": 3
+                        }
+                    ],
+                    "rhiShaderPrefixSha256": "bbf0507161343e108f4ca6dcc87dcb48cd04850f55adc788291592c0abb6922e",
+                    "rhiPrefixOffsetInGroup": 0,
+                    "engineSourceCorrelation": {
+                        "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Shaders/Private/SceneData.ush",
+                        "sha256": "6b1ad8354a386c17cc516cf45dcaddfab7724750234291ba8bffdc610d433aa0",
+                        "engineReferenceLines": {
+                            "return SceneData.InstanceDataTileStride * TileId": [675],
+                            "RotationScale": [1146],
+                            "Translation": [1147],
+                            "InstanceData.LocalToWorld": [1164]
+                        },
+                        "scope": "Correlación de layout con el código local de UE 5.8."
+                    }
+                }
+            },
+            "parameters": ["SV_Position", "SV_InstanceID"]
+        },
+        {
+            "file": "MPreviewPulse-VS-2605-26df72da3fe9a276d6a8b02a84fdff8cf3d7c7f55cc3e07fa77598e556ab8def.dxil",
+            "bytes": 16456,
+            "sha256": "26df72da3fe9a276d6a8b02a84fdff8cf3d7c7f55cc3e07fa77598e556ab8def",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 2605,
+                "groupSha256": "c605099d644885aa1f717ce29d3797435e20f27800904cc6d1038d9ffaae2d1a",
+                "dxilOffsetInGroup": 256,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapHash": "EEFECB6650363B27000000000000000000000000",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MPreviewPulse.uasset",
+                "materialEntrySha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
+                "shaderTypesInMap": ["TBasePassVSFNoLightMapPolicy"],
+                "derivedShaderEvidence": {
+                    "svPositionStores": {
+                        "0": {
+                            "line": 1722,
+                            "ssa": 420
+                        },
+                        "1": {
+                            "line": 1723,
+                            "ssa": 424
+                        },
+                        "2": {
+                            "line": 1724,
+                            "ssa": 428
+                        },
+                        "3": {
+                            "line": 1725,
+                            "ssa": 432
+                        }
+                    },
+                    "instanceSceneDataResourceSlot": "t9",
+                    "instanceDataReadsReachingSvPosition": {
+                        "1": {
+                            "ssa": 171,
+                            "line": 389,
+                            "indexSsa": 170,
+                            "address": "add i32 %150, %169",
+                            "tileShiftSsa": 146
+                        },
+                        "2": {
+                            "ssa": 182,
+                            "line": 400,
+                            "indexSsa": 181,
+                            "address": "add i32 %150, %180",
+                            "tileShiftSsa": 146
+                        }
+                    },
+                    "packedSceneResourceBindings": [
+                        {
+                            "token": "02000309",
+                            "uniformBufferIndex": 2,
+                            "uniformBufferResourceIndex": 3
+                        }
+                    ],
+                    "rhiShaderPrefixSha256": "c27a4b05be6e8e20a6881cbbcca4de24c6017ef1ff903f25c357c680319f0011",
+                    "rhiPrefixOffsetInGroup": 0,
+                    "engineSourceCorrelation": {
+                        "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Shaders/Private/SceneData.ush",
+                        "sha256": "6b1ad8354a386c17cc516cf45dcaddfab7724750234291ba8bffdc610d433aa0",
+                        "engineReferenceLines": {
+                            "return SceneData.InstanceDataTileStride * TileId": [675],
+                            "RotationScale": [1146],
+                            "Translation": [1147],
+                            "InstanceData.LocalToWorld": [1164]
+                        },
+                        "scope": "Correlación de layout con el código local de UE 5.8."
+                    }
+                }
+            },
+            "parameters": ["SV_Position", "SV_InstanceID"]
+        },
+        {
+            "file": "M_PBW_EditMode_Blocks-VS-16184-5eafd375f1764ee3c92bba94c14fa4a19c538351e901a329ededae8f26f9900b.dxil",
+            "bytes": 8664,
+            "sha256": "5eafd375f1764ee3c92bba94c14fa4a19c538351e901a329ededae8f26f9900b",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16184,
+                "groupSha256": "599503dbd7e461aef1b3ab9ef45004b879f7c4773e6db5e7871cb86568564082",
+                "dxilOffsetInGroup": 8105,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapHash": "F22B4333C6D7C0F4000000000000000000000000",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
+                "materialEntrySha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
+                "shaderTypesInMap": ["TBasePassVSFNoLightMapPolicy"],
+                "derivedShaderEvidence": {
+                    "svPositionStores": {
+                        "0": {
+                            "line": 568,
+                            "ssa": 365
+                        },
+                        "1": {
+                            "line": 569,
+                            "ssa": 369
+                        },
+                        "2": {
+                            "line": 570,
+                            "ssa": 373
+                        },
+                        "3": {
+                            "line": 571,
+                            "ssa": 377
+                        }
+                    },
+                    "instanceSceneDataResourceSlot": "t3",
+                    "instanceDataReadsReachingSvPosition": {
+                        "1": {
+                            "ssa": 107,
+                            "line": 291,
+                            "indexSsa": 106,
+                            "address": "add i32 %86, %105",
+                            "tileShiftSsa": 82
+                        },
+                        "2": {
+                            "ssa": 118,
+                            "line": 302,
+                            "indexSsa": 117,
+                            "address": "add i32 %86, %116",
+                            "tileShiftSsa": 82
+                        }
+                    },
+                    "packedSceneResourceBindings": [
+                        {
+                            "token": "01000303",
+                            "uniformBufferIndex": 1,
+                            "uniformBufferResourceIndex": 3
+                        }
+                    ],
+                    "rhiShaderPrefixSha256": "05dd746eabc487c17203c18a7f000304c812244bde48eb2810e5ed48570fb6e4",
+                    "rhiPrefixOffsetInGroup": 7877,
+                    "engineSourceCorrelation": {
+                        "path": "C:/Program Files/Epic Games/UE_5.8/Engine/Shaders/Private/SceneData.ush",
+                        "sha256": "6b1ad8354a386c17cc516cf45dcaddfab7724750234291ba8bffdc610d433aa0",
+                        "engineReferenceLines": {
+                            "return SceneData.InstanceDataTileStride * TileId": [675],
+                            "RotationScale": [1146],
+                            "Translation": [1147],
+                            "InstanceData.LocalToWorld": [1164]
+                        },
+                        "scope": "Correlación de layout con el código local de UE 5.8."
+                    }
+                }
+            },
+            "parameters": ["SV_Position", "SV_InstanceID"]
+        },
+        {
+            "file": "PlayerBuiltWall_BluePrintShader-VS-715-992de045a61fae2fd1acfdb59e348b4019b5ab560ef76e559afca94dc37ce834.dxil",
+            "bytes": 19364,
+            "sha256": "992de045a61fae2fd1acfdb59e348b4019b5ab560ef76e559afca94dc37ce834",
+            "status": "verified_43_10_original_bytes",
+            "parameters": ["View.GameTime", "code_JonsDanceTime", "SV_Position", "TEXCOORD7"],
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 715,
+                "groupSha256": "25ea2074708f6a9caedd44f91b7aadf5f3e8f05f4129a51ff2c0975aba86bb4b",
+                "dxilOffsetInGroup": 32228,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapId": 67,
+                "shaderMapHash": "84055B5D3C15DC09000000000000000000000000",
+                "shaderCatalogHash": "BDC8ED0617F31175000000000000000000000000",
+                "shaderType": "TBasePassVSFNoLightMapPolicy",
+                "vertexFactory": "FLocalVertexFactory",
+                "materialArchivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Walls/PlayerBuiltWall_BluePrintShader.uasset",
+                "materialEntrySha256": "5a23bbc9c0e89fa52267369c726f3d1c9fc779e5fc931f90ff1da3a35093217e",
+                "derivedShaderEvidence": {
+                    "vertexShaderIndex": 715,
+                    "associatedPixelShaderIndex": 714,
+                    "shaderMapHash": "84055B5D3C15DC09000000000000000000000000",
+                    "clock": "View[170].z (View.GameTime)",
+                    "angularFrequency": 6.2831854820251465,
+                    "frequencyOperandHex": "401921FB60000000",
+                    "scale": 0.05025000125169754,
+                    "scaleOperandHex": "3FA9BA5E40000000",
+                    "radialFactor": -0.12800000607967377,
+                    "verticalFactor": 0.125,
+                    "primitiveGate": {
+                        "parameter": "code_JonsDanceTime",
+                        "slot": 7,
+                        "serializedInstanceOverride": 0.0
+                    },
+                    "dependentVertexOutputs": {
+                        "SV_Position": {
+                            "0": 848,
+                            "1": 852,
+                            "2": 856,
+                            "3": 860
+                        },
+                        "TEXCOORD7": {
+                            "0": 1750,
+                            "1": 1751,
+                            "2": 1752,
+                            "3": 1753
+                        }
+                    },
+                    "unchangedTemporalInput": "TEXCOORD0 texture coordinates have no explicit dependency on this sine.",
+                    "ordinaryPixelAlphaDepthInputs": [
+                        [20, "x"],
+                        [21, "y"],
+                        [22, "z"],
+                        [23, "w"]
+                    ],
+                    "scope": "Time-dependent geometry can alter the pixel depth and intersection fade. The pixel code has no direct clock read. There is no runtime evidence that editing sets this primitive parameter or activates this deformation."
+                }
+            }
+        },
+        {
+            "file": "Wood_lvl1_BluePrint_Mobile-VS-16692-f2ff13ea0c0347bbb28022900c853f9edfcbf157bc1bb124bf21f4fce14ae94e.dxil",
+            "bytes": 19404,
+            "sha256": "f2ff13ea0c0347bbb28022900c853f9edfcbf157bc1bb124bf21f4fce14ae94e",
+            "status": "verified_43_10_original_bytes",
+            "parameters": ["View.GameTime", "code_JonsDanceTime", "SV_Position", "TEXCOORD7"],
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 16692,
+                "groupSha256": "c6204e5e62c9af0a46155d6955ca4b64f424753245f42369bf298e146e83dd21",
+                "dxilOffsetInGroup": 32072,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapId": 1762,
+                "shaderMapHash": "2995311504DEB2FD000000000000000000000000",
+                "shaderCatalogHash": "B937375AF20787BD000000000000000000000000",
+                "shaderType": "TBasePassVSFNoLightMapPolicy",
+                "vertexFactory": "FLocalVertexFactory",
+                "materialArchivePath": "FortniteGame/Content/Packages/PBW/Wood/Materials/Wood_lvl1_BluePrint_Mobile.uasset",
+                "materialEntrySha256": "c70033f416a41459dd50c411edce1a00ce1871ae550a4cfdd4f6e0b74b689d53",
+                "derivedShaderEvidence": {
+                    "vertexShaderIndex": 16692,
+                    "associatedPixelShaderIndex": 16691,
+                    "shaderMapHash": "2995311504DEB2FD000000000000000000000000",
+                    "clock": "View[170].z (View.GameTime)",
+                    "angularFrequency": 6.2831854820251465,
+                    "frequencyOperandHex": "401921FB60000000",
+                    "scale": 0.05025000125169754,
+                    "scaleOperandHex": "3FA9BA5E40000000",
+                    "radialFactor": -0.12800000607967377,
+                    "verticalFactor": 0.125,
+                    "primitiveGate": {
+                        "parameter": "code_JonsDanceTime",
+                        "slot": 7,
+                        "serializedInstanceOverride": 0.0
+                    },
+                    "dependentVertexOutputs": {
+                        "SV_Position": {
+                            "0": 853,
+                            "1": 857,
+                            "2": 861,
+                            "3": 865
+                        },
+                        "TEXCOORD7": {
+                            "0": 1755,
+                            "1": 1756,
+                            "2": 1757,
+                            "3": 1758
+                        }
+                    },
+                    "unchangedTemporalInput": "TEXCOORD0 texture coordinates have no explicit dependency on this sine.",
+                    "ordinaryPixelAlphaDepthInputs": [
+                        [20, "x"],
+                        [21, "y"],
+                        [22, "z"],
+                        [23, "w"]
+                    ],
+                    "scope": "Time-dependent geometry can alter the pixel depth and intersection fade. The pixel code has no direct clock read. There is no runtime evidence that editing sets this primitive parameter or activates this deformation."
+                }
+            }
+        },
+        {
+            "file": "Wood_lvl1_Wall-97b43f72b9cf7299d5328a55fe8955c123274efa99fcc197f5ae01bf7e2d7d7b.dxil",
+            "bytes": 13028,
+            "sha256": "97b43f72b9cf7299d5328a55fe8955c123274efa99fcc197f5ae01bf7e2d7d7b",
+            "status": "verified_43_10_original_bytes",
+            "parameters": ["BG Grid Speed", "BG Grid Brightness"],
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_SM6-PCD3D_SM6.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 6021,
+                "groupSha256": "6e3d58decfa43bbab5436277f777581812f2fa565f717c5020aaed6d065ced84",
+                "dxilOffsetInGroup": 137137,
+                "shaderPlatform": "SP_PCD3D_SM6",
+                "shaderMapId": 566,
+                "shaderMapHash": "C4499113A007D155000000000000000000000000",
+                "shaderCatalogHash": "71E5D08967C8D64A000000000000000000000000",
+                "shaderType": "TBasePassPSFNoLightMapPolicy",
+                "vertexFactory": "FLocalVertexFactory",
+                "materialArchivePath": "FortniteGame/Content/Packages/PBW/Wood/Materials/Wood_lvl1_Wall.uasset",
+                "materialEntrySha256": "7d7a450ab0563a09890584f702d06c91f161dba350a880fed524c7748cfee498",
+                "derivedShaderEvidence": {
+                    "verifiedUniforms": {
+                        "BG Grid Speed": {
+                            "default": 0.6,
+                            "bufferFloatOffset": 27
+                        },
+                        "BG Grid Brightness": {
+                            "default": 4.0,
+                            "bufferFloatOffset": 24
+                        }
+                    },
+                    "pixelShaderIndex": 6021,
+                    "shaderMapHash": "C4499113A007D155000000000000000000000000",
+                    "outputs": "The time term contributes to the deferred BaseColor and G-buffer channels. SV_Target0.a is constant zero in this pass.",
+                    "periodicGBufferAlphaOutputs": [
+                        {
+                            "target": 3,
+                            "row": 0,
+                            "value": 855,
+                            "line": 1213
+                        }
+                    ],
+                    "scope": "The input is a background-grid brightness calculation in the deferred opaque pass."
+                }
+            }
+        },
+        {
+            "file": "EditTiles-ES31-5-899483b219e1e79d550dbfe2451a2f65084ebf28c7578dfff76e74730b90089a.dxbc",
+            "bytes": 4708,
+            "sha256": "899483b219e1e79d550dbfe2451a2f65084ebf28c7578dfff76e74730b90089a",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 5,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "groupSha256": "3f5a43aba60493f007c2f14f3d1f117ddda557532db658df3d32a703a3793ca9",
+                "dxilOffsetInGroup": 152,
+                "materialMapReferences": [
+                    {
+                        "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                        "packageSha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                        "shaderMapHash": "F7BC35A084FB94FF000000000000000000000000",
+                        "shaderType": "TMobileBasePassVSFNoLightMapPolicy",
+                        "shaderCatalogHash": "772DEC68B8CA1308000000000000000000000000"
+                    },
+                    {
+                        "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
+                        "packageSha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
+                        "shaderMapHash": "67549F084EFDC784000000000000000000000000",
+                        "shaderType": "TMobileBasePassVSFNoLightMapPolicy",
+                        "shaderCatalogHash": "772DEC68B8CA1308000000000000000000000000"
+                    }
+                ],
+                "derivedShaderEvidence": {
+                    "program": 5,
+                    "sha256": "899483b219e1e79d550dbfe2451a2f65084ebf28c7578dfff76e74730b90089a",
+                    "catalogueHash": "772DEC68B8CA1308000000000000000000000000",
+                    "sharedBy": ["MGreen", "M_PBW_EditMode_Blocks"],
+                    "constantBuffers": ["CB0", "CB1"],
+                    "transformPackedBuffer": "t1"
+                }
+            }
+        },
+        {
+            "file": "EditTiles-ES31-4276-cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6.dxbc",
+            "bytes": 2304,
+            "sha256": "cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 4276,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "groupSha256": "9d9f069990f0920b1342a58bafbae4fe7cad9c30ad808f4d0eeedacf1bed631c",
+                "dxilOffsetInGroup": 160,
+                "materialMapReferences": [
+                    {
+                        "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
+                        "packageSha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
+                        "shaderMapHash": "67549F084EFDC784000000000000000000000000",
+                        "shaderType": "TMobileBasePassPSFNoLightMapPolicy",
+                        "shaderCatalogHash": "7C4D4AA2F545C0B3000000000000000000000000"
+                    }
+                ],
+                "derivedShaderEvidence": {
+                    "platform": "SP_PCD3D_ES3_1",
+                    "programIndex": 4276,
+                    "sha256": "cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6",
+                    "preshaderDepthCapOperand": 65500.0,
+                    "preshaderDepthCapOperandFloat32Hex": "00dc7f47",
+                    "preshaderDepthCapOpHex": "8208002900dc7f47",
+                    "materialRegisters": {
+                        "cb1[2].x": "pixel-depth clamp ceiling",
+                        "cb1[2].y": "fade inverse from FadeDistance",
+                        "cb1[2].z": "Opacity-Intersecting",
+                        "cb1[2].w": "reciprocal of CustomDepthDivisor",
+                        "cb1[3].w": "OpacityB"
+                    },
+                    "fadeNormalizerFloat32Hex": "acc52737",
+                    "alphaExpression": "saturate(lerp(Opacity-Intersecting, OpacityB, saturate((SceneDepth - min(PixelDepth, cb1[2].x)) * FadeInv)) * saturate(CustomDepth * CustomInv))",
+                    "diffuseFirstReadOccursAfterAlphaStore": true,
+                    "scope": "Original PC ES3.1 pixel permutation. Selection of the effective rendering permutation during manual editing has not been observed."
+                }
+            }
+        },
+        {
+            "file": "EditTiles-ES31-8061-4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a.dxbc",
+            "bytes": 1192,
+            "sha256": "4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_shader_bytes",
+                "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-PCD3D_ES31-PCD3D_ES3_1.ushaderbytecode",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "index": 8061,
+                "shaderPlatform": "SP_PCD3D_ES3_1",
+                "groupSha256": "6b6a2dfa663f4c3ffebd523f2ca541ba1bd8f7404d494ed6dc158defbf0f6137",
+                "dxilOffsetInGroup": 120,
+                "materialMapReferences": [
+                    {
+                        "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                        "packageSha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                        "shaderMapHash": "F7BC35A084FB94FF000000000000000000000000",
+                        "shaderType": "TMobileBasePassPSFNoLightMapPolicy",
+                        "shaderCatalogHash": "0CB6E0392C448D2E000000000000000000000000"
+                    }
+                ],
+                "derivedShaderEvidence": {
+                    "program": 8061,
+                    "sha256": "4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a",
+                    "diffuseRegister": "t0",
+                    "samplerRegister": "s0",
+                    "inputUvRegister": "v2.xy"
+                }
+            }
+        }
+    ],
+    "childManifests": []
+}

@@ -1,0 +1,472 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "sources": {
+        "decodedMeshReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/asset-runtime-crossrefs/wall-geometry/wall-grid-shapes-43.10.json",
+            "sha256": "995f07f51b55118835ce4211ef2b8123bed36500cfdf13d30d79cee7fd1f99ef"
+        },
+        "floorActorReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/wall-support-pista/original-43.10.json",
+            "sha256": "4ee69aad8874f5edb8d5154697840861f8fc4ce77d569c1f26655914364bbbfb"
+        },
+        "doorActorReport": {
+            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/windows-builds-meta-43/config-decoded.json",
+            "sha256": "cea17317cfa34f4be067857c83ddd59d22edb479876f1e2287cb6a04271069b4"
+        }
+    },
+    "meshes": {
+        "floor": [
+            {
+                "name": "PBW_W1_BalconyD",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "24d127690955815014c4f10e160f985c94f2e4ba2acb3e1dccc69f1cda18d54c",
+                "originalEntryBytes": 48301,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.ubulk",
+                    "FileSize": 196434,
+                    "Sha256": "68cc6e8babd5cf5d4a498ed9600a106cba9acdfd3e6e946ed36570df95af4861"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "BalconyD",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_BalconyD.glb",
+                    "bytes": 191792,
+                    "sha256": "389223aca78b3a63f51ee3471b68eae2e77f1b57b4eba4633820d9a1688f43dd"
+                }
+            },
+            {
+                "name": "PBW_W1_BalconyI",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyI.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "502f7b8d302494b40d3fe73b8d1f199424777f674faacbd3832b4fee55ab794a",
+                "originalEntryBytes": 43326,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyI.ubulk",
+                    "FileSize": 195717,
+                    "Sha256": "02107b69cbda15e9a1b14f7e5d4117b13b83f478b9cd34f353a4b0f7c1741cac"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "BalconyI",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_BalconyI.glb",
+                    "bytes": 172940,
+                    "sha256": "c38ae06734500e4a0103177ca8c30fa4b5b0dc4466f3839e67b26b18255af981"
+                }
+            },
+            {
+                "name": "PBW_W1_BalconyO",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyO.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "b99216cef587f319915bff7383f8459a69b65a415caf370bced971fa76fea737",
+                "originalEntryBytes": 43153,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyO.ubulk",
+                    "FileSize": 121621,
+                    "Sha256": "5fc472552a5c2c057a60b5a2b34028cc23e24592cf7b92963d6a31c30e7e18f0"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "BalconyO",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_BalconyO.glb",
+                    "bytes": 124696,
+                    "sha256": "0943da0640b4516c037d59b3f117e43d5b777e8500060a590f98f338caae2b0f"
+                }
+            },
+            {
+                "name": "PBW_W1_BalconyS",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyS.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "fd0e2ad619b15f1bf13d3f4253e453601d51505c3b942c782267a799d1cc888a",
+                "originalEntryBytes": 36693,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyS.ubulk",
+                    "FileSize": 117732,
+                    "Sha256": "866394325b33e9aadf1f63d93fad10aa535047831e348d79d65754cb693ee348"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "BalconyS",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_BalconyS.glb",
+                    "bytes": 116932,
+                    "sha256": "8a6863ad9b1ba04034dc5df1fc5218627963c8d1c7b036bc70cea8099fcf5e43"
+                }
+            }
+        ],
+        "ramp": [
+            {
+                "name": "PBW_W1_StairF",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "8b58b8eed453c2cc7163ad067ce54d1832659b4e0fc6452ea50d3446af35f48d",
+                "originalEntryBytes": 31625,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.ubulk",
+                    "FileSize": 315270,
+                    "Sha256": "36577f8929a28dae89505cb38cc3fb32f5eaaaa8ce894d81ea1592c5474e7fb2"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "StairF",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_StairF.glb",
+                    "bytes": 246108,
+                    "sha256": "a23f62d777e39026cf217b42097596f5466014e1a6616967afa4cc32bf1d6610"
+                }
+            },
+            {
+                "name": "PBW_W1_StairR",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairR.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "253cf33d82e2e62f48f9d295cbb459761e48a5c2e8901ad311fcd128fe13c14d",
+                "originalEntryBytes": 40277,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairR.ubulk",
+                    "FileSize": 560023,
+                    "Sha256": "d678832bc34872469aa226dc6c55bd9111165dd5a7782d5cc82902734d708ae6"
+                },
+                "materials": ["/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static"],
+                "collisionLookup": "StairR",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_StairR.glb",
+                    "bytes": 412740,
+                    "sha256": "9a33ad64ef85af4c9a0d9cffcd0fe1db7e6adda9f69c2a670eed7e80347166ef"
+                }
+            },
+            {
+                "name": "PBW_W1_StairT",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairT.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "95de8684ab91d2db297ab8fbb8358cef5d209f86091592d6a0608f8faf109840",
+                "originalEntryBytes": 40521,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairT.ubulk",
+                    "FileSize": 354077,
+                    "Sha256": "f8a05cd10535842a0458491d444b25edff7f16fc5482571bde657deb54ec82ad"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "StairT",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_StairT.glb",
+                    "bytes": 319960,
+                    "sha256": "4da904328bdcc1fa208e7f25a97cfb0ace4ecb63f61f394c43cb80ffb371dbe9"
+                }
+            }
+        ],
+        "cone": [
+            {
+                "name": "PBW_W1_RoofD",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofD.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "e299b9b0c3129d4df5170cb969776b9b8734ed77dd20c12681cf52f7d8fc5778",
+                "originalEntryBytes": 31772,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofD.ubulk",
+                    "FileSize": 278545,
+                    "Sha256": "ba5ed0ada9ab387bc9c4b1b6c2e7d4217c890d1fd42f3d4e1a3783ec14737e09"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "RoofD",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_RoofD.glb",
+                    "bytes": 205920,
+                    "sha256": "fe04acbf07ea63b4f37e856496a31ecfcf9aa1405c1c5b48275a7de485f3e807"
+                }
+            },
+            {
+                "name": "PBW_W1_RoofI",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofI.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "c7c926e2ac914e95644656a35cfdd801d5d0e9c5e17c8f7c0acf92e9d81d754e",
+                "originalEntryBytes": 40132,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofI.ubulk",
+                    "FileSize": 263980,
+                    "Sha256": "7be8569d4599f453c32ed4fd2dbbac993d3bd162628c2061af6c7fe312ca0353"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "RoofI",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_RoofI.glb",
+                    "bytes": 225668,
+                    "sha256": "306697d439435472fcc0c229ae4b945d7be37df79648319db12f52947856a50c"
+                }
+            },
+            {
+                "name": "PBW_W1_RoofO",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofO.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "8fc262079f90403e668d6398c463b31ec9627071844711a8e7f37ad018ebecfa",
+                "originalEntryBytes": 37856,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofO.ubulk",
+                    "FileSize": 287572,
+                    "Sha256": "6a5e99f83856c9ae235e14e69f5a4b31a8a630baec4d31962ab67dd4e3030525"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "RoofO",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_RoofO.glb",
+                    "bytes": 238480,
+                    "sha256": "e1eebcc3ae91fc8b54a97563192f32771edbc8c406ea00b7633aeb5d87eadcad"
+                }
+            },
+            {
+                "name": "PBW_W1_RoofS",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "fe826d5e2b421f3ead7cc3bdbe09aec632a7e26434f7af911b7a637dd102107f",
+                "originalEntryBytes": 45481,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.ubulk",
+                    "FileSize": 186971,
+                    "Sha256": "44e56116a60db19e3abd0f1ae5240faa9dc76d2bdb2c561b8cca800ce9d0f198"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "RoofS",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_RoofS.glb",
+                    "bytes": 158884,
+                    "sha256": "ccf584b8617d8c69544a36c87975560f0ceaad5b4b776432a72ab12897c85673"
+                }
+            }
+        ],
+        "wallDoor": [
+            {
+                "name": "PBW_W1_Door",
+                "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "originalEntrySha256": "42953849b6299ccdaed728550ab571e364ee53afaab13dd8830b8c8f471cb2f8",
+                "originalEntryBytes": 33445,
+                "renderBulkSource": {
+                    "Path": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.ubulk",
+                    "FileSize": 104106,
+                    "Sha256": "73c9e70c070cbdfd0c68051d0ef09f8d21b06e5cfb2c48775e1b4ed15b62c72b"
+                },
+                "materials": [
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door_Static",
+                    "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static_mobile"
+                ],
+                "collisionLookup": "Door",
+                "verifiedViewerExport": {
+                    "file": "PBW_W1_Door.glb",
+                    "bytes": 116544,
+                    "sha256": "acf70b5a8d0f2ec07e2d15a5fd782031db9cd3f1afc6bb18ea749985770aa7aa"
+                }
+            }
+        ]
+    },
+    "floorActorPatterns": [
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.uasset",
+            "exportName": "Default__PBWA_W1_Floor_C",
+            "StaticMesh": {
+                "ObjectName": "StaticMesh'PBW_W1_Floor'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.1"
+            },
+            "EditModePatternData": {
+                "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_Floor'",
+                "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_Floor.0"
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_BalconyD.uasset",
+            "exportName": "Default__PBWA_W1_BalconyD_C",
+            "StaticMesh": {
+                "ObjectName": "StaticMesh'PBW_W1_BalconyD'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.1"
+            },
+            "EditModePatternData": {
+                "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_BalconyD'",
+                "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyD.0"
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_BalconyI.uasset",
+            "exportName": "Default__PBWA_W1_BalconyI_C",
+            "StaticMesh": {
+                "ObjectName": "StaticMesh'PBW_W1_BalconyI'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyI.1"
+            },
+            "EditModePatternData": {
+                "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_BalconyL'",
+                "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyL.0"
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_BalconyO.uasset",
+            "exportName": "Default__PBWA_W1_BalconyO_C",
+            "StaticMesh": {
+                "ObjectName": "StaticMesh'PBW_W1_BalconyO'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyO.1"
+            },
+            "EditModePatternData": {
+                "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_BalconyO'",
+                "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyO.0"
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_BalconyS.uasset",
+            "exportName": "Default__PBWA_W1_BalconyS_C",
+            "StaticMesh": {
+                "ObjectName": "StaticMesh'PBW_W1_BalconyS'",
+                "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyS.1"
+            },
+            "EditModePatternData": {
+                "ObjectName": "BuildingEditModeMetadata_Floor'EMP_Floor_BalconyS'",
+                "ObjectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyS.0"
+            }
+        }
+    ],
+    "doorActorDefaults": [
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_DoorC.uasset",
+            "exportName": "Default__PBWA_W1_DoorC_C",
+            "serializedProperties": {
+                "StaticMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_DoorC'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_DoorC.1"
+                },
+                "DoorMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.1"
+                },
+                "DoorOffset": {
+                    "X": -72.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                },
+                "DoorAnimatingMaterial": {
+                    "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door.0"
+                }
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_DoorS.uasset",
+            "exportName": "Default__PBWA_W1_DoorS_C",
+            "serializedProperties": {
+                "StaticMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_DoorS'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_DoorS.2"
+                },
+                "DoorMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.1"
+                },
+                "DoorOffset": {
+                    "X": -200.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                },
+                "DoorAnimatingMaterial": {
+                    "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door.0"
+                }
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_DoorSide.uasset",
+            "exportName": "Default__PBWA_W1_DoorSide_C",
+            "serializedProperties": {
+                "StaticMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_DoorSide'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_DoorSide.1"
+                },
+                "DoorMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.1"
+                },
+                "DoorOffset": {
+                    "X": -200.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                },
+                "DoorAnimatingMaterial": {
+                    "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door.0"
+                }
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_HalfWallDoor.uasset",
+            "exportName": "Default__PBWA_W1_HalfWallDoor_C",
+            "serializedProperties": {
+                "StaticMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_HalfWallDoor'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_HalfWallDoor.1"
+                },
+                "DoorMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.1"
+                },
+                "DoorOffset": {
+                    "X": -72.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                },
+                "DoorAnimatingMaterial": {
+                    "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door.0"
+                }
+            }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_HalfWallDoorS.uasset",
+            "exportName": "Default__PBWA_W1_HalfWallDoorS_C",
+            "serializedProperties": {
+                "StaticMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_HalfWallDoorS'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_HalfWallDoorS.1"
+                },
+                "DoorMesh": {
+                    "ObjectName": "StaticMesh'PBW_W1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.1"
+                },
+                "DoorOffset": {
+                    "X": -200.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                },
+                "DoorAnimatingMaterial": {
+                    "ObjectName": "MaterialInstanceConstant'Wood_lvl1_Door'",
+                    "ObjectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Door.0"
+                }
+            }
+        }
+    ],
+    "audit": {
+        "renderBulkSource": "Entry and bulk SHA-256 matched against the Windows 43.10 archive. The viewer uses Fortnite Porting/CUE4Parse GLB conversions at the highest conventional LOD with the serialized mobile minimum LOD field enabled.",
+        "collisionSource": "Asset-local cooked convex hulls in provenance.json#wallCollisionStudy. Door hull is the separate leaf; DoorOffset is the serialized actor default.",
+        "viewerUse": "Wooden render meshes use the gallery material. The door leaf uses Wood_lvl1_Door_Static source texture bindings and the serialized actor leaf offset."
+    }
+}

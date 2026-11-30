@@ -1,0 +1,49 @@
+{
+    "build": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "patterns": {
+        "Floor": {
+            "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_Floor.uasset",
+            "originalEntrySha256": "b195928b03580b86f6bcb5dcf2dc99384f4567da59681c33090a549edd91bfda",
+            "originalEntryBytes": 478,
+            "exportName": "EMP_Floor_Floor",
+            "serializedProperties": {}
+        },
+        "BalconyD": {
+            "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyD.uasset",
+            "originalEntrySha256": "9ede061bf60588a8809dfc340ff47885a6e834155818d2b9361e4d01644e1210",
+            "originalEntryBytes": 565,
+            "exportName": "EMP_Floor_BalconyD",
+            "serializedProperties": {
+                "TileData": ["BTV_Active", "BTV_Inactive", "BTV_Inactive", "BTV_Active"]
+            }
+        },
+        "BalconyI": {
+            "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyL.uasset",
+            "originalEntrySha256": "f512d7864a206fc51bddab0a543abebcea4c87abcef15d2287cf5a55241adb58",
+            "originalEntryBytes": 565,
+            "exportName": "EMP_Floor_BalconyL",
+            "serializedProperties": {
+                "TileData": ["BTV_Active", "BTV_Inactive", "BTV_Active", "BTV_Active"]
+            }
+        },
+        "BalconyO": {
+            "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyO.uasset",
+            "originalEntrySha256": "1ddd121c7cd57c50f236199444ae196f86c6a2ee6d88ddc6dd09bec7d8d6cf93",
+            "originalEntryBytes": 565,
+            "exportName": "EMP_Floor_BalconyO",
+            "serializedProperties": {
+                "TileData": ["BTV_Inactive", "BTV_Inactive", "BTV_Active", "BTV_Inactive"]
+            }
+        },
+        "BalconyS": {
+            "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyS.uasset",
+            "originalEntrySha256": "0a771a06289b6bc00daf262c15ad2890d15fb28cc8ae8c6442a0aa2e2360f5db",
+            "originalEntryBytes": 565,
+            "exportName": "EMP_Floor_BalconyS",
+            "serializedProperties": {
+                "TileData": ["BTV_Inactive", "BTV_Inactive", "BTV_Active", "BTV_Active"]
+            }
+        }
+    },
+    "viewerMapping": "The intact Floor actor is the zero-selection state. In each authored variant, Inactive bits mark selected tiles. Quarter-turns share the original 512 cm footprint; the BalconyI mesh references BalconyL metadata."
+}

@@ -1,467 +1,1181 @@
 {
-  "schemaVersion": 1,
-  "folder": "src/app/builds/edit-mode",
-  "entries": [
-    {
-      "file": "BlueprintTest1.png",
-      "bytes": 14429,
-      "sha256": "e72a372d09f9eb54ce010fa5e5368099cb856217976bfa5f8a2827d6d7293c8c",
-      "status": "existing_derivative_with_package_candidate",
-      "recordCandidates": [
+    "schemaVersion": 1,
+    "folder": "src/app/builds/edit-mode",
+    "entries": [
         {
-          "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.uasset",
-          "kind": "paquete",
-          "dumpLine": 152,
-          "dumpByteOffset": 266589,
-          "dumpRowBytes": 2221,
-          "dumpRowSha256": "1364705f6593c0e7f426811e3dea5bb70b6c49cd28b4087901b9c786b9666064",
-          "objectFields": [
-            {
-              "name": "BlueprintTest1",
-              "type": "Texture2D",
-              "package": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTest1",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid"
-              ]
-            }
-          ]
-        }
-      ],
-      "matchesThreeJsBytes": [],
-      "existingIntermediateExports": [
-        {
-          "path": "C:\\Users\\Administrator\\Desktop\\fortnite port\\Game\\Packages\\DS_Fortnite_Mesh\\BlueprintTest1.png",
-          "bytes": 14429,
-          "sha256": "e72a372d09f9eb54ce010fa5e5368099cb856217976bfa5f8a2827d6d7293c8c",
-          "bytesMatchLocalFile": true
+            "status": "local_project_or_tooling",
+            "file": "edit-grid-placement.ts",
+            "bytes": 2047,
+            "sha256": "b4dfc72b3910ce38e2cd94d2a3fac85aaa68cb269785d3f539c73ca94b719a0b",
+            "currentViewerBehavior": "Viewer alignment of source components. All grids center on the 512 cm footprint and retain source spacing. Cone slab bottoms contact the RoofC collision base. Floor slabs and ramp tiles finish flush at the Floor surface and the StairW low rim, respectively.",
+            "parameters": [
+                "Source edit-cell dimensions and scale from rampAndConeEditStudy",
+                "Windows 43.10 cooked collision from wallCollisionStudy"
+            ]
         },
         {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\edit-material\\BlueprintTest1.png",
-          "bytes": 14429,
-          "sha256": "e72a372d09f9eb54ce010fa5e5368099cb856217976bfa5f8a2827d6d7293c8c",
-          "bytesMatchLocalFile": true
-        }
-      ]
-    },
-    {
-      "file": "BlueprintTestX.png",
-      "bytes": 14902,
-      "sha256": "30b96d11ed7c09cc2155b0ae77aedb3456c1bb3932b09b8516dc0f8abea2963d",
-      "status": "existing_derivative_with_package_candidate",
-      "recordCandidates": [
-        {
-          "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.uasset",
-          "kind": "paquete",
-          "dumpLine": 154,
-          "dumpByteOffset": 268939,
-          "dumpRowBytes": 2221,
-          "dumpRowSha256": "9fd991bb2e162a1a7f77c89d23effae0166cfaeaf7c67e80aad5290d03cbdf29",
-          "objectFields": [
-            {
-              "name": "BlueprintTestX",
-              "type": "Texture2D",
-              "package": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTestX",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid"
-              ]
-            }
-          ]
-        }
-      ],
-      "matchesThreeJsBytes": [],
-      "existingIntermediateExports": [
-        {
-          "path": "C:\\Users\\Administrator\\Desktop\\fortnite port\\Game\\Packages\\DS_Fortnite_Mesh\\BlueprintTestX.png",
-          "bytes": 14902,
-          "sha256": "30b96d11ed7c09cc2155b0ae77aedb3456c1bb3932b09b8516dc0f8abea2963d",
-          "bytesMatchLocalFile": true
+            "file": "horizontal-edit.ts",
+            "status": "local_project_or_tooling",
+            "bytes": 8407,
+            "sha256": "eaed3c8e7f587194c5cb15fddf31fa95afb4712afcae1a4da2e634c4dab10c97",
+            "currentViewerBehavior": "The shared local cone and floor editor previews source masks and rotations. Commits on release and resets on downward wheel. The committed collision stays in place during preview.",
+            "parameters": [
+                "Original cone and floor pattern records and authored wood meshes",
+                "Cooked collision for entering edit",
+                "Two-second opacity curve and Android cone selected-cell displacement"
+            ]
         },
         {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\edit-material\\BlueprintTestX.png",
-          "bytes": 14902,
-          "sha256": "30b96d11ed7c09cc2155b0ae77aedb3456c1bb3932b09b8516dc0f8abea2963d",
-          "bytesMatchLocalFile": true
-        }
-      ]
-    },
-    {
-      "file": "M_PBW_EditMode.json",
-      "bytes": 4931,
-      "sha256": "ef7dd567345d4d687b59abd8d7a4ec26d46842ca5b1c241a47560888282acdbd",
-      "status": "content_matches_dump",
-      "recordCandidates": [
-        {
-          "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode.uasset",
-          "kind": "paquete",
-          "dumpLine": 160,
-          "dumpByteOffset": 284709,
-          "dumpRowBytes": 3349,
-          "dumpRowSha256": "bc5f966a90c0e74fd38ccb5124e237d6a2eb9e4a85d7083e10109f4cc2881cec",
-          "objectFields": [
-            {
-              "name": "M_PBW_EditMode",
-              "type": "Material",
-              "package": "/Game/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode",
-              "exportFields": [
-                "CachedExpressionData",
-                "Class",
-                "Flags",
-                "LoadedMaterialResources",
-                "Name",
-                "Package",
-                "Properties",
-                "Type"
-              ],
-              "propertyNames": [
-                "PixelDepthOffsetMode",
-                "ReferencedDefaultTextures",
-                "StateId",
-                "TranslucencyLightingMode",
-                "bCanMaskedBeAssumedOpaque",
-                "bIncludedInBaseGame"
-              ]
+            "file": "BlueprintTest1.png",
+            "bytes": 16879,
+            "sha256": "0a54c59f4959f3f3d82ad2b443ec4edf425f17155356464c716f54b749546bf4",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_exact_mip_export",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "3a742d1e36713824c4f0a00edfea01840d96a5e4a6c0633c5448d0dd08f85bd9",
+                "exportIndex": 0,
+                "comparisonExportSha256": "0a54c59f4959f3f3d82ad2b443ec4edf425f17155356464c716f54b749546bf4",
+                "sourceMip": {
+                    "index": 0,
+                    "width": 256,
+                    "height": 256,
+                    "bulkArchivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.ubulk",
+                    "bulkContainer": "pakchunk0ondemand-WindowsClient_OnDemand.utoc",
+                    "bulkEntrySha256": "5a496381ec066fad55255eaae572ea34db36c133fc9e1e0cd3175c79a1559c9f",
+                    "offset": 0,
+                    "bytes": 32768,
+                    "mipSha256": "60d1ad901364b70acff35ac2c1350ca338b1dc4019b8babfcf7299210ca29e5e",
+                    "derivedOriginalBlockFacts": {
+                        "bc1BlockCount": 4096,
+                        "bc1ThreeColorModeBlockCount": 322,
+                        "bc1TransparentIndexCount": 0
+                    }
+                },
+                "decodedTexelFacts": {
+                    "opaque": 65536,
+                    "neutralRGB": 0,
+                    "distinctRGBA": 370,
+                    "redCodeRange": [24, 214]
+                }
             }
-          ]
-        }
-      ],
-      "objectsInLocalFile": [
-        {
-          "name": "M_PBW_EditMode",
-          "type": "Material",
-          "package": "/Game/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode",
-          "exportFields": [
-            "CachedExpressionData",
-            "Class",
-            "Flags",
-            "LoadedMaterialResources",
-            "Name",
-            "Package",
-            "Properties",
-            "Type"
-          ],
-          "propertyNames": [
-            "PixelDepthOffsetMode",
-            "ReferencedDefaultTextures",
-            "StateId",
-            "TranslucencyLightingMode",
-            "bCanMaskedBeAssumedOpaque",
-            "bIncludedInBaseGame"
-          ]
-        }
-      ],
-      "existingRawExport": {
-        "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\edit-material\\M_PBW_EditMode.uasset",
-        "bytes": 10306,
-        "sha256": "444717237b264638da13f24c1521bf83135f9fdff0eef5bf32e3c0323eac4a65",
-        "linkage": "same basename in historical exporter output"
-      }
-    },
-    {
-      "file": "M_PBW_EditMode_Blocks.json",
-      "bytes": 5958,
-      "sha256": "2c58d4617ca37a03bf3f505ab510eaa584305a3119b3c355c96bc61885c490b4",
-      "status": "content_matches_dump",
-      "recordCandidates": [
-        {
-          "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
-          "kind": "paquete",
-          "dumpLine": 161,
-          "dumpByteOffset": 288058,
-          "dumpRowBytes": 4021,
-          "dumpRowSha256": "8a26d8815be76069c9da95c6b7be9f6e09f521ddf83244568eb8c770e2ab3522",
-          "objectFields": [
-            {
-              "name": "M_PBW_EditMode_Blocks",
-              "type": "Material",
-              "package": "/Game/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks",
-              "exportFields": [
-                "CachedExpressionData",
-                "Class",
-                "Flags",
-                "LoadedMaterialResources",
-                "Name",
-                "Package",
-                "Properties",
-                "Type"
-              ],
-              "propertyNames": [
-                "BlendMode",
-                "PixelDepthOffsetMode",
-                "ReferencedDefaultTextures",
-                "ShadingModel",
-                "ShadingModels",
-                "StateId",
-                "TextureStreamingData",
-                "TranslucencyLightingMode",
-                "bCanMaskedBeAssumedOpaque",
-                "bDisableDepthTest",
-                "bIncludedInBaseGame",
-                "bUseTranslucencyVertexFog"
-              ]
-            }
-          ]
-        }
-      ],
-      "objectsInLocalFile": [
-        {
-          "name": "M_PBW_EditMode_Blocks",
-          "type": "Material",
-          "package": "/Game/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks",
-          "exportFields": [
-            "CachedExpressionData",
-            "Class",
-            "Flags",
-            "LoadedMaterialResources",
-            "Name",
-            "Package",
-            "Properties",
-            "Type"
-          ],
-          "propertyNames": [
-            "BlendMode",
-            "PixelDepthOffsetMode",
-            "ReferencedDefaultTextures",
-            "ShadingModel",
-            "ShadingModels",
-            "StateId",
-            "TextureStreamingData",
-            "TranslucencyLightingMode",
-            "bCanMaskedBeAssumedOpaque",
-            "bDisableDepthTest",
-            "bIncludedInBaseGame",
-            "bUseTranslucencyVertexFog"
-          ]
-        }
-      ],
-      "existingRawExport": {
-        "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\edit-material\\M_PBW_EditMode_Blocks.uasset",
-        "bytes": 10435,
-        "sha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
-        "linkage": "same basename in historical exporter output"
-      }
-    },
-    {
-      "file": "T_VertGradient.png",
-      "bytes": 186,
-      "sha256": "bfdfab5d621d21e3f184b246d8afc5d9f43acd76c0bf4dbfe8951fad81a9f992",
-      "status": "existing_derivative_with_package_candidate",
-      "recordCandidates": [
-        {
-          "archivePath": "FortniteGame/Content/Global/Textures/Default/Masks_and_Gradients/T_VertGradient.uasset",
-          "kind": "paquete",
-          "dumpLine": 276929,
-          "dumpByteOffset": 2601243085,
-          "dumpRowBytes": 1611,
-          "dumpRowSha256": "7542ba9e04f70b940f06c48880808dfaf2a63e41291845894bd13d519a3f57d7",
-          "objectFields": [
-            {
-              "name": "T_VertGradient",
-              "type": "Texture2D",
-              "package": "/Game/Global/Textures/Default/Masks_and_Gradients/T_VertGradient",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid",
-                "SRGB"
-              ]
-            }
-          ]
         },
         {
-          "archivePath": "FortniteGame/Content/Weapons/WeaponSkins/Textures/T_VertGradient.uasset",
-          "kind": "paquete",
-          "dumpLine": 360586,
-          "dumpByteOffset": 3408061522,
-          "dumpRowBytes": 1631,
-          "dumpRowSha256": "22013c01f959e0d0ebc87307f7bd8068562d0bde2c4d1113e589ad2c99b99086",
-          "objectFields": [
-            {
-              "name": "T_VertGradient",
-              "type": "Texture2D",
-              "package": "/Game/Weapons/WeaponSkins/Textures/T_VertGradient",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LODGroup",
-                "LightingGuid",
-                "SRGB"
-              ]
+            "file": "BlueprintTest1.uasset",
+            "bytes": 3638,
+            "sha256": "3a742d1e36713824c4f0a00edfea01840d96a5e4a6c0633c5448d0dd08f85bd9",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "3a742d1e36713824c4f0a00edfea01840d96a5e4a6c0633c5448d0dd08f85bd9",
+                "packageInspection": {
+                    "cookedPixelFormat": "PF_DXT1",
+                    "propertyLookup": "These overrides are absent in the decoded cooked properties.",
+                    "absentProperties": ["AddressX", "AddressY", "CompressionSettings", "Filter", "LODGroup", "SRGB"],
+                    "decoderDefaults": {
+                        "SRGB": true,
+                        "Filter": "TF_Default",
+                        "CompressionSettings": "TC_Default",
+                        "LODGroup": "TEXTUREGROUP_World",
+                        "addressX": "TA_Wrap",
+                        "addressY": "TA_Wrap"
+                    }
+                },
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "672ed2fcb5244b48b2c80bff24169a04800b6b81",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "69f84506016d1a3500000001",
+                    "tocRecordIndex": 53568,
+                    "tocHashByteOffset": 8134324
+                }
             }
-          ]
         },
         {
-          "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_Rockstar/Skins/Sparkle/Textures/T_VertGradient.uasset",
-          "kind": "paquete",
-          "dumpLine": 638564,
-          "dumpByteOffset": 6799974921,
-          "dumpRowBytes": 1704,
-          "dumpRowSha256": "4adf75ca5c1fd1d60486bb3ed58b489d5ce81a87482bb0e78b2a29f7c2f0bba7",
-          "objectFields": [
-            {
-              "name": "T_VertGradient",
-              "type": "Texture2D",
-              "package": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_Rockstar/Skins/Sparkle/Textures/T_VertGradient",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid"
-              ]
+            "file": "BlueprintTest1.ubulk",
+            "bytes": 40960,
+            "sha256": "5a496381ec066fad55255eaae572ea34db36c133fc9e1e0cd3175c79a1559c9f",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.ubulk",
+                "container": "pakchunk0ondemand-WindowsClient_OnDemand.utoc",
+                "originalEntrySha256": "5a496381ec066fad55255eaae572ea34db36c133fc9e1e0cd3175c79a1559c9f",
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "bb817d6803b45e5326509a0d8d824013955b836c",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0ondemand-WindowsClient.utoc",
+                    "tocSha1": "50431c069285034f3004dfdc8d448d6dd9081667",
+                    "chunkId": "69f84506016d1a3500000002",
+                    "tocRecordIndex": 1194,
+                    "tocHashByteOffset": 1190861
+                }
             }
-          ]
         },
         {
-          "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Weapons/FORT_Melee/Pickaxe_CyborgWarrior/Textures/T_VertGradient.uasset",
-          "kind": "paquete",
-          "dumpLine": 966962,
-          "dumpByteOffset": 11204551463,
-          "dumpRowBytes": 1650,
-          "dumpRowSha256": "609baf857f1aed2a9f55c1abe17ca408bb8c07365b8f17bd9286d161c29df511",
-          "objectFields": [
-            {
-              "name": "T_VertGradient",
-              "type": "Texture2D",
-              "package": "/BRCosmetics/Weapons/FORT_Melee/Pickaxe_CyborgWarrior/Textures/T_VertGradient",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid"
-              ]
+            "file": "BlueprintTestX.png",
+            "bytes": 17450,
+            "sha256": "3e81cb4ad4afa3136c5c2f9818d3903c385ee4e3d01cfcc281547099a8b9942d",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_exact_mip_export",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "6ebd1b0b29f7eb58667085838a2eade50a5acf75c15c493ffaaab462440e4157",
+                "exportIndex": 0,
+                "comparisonExportSha256": "3e81cb4ad4afa3136c5c2f9818d3903c385ee4e3d01cfcc281547099a8b9942d",
+                "sourceMip": {
+                    "index": 0,
+                    "width": 256,
+                    "height": 256,
+                    "bulkArchivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.ubulk",
+                    "bulkContainer": "pakchunk0-WindowsClient.utoc",
+                    "bulkEntrySha256": "6e6d37296775a7a93b602244cdc910fede7d632fbcd36e2bd8ea08702048da6f",
+                    "offset": 0,
+                    "bytes": 32768,
+                    "mipSha256": "9912c3d28193f1113a52959695afcbe94a0cb30dd88be2eb2266c1e90ef318b9",
+                    "derivedOriginalBlockFacts": {
+                        "bc1BlockCount": 4096,
+                        "bc1ThreeColorModeBlockCount": 261,
+                        "bc1TransparentIndexCount": 0
+                    }
+                },
+                "decodedTexelFacts": {
+                    "opaque": 65536,
+                    "neutralRGB": 0,
+                    "distinctRGBA": 284,
+                    "redCodeRange": [0, 214]
+                }
             }
-          ]
         },
         {
-          "archivePath": "FortniteGame/Plugins/GameFeatures/Figment/Figment_S08/Content/Athena/Items/Consumables/Spooky_Mist_Cube/Textures/T_VertGradient.uasset",
-          "kind": "paquete",
-          "dumpLine": 1473737,
-          "dumpByteOffset": 18379937664,
-          "dumpRowBytes": 1660,
-          "dumpRowSha256": "4c161ca8604b9a9ed143ffef2efe9414d678b9207a8b689f6fda2671901a86f9",
-          "objectFields": [
-            {
-              "name": "T_VertGradient",
-              "type": "Texture2D",
-              "package": "/Figment_S08/Athena/Items/Consumables/Spooky_Mist_Cube/Textures/T_VertGradient",
-              "exportFields": [
-                "Class",
-                "FirstMipToSerialize",
-                "Flags",
-                "Mips",
-                "Name",
-                "Package",
-                "PackedData",
-                "PixelFormat",
-                "Properties",
-                "SizeX",
-                "SizeY",
-                "Type"
-              ],
-              "propertyNames": [
-                "ImportedSize",
-                "LightingGuid"
-              ]
+            "file": "M_PBW_EditMode.uasset",
+            "bytes": 10306,
+            "sha256": "444717237b264638da13f24c1521bf83135f9fdff0eef5bf32e3c0323eac4a65",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "444717237b264638da13f24c1521bf83135f9fdff0eef5bf32e3c0323eac4a65",
+                "serializedProperties": {
+                    "ReferencedDefaultTextures": [
+                        {
+                            "ObjectName": "Texture2D'T_VertGradient'",
+                            "ObjectPath": "/Game/Global/Textures/Default/Masks_and_Gradients/T_VertGradient.0"
+                        }
+                    ]
+                },
+                "compiledSm6Defaults": {
+                    "Spec": 0.3,
+                    "Rough": 0.5,
+                    "SelectionColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0,
+                        "Hex": "000000"
+                    },
+                    "EmissiveColor2": {
+                        "R": 0.0,
+                        "G": 0.031944107,
+                        "B": 0.1,
+                        "A": 1.0,
+                        "Hex": "003259"
+                    },
+                    "EmissiveColor": {
+                        "R": 0.0,
+                        "G": 0.063888215,
+                        "B": 0.2,
+                        "A": 1.0,
+                        "Hex": "00477C"
+                    },
+                    "BaseColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 1.0,
+                        "Hex": "000000"
+                    }
+                },
+                "cachedExpressionParameters": {
+                    "Spec": 0.3,
+                    "Rough": 0.5,
+                    "BaseColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 1.0,
+                        "Hex": "000000"
+                    },
+                    "EmissiveColor": {
+                        "R": 0.0,
+                        "G": 0.063888215,
+                        "B": 0.2,
+                        "A": 1.0,
+                        "Hex": "00477C"
+                    },
+                    "EmissiveColor2": {
+                        "R": 0.0,
+                        "G": 0.031944107,
+                        "B": 0.1,
+                        "A": 1.0,
+                        "Hex": "003259"
+                    }
+                },
+                "cachedExpressionData": {
+                    "FunctionInfos": [],
+                    "PropertyConnectedMask": 417
+                }
+            },
+            "parameters": ["BaseColor", "EmissiveColor", "EmissiveColor2", "None", "Rough", "SelectionColor", "Spec"]
+        },
+        {
+            "file": "M_PBW_EditMode_Blocks.uasset",
+            "bytes": 10435,
+            "sha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "5f3624aab171e899aab4b7f16762ecf9394ebfdef8e5f0e0b979c61c473f92dc",
+                "serializedProperties": {
+                    "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+                    "ShadingModel": "EMaterialShadingModel::MSM_Unlit",
+                    "bDisableDepthTest": true,
+                    "ReferencedDefaultTextures": [
+                        {
+                            "ObjectName": "Texture2D'BlueprintTest1'",
+                            "ObjectPath": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTest1.0"
+                        }
+                    ]
+                },
+                "compiledSm6Defaults": {
+                    "RefractionDepthBias": 0.0,
+                    "FadeDistance": 5.0,
+                    "OpacityB": 1.0,
+                    "Opacity-Intersecting": 0.4,
+                    "CustomDepthDivisor": 50000.0,
+                    "SelectionColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0,
+                        "Hex": "000000"
+                    },
+                    "isblinkingSign": 0.0,
+                    "isX": 0.0,
+                    "BlueColor": {
+                        "R": 0.012932429,
+                        "G": 0.08963752,
+                        "B": 0.29,
+                        "A": 1.0,
+                        "Hex": "1E5493"
+                    }
+                },
+                "cachedExpressionParameters": {
+                    "isX": 0.0,
+                    "isblinkingSign": 0.0,
+                    "Opacity-Intersecting": 0.4,
+                    "FadeDistance": 5.0,
+                    "OpacityB": 1.0,
+                    "CustomDepthDivisor": 50000.0,
+                    "BlueColor": {
+                        "R": 0.012932429,
+                        "G": 0.08963752,
+                        "B": 0.29,
+                        "A": 1.0,
+                        "Hex": "1E5493"
+                    },
+                    "Diffuse": {
+                        "AssetPathName": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTest1.BlueprintTest1",
+                        "SubPathString": ""
+                    },
+                    "UseDirectionalArrowPulse": false
+                },
+                "cachedExpressionData": {
+                    "FunctionInfos": [],
+                    "PropertyConnectedMask": 3
+                },
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "a4d70dc90f807c31e53b2c616be6ed818194de64",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "3b9982365f53215d00000001",
+                    "tocRecordIndex": 29496,
+                    "tocHashByteOffset": 7556596
+                },
+                "relatedOriginalWindowsConfig": {
+                    "archivePath": "FortniteGame/Config/BinaryConfig.ini",
+                    "container": "pakChunkEarly-WindowsClient.pak",
+                    "originalEntrySha256": "3e122f371bfb90f29096f0b88ef5622bcf47439bc0442ccd006afd639a68fe41",
+                    "decodedLayers": [
+                        {
+                            "branch": "Game",
+                            "layer": "InMemoryFile",
+                            "section": "/Script/FortniteGame.BuildingEditModeSupport",
+                            "pairKind": "config",
+                            "keyLengthOffset": 4330008,
+                            "valueLengthOffset": 4330049,
+                            "key": "bUseAlternateTileAndPreviewMaterials",
+                            "value": "false"
+                        },
+                        {
+                            "branch": "Game",
+                            "layer": "CombinedStaticLayers",
+                            "section": "/Script/FortniteGame.BuildingEditModeSupport",
+                            "pairKind": "config",
+                            "keyLengthOffset": 5138780,
+                            "valueLengthOffset": 5138821,
+                            "key": "bUseAlternateTileAndPreviewMaterials",
+                            "value": "false"
+                        },
+                        {
+                            "branch": "Game",
+                            "layer": "FinalCombinedLayers",
+                            "section": "/Script/FortniteGame.BuildingEditModeSupport",
+                            "pairKind": "config",
+                            "keyLengthOffset": 5947155,
+                            "valueLengthOffset": 5947196,
+                            "key": "bUseAlternateTileAndPreviewMaterials",
+                            "value": "false"
+                        }
+                    ],
+                    "scope": "Packaged Windows Game config for BuildingEditModeSupport. This flag alone does not identify any material pointer."
+                },
+                "compiledEs31TileAlphaEvidence": {
+                    "platform": "SP_PCD3D_ES3_1",
+                    "programIndex": 4276,
+                    "sha256": "cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6",
+                    "preshaderDepthCapOperand": 65500.0,
+                    "preshaderDepthCapOperandFloat32Hex": "00dc7f47",
+                    "preshaderDepthCapOpHex": "8208002900dc7f47",
+                    "materialRegisters": {
+                        "cb1[2].x": "pixel-depth clamp ceiling",
+                        "cb1[2].y": "fade inverse from FadeDistance",
+                        "cb1[2].z": "Opacity-Intersecting",
+                        "cb1[2].w": "reciprocal of CustomDepthDivisor",
+                        "cb1[3].w": "OpacityB"
+                    },
+                    "fadeNormalizerFloat32Hex": "acc52737",
+                    "alphaExpression": "saturate(lerp(Opacity-Intersecting, OpacityB, saturate((SceneDepth - min(PixelDepth, cb1[2].x)) * FadeInv)) * saturate(CustomDepth * CustomInv))",
+                    "diffuseFirstReadOccursAfterAlphaStore": true,
+                    "scope": "Original PC ES3.1 pixel permutation. Selection of the effective rendering permutation during manual editing has not been observed."
+                },
+                "compiledEs31TileRgbEvidence": {
+                    "platform": "SP_PCD3D_ES3_1",
+                    "programs": {
+                        "MGreen": {
+                            "program": 8061,
+                            "sha256": "4b6f3ac6d17453e54a51bc5ee41901dc1c154155efa174dff8dffa5d893f509a",
+                            "diffuseRegister": "t0",
+                            "samplerRegister": "s0",
+                            "inputUvRegister": "v2.xy",
+                            "rgbCodeOffset": 596
+                        },
+                        "M_PBW_EditMode_Blocks": {
+                            "program": 4276,
+                            "sha256": "cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6",
+                            "diffuseRegister": "t2",
+                            "samplerRegister": "s1",
+                            "inputUvRegister": "v2.xy",
+                            "rgbCodeOffset": 1824
+                        }
+                    },
+                    "sharedArithmeticFromDiffuseRedToOutputRgb": [
+                        "mul r0.x, r0.x, r0.x",
+                        "add r0.yzw, -cb1[0].xxyz, l(0.000000, 0.500000, 0.500000, 0.500000)",
+                        "mad r0.xyz, r0.xxxx, r0.yzwy, cb1[0].xyzx",
+                        "dp3 r0.w, r0.xyzx, l(0.212639, 0.715169, 0.072192, 0.000000)",
+                        "add r1.xyz, -r0.xyzx, r0.wwww",
+                        "mad r0.xyz, cb1[0].wwww, r1.xyzx, r0.xyzx",
+                        "add r1.xyz, r0.xyzx, r0.xyzx",
+                        "mad r0.xyz, -r0.xyzx, l(2.000000, 2.000000, 2.000000, 0.000000), cb1[1].xyzx",
+                        "mad r0.xyz, cb1[1].wwww, r0.xyzx, r1.xyzx",
+                        "max r0.xyz, r0.xyzx, l(0.000000, 0.000000, 0.000000, 0.000000)",
+                        "mul o0.xyz, r0.xyzx, cb0[163].zzzz"
+                    ],
+                    "sharedRgbCodeBytes": 424,
+                    "sharedRgbCodeSha256": "93cfb67690b521e76b7fe5422e907e2663a02983d5ccbfeed38dbabe84d1829a",
+                    "scope": "Original texture and compiled shader data. Runtime bindings and material parameter overrides are not established."
+                }
+            },
+            "parameters": [
+                "BlueColor",
+                "CustomDepthDivisor",
+                "Diffuse",
+                "FadeDistance",
+                "Opacity-Intersecting",
+                "OpacityB",
+                "RefractionDepthBias",
+                "SelectionColor",
+                "UseDirectionalArrowPulse",
+                "isX",
+                "isblinkingSign"
+            ]
+        },
+        {
+            "file": "MGreen.uasset",
+            "bytes": 10561,
+            "sha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "f13cc605601b27bea55e7a0323b7110950f62abd8a660bb328aea9510702abde",
+                "serializedProperties": {
+                    "ShadingModel": "EMaterialShadingModel::MSM_Unlit",
+                    "ReferencedDefaultTextures": [
+                        {
+                            "ObjectName": "Texture2D'BlueprintTest1'",
+                            "ObjectPath": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTest1.0"
+                        }
+                    ]
+                },
+                "compiledSm6Defaults": {
+                    "SelectionColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0,
+                        "Hex": "000000"
+                    },
+                    "isblinkingSign": 0.0,
+                    "isX": 0.0,
+                    "BlueColor": {
+                        "R": 0.012932429,
+                        "G": 0.08963752,
+                        "B": 0.29,
+                        "A": 1.0,
+                        "Hex": "1E5493"
+                    }
+                },
+                "cachedExpressionParameters": {
+                    "InteractParameter": 0.0,
+                    "Opacity": 0.75,
+                    "isX": 0.0,
+                    "sineOffset": 1.0,
+                    "SinePeriodPulseSpeed": 1.0,
+                    "isblinkingSign": 0.0,
+                    "FoRealzOpacity": 1.0,
+                    "Opacity-Intersecting": 0.4,
+                    "FadeDistance": 5.0,
+                    "OpacityB": 1.0,
+                    "CustomDepthDivisor": 50000.0,
+                    "BlueColor": {
+                        "R": 0.012932429,
+                        "G": 0.08963752,
+                        "B": 0.29,
+                        "A": 1.0,
+                        "Hex": "1E5493"
+                    },
+                    "Diffuse": {
+                        "AssetPathName": "/Game/Packages/DS_Fortnite_Mesh/BlueprintTest1.BlueprintTest1",
+                        "SubPathString": ""
+                    },
+                    "UseDirectionalArrowPulse": false
+                },
+                "cachedExpressionData": {
+                    "FunctionInfos": [
+                        {
+                            "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+                            "Function": {
+                                "ObjectName": "MaterialFunction'LinearSine'",
+                                "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine.0"
+                            }
+                        }
+                    ],
+                    "PropertyConnectedMask": 3
+                },
+                "compiledUniformPreshader": {
+                    "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
+                    "shaderCatalogueIndices": [16450, 16451],
+                    "bytecodeHex": "5103000B80210F",
+                    "format": "Preshader2",
+                    "uniformWordOffsets": {
+                        "isX": 3,
+                        "isblinkingSign": 11
+                    },
+                    "expression": "saturate(isX + isblinkingSign)",
+                    "mapsWithIdenticalUniformProgram": 3
+                },
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "51057c0ace0cd465f5e3ee50c2501cfbbf6109f8",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "eb2eb2c59ba8a19d00000001",
+                    "tocRecordIndex": 17066,
+                    "tocHashByteOffset": 7258276
+                }
+            },
+            "parameters": [
+                "BlueColor",
+                "CustomDepthDivisor",
+                "Diffuse",
+                "FadeDistance",
+                "FoRealzOpacity",
+                "InteractParameter",
+                "Opacity",
+                "Opacity-Intersecting",
+                "OpacityB",
+                "SelectionColor",
+                "SinePeriodPulseSpeed",
+                "UseDirectionalArrowPulse",
+                "isX",
+                "isblinkingSign",
+                "sineOffset"
+            ]
+        },
+        {
+            "file": "MPreviewPulse.uasset",
+            "bytes": 10273,
+            "sha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MPreviewPulse.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
+                "serializedProperties": {
+                    "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+                    "ReferencedDefaultTextures": [null]
+                },
+                "compiledSm6Defaults": {
+                    "RefractionDepthBias": 0.0,
+                    "SelectionColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0,
+                        "Hex": "000000"
+                    }
+                },
+                "cachedExpressionParameters": {
+                    "Spec": 0.3,
+                    "Rough": 0.5,
+                    "BaseColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 1.0,
+                        "Hex": "000000"
+                    },
+                    "EmissiveColor": {
+                        "R": 0.0,
+                        "G": 0.063888215,
+                        "B": 0.2,
+                        "A": 1.0,
+                        "Hex": "00477C"
+                    },
+                    "EmissiveColor2": {
+                        "R": 0.0,
+                        "G": 0.031944107,
+                        "B": 0.1,
+                        "A": 1.0,
+                        "Hex": "003259"
+                    }
+                },
+                "cachedExpressionData": {
+                    "FunctionInfos": [],
+                    "PropertyConnectedMask": 34
+                },
+                "compiledUniformPreshader": {
+                    "shaderMapHash": "EEFECB6650363B27000000000000000000000000",
+                    "shaderCatalogueIndices": [2969],
+                    "bytecodeHex": "",
+                    "mapsWithEmptyPreshaderBytecode": 3
+                },
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "3bd5df73a97aef5781b84b73b71e5c5ea869bb4f",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "04aadd966fb1383a00000001",
+                    "tocRecordIndex": 23006,
+                    "tocHashByteOffset": 7400836
+                }
+            },
+            "parameters": [
+                "BaseColor",
+                "EmissiveColor",
+                "EmissiveColor2",
+                "RefractionDepthBias",
+                "Rough",
+                "SelectionColor",
+                "Spec"
+            ]
+        },
+        {
+            "file": "T_VertGradient.png",
+            "bytes": 185,
+            "sha256": "8ee133c0d1f6cf999b6e67a5b5a1332f976908e106f1c1525364aed648291f0b",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_fresh_export",
+                "archivePath": "FortniteGame/Content/Global/Textures/Default/Masks_and_Gradients/T_VertGradient.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "1ebc84c5e7bdce36c428f8ad3762c83eb1e5a6d59c56664cfd8c7952723c73ee",
+                "exportIndex": 0,
+                "comparisonExportSha256": "8ee133c0d1f6cf999b6e67a5b5a1332f976908e106f1c1525364aed648291f0b"
             }
-          ]
+        },
+        {
+            "file": "BlueprintTestX.uasset",
+            "bytes": 3638,
+            "sha256": "6ebd1b0b29f7eb58667085838a2eade50a5acf75c15c493ffaaab462440e4157",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "6ebd1b0b29f7eb58667085838a2eade50a5acf75c15c493ffaaab462440e4157",
+                "packageInspection": {
+                    "cookedPixelFormat": "PF_DXT1",
+                    "propertyLookup": "These overrides are absent in the decoded cooked properties.",
+                    "absentProperties": ["AddressX", "AddressY", "CompressionSettings", "Filter", "LODGroup", "SRGB"],
+                    "decoderDefaults": {
+                        "SRGB": true,
+                        "Filter": "TF_Default",
+                        "CompressionSettings": "TC_Default",
+                        "LODGroup": "TEXTUREGROUP_World",
+                        "addressX": "TA_Wrap",
+                        "addressY": "TA_Wrap"
+                    }
+                },
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "0ea8a5a211751d093de26149cc72acd28474edd6",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "66db51554534bdc500000001",
+                    "tocRecordIndex": 5508,
+                    "tocHashByteOffset": 6980884
+                }
+            }
+        },
+        {
+            "file": "BlueprintTestX.ubulk",
+            "bytes": 40960,
+            "sha256": "6e6d37296775a7a93b602244cdc910fede7d632fbcd36e2bd8ea08702048da6f",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.ubulk",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "6e6d37296775a7a93b602244cdc910fede7d632fbcd36e2bd8ea08702048da6f",
+                "verifiedOriginalIoStoreRecord": {
+                    "buildManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "contentHashBlake3Truncated160": "95d636c95ef64920e26a8112dc17b396aec2be2c",
+                    "toc": "FortniteGame/Content/Paks/pakchunk0-WindowsClient.utoc",
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "chunkId": "66db51554534bdc500000002",
+                    "tocRecordIndex": 12545,
+                    "tocHashByteOffset": 7149772
+                }
+            }
+        },
+        {
+            "file": "DefaultGameDataCommon.uasset",
+            "bytes": 20864,
+            "sha256": "11073ccbe0b430cf26fdb46977fcfd1af35e0bf91f096275c73bbdc924ed8710",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/Balance/DefaultGameDataCommon.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "11073ccbe0b430cf26fdb46977fcfd1af35e0bf91f096275c73bbdc924ed8710",
+                "verifiedOriginalIoStoreRecord": {
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "publisherManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "chunkId": "1e11844672b3f78800000001",
+                    "tocRecordIndex": 58266,
+                    "ioHash160": "cb00ac4c0aa52065b5cc7792fd80ea3aac43b4f2"
+                },
+                "serializedProperties": {
+                    "EditModeCancelDistance": 930.0,
+                    "EditToolItem": {
+                        "AssetPathName": "/Game/Items/Weapons/BuildingTools/EditTool.EditTool",
+                        "SubPathString": ""
+                    },
+                    "EditToolClass": {
+                        "AssetPathName": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultEditingTool.DefaultEditingTool_C",
+                        "SubPathString": ""
+                    }
+                }
+            }
+        },
+        {
+            "file": "ValidBluePrintInteractValueFlash.uasset",
+            "bytes": 483,
+            "sha256": "2694a21691a64f981a7992677b69e27578d66f907a5f0397dd07159152fa34b7",
+            "status": "verified_43_10_original_bytes",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "original_virtual_file",
+                "archivePath": "FortniteGame/Content/GameplayCurves/ValidBluePrintInteractValueFlash.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "originalEntrySha256": "2694a21691a64f981a7992677b69e27578d66f907a5f0397dd07159152fa34b7",
+                "verifiedOriginalIoStoreRecord": {
+                    "tocSha1": "8e8a60c32600c203bcde2cd32adb28988e6326a9",
+                    "publisherManifestSha1": "7ad8efc59b0dff5e6856c4eeb28897702d747b15",
+                    "chunkId": "dcec598204f209aa00000001",
+                    "tocRecordIndex": 37488,
+                    "ioHash160": "2459f496cb5fbcd691ca4465a26b5bddbbff6416"
+                },
+                "serializedProperties": {
+                    "exportClass": "CurveFloat",
+                    "object": "ValidBluePrintInteractValueFlash",
+                    "FloatCurve.Keys": [
+                        {
+                            "InterpMode": "RCIM_Linear",
+                            "TangentMode": "RCTM_Auto",
+                            "TangentWeightMode": "RCTWM_WeightedNone",
+                            "Time": 0.00078717247,
+                            "Value": -0.0018072315,
+                            "ArriveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangent": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "originalByteOffsetOfTimeAndValue": 347,
+                            "float32Bits": ["3A4E5A40", "BAECE0A0"]
+                        },
+                        {
+                            "InterpMode": "RCIM_Linear",
+                            "TangentMode": "RCTM_Auto",
+                            "TangentWeightMode": "RCTWM_WeightedNone",
+                            "Time": 0.15,
+                            "Value": 0.6,
+                            "ArriveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangent": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "originalByteOffsetOfTimeAndValue": 374,
+                            "float32Bits": ["3E19999A", "3F19999A"]
+                        },
+                        {
+                            "InterpMode": "RCIM_Linear",
+                            "TangentMode": "RCTM_Auto",
+                            "TangentWeightMode": "RCTWM_WeightedNone",
+                            "Time": 0.19341528,
+                            "Value": 0.64319384,
+                            "ArriveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangent": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "originalByteOffsetOfTimeAndValue": 401,
+                            "float32Bits": ["3E460EA8", "3F24A85A"]
+                        },
+                        {
+                            "InterpMode": "RCIM_Linear",
+                            "TangentMode": "RCTM_Auto",
+                            "TangentWeightMode": "RCTWM_WeightedNone",
+                            "Time": 0.24781364,
+                            "Value": 0.6,
+                            "ArriveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangent": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "originalByteOffsetOfTimeAndValue": 428,
+                            "float32Bits": ["3E7DC2DC", "3F19999A"]
+                        },
+                        {
+                            "InterpMode": "RCIM_Linear",
+                            "TangentMode": "RCTM_Auto",
+                            "TangentWeightMode": "RCTWM_WeightedNone",
+                            "Time": 0.4,
+                            "Value": 0.0,
+                            "ArriveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangent": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "originalByteOffsetOfTimeAndValue": 455,
+                            "float32Bits": ["3ECCCCCD", "00000000"]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "file": "android-grid-study.ts",
+            "bytes": 5506,
+            "sha256": "f0cb49907a5d397ed879914a78a7edb3d8b08e75760b0995382370caa9a2dbc6",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Technical PlayCanvas preview using Android 43.10 wall-local component placement, scale and the original state switching.",
+                "Instantiates the existing Windows 43.10 S_BlueprintSlab_Wall and PBW_W1_Solid gallery meshes with their exported pivots.",
+                "Uses the existing Windows texture exports and shader color stage for the cells and wood surface. Applies the verified Android MPreviewPulse alpha curve to the Windows wood material through PlayCanvas normal blending.",
+                "Browser camera exposure, wood blending and solid-wall gallery display are viewer choices.",
+                "The browser drives the material opacity property using a monotonic clock, preserving the original two-second timing when frame rate drops."
+            ]
+        },
+        {
+            "file": "collision-study.ts",
+            "status": "local_project_or_tooling",
+            "bytes": 2160,
+            "sha256": "36260856e48071bbc91c8355306c19339b910abedb94c8f01c53190b739a6115",
+            "currentViewerBehavior": "Exposes the cooked Unreal hull records to player/build collision. The gallery wire and edit-grid height calculations use the same asset-local X,Z,Y metres."
+        },
+        {
+            "file": "structure-edit-study.ts",
+            "status": "local_project_or_tooling",
+            "bytes": 10365,
+            "sha256": "62de2c9f790845523db9fbd1a1be7635e0debf22039415139b9c6b247962fc6e",
+            "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW. Collision changes with the confirmed shape and retains its rotation or mirror."
+        },
+        {
+            "file": "S_BlueprintSlab_Floor.glb",
+            "bytes": 5164,
+            "sha256": "458fe14fa8741b1b3485d42c21b43b896ec845cb225a4d6763dd50611a9a9300",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_cue4parse_gltf2_highest_lod",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.uasset",
+                "originalEntrySha256": "f34504192890a27896dce6319f20b3b583490a63f61a523e93f5305eea745c65",
+                "exportIndex": 1,
+                "comparisonExportSha256": "458fe14fa8741b1b3485d42c21b43b896ec845cb225a4d6763dd50611a9a9300",
+                "readerOptions": {
+                    "StaticMesh.KeepMobileMinLODSettingOnDesktop": true,
+                    "exportMaterials": false
+                }
+            },
+            "parameters": []
+        },
+        {
+            "file": "S_Blueprint_Stairs_Corner.glb",
+            "bytes": 5124,
+            "sha256": "3de41e9b4c90999278bda838e780ac8b8b42b4eec87c3544fbdce41365f4be53",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_cue4parse_gltf2_highest_lod",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.uasset",
+                "originalEntrySha256": "cb60093e0a4a904b77b43ecc6f0277f11bdc3e486635ff0bdb2b01d471840f09",
+                "exportIndex": 1,
+                "comparisonExportSha256": "3de41e9b4c90999278bda838e780ac8b8b42b4eec87c3544fbdce41365f4be53",
+                "readerOptions": {
+                    "StaticMesh.KeepMobileMinLODSettingOnDesktop": true,
+                    "exportMaterials": false
+                }
+            },
+            "parameters": []
+        },
+        {
+            "file": "S_Blueprint_Stairs_Center_New.glb",
+            "bytes": 5128,
+            "sha256": "e9ca60cfa93ec8b0ec747f0ebea4d933e4d2c7d22ba793931f8421eb17181e37",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_cue4parse_gltf2_highest_lod",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.uasset",
+                "originalEntrySha256": "9b4160dca64339c5e124b079ddbe2764a34362397ab403d721f8bef3d98da270",
+                "exportIndex": 1,
+                "comparisonExportSha256": "e9ca60cfa93ec8b0ec747f0ebea4d933e4d2c7d22ba793931f8421eb17181e37",
+                "readerOptions": {
+                    "StaticMesh.KeepMobileMinLODSettingOnDesktop": true,
+                    "exportMaterials": false
+                }
+            },
+            "parameters": []
+        },
+        {
+            "file": "GroundArrowHighlight.png",
+            "bytes": 31444,
+            "sha256": "625a14702a7e1f93d838e16f33388e9d97916ad34662481b11ed61e5385b7626",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_exact_mip_export",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/GroundArrowHighlight.uasset",
+                "originalEntrySha256": "315dbfb9a3c9933549a496f17794cf8e847a8c9d4aa45ccb5dc79b343627d564",
+                "exportIndex": 0,
+                "sourceMip": {
+                    "index": 0,
+                    "width": 512,
+                    "height": 256
+                },
+                "comparisonExportSha256": "625a14702a7e1f93d838e16f33388e9d97916ad34662481b11ed61e5385b7626",
+                "renderBulkSha256": "f24259fdfa7128829999b9903d375d989890309c4870c28bd25aee61318ab373"
+            },
+            "parameters": []
+        },
+        {
+            "file": "GroundArrowPatternGrid.png",
+            "bytes": 17031,
+            "sha256": "1de61202788456107fdb8c5f4f76a64e08989fcd9eb8a53615bb96ba80991411",
+            "status": "verified_43_10_export",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "fortniteporting_exact_mip_export",
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/GroundArrowPatternGrid.uasset",
+                "originalEntrySha256": "b1b9b9072c78ea8e5018db64191d5f1969b70c8d53f4a76db7c5feb8aff5ef1e",
+                "exportIndex": 0,
+                "sourceMip": {
+                    "index": 0,
+                    "width": 512,
+                    "height": 256
+                },
+                "comparisonExportSha256": "1de61202788456107fdb8c5f4f76a64e08989fcd9eb8a53615bb96ba80991411",
+                "renderBulkSha256": "8d47eb22abf98c80f9e1a4cc1619bc8f3022b91928dadecf33611ac878f23a01"
+            },
+            "parameters": []
+        },
+        {
+            "file": "structure-material-evidence.json",
+            "bytes": 7697,
+            "sha256": "594ae997f8f41057ffa59a66857cbd4234e3bcb6f93000ff2d9a6c72651bbbbd",
+            "status": "verified_43_10_source_reference",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+                "method": "local_porting_package_crosscheck"
+            },
+            "parameters": []
+        },
+        {
+            "file": "edit-input.ts",
+            "bytes": 4471,
+            "sha256": "1defe09ec6db1c03f1051743712df5e249e9adf69a6ba4dedd0b9674f24a9fd5",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Nearest committed convex-hull ray intersection across editable structures",
+                "Single active editor and shared downward-wheel enter/reset behavior",
+                "Updates collision when a variant is confirmed, with overlap validation against the player"
+            ]
         }
-      ],
-      "matchesThreeJsBytes": [],
-      "existingIntermediateExports": [
-        {
-          "path": "C:\\Users\\Administrator\\Desktop\\fortnite port\\Game\\Global\\Textures\\Default\\Masks_and_Gradients\\T_VertGradient.png",
-          "bytes": 186,
-          "sha256": "bfdfab5d621d21e3f184b246d8afc5d9f43acd76c0bf4dbfe8951fad81a9f992",
-          "bytesMatchLocalFile": true
+    ],
+    "childManifests": [],
+    "androidManualWallMaterials": {
+        "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
+        "status": "original_android_state_binding_verified",
+        "tileProfiles": {
+            "consoleVariable": "Athena.UseAlternateBuildingEditMaterials",
+            "defaultValue": 0,
+            "slot": 0,
+            "defaultParent": "MGreen",
+            "alternateParent": "M_PBW_EditMode_Blocks",
+            "active": {
+                "textureParameter": "Diffuse",
+                "texture": "BlueprintTest1",
+                "isX": 0
+            },
+            "inactive": {
+                "textureParameter": "Diffuse",
+                "texture": "BlueprintTestX",
+                "isX": 1
+            },
+            "desaturation": "saturate(isX + isblinkingSign)",
+            "compiledMobileColor": {
+                "source": "OpenGL ES 3.1 programs 1125 and 1918 and Vulkan programs 5262 and 8958",
+                "equation": "viewPreExposure * max(2 * mix(base, dot(base, luminanceWeights), desaturation), 0)",
+                "base": "mix(BlueColor.rgb, vec3(0.5), Diffuse.r * Diffuse.r)",
+                "luminanceWeights": [0.2126390039920807, 0.7151686549186707, 0.07219231873750687],
+                "alternateIncludesDepthBasedOpacity": true
+            }
         },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\edit-material\\T_VertGradient.png",
-          "bytes": 186,
-          "sha256": "bfdfab5d621d21e3f184b246d8afc5d9f43acd76c0bf4dbfe8951fad81a9f992",
-          "bytesMatchLocalFile": true
+        "textures": {
+            "BlueprintTest1": {
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTest1.uasset",
+                "sha256": "25d48d4efc8a542005a2561d9b8a495152aea86b292761f2351de438eebec527",
+                "chunkId": "69f84506016d1a3500000001",
+                "ioHash160": "2f9c9797741ff2b51147b24cfc29b916f8aaae68",
+                "pixelFormat": "PF_ASTC_8x8",
+                "resolution": [256, 256],
+                "bulkContainer": "pakchunk0ondemand-Android_ASTCClient.utoc",
+                "bulkChunkId": "69f84506016d1a3500000002",
+                "bulkSha256": "da7fcc5589e9ff3182e5a16533a8b83dd3143df158f707266d310758b3170c75",
+                "bulkIoHash160": "f0ede387c9e004043b4879b5c3df34e4c78c464b",
+                "mip0Sha256": "5ab1ec84e8be37cf6e7ba2b3532631bfce84bf4324a458e88e2f1997944845ea",
+                "decodedPng": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/android-grid-original/Packages~DS_Fortnite_Mesh~BlueprintTest1.png",
+                    "sha256": "9f7017b8edb20203a162b2adcc0d502cd5849e591e189fcc5691685c19a89999"
+                }
+            },
+            "BlueprintTestX": {
+                "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/BlueprintTestX.uasset",
+                "sha256": "95bdb3d7b882946ba605e1f7081ba226e3e9f7ab78752224f082ae83ac2256e3",
+                "chunkId": "66db51554534bdc500000001",
+                "ioHash160": "113c9cdc3e8571ddd2a11dec61b2190a820b8c92",
+                "pixelFormat": "PF_ASTC_8x8",
+                "resolution": [256, 256],
+                "bulkContainer": "pakchunk0-Android_ASTCClient.utoc",
+                "bulkChunkId": "66db51554534bdc500000002",
+                "bulkSha256": "e9ce9db33fa5f3453e061452c96a66028e9ec8629b13e98bfc3b42f50b4985e6",
+                "bulkIoHash160": "1d7af6e75b14b8e4949f370a3eb41477b58ad1c2",
+                "mip0Sha256": "1b0ca9e0985a6cf4b821264166cb0d1943de8f08b6ba8cdd21c02b0d8e718e3a",
+                "decodedPng": {
+                    "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/work/fn-edit-runtime/visual-runtime-43/android-grid-original/Packages~DS_Fortnite_Mesh~BlueprintTestX.png",
+                    "sha256": "52ae0af914a02fa91af883344f6e28ed2cfcf788deb60349e3b0fbd5ada1e204"
+                }
+            }
+        },
+        "materials": {
+            "MGreen": {
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/MGreen.uasset",
+                "sha256": "066fea98dabfa23c733b3990e0579b5bca5de735b63e4ae13466489cf79d93f7",
+                "chunkId": "eb2eb2c59ba8a19d00000001",
+                "ioHash160": "d1780671a8f4f401855c4e30e78c09c5a4727987",
+                "uniformMaps": [
+                    {
+                        "mapHash": "C9203AA0A8442977000000000000000000000000",
+                        "numericDefaults": {
+                            "isblinkingSign": 0,
+                            "isX": 0,
+                            "BlueColor": {
+                                "Hex": "1E5493",
+                                "R": 0.012932429,
+                                "G": 0.08963752,
+                                "B": 0.29,
+                                "A": 1
+                            }
+                        },
+                        "preshaderHex": "5103000780210f"
+                    },
+                    {
+                        "mapHash": "67532F82C272811D000000000000000000000000",
+                        "numericDefaults": {
+                            "isblinkingSign": 0,
+                            "isX": 0,
+                            "BlueColor": {
+                                "Hex": "1E5493",
+                                "R": 0.012932429,
+                                "G": 0.08963752,
+                                "B": 0.29,
+                                "A": 1
+                            }
+                        },
+                        "preshaderHex": "5103000780210f"
+                    }
+                ],
+                "pixelShaders": {
+                    "1125": {
+                        "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-GLSL_ES3_1_ANDROID-OPENGL_ES3_1_ANDROID.ushaderbytecode",
+                        "groupChunk": "d89f4dda02a366bd00000009",
+                        "programSha256": "3a37007612aee75e95c9f4a4a7f5fe209343eb26bdd441596bc651f1ba505ef2"
+                    },
+                    "5262": {
+                        "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID.ushaderbytecode",
+                        "groupChunk": "f3ee6eeecf96efdf00000009",
+                        "programSha256": "7675d1a8cb9286fa8e6d9f0c485d0f2830ea0a4cbe047c8877ff3acbc28aac22",
+                        "verifiedColorDataflow": {
+                            "spirvOffset": 219,
+                            "spirvBytes": 2528,
+                            "rgbOutputId": 84,
+                            "outputTargetCount": 4,
+                            "luminanceBinary32": ["0x3e59be0a", "0x3f37154b", "0x3d93d991"],
+                            "alphaKind": "deferred_target_zero"
+                        }
+                    }
+                },
+                "serializedBlendMode": null
+            },
+            "M_PBW_EditMode_Blocks": {
+                "archivePath": "FortniteGame/Content/Packages/Fortnite_UniqueMaterials_1/Effects/M_PBW_EditMode_Blocks.uasset",
+                "sha256": "260f2146f6894c4dd56b6222615105b488d13772b31712b12d54728b4e48ed97",
+                "chunkId": "3b9982365f53215d00000001",
+                "ioHash160": "74473285b2f79352deed5a0ccfdcefddc5a64292",
+                "uniformMaps": [
+                    {
+                        "mapHash": "4A661309B9CF48DA000000000000000000000000",
+                        "numericDefaults": {
+                            "RefractionDepthBias": 0,
+                            "FadeDistance": 5,
+                            "OpacityB": 1,
+                            "Opacity-Intersecting": 0.4,
+                            "CustomDepthDivisor": 50000,
+                            "isblinkingSign": 0,
+                            "isX": 0,
+                            "BlueColor": {
+                                "Hex": "1E5493",
+                                "R": 0.012932429,
+                                "G": 0.08963752,
+                                "B": 0.29,
+                                "A": 1
+                            }
+                        },
+                        "preshaderHex": "5b040021acc527373d05000400018204002900dc7f473e0700015103000f80210f"
+                    },
+                    {
+                        "mapHash": "34EE80F5D936402D000000000000000000000000",
+                        "numericDefaults": {
+                            "RefractionDepthBias": 0,
+                            "FadeDistance": 5,
+                            "OpacityB": 1,
+                            "Opacity-Intersecting": 0.4,
+                            "CustomDepthDivisor": 50000,
+                            "isblinkingSign": 0,
+                            "isX": 0,
+                            "BlueColor": {
+                                "Hex": "1E5493",
+                                "R": 0.012932429,
+                                "G": 0.08963752,
+                                "B": 0.29,
+                                "A": 1
+                            }
+                        },
+                        "preshaderHex": "5b040021acc527373d05000400018204002900dc7f473e0700015103000f80210f"
+                    }
+                ],
+                "pixelShaders": {
+                    "1918": {
+                        "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-GLSL_ES3_1_ANDROID-OPENGL_ES3_1_ANDROID.ushaderbytecode",
+                        "groupChunk": "9960801096b93eff00000009",
+                        "programSha256": "cf6861be9f5557ce113dfa4ebb0c8ed665c3a894415570d4315b20d940eac227"
+                    },
+                    "8958": {
+                        "archivePath": "FortniteGame/Content/ShaderArchive-FortniteGame_Chunk0-SF_VULKAN_ES31_ANDROID-VULKAN_ES3_1_ANDROID.ushaderbytecode",
+                        "groupChunk": "b92f77eef90c92f500000009",
+                        "programSha256": "c28303d51f67fecdaa176bf18f272a68c3d812e90818a77b310007ca56865a40",
+                        "verifiedColorDataflow": {
+                            "spirvOffset": 277,
+                            "spirvBytes": 5564,
+                            "rgbOutputId": 205,
+                            "outputTargetCount": 1,
+                            "luminanceBinary32": ["0x3e59be0a", "0x3f37154b", "0x3d93d991"],
+                            "alphaKind": "depth_based_clip_alpha"
+                        }
+                    }
+                },
+                "serializedBlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance"
+            }
+        },
+        "nativeVerification": {
+            "materialChoiceAddress": "0xb4aaef8",
+            "stateSetterAddress": "0xb4ad668",
+            "diffuseWriteAddress": "0xb4ad704",
+            "isXWriteAddress": "0xb4ad730",
+            "resetAddress": "0xb4ad110",
+            "defaultMobileColorOutput": "OpenGL 1125 and Vulkan 5262 write four deferred targets. Target0 gets alpha zero as part of the render-target payload.",
+            "alternateMobileColorOutput": "OpenGL 1918 and Vulkan 8958 write color and depth-dependent alpha to SV_Target0."
+        },
+        "invalidState": {
+            "sourceClass": "FortGameData",
+            "sourceProperty": "InvalidEditPatternColor",
+            "sourceOffset": "0x80",
+            "materialParameter": "BlueColor",
+            "whenPreviewInvalid": "Hide the preview component and write InvalidEditPatternColor to the dynamic tile materials.",
+            "whenPreviewValid": "Restore the sampled parent BlueColor, cached at support offset +0x2b4.",
+            "unknown": "Neither decoded DefaultGameDataCommon nor DefaultGameDataBR serializes InvalidEditPatternColor. The native initialized value and any active overrides have not been verified."
         }
-      ]
     }
-  ],
-  "childManifests": [],
-  "note": "Texture identity and dimensions do not establish the final active or selected cell tint, opacity, or the shader path at runtime."
 }
