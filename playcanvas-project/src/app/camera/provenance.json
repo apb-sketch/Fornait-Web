@@ -4,14 +4,16 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 8017,
-            "sha256": "4693fde628e60accf1ac1dec169609c5f3fca042d62ae8edf023acb488d0fe8e",
+            "bytes": 8342,
+            "sha256": "51e56c468674df616ede796f45337b163c80cde2d098b3927e7b2420335e6219",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
                 "MOVE_SPEED",
                 "MOUSE_SENSITIVITY",
                 "PLAYER_CAMERA_DISTANCE",
+                "PLAYER_CAMERA_FORWARD_OFFSET",
+                "PLAYER_CAMERA_SHOULDER",
                 "PLAYER_CAMERA_TARGET_HEIGHT",
                 "WASD",
                 "pointer lock",
@@ -23,13 +25,18 @@
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
                 "MOUSE_SENSITIVITY": 0.15,
-                "PLAYER_CAMERA_TARGET_HEIGHT": 0.75
+                "PLAYER_CAMERA_FORWARD_OFFSET": 0.38,
+                "PLAYER_CAMERA_SHOULDER": 0.31,
+                "PLAYER_CAMERA_TARGET_HEIGHT": 0.7
             },
             "currentViewerBehavior": "Reports resolved movement to the animation controller and exposes the current sprint energy to the player HUD.",
             "cameraReferenceValues": {
                 "distanceMeters": 2.8,
-                "shoulderRightMeters": 0.45,
-                "targetVerticalOffsetMeters": 0.75,
+                "creativeViewTargetOffsetMeters": {
+                    "forward": 0.38,
+                    "right": 0.31,
+                    "up": 0.7
+                },
                 "fovDegrees": 80,
                 "fovAxis": "horizontal"
             }
@@ -38,13 +45,26 @@
     "childManifests": ["reference/provenance.json"],
     "cameraMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
-        "verifiedProperties": {
-            "FOV": 80.0,
-            "CameraSpaceForwardDistance": -280.0,
-            "ViewTargetSpaceViewOffset": { "X": 0.0, "Y": 45.0, "Z": 75.0 }
+        "baseMode": {
+            "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+            "verifiedProperties": {
+                "FOV": 80.0,
+                "CameraSpaceForwardDistance": -280.0
+            }
         },
-        "scope": "The viewer applies the base view-target offset relative to its character entity origin. A matching Unreal capsule pivot, pitch-dependent camera offsets, feelers and transition interpolation have not been verified or implemented."
+        "creativeMode": {
+            "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Default__Athena_PlayerCameraModeCreative_C",
+            "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+            "verifiedProperties": {
+                "ViewTargetSpaceViewOffset": { "X": 38.0, "Y": 31.0, "Z": 70.0 },
+                "ViewTargetSpaceViewOffset_Crouch": { "X": 38.0, "Y": 31.0, "Z": 30.0 },
+                "ViewTargetSpaceViewOffsetInterpSpeed": { "X": 8.0, "Y": 8.0, "Z": 8.0 },
+                "CameraOriginInterpSpeed": { "X": 60.0, "Y": 9999999.0, "Z": 60.0 },
+                "HidePawnPenetrationPercent": 0.15
+            },
+            "activeModeEvidence": "The Free Build target is Creative and the source object is its explicitly named Creative player camera mode. FortnitePorting did not expose the controller's active-mode binding; this selection is an inference from the target mode and source class."
+        },
+        "scope": "The viewer now applies the Creative view-target offset relative to its player entity origin and inherits the base FOV and distance. It still does not apply the pitch-dependent CameraSpaceViewOffset curve, crouch offset, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transition. The mapping from Unreal view-target origin to the PlayCanvas entity origin remains unverified."
     },
     "playerViewInput": {
         "sourceReport": {
@@ -52,6 +72,6 @@
             "bytes": 50128,
             "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
         },
-        "scope": "Viewer PlayCanvas player-camera mode applies the same yaw to camera position and avatar heading on the mouse event."
+        "scope": "This report is from Fortnite 43.10 and is not treated as verified behavior for the 43.11 target."
     }
 }

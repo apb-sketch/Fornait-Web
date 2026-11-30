@@ -276,6 +276,22 @@
       }
     },
     {
+      "file": "Athena_PlayerCameraModeCreative.json",
+      "bytes": 3629,
+      "sha256": "942cff10ea1d62e723d5adf5785bc7b084aaf893ed3bb03786c5952c4be53a88",
+      "status": "mcp_query_snapshot",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.uasset",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Default__Athena_PlayerCameraModeCreative_C",
+        "vfs": "pakchunk35-WindowsClient.utoc",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+        "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+        "originalEntryHash": "unavailable from MCP file info"
+      },
+      "scope": "The target is Free Build in Creative, so this explicit Creative camera mode snapshot is used for its target offset; no direct player-controller activation binding was returned."
+    },
+    {
       "file": "DefaultInput.ini",
       "bytes": 418914,
       "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4",
