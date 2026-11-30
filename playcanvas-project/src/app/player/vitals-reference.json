@@ -13,5 +13,13 @@
         "rechargePerSecond": 45,
         "rechargeDelaySeconds": 2,
         "fallingGraceSeconds": 0.5
+    },
+    "locomotion": {
+        "runSpeedCmPerSec": 350,
+        "sprintSpeedCmPerSec": 550,
+        "jumpZVelocityCmPerSec": 550,
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+        "sourceRow": "PlayerLoadout_AthenaPlayer"
     }
 }

@@ -13,11 +13,11 @@
         },
         {
             "file": "vitals-reference.json",
-            "bytes": 359,
-            "sha256": "7fb2173ad7f76000391e9b1ad5b6377990b7575604dcc82d52e6c63284dae205",
+            "bytes": 750,
+            "sha256": "47bb4807adfa335d6bd4f6a906570e7075b5e94d7cb642cabbf765303bb35530",
             "status": "local_project_or_tooling",
             "parameters": [
-                "HUD starts with the Epic Creative example vitals. Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json."
+                "HUD starts with the Epic Creative example vitals. Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below."
             ]
         },
         {
@@ -45,13 +45,12 @@
         },
         {
             "file": "movement.ts",
-            "bytes": 3319,
-            "sha256": "dd5b6bd9ccd60b50011cf879fa5d7748c5f892a060bb6f243090e61a5e30cc73",
+            "bytes": 3293,
+            "sha256": "d816f5eca53d2dd142ffc941db5324ca560f83f7494f313d9d7509cca051bee4",
             "status": "local_project_or_tooling",
             "parameters": [
-                "RUN_SPEED and SPRINT_SPEED converted from pcBattleRoyaleSpeedCmPerSec in builds/reference/provenance.json",
-                "JUMP_SPEED",
-                "GRAVITY",
+                "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json",
+                "Gravity remains sourced to the historical Windows 43.10 BinaryConfig.ini record",
                 "camera-relative WASD axes",
                 "player orientation",
                 "kinematic movement against the shared world and variant collision"
@@ -91,5 +90,21 @@
         "sourceGravitySection": "/Script/Engine.PhysicsSettings",
         "jumpZVelocityCmPerSecond": 550,
         "gravityZCmPerSecondSquared": -2800
+    },
+    "movementAttributesEvidence": {
+        "verifiedBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "sourceVersionEvidence": [
+            "Epic launcher manifest AppVersionString",
+            "Fortnite Porting MCP log: Resolved Fortnite Version: 43.11"
+        ],
+        "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+        "sourceRow": "PlayerLoadout_AthenaPlayer",
+        "sourceDataTableProperties": {
+            "SpeedRun": 350,
+            "SpeedSprint": 550,
+            "JumpZVelocity": 550
+        },
+        "readMethod": "Fortnite Porting MCP get_asset_properties",
+        "rawPackageSha256": "unavailable; MCP returned serialized properties, not original package bytes"
     }
 }
