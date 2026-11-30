@@ -441,6 +441,18 @@
             "originalEntryBytes": 4632,
             "originalEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2"
         },
+        "HUD_Xhair_Autofire.png": {
+            "file": "local-fortnite-43.11/HUD_Xhair_Autofire.png",
+            "bytes": 829,
+            "sha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
+            "fortnitePortingExportPath": "Game/UI/HUD/Reticles/HUD_Xhair_Autofire.png",
+            "dimensions": [28, 10],
+            "pixelFormat": "PF_B8G8R8A8",
+            "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "sourceObjectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+            "hashScope": "The PNG digest covers the Fortnite Porting export only; the original .uasset bytes and digest were not exposed."
+        },
         "T-Icon-Pickaxes-GolfClub-Pickaxe.png": {
             "file": "local-fortnite-43.11/T-Icon-Pickaxes-GolfClub-Pickaxe.png",
             "bytes": 5760,

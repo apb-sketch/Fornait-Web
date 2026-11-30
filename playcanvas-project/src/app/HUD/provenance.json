@@ -108,6 +108,22 @@
                 "exportTarget": "Fortnite Porting AssetsFolder",
                 "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
             }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/HUD_Xhair_Autofire.png",
+            "bytes": 829,
+            "sha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+                "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "dimensions": [28, 10],
+                "exportTarget": "Fortnite Porting AssetsFolder",
+                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Reticle_C references this as its default autofire image, but Free Build equipped-item applicability, effective size and visibility were not verified."
         }
     ],
     "childManifests": [],
@@ -123,6 +139,7 @@
             "elementTag": "HUD.Center.Reticle",
             "hiddenVisibility": "ESlateVisibility::Hidden",
             "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
+            "defaultAutoFireReticleImageSize": [28, 10],
             "defaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
             "hudElementTags": [
                 "HUD.Athena.HideOnBus",
@@ -181,10 +198,20 @@
                 "convertedPngBytes": 412,
                 "convertedPngSha256": "69618313b133b5d0d48fd368cb0fb9455a98993430a4e375779b662119dff77b",
                 "comparison": "This is a distinct source texture; no queried widget or Free Build state binding identifies it as the general center reticle."
+            },
+            {
+                "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+                "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
+                "vfs": "pakchunk0-WindowsClient.utoc",
+                "size": [28, 10],
+                "pixelFormat": "PF_B8G8R8A8",
+                "convertedPngBytes": 829,
+                "convertedPngSha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
+                "comparison": "The Reticle_C class default explicitly references this texture as DefaultAutoFireReticleImage. This does not establish it as the general Free Build or pickaxe reticle."
             }
         ],
         "textureEvidenceScope": "FortnitePorting properties and VFS paths were verified for the 43.11 loaded registry. Original .uasset byte sizes and hashes were not exposed by file info; PNG hashes refer only to exported derivatives.",
-        "reason": "The original 8x8 texture is available, and the general center-reticle widget is identified, but no verified link from that texture to the widget nor the widget's visible layout, screen position, Free Build state behavior or effective scale is exposed by the queried source. It remains a non-runtime local export."
+        "reason": "Reticle_C class defaults identify HUD_Xhair_Autofire (28x10) as its default autofire image. The source does not establish that it is the active Free Build/pickaxe reticle or expose native layout, scale and effective visibility. The separate reticle_dot texture still has no verified widget binding. No reticle image is activated until those behaviors are verified."
     },
     "vitalBarsMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
