@@ -12,7 +12,6 @@ import { createMap } from '../entorno/map/map';
 import { createPretestsCourse } from '../entorno/map/pretests-course';
 import { createFpsCounter } from '../HUD/fps';
 import { createPlayerHud } from '../HUD/player-hud';
-import { createReticle } from '../HUD/reticle';
 import { createSettings } from '../HUD/settings';
 import { enableEquipmentMode } from '../player/equipment-mode';
 import { attachPretestPulseTool } from '../player/pretest-pulse-tool';
@@ -67,7 +66,6 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
     const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air, speed) => {
         animation?.setLocomotion(x, z, air, speed);
     });
-    createReticle(app, canvas, controls.isPlayerMode);
     if (pretests) controls.setMode('player');
     const equipment = enableEquipmentMode(app, controls.isPlayerMode, input, pretests);
     const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);

@@ -44,9 +44,7 @@
             "bytes": 3874,
             "sha256": "be2b84e1f4b1334763e1b88cf5d7d2d30f9939a1b99749dbee6371b0510e55db",
             "status": "local_project_or_tooling",
-            "parameters": [
-                "Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."
-            ]
+            "parameters": ["Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."]
         },
         {
             "file": "reference/fortnite-hud-43.11.json",
@@ -62,7 +60,9 @@
             "bytes": 6107,
             "sha256": "5ef16c609cae669418f2e7242c9e0428e0305297f4531b092c75e146f9e710c5",
             "status": "local_project_or_tooling",
-            "parameters": ["Escape menu binding groups, input capture, conflict handling and reset for the editable profile."]
+            "parameters": [
+                "Escape menu binding groups, input capture, conflict handling and reset for the editable profile."
+            ]
         },
         {
             "file": "fps.ts",
@@ -76,7 +76,9 @@
             "bytes": 2458,
             "sha256": "8208f080cd056c42a74f268351b893b949b3ba6350931346d9c51ed6e83532da",
             "status": "local_project_or_tooling",
-            "parameters": ["Preserves the imported PlayCanvas default sensitivity of 50 percent and the current project default key map. Migrates browser-local sensitivity and controls to Ajustes de Samuelita."]
+            "parameters": [
+                "Preserves the imported PlayCanvas default sensitivity of 50 percent and the current project default key map. Migrates browser-local sensitivity and controls to Ajustes de Samuelita."
+            ]
         },
         {
             "file": "settings.ts",
@@ -94,20 +96,10 @@
             ]
         },
         {
-            "file": "reticle.ts",
-            "bytes": 1526,
-            "sha256": "ca586c3640fa25afead940a8fd99e4a5cba8bb73c8ae27489960ffdb2ddec1f1",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Uses the Fortnite Porting export of /Game/Athena/HUD/reticles/reticle_dot.reticle_dot (8x8 PNG).",
-                "Centered at the viewport midpoint and shown only while Player POV has pointer lock; this local size and visibility state still need an in-game comparison."
-            ]
-        },
-        {
             "file": "reference/local-fortnite-43.11/reticle_dot.png",
             "bytes": 125,
             "sha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
-            "status": "local_only_converted_export",
+            "status": "source_evidence_only_local_export",
             "source": {
                 "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
                 "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
@@ -119,5 +111,16 @@
         }
     ],
     "childManifests": [],
+    "reticleRuntimeStatus": {
+        "state": "blocked_with_evidence",
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "textureObjectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+        "textureDimensions": [8, 8],
+        "centerDotFunctionFound": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+        "centerDotFunctionScope": "The cooked MaterialFunction package is present, but Fortnite Porting exposes only its package metadata; no call site or widget binding to reticle_dot was returned.",
+        "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+        "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
+        "reason": "The original texture is available, but its Free Build use, screen position, display scale and visibility conditions are not established by the queried source. It remains a non-runtime local export."
+    },
     "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }

@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "scene.ts",
-            "bytes": 5795,
-            "sha256": "14c4b2e69a16b3de31b47c0081b18acb021209321c60746f468b9d79f9b3ab16",
+            "bytes": 5692,
+            "sha256": "c9a41316df4ee9ab4e8f76adf997a4f68a76f4cfe4d41f82c5a2d6b91d99fd9f",
             "status": "local_project_or_tooling",
             "parameters": [
                 "viewer camera spawn",
@@ -13,7 +13,7 @@
                 "clear color",
                 "asset assembly",
                 "build gallery and pretests course assembly",
-                "Attach the locally exported Fortnite 43.11 reticle texture only in Player POV."
+                "The reticle texture is retained as non-runtime source evidence until its original use and screen placement are verified."
             ],
             "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Loads the same-origin animation pack and exposes Player POV to its layers. Assembles the original QA course and connects its restart action on the pretests route. Connects the equipment and sprint state to the player HUD."
         },
