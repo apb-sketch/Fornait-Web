@@ -24,3 +24,6 @@ Para sacar otra variante de color, ajusta `FILL_TOP`, `FILL_BOTTOM`, `LINE` y `A
 - Personajes y animaciones CC0. [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-protagonists).
 - Sonido y música. Comprueba la licencia que figura en la ficha de cada archivo. [Freesound](https://freesound.org/help/faq/).
 - Si el proyecto es una isla de Fortnite, UEFN ofrece materiales oficiales en el explorador de contenido. [Biblioteca de materiales de UEFN](https://dev.epicgames.com/documentation/fortnite/material-library-in-unreal-editor-for-fortnite).
+
+
+:D

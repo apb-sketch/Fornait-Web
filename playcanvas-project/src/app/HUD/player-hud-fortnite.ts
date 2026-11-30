@@ -6,6 +6,10 @@ const assets = import.meta.glob<string>('./reference/local-fortnite-43.11/*.{png
     import: 'default'
 });
 
+export async function loadLocalFortniteReticle(): Promise<string | undefined> {
+    return assets[directory + 'reticle_dot.png']?.();
+}
+
 export async function applyLocalFortniteHud(hud: HTMLElement) {
     const sources = [
         'health.png',

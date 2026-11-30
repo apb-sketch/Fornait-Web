@@ -50,7 +50,6 @@ function enableShadowCasting(entity: Entity): void {
 
 export async function createScene(app: AppBase, canvas: HTMLCanvasElement, pretests = false): Promise<void> {
     createFpsCounter(app);
-    createReticle(app, canvas);
     const camera = new Entity('camera');
     camera.addComponent('camera', { clearColor: new Color(0.54, 0.69, 0.82), farClip: 1000 });
     camera.setPosition(0, 1.5, 3.6);
@@ -68,6 +67,7 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
     const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air, speed) => {
         animation?.setLocomotion(x, z, air, speed);
     });
+    createReticle(app, canvas, controls.isPlayerMode);
     if (pretests) controls.setMode('player');
     const equipment = enableEquipmentMode(app, controls.isPlayerMode, input, pretests);
     const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);

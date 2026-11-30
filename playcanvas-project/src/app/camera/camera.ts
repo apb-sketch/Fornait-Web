@@ -17,7 +17,7 @@ const MOUSE_SENSITIVITY = 0.15;
 const cameraDefaults = cameraSource[0].Properties!;
 const PLAYER_CAMERA_DISTANCE = -cameraDefaults.CameraSpaceForwardDistance / 100;
 const PLAYER_CAMERA_SHOULDER = cameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset.Y / 100;
-const PLAYER_CAMERA_HEIGHT = 1.3;
+const PLAYER_CAMERA_TARGET_HEIGHT = cameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset.Z / 100;
 
 export function enableCameraMovement(
     app: AppBase,
@@ -54,7 +54,7 @@ export function enableCameraMovement(
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
         cameraPivot.copy(player.getPosition());
-        cameraPivot.y += PLAYER_CAMERA_HEIGHT;
+        cameraPivot.y += PLAYER_CAMERA_TARGET_HEIGHT;
         cameraOffset
             .copy(camera.forward)
             .mulScalar(-PLAYER_CAMERA_DISTANCE)
