@@ -8,8 +8,8 @@
             "sha256": "8955361cfcfd5cb85235ce9a12f077e7b6ac284844f5e74da17fbc9df68b9250",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Loads material texture exports and embedded Burbank font payloads only in local Vite development mode.",
-                "Resolves the exported 8x8 reticle_dot texture for the local POV reticle."
+                "Loads exported health, shield, sprint and pickaxe icons plus Burbank font payloads only in local Vite development mode.",
+                "Does not load or render the reticle_dot export."
             ]
         },
         {
@@ -141,6 +141,16 @@
                 "Gameplay.Action.Player"
             ],
             "packageScope": "Fortnite Porting returns the class defaults and an empty WidgetTree export for this widget. It does not expose the native widget's paint/layout graph or a reticle_dot binding."
+        },
+        "centerReticleHudSlot": {
+            "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
+            "wrapper": "FortHUDElementWrapper_Reticle",
+            "wrapperTag": "Athena.HUD.ReticleWrapper",
+            "namedSlotContent": "Overlay_Reticle",
+            "parentOverlay": "CameraMode_Reticle",
+            "overlayChain": ["Overlay_65", "CameraMode_Reticle", "Overlay_Reticle", "OverlayReticleContent"],
+            "slotAlignment": "Fill at each queried overlay slot",
+            "scope": "The main HUD source confirms the reticle extension is layered into the screen overlay. It does not reveal the child reticle's own size, centered paint geometry, widget binding, or visibility state for Free Build."
         },
         "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
         "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
