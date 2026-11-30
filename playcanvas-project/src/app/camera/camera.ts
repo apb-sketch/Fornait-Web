@@ -7,6 +7,7 @@ import { createPlayerMovement } from '../player/movement';
 import type { AirMotion } from '../player/movement';
 
 import cameraSource from './reference/Athena_PlayerCameraModeBase.json';
+import creativeCameraSource from './reference/Athena_PlayerCameraModeCreative.json';
 
 export type CameraMode = 'free' | 'player';
 
@@ -15,9 +16,12 @@ const movementActions = ['forward', 'left', 'backward', 'right'] as const;
 const MOVE_SPEED = 4;
 const MOUSE_SENSITIVITY = 0.15;
 const cameraDefaults = cameraSource[0].Properties!;
+const creativeCameraDefaults = creativeCameraSource[0].Properties!;
+const creativeViewTargetOffset = creativeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset;
 const PLAYER_CAMERA_DISTANCE = -cameraDefaults.CameraSpaceForwardDistance / 100;
-const PLAYER_CAMERA_SHOULDER = cameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset.Y / 100;
-const PLAYER_CAMERA_TARGET_HEIGHT = cameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset.Z / 100;
+const PLAYER_CAMERA_FORWARD_OFFSET = creativeViewTargetOffset.X / 100;
+const PLAYER_CAMERA_SHOULDER = creativeViewTargetOffset.Y / 100;
+const PLAYER_CAMERA_TARGET_HEIGHT = creativeViewTargetOffset.Z / 100;
 
 export function enableCameraMovement(
     app: AppBase,
@@ -54,6 +58,7 @@ export function enableCameraMovement(
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
         cameraPivot.copy(player.getPosition());
+        cameraPivot.addScaled(player.forward, PLAYER_CAMERA_FORWARD_OFFSET);
         cameraPivot.y += PLAYER_CAMERA_TARGET_HEIGHT;
         cameraOffset
             .copy(camera.forward)

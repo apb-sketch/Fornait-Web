@@ -1,0 +1,103 @@
+[
+    {
+        "Type": "Athena_PlayerCameraModeCreative_C",
+        "Name": "Default__Athena_PlayerCameraModeCreative_C",
+        "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "BlueprintGeneratedClass'/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Athena_PlayerCameraModeCreative_C'",
+        "Package": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative",
+        "Template": {
+            "ObjectName": "Athena_PlayerCameraModeBase_C'Default__Athena_PlayerCameraModeBase_C'",
+            "ObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.0"
+        },
+        "Properties": {
+            "CameraOriginInterpSpeed": {
+                "X": 60,
+                "Y": 9999999,
+                "Z": 60
+            },
+            "ViewTargetSpaceViewOffset": {
+                "SamplePoints": [
+                    {
+                        "ViewOffset": {
+                            "X": 38,
+                            "Y": 31,
+                            "Z": 70
+                        },
+                        "LargeBodyTypeAddtnlOffset": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": 0
+                        },
+                        "PitchAngle": 0
+                    }
+                ]
+            },
+            "ViewTargetSpaceViewOffset_Crouch": {
+                "SamplePoints": [
+                    {
+                        "ViewOffset": {
+                            "X": 38,
+                            "Y": 31,
+                            "Z": 30
+                        },
+                        "LargeBodyTypeAddtnlOffset": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": 0
+                        },
+                        "PitchAngle": 0
+                    }
+                ]
+            },
+            "ViewTargetSpaceViewOffsetInterpSpeed": {
+                "X": 8,
+                "Y": 8,
+                "Z": 8
+            },
+            "CameraSpaceViewOffset": {
+                "SamplePoints": [
+                    {
+                        "ViewOffset": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": 0
+                        },
+                        "LargeBodyTypeAddtnlOffset": {
+                            "X": 0,
+                            "Y": 6,
+                            "Z": 0
+                        },
+                        "PitchAngle": 0
+                    },
+                    {
+                        "ViewOffset": {
+                            "X": 30,
+                            "Y": 0,
+                            "Z": 100
+                        },
+                        "LargeBodyTypeAddtnlOffset": {
+                            "X": 0,
+                            "Y": 6,
+                            "Z": 0
+                        },
+                        "PitchAngle": 90
+                    },
+                    {
+                        "ViewOffset": {
+                            "X": 50,
+                            "Y": 0,
+                            "Z": -20
+                        },
+                        "LargeBodyTypeAddtnlOffset": {
+                            "X": 0,
+                            "Y": 6,
+                            "Z": 0
+                        },
+                        "PitchAngle": -90
+                    }
+                ]
+            },
+            "HidePawnPenetrationPercent": 0.15
+        }
+    }
+]
