@@ -62,13 +62,41 @@
     ],
     "terrainIntegrationFinding": "This inspected fragment contains three Ascender zipline actors and their components. The package inventory does not expose a Landscape actor or a complete terrain surface; do not treat it as the Delilah terrain mesh."
   },
+  "fullSourceWorldPackage": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/Delilah/Content/Maps/Delilah_Terrain.umap",
+    "container": "pakchunk50-WindowsClient.utoc",
+    "originalEntryBytes": 45841639,
+    "originalEntrySha256": "ba551099f18a3d21b8e4cc5db5772ded2555f55be2f15b4f93c9fd72e14745ba",
+    "fileInfo": "The target-build VFS lists the exact .umap in pakchunk50.",
+    "objectInventory": {
+      "worldObjectPath": "/Delilah/Maps/Delilah_Terrain.Delilah_Terrain",
+      "worldClass": "World",
+      "returnedObjectCount": 7681
+    },
+    "exportAttempts": [
+      {
+        "target": "AssetsFolder",
+        "objectPath": "/Delilah/Maps/Delilah_Terrain.Delilah_Terrain",
+        "reportedSuccess": false,
+        "exportType": "World"
+      },
+      {
+        "target": "AssetsFolder",
+        "objectPath": "/Delilah/Maps/Delilah_Terrain.Delilah_Terrain_C",
+        "reportedSuccess": true,
+        "exportType": "Mesh",
+        "verification": "A recursive check of the returned Assets folder found no file with Delilah_Terrain in its path and no file modified in the check window; no artifact was available to hash or inspect."
+      }
+    ],
+    "integrationState": "The exact source world and its package identity are verified, but a usable exported terrain asset is not present in the project or the reported Assets folder. No guessed terrain mesh has been integrated."
+  },
   "runtimeBoundary": {
     "localGrid": "The project's 120m grid is local prototype behavior, not verified Fortnite source data.",
     "localFloor": "Its X/Z half-extents derive from CachedPlayableBoundsForClients, but the flat plane and its material do not reproduce the source terrain.",
     "integrationState": "No geometry from this fragment was added to the PlayCanvas runtime.",
     "nextEvidenceRequired": [
-      "Identify the original Delilah terrain and landscape packages or data layers.",
-      "Export a complete usable terrain representation with verified source identity and coordinate mapping.",
+      "Obtain a usable conversion of the identified Delilah_Terrain source world or its terrain dependencies.",
+      "Verify coordinate mapping, mesh completeness, material and texture dependencies for the exported terrain.",
       "Trace terrain material and texture dependencies before runtime integration."
     ]
   }

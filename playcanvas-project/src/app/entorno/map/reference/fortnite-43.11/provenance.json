@@ -60,8 +60,8 @@
         },
         {
             "file": "Delilah_Terrain.generated-fragment-findings.json",
-            "bytes": 3152,
-            "sha256": "8edece27ba63d8646b3af63cf2d13ef06bce9a11ea14230f541746eeb477c718",
+            "bytes": 4584,
+            "sha256": "0927a0c9dcd68d11b5639c2329e002af8e5fab5abad200b3c57759a4295e6446",
             "status": "source_evidence_only",
             "archivePath": "FortniteGame/Plugins/GameFeatures/Ascender/Content/EDL/56EFE64/Delilah/Maps/Delilah_Terrain/_Generated_/03VKI0XDQAJDXKNKHU8J0R1SU.umap",
             "container": "pakchunk35-WindowsClient.utoc",
