@@ -838,9 +838,9 @@
         {
             "file": "structure-edit-study.ts",
             "status": "local_project_or_tooling",
-            "bytes": 10340,
-            "sha256": "b12cd7659d520270df83bd88d9dc6388f48d39cc5f934c5ff7a80721580e44ff",
-            "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW. Collision changes with the confirmed shape and retains its rotation or mirror."
+            "bytes": 10749,
+            "sha256": "adabfc21253c6e925754b4fd095a1c2b84c22c63c535f07693a83a673e068aa1",
+            "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW while preserving the committed turn and mirror. Collision changes with the confirmed shape and retains its rotation or mirror."
         },
         {
             "file": "S_BlueprintSlab_Floor.glb",

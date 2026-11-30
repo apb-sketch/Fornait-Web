@@ -109,6 +109,14 @@ export function createEditableRamp(
     const hit = new Vec3();
     const candidates = [...corners, ...sides.map(({ meshes }) => meshes)];
     const straight = matches.get(sourcePatterns.StairW.tileDataPcAndAndroid.join())!;
+
+    function straightForOrientation(pattern: Pattern): Pattern {
+        const source = sourcePatterns.StairW.tileDataPcAndAndroid;
+        let oriented = pattern.mirrored ? permute([...source], reflectX) : [...source];
+        for (let turn = 0; turn < pattern.turn; turn++) oriented = permute(oriented, quarterTurn);
+        return matches.get(oriented.join()) ?? straight;
+    }
+
     let committed = straight;
     let visible = base;
     let ranks = committed.ranks;
@@ -254,7 +262,7 @@ export function createEditableRamp(
     showModel(committed);
     input.register(
         ramp,
-        { begin, cancel: () => finish(), reset: () => finish(straight), down, up, update },
+        { begin, cancel: () => finish(), reset: () => finish(straightForOrientation(committed)), down, up, update },
         volume(committed)
     );
     ramp.once('destroy', () => preview.destroy());
