@@ -838,8 +838,8 @@
         {
             "file": "structure-edit-study.ts",
             "status": "local_project_or_tooling",
-            "bytes": 10749,
-            "sha256": "adabfc21253c6e925754b4fd095a1c2b84c22c63c535f07693a83a673e068aa1",
+            "bytes": 10847,
+            "sha256": "a6489db866b3cbfe298d0b3eddbca94453fceb627741016e655b8f31d2c0896a",
             "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW while preserving the committed turn and mirror. Collision changes with the confirmed shape and retains its rotation or mirror."
         },
         {

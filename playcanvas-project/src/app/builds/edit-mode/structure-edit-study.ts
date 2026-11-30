@@ -111,10 +111,11 @@ export function createEditableRamp(
     const straight = matches.get(sourcePatterns.StairW.tileDataPcAndAndroid.join())!;
 
     function straightForOrientation(pattern: Pattern): Pattern {
+        if (pattern.name === 'StairW') return pattern;
         const source = sourcePatterns.StairW.tileDataPcAndAndroid;
         let oriented = pattern.mirrored ? permute([...source], reflectX) : [...source];
         for (let turn = 0; turn < pattern.turn; turn++) oriented = permute(oriented, quarterTurn);
-        return matches.get(oriented.join()) ?? straight;
+        return { name: 'StairW', ranks: oriented, turn: pattern.turn, mirrored: pattern.mirrored };
     }
 
     let committed = straight;

@@ -14,8 +14,8 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 4460,
-            "sha256": "03a48b1fbaa5b98ff5770ad19eb23c520603ca57e497bdca1e63a6e3c2d3fb97",
+            "bytes": 4617,
+            "sha256": "69728c88ce481c21d3c61a9f2358f88af27afc12074fab6e9e323780f8957390",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport."
@@ -121,6 +121,16 @@
         "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
         "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
         "reason": "The original texture is available, but its Free Build use, screen position, display scale and visibility conditions are not established by the queried source. It remains a non-runtime local export."
+    },
+    "vitalBarsMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo",
+        "barContainer": { "width": 344, "height": 40 },
+        "barHeights": { "shield": 16, "health": 40 },
+        "healthRowTopPadding": 4,
+        "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
+        "scope": "The browser HUD now applies the verified shield/health heights and health padding; Fortnite Slate rendering and its effective DPI scale still require a game capture comparison.",
+        "stateDiscrepancy": "Local baseline from the official Creative sample is health 100/shield 0. The supplied visual reference shows health 100/shield 100; the target map's starting shield state is not established by the widget package."
     },
     "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }

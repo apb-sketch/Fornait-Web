@@ -29,8 +29,11 @@
 
 .player-hud-fortnite .player-hud-meter progress {
     position: absolute;
-    inset: 0;
-    height: 100%;
+    top: 50%;
+    right: 0;
+    left: 0;
+    height: calc(var(--bar-height, 40) * var(--hud-unit));
+    transform: translateY(-50%);
     background: rgb(0 0 0 / 75%);
     border-radius: 2px;
 }
@@ -42,10 +45,12 @@
 
 .player-hud-fortnite .player-hud-health {
     --meter-fill: linear-gradient(90deg, #0acc3b, #9ae123);
+    margin-top: calc(4 * var(--hud-unit));
 }
 
 .player-hud-fortnite .player-hud-shield {
     --meter-fill: linear-gradient(90deg, #009ffa, #05bcf3);
+    --bar-height: 16;
 }
 
 .player-hud-fortnite .player-hud-energy {
@@ -56,7 +61,7 @@
 }
 
 .player-hud-fortnite .player-hud-energy progress {
-    inset-block: auto;
+    top: 50%;
     height: calc(8 * var(--hud-unit));
 }
 
