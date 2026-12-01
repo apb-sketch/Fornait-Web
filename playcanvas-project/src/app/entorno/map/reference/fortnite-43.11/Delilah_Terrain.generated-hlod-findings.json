@@ -1,0 +1,95 @@
+{
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourcePackage": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/Delilah/Content/Maps/Delilah_Terrain/_Generated_/01R4AJ14UTRLZRKGP2NNZGYQH.umap",
+    "container": "pakchunk50-WindowsClient.utoc",
+    "fileInfo": "FortnitePorting VFS reports this package path and container; original package byte length and digest were not exposed.",
+    "objectPath": "/Delilah/Maps/Delilah_Terrain/_Generated_/01R4AJ14UTRLZRKGP2NNZGYQH.StaticMesh_Asteria_HLOD0_0",
+    "exportType": "Mesh"
+  },
+  "sourceObjects": {
+    "actor": {
+      "name": "Asteria_HLOD0_00000000f26976d7",
+      "type": "FortMainHLOD",
+      "actorLabel": "Asteria_HLOD0/Delilah_Terrain_MainGrid_L0_X-2_Y-5",
+      "hlodLayer": "/Game/Athena/Asteria/HLODLayers/Asteria_HLOD1",
+      "sourceCellGuid": "D7BF6936-1E73DF22-52C578C2-BF823AF6"
+    },
+    "staticMesh": {
+      "name": "StaticMesh_Asteria_HLOD0_0",
+      "reportedBoundsOriginCentimeters": [
+        1136.8047,
+        -1442.7129,
+        -687.83545
+      ],
+      "reportedBoundsExtentsCentimeters": [
+        1912.6191,
+        2232.1816,
+        1546.104
+      ]
+    },
+    "staticMeshComponent": {
+      "name": "StaticMeshComponent_32",
+      "mobility": "Static",
+      "relativeLocationCentimeters": [
+        -1141.663,
+        1547.701,
+        765.95276
+      ],
+      "collision": "NoCollision"
+    },
+    "material": {
+      "name": "MI_Delilah_Terrain_MainGrid_L0_X-2_Y-5",
+      "parent": "/Game/Athena/HLODSetup/Materials/BaseFlattenMaterialAthena_MedHLOD",
+      "diffuseParameter": "DiffuseTexture",
+      "packedParameter": "PackedTexture",
+      "textures": [
+        "T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_Diffuse",
+        "T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_MRS"
+      ]
+    }
+  },
+  "export": {
+    "tool": "FortnitePorting",
+    "method": "fortnite_export_asset",
+    "target": "assets_folder",
+    "sourceObjectPath": "/Delilah/Maps/Delilah_Terrain/_Generated_/01R4AJ14UTRLZRKGP2NNZGYQH.StaticMesh_Asteria_HLOD0_0",
+    "outputs": [
+      {
+        "file": "StaticMesh_Asteria_HLOD0_0.uemodel",
+        "localPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Delilah\\Maps\\Delilah_Terrain\\_Generated_\\01R4AJ14UTRLZRKGP2NNZGYQH\\StaticMesh_Asteria_HLOD0_0.uemodel",
+        "bytes": 49684,
+        "sha256": "612babc1833d01a5fe5a1e363cea573b305b102e01e17a822303e5b2fa7bdbda"
+      },
+      {
+        "file": "T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_Diffuse.png",
+        "localPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Delilah\\Maps\\Delilah_Terrain\\_Generated_\\01R4AJ14UTRLZRKGP2NNZGYQH\\T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_Diffuse.png",
+        "bytes": 45558,
+        "sha256": "b2712380c759b01baed0cf2e68e224d791885ea1868d29daa24f03ca593adfac"
+      },
+      {
+        "file": "T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_MRS.png",
+        "localPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Delilah\\Maps\\Delilah_Terrain\\_Generated_\\01R4AJ14UTRLZRKGP2NNZGYQH\\T_Delilah_Terrain_MainGrid_L0_X-2_Y-5_MRS.png",
+        "bytes": 42205,
+        "sha256": "4f0e6644860e828bc10c83fba2e4c83315d09aa6a7b37c55eec1d05c5198a202"
+      }
+    ]
+  },
+  "textureProperties": {
+    "resolutionPixels": [
+      256,
+      256
+    ],
+    "mrsSrgb": false,
+    "note": "Resolution and MRS sRGB setting are from FortnitePorting asset properties; PNGs are exported derivatives, not original package bytes."
+  },
+  "integration": {
+    "status": "blocked",
+    "reason": "This is one World Partition HLOD visualization tile, not the complete playable landscape. Its BodySetup collision profile is NoCollision and Visibility/Camera responses are Ignore. Blender executable was not found in checked installation paths, so the .uemodel remains unconverted. No geometry, placement, collision, or visual material has been added to the runtime.",
+    "requiredEvidence": [
+      "Import or convert the .uemodel with the installed Fortnite Porting Blender plugin and a Blender executable.",
+      "Locate the complete terrain/landscape coverage, not only HLOD tiles.",
+      "Verify intended runtime transforms, material shader behavior, and collision from source records before integration."
+    ]
+  }
+}
