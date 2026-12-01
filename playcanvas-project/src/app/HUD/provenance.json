@@ -51,6 +51,16 @@
             ]
         },
         {
+            "file": "reference/creative-build-material-selector-discovery-43.11.json",
+            "bytes": 25806,
+            "sha256": "a51a2167aa7d79698bfe2b985b6bf68697fca3cad2ca33e88686098bb3674218",
+            "status": "source_evidence_only_selector_path_unresolved",
+            "parameters": [
+                "Targeted 43.11 asset-registry and VFS searches for MaterialPicker and BuildingMaterial returned zero results; direct Creative HUD folder inventories are persisted.",
+                "AthenaQuickBarEditorWidget confirms an inventory Grid_EquipSlots and quickbar navigation/content handlers but does not expose function bodies or establish ownership of the build-mode material selector. No approximate selector is integrated."
+            ]
+        },
+        {
             "file": "reference/creative-quickbar-card-export-probe-43.11.json",
             "bytes": 674,
             "sha256": "0aa305bf265e09edff93b4b136a159bcfa3ce826c9865d6d530f28333239a9ee",

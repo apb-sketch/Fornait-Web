@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP targeted source discovery for Creative build material selection and inventory quickbar editor",
+  "responses": {
+    "assetRegistryMaterialPicker": {
+      "query": "MaterialPicker",
+      "type": null,
+      "count": 0,
+      "results": []
+    },
+    "assetRegistryBuildingMaterial": {
+      "query": "BuildingMaterial",
+      "type": null,
+      "count": 0,
+      "results": []
+    },
+    "vfsMaterialPicker": {
+      "query": "MaterialPicker",
+      "root": "",
+      "extensions": [
+        ".uasset"
+      ],
+      "count": 0,
+      "results": []
+    },
+    "vfsBuildingMaterial": {
+      "query": "BuildingMaterial",
+      "root": "FortniteGame/Plugins/GameFeatures",
+      "extensions": [
+        ".uasset"
+      ],
+      "count": 0,
+      "results": []
+    },
+    "quickbarEditorObjects": {
+      "file": "FortniteGame/Content/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.uasset",
+      "totalObjects": 21,
+      "results": [
+        {
+          "name": "Default__AthenaQuickbarEditorWidget_C",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.Default__AthenaQuickbarEditorWidget_C",
+          "unrealClass": "AthenaQuickbarEditorWidget_C",
+          "exportType": "None",
+          "outer": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget"
+        },
+        {
+          "name": "ChangeQuickbarOrder",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:ChangeQuickbarOrder",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "Construct",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:Construct",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "Destruct",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:Destruct",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "ExecuteUbergraph_AthenaQuickbarEditorWidget",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:ExecuteUbergraph_AthenaQuickbarEditorWidget",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "Find Item to the Left",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:Find Item to the Left",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "GetFirstWidgetOfType",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:GetFirstWidgetOfType",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "HandleAddingOverlayToQuickbar",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:HandleAddingOverlayToQuickbar",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "LeftNavWrap",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:LeftNavWrap",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "On Quickbar Contents Changed",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:On Quickbar Contents Changed",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "OnEventReceived_E188B1044E6B9508F830D2A82A8631FE",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:OnEventReceived_E188B1044E6B9508F830D2A82A8631FE",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "OnQuickBarSlotButtonCreated",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:OnQuickBarSlotButtonCreated",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "OnQuickBarSlotButtonRemoved",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:OnQuickBarSlotButtonRemoved",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "PreConstruct",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:PreConstruct",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "QuickbarNav",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:QuickbarNav",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "RightNavWrap",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:RightNavWrap",
+          "unrealClass": "Function",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "Grid_EquipSlots",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:WidgetTree.Grid_EquipSlots",
+          "unrealClass": "GridPanel",
+          "exportType": "None",
+          "outer": "WidgetTree"
+        },
+        {
+          "name": "AthenaQuickbarEditorWidget_C",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C",
+          "unrealClass": "WidgetBlueprintGeneratedClass",
+          "exportType": "Mesh",
+          "outer": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget"
+        },
+        {
+          "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+          "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        },
+        {
+          "name": "WidgetNavigation_2",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:WidgetTree.Grid_EquipSlots.WidgetNavigation_2",
+          "unrealClass": "WidgetNavigation",
+          "exportType": "None",
+          "outer": "Grid_EquipSlots"
+        },
+        {
+          "name": "WidgetTree",
+          "path": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C:WidgetTree",
+          "unrealClass": "WidgetTree",
+          "exportType": "None",
+          "outer": "AthenaQuickbarEditorWidget_C"
+        }
+      ]
+    },
+    "quickbarEditorProperties": [
+      {
+        "Type": "AthenaQuickbarEditorWidget_C",
+        "Name": "Default__AthenaQuickbarEditorWidget_C",
+        "Class": "WidgetBlueprintGeneratedClass'/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.AthenaQuickbarEditorWidget_C'",
+        "Package": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget",
+        "Properties": {
+          "UberGraphFrame": {},
+          "QuickBarSlotButtonClass": {
+            "ObjectName": "WidgetBlueprintGeneratedClass'AthenaInventoryEquipSlot_C'",
+            "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaInventoryEquipSlot.91"
+          },
+          "bHasScriptImplementedTick": false,
+          "bHasScriptImplementedPaint": false
+        }
+      },
+      {
+        "Type": "Function",
+        "Name": "ChangeQuickbarOrder",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "Construct",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "Destruct",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "ExecuteUbergraph_AthenaQuickbarEditorWidget",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "Find Item to the Left",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "GetFirstWidgetOfType",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "HandleAddingOverlayToQuickbar",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "LeftNavWrap",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "On Quickbar Contents Changed",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "OnEventReceived_E188B1044E6B9508F830D2A82A8631FE",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "OnQuickBarSlotButtonCreated",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "OnQuickBarSlotButtonRemoved",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "PreConstruct",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "QuickbarNav",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "Function",
+        "Name": "RightNavWrap",
+        "Class": "UScriptClass'Function'"
+      },
+      {
+        "Type": "GridPanel",
+        "Name": "Grid_EquipSlots",
+        "Class": "UScriptClass'GridPanel'",
+        "Properties": {
+          "bIsVariable": true,
+          "Navigation": {
+            "ObjectName": "WidgetNavigation'AthenaQuickbarEditorWidget_C:WidgetTree.Grid_EquipSlots.WidgetNavigation_2'",
+            "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.19"
+          }
+        }
+      },
+      {
+        "Type": "WidgetBlueprintGeneratedClass",
+        "Name": "AthenaQuickbarEditorWidget_C",
+        "Class": "UScriptClass'WidgetBlueprintGeneratedClass'",
+        "Package": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget",
+        "Properties": {
+          "WidgetTree": {
+            "ObjectName": "WidgetTree'AthenaQuickbarEditorWidget_C:WidgetTree'",
+            "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.20"
+          },
+          "Extensions": [
+            {
+              "ObjectName": "WidgetBlueprintGeneratedClassExtension_StyleClass'AthenaQuickbarEditorWidget_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0'",
+              "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.18"
+            }
+          ],
+          "UberGraphFunction": {
+            "ObjectName": "Function'AthenaQuickbarEditorWidget_C:ExecuteUbergraph_AthenaQuickbarEditorWidget'",
+            "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.4"
+          },
+          "CookedPropertyGuids": [
+            {
+              "Key": "Class",
+              "Value": "036B09C4-4446087C-B3CFF0A5-7E029D7A"
+            },
+            {
+              "Key": "Async Task Ref",
+              "Value": "0D3F5EB9-44E3C883-DA36BBA8-75F95661"
+            },
+            {
+              "Key": "Additional Slots",
+              "Value": "B3C92E9B-4D067D08-E11E8599-8F592844"
+            },
+            {
+              "Key": "Grid_EquipSlots",
+              "Value": "E4EF6F5F-45233EE4-A819596E-3C41D6FE"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+        "Name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+        "Class": "UScriptClass'WidgetBlueprintGeneratedClassExtension_StyleClass'"
+      },
+      {
+        "Type": "WidgetNavigation",
+        "Name": "WidgetNavigation_2",
+        "Class": "UScriptClass'WidgetNavigation'",
+        "Properties": {
+          "Up": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          },
+          "Down": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          },
+          "Left": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          },
+          "Right": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          },
+          "Next": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          },
+          "Previous": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "QuickbarNav"
+          }
+        }
+      },
+      {
+        "Type": "WidgetTree",
+        "Name": "WidgetTree",
+        "Class": "UScriptClass'WidgetTree'",
+        "Properties": {
+          "RootWidget": {
+            "ObjectName": "GridPanel'AthenaQuickbarEditorWidget_C:WidgetTree.Grid_EquipSlots'",
+            "ObjectPath": "/Game/Athena/HUD/Inventory/AthenaQuickBarEditorWidget.16"
+          }
+        }
+      }
+    ],
+    "directory:FortniteGame/Content/Athena/HUD/Creative/Widgets": {
+      "path": "FortniteGame/Content/Athena/HUD/Creative/Widgets",
+      "totalChildren": 3,
+      "results": [
+        {
+          "name": "WBP_Creative_Button_Hold.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Widgets/WBP_Creative_Button_Hold.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "WBP_ModeratorTimerInfo.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Widgets/WBP_ModeratorTimerInfo.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "WBP_UIKit_Button_CreativeMainEntry.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Widgets/WBP_UIKit_Button_CreativeMainEntry.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        }
+      ]
+    },
+    "directory:FortniteGame/Content/Athena/HUD/Creative/Input": {
+      "path": "FortniteGame/Content/Athena/HUD/Creative/Input",
+      "totalChildren": 6,
+      "results": [
+        {
+          "name": "Creative_ModeratorTool_BackInputAction.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_ModeratorTool_BackInputAction.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Creative_ModeratorTool_InputMappingContext.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_ModeratorTool_InputMappingContext.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Creative_PhotoMode_ControllerComponent.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_PhotoMode_ControllerComponent.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Creative_PhotoMode_InputMappings.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_PhotoMode_InputMappings.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Creative_PhotoMode_LastSettings.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_PhotoMode_LastSettings.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Creative_PhotoMode_ToggleOverlay.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Input/Creative_PhotoMode_ToggleOverlay.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        }
+      ]
+    },
+    "directory:FortniteGame/Content/Athena/HUD/Creative/Materials": {
+      "path": "FortniteGame/Content/Athena/HUD/Creative/Materials",
+      "totalChildren": 11,
+      "results": [
+        {
+          "name": "M_Creative_Button_StateColors.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_Creative_Button_StateColors.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_ChannelPack_SDFTexture.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_ChannelPack_SDFTexture.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_DirectionArrow.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_DirectionArrow.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk35-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_GreyscaleRevealTexture.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_GreyscaleRevealTexture.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_PhotoMode_CameraSnapEffect.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_PhotoMode_CameraSnapEffect.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_Polygon_3_Vertices.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_Polygon_3_Vertices.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_Polygon_4_Vertices_Simpler.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_Polygon_4_Vertices_Simpler.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_Polygon_4_Vertices_X3.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_Polygon_4_Vertices_X3.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_Polygon_5_Vertices_Simpler.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_Polygon_5_Vertices_Simpler.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_Polygon_6_Vertices.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_Polygon_6_Vertices.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "M_UI_Creative_RoundedBox.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/Materials/M_UI_Creative_RoundedBox.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk40-WindowsClient.utoc"
+          ]
+        }
+      ]
+    },
+    "directory:FortniteGame/Content/Athena/HUD/Creative/MaterialInstances": {
+      "path": "FortniteGame/Content/Athena/HUD/Creative/MaterialInstances",
+      "totalChildren": 4,
+      "results": [
+        {
+          "name": "PhotoModeOverlays",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/MaterialInstances/PhotoModeOverlays",
+          "type": "Folder",
+          "container": [
+            "pakchunk0-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "MI_UI_Creative_DirectionArrow.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/MaterialInstances/MI_UI_Creative_DirectionArrow.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk35-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "MI_UI_Creative_ThrobberShapeAndColor.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/MaterialInstances/MI_UI_Creative_ThrobberShapeAndColor.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "MI_UI_LinearGradient_Creative_StartScreen.uasset",
+          "path": "FortniteGame/Content/Athena/HUD/Creative/MaterialInstances/MI_UI_LinearGradient_Creative_StartScreen.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk13-WindowsClient.utoc"
+          ]
+        }
+      ]
+    },
+    "directory:FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground": {
+      "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground",
+      "totalChildren": 9,
+      "results": [
+        {
+          "name": "Materials",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Materials",
+          "type": "Folder",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Thermometer",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Thermometer",
+          "type": "Folder",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "ThermometerV2",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/ThermometerV2",
+          "type": "Folder",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "CreativeQuickbarHUD.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/CreativeQuickbarHUD.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "PerformanceHUD.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/PerformanceHUD.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "PerformanceHUD_Legacy.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/PerformanceHUD_Legacy.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "PerformanceHUD_Spatial.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/PerformanceHUD_Spatial.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "Scene_CreativeQuickbarHUD.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Scene_CreativeQuickbarHUD.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        },
+        {
+          "name": "ThermometerBar.uasset",
+          "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/ThermometerBar.uasset",
+          "type": "File",
+          "container": [
+            "pakchunk30-WindowsClient.utoc"
+          ]
+        }
+      ]
+    }
+  },
+  "findings": [
+    "MaterialPicker and BuildingMaterial searches return zero results in both the loaded asset registry and queried VFS scope.",
+    "AthenaQuickBarEditorWidget is a real 43.11 inventory widget with a Grid_EquipSlots root, quickbar navigation/order/content handlers, and AthenaInventoryEquipSlot_C child class; the query does not expose function bodies or establish that this widget owns the Creative build material selector.",
+    "The inspected Creative HUD folders contain photo-mode/widget/button resources and no named build material picker; the playground quickbar folder contains CreativeQuickbarHUD and non-material-selector support widgets.",
+    "No runtime menu is authorized by this evidence; the source UI path and interaction for the build material selector remain unknown."
+  ],
+  "integrationStatus": "source_evidence_only; material picker remains blocked"
+}
