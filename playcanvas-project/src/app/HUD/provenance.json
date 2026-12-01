@@ -331,6 +331,7 @@
         "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
         "centerReticleWidgetFinding": {
             "elementTag": "HUD.Center.Reticle",
+            "nativeParent": "/Script/FortniteUI.FortReticle",
             "hiddenVisibility": "ESlateVisibility::Hidden",
             "sourcePackage": {
                 "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
@@ -502,6 +503,24 @@
             "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
             "sourceDimensions": [58, 54],
             "hudElementTag": "HUD.Center.Reticle",
+            "reticleClassSource": {
+                "objectPath": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+                "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+                "nativeParent": "/Script/FortniteUI.FortReticle",
+                "widgetTreeChildren": 0,
+                "sourceMeaning": "The cooked WidgetBlueprintGeneratedClass has an empty serialized WidgetTree and inherits paint/layout behavior from the native FortReticle class. The MCP does not expose that native implementation."
+            },
+            "verifiedWeaponTextureAssignment": {
+                "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+                "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "property": "ReticleImage",
+                "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+                "textureArchivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+                "textureSize": [58, 54],
+                "texturePixelFormat": "PF_B8G8R8A8",
+                "scope": "This verifies the generic pickaxe default texture assignment. It does not expose the native widget's paint size, positioning transform, UI scale, or visibility activation."
+            },
             "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
             "sourcePackageAudit": {
                 "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
