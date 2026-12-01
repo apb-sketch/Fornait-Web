@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourcePlatform": "WindowsClient",
+  "sourceDirectory": {
+    "tool": "FortnitePorting MCP fortnite_list_directory",
+    "path": "FortniteGame/Content/Packages/PBW/Wood/L1",
+    "vfs": "pakchunk30-WindowsClient.utoc",
+    "totalChildren": 34
+  },
+  "tool": "FortnitePorting MCP fortnite_export_asset target assets_folder",
+  "converter": "convert-uemodel-to-glb.py",
+  "exports": [
+    {
+      "name": "PBW_W1_ArchwayLarge",
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.PBW_W1_ArchwayLarge",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "response": {"success": true, "name": "PBW_W1_ArchwayLarge", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.PBW_W1_ArchwayLarge", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "intermediate": {"path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.uemodel", "bytes": 70727, "sha256": "386015ed03b3b8e8d3d149b330797e1b6a01f96aebafe27f8c3f5b094aeb0b17"},
+      "converted": {"file": "meshes/PBW_W1_ArchwayLarge.glb", "bytes": 113424, "sha256": "e4f485049f8b1e2dea9c1affc87c51cedebfebe6a426fb7e6bd6b682d45921fb"}
+    },
+    {
+      "name": "PBW_W1_Door",
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.PBW_W1_Door",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "response": {"success": true, "name": "PBW_W1_Door", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.PBW_W1_Door", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "intermediate": {"path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1/PBW_W1_Door.uemodel", "bytes": 49696, "sha256": "a5bb5e0e1824a5d6a9864bc3c2176136b029cf7aeb7e0d5c69b8cfdad597ba3e"},
+      "converted": {"file": "meshes/PBW_W1_Door.glb", "bytes": 92376, "sha256": "0f1178c30f3e37c5abf88ccf9ab6b90be48e440f7d86162724ff5991f0303ef2"}
+    },
+    {
+      "name": "PBW_W1_StairF",
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.PBW_W1_StairF",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "response": {"success": true, "name": "PBW_W1_StairF", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.PBW_W1_StairF", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "intermediate": {"path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.uemodel", "bytes": 126126, "sha256": "212a85344ea8897297f14ddad39624a52ce966ab4d5a0b4245c8c8c716e93584"},
+      "converted": {"file": "meshes/PBW_W1_StairF.glb", "bytes": 194104, "sha256": "d6e43aa67201fb8c963575e4f37f4a75476de9af40bfcbc12a12858cbc6b647f"}
+    },
+    {
+      "name": "PBW_W1_RoofS",
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.PBW_W1_RoofS",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "response": {"success": true, "name": "PBW_W1_RoofS", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.PBW_W1_RoofS", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "intermediate": {"path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.uemodel", "bytes": 70702, "sha256": "07f74c989d2fd8445a52eee53db4430f5c1c03ab93159e5c83bc1b18a152f746"},
+      "converted": {"file": "meshes/PBW_W1_RoofS.glb", "bytes": 125108, "sha256": "b471b2c68e13f19a5f702e799f17b3d33a7e6fe080c9e5399e088ffac1837954"}
+    },
+    {
+      "name": "PBW_W1_BalconyD",
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "response": {"success": true, "name": "PBW_W1_BalconyD", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "intermediate": {"path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uemodel", "bytes": 89140, "sha256": "89170101167294c20ec84598815db84bd78a42df541a8f2e69ba11cb6b48d9d6"},
+      "converted": {"file": "meshes/PBW_W1_BalconyD.glb", "bytes": 150448, "sha256": "569e25113750c2450eb93c1df2823df95907a7421127bbb1f69d6aa6acbe6704"}
+    }
+  ],
+  "interpretation": "Five Windows 43.11 StaticMesh exports converted from the exact returned UEMODEL intermediates. GLB hashes identify converted derivatives, not original UASSET package bytes. They remain source-only and outside the runtime model glob because the original material graphs and runtime appearance are not available.",
+  "limits": [
+    "FortnitePorting did not return original UASSET hashes.",
+    "The converter preserves geometry, UV channels, vertex colors, and material section names; it does not include Fortnite material graphs or verify construction placement behavior."
+  ]
+}

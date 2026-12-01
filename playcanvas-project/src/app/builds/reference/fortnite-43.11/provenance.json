@@ -380,6 +380,19 @@
       "parameters": [
         "Direct properties for the four standard building-item definitions verify PreferredQuickbarSlot indices 0–3 and their original item icon assignments. Inventory configuration distinguishes EquipBuildTools from EquipHarvest; it does not expose a native pickaxe screen slot position."
       ]
+    },
+    {
+      "file": "build-mesh-exports-variants-43.11.json",
+      "bytes": 5653,
+      "sha256": "ef022e9fbcf60a1a02a47e2c129f3ddfb4fff6d8e7a06295c481da99df160c8d",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP fortnite_list_directory and fortnite_export_asset; complete relevant responses persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Windows 43.11 original StaticMesh exports and converted GLBs for ArchwayLarge, Door, StairF, RoofS, and BalconyD, including intermediate and output hashes. Original package hashes remain unavailable; material graphs are not included."
+      ]
     }
   ],
   "childManifests": []
