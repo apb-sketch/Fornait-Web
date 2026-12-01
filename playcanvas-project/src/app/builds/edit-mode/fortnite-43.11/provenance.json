@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "folder": "src/app/builds/edit-mode/fortnite-43.11",
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "entries": [
+    {
+      "file": "source-evidence.json",
+      "bytes": 6116,
+      "sha256": "0e79745292e17441fdda175d5daa73bd9535e79030716bfd0460949fc8e11ee3",
+      "status": "source_evidence_and_local_conversion_record",
+      "parameters": ["Source object paths and 43.11 property facts, FortnitePorting intermediate hashes, conversion method, runtime consumers, and open behavior limits."]
+    },
+    {
+      "file": "S_BlueprintSlab_Wall.glb",
+      "bytes": 3168,
+      "sha256": "c655142a1ed5719e0cb494536c15ac1df8e2429c778399c0303653ee1be64f73",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Wall.S_BlueprintSlab_Wall",
+        "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Wall.uasset",
+        "intermediate": "S_BlueprintSlab_Wall.uemodel"
+      },
+      "parameters": ["Wall edit-grid tile geometry and source MGreen slot; material graph and 43.11 edit-cell spacing are not in this mesh export."]
+    },
+    {
+      "file": "S_BlueprintSlab_Floor.glb",
+      "bytes": 3168,
+      "sha256": "694e2336ea9dc5c4cd0f7b220a14a1e4370a6b020924ee82a375a6cc797f22ec",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.S_BlueprintSlab_Floor",
+        "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.uasset",
+        "intermediate": "S_BlueprintSlab_Floor.uemodel"
+      },
+      "parameters": ["Floor edit-grid tile geometry and source MGreen slot; material graph and 43.11 edit-cell spacing are not in this mesh export."]
+    },
+    {
+      "file": "S_Blueprint_Stairs_Corner.glb",
+      "bytes": 3212,
+      "sha256": "e6cfd826622cc9ac97504f0267b6fbb53342bcc653d34d5e64d194a66526631b",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.S_Blueprint_Stairs_Corner",
+        "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.uasset",
+        "intermediate": "S_Blueprint_Stairs_Corner.uemodel"
+      },
+      "parameters": ["Ramp edit-grid corner tile geometry and source MGreen slot; material graph and 43.11 edit-cell spacing are not in this mesh export."]
+    },
+    {
+      "file": "S_Blueprint_Stairs_Center_New.glb",
+      "bytes": 3332,
+      "sha256": "96f8a30c789c168f697fe11627bd2da159c96188c7a2e28380b1d9563c5a4afe",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.S_Blueprint_Stairs_Center_New",
+        "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.uasset",
+        "intermediate": "S_Blueprint_Stairs_Center_New.uemodel"
+      },
+      "parameters": ["Ramp edit-grid direction marker geometry and source M_Blueprint_StairsBaseShader slot; material graph and 43.11 edit-cell spacing are not in this mesh export."]
+    }
+  ],
+  "childManifests": []
+}

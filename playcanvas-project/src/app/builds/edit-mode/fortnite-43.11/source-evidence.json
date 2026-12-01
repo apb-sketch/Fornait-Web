@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_asset_properties, fortnite_export_file to AssetsFolder, then local UEMODEL conversion",
+  "registryMapping": "43.11.usmap",
+  "sourcePackageDigest": "FortnitePorting file info does not expose original UASSET SHA-256; only the exported UEMODEL intermediates and runtime GLB derivatives are hashed here.",
+  "conversion": {
+    "tool": "../../reference/fortnite-43.11/convert-uemodel-to-glb.py",
+    "toolSha256": "bfca80e65447f42d00ac84b771d89e02be0d806b458521f713d46240832283df",
+    "format": "FortnitePorting UEFORMAT UEMODEL v10 to GLB, LOD index 0",
+    "coordinateConversion": "Unreal centimetres and axes (X,Y,Z) to GLB metres and axes (X,Z,Y), as implemented by the recorded converter.",
+    "preservedData": ["positions", "normals", "tangents", "UV channel 0", "triangle indices", "material section names"],
+    "notPreservedOrIntegrated": ["Unreal material graphs", "unneeded additional UV channels for this viewer shader"],
+    "runtimeUse": "Replaces the edit-grid slab geometry in the shared build gallery. The viewer binds its existing MGreen-derived tile shader; the export supplies mesh data, not behavior, edit-cell spacing, or Fortnite material behavior."
+  },
+  "meshes": [
+    {
+      "name": "S_BlueprintSlab_Wall",
+      "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Wall.S_BlueprintSlab_Wall",
+      "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Wall.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "sourceProperties": {"assetLocalBoundsCm": {"X": [-85.37499, 85.37499], "Y": [-6.403323, 6.40625], "Z": [-61.440063, 61.4375]}, "materialSlot": "MGreen"},
+      "intermediate": {"file": "S_BlueprintSlab_Wall.uemodel", "exportedPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Wall.uemodel", "bytes": 799, "sha256": "e43ebbf4664326d669cded0bea0e6d12a38b6424d6815ec1961984e21bee152a"},
+      "runtimeDerivative": {"file": "S_BlueprintSlab_Wall.glb", "bytes": 3168, "sha256": "c655142a1ed5719e0cb494536c15ac1df8e2429c778399c0303653ee1be64f73"},
+      "matchedPrior43_10Geometry": "The compared 43.10 reference GLB position accessor has the same 24 vertices and bounds to floating-point export precision."
+    },
+    {
+      "name": "S_BlueprintSlab_Floor",
+      "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.S_BlueprintSlab_Floor",
+      "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "sourceProperties": {"assetLocalBoundsCm": {"X": [-122.88037, 122.88037], "Y": [-122.88086, 122.88086], "Z": [-6.400055, 6.400055]}, "materialSlot": "MGreen"},
+      "intermediate": {"file": "S_BlueprintSlab_Floor.uemodel", "exportedPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/DS_Fortnite_Mesh/S_BlueprintSlab_Floor.uemodel", "bytes": 696, "sha256": "165931819a2bbbc098f2f2a22439745b729c74f2d0936d75f5d09e5b392edc8e"},
+      "runtimeDerivative": {"file": "S_BlueprintSlab_Floor.glb", "bytes": 3168, "sha256": "694e2336ea9dc5c4cd0f7b220a14a1e4370a6b020924ee82a375a6cc797f22ec"},
+      "matchedPrior43_10Geometry": "The compared 43.10 reference GLB position accessor has the same 24 vertices and bounds to floating-point export precision."
+    },
+    {
+      "name": "S_Blueprint_Stairs_Corner",
+      "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.S_Blueprint_Stairs_Corner",
+      "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "sourceProperties": {"assetLocalBoxExtentCm": {"X": 85.504295, "Y": 85.504684, "Z": 6.400055}, "materialSlot": "MGreen"},
+      "intermediate": {"file": "S_Blueprint_Stairs_Corner.uemodel", "exportedPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Corner.uemodel", "bytes": 662, "sha256": "15afcb07f91f981f5a93b2069ec7148bafd9152fdec32d79d37b8be0388e3483"},
+      "runtimeDerivative": {"file": "S_Blueprint_Stairs_Corner.glb", "bytes": 3212, "sha256": "e6cfd826622cc9ac97504f0267b6fbb53342bcc653d34d5e64d194a66526631b"},
+      "matchedPrior43_10Geometry": "The compared 43.10 reference GLB position accessor has the same 24 vertices and bounds to floating-point export precision."
+    },
+    {
+      "name": "S_Blueprint_Stairs_Center_New",
+      "objectPath": "/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.S_Blueprint_Stairs_Center_New",
+      "archivePath": "FortniteGame/Content/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "sourceProperties": {"assetLocalBoxExtentCm": {"X": 53.760757, "Y": 85.504684, "Z": 6.400055}, "materialSlot": "M_Blueprint_StairsBaseShader"},
+      "intermediate": {"file": "S_Blueprint_Stairs_Center_New.uemodel", "exportedPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/DS_Fortnite_Mesh/S_Blueprint_Stairs_Center_New.uemodel", "bytes": 715, "sha256": "8cea455850fc7a09fd969624ef9d25af0fad28ea91b061e0bba0230bd9932ac3"},
+      "runtimeDerivative": {"file": "S_Blueprint_Stairs_Center_New.glb", "bytes": 3332, "sha256": "96f8a30c789c168f697fe11627bd2da159c96188c7a2e28380b1d9563c5a4afe"},
+      "matchedPrior43_10Geometry": "The compared 43.10 reference GLB position accessor has the same 24 vertices and bounds to floating-point export precision."
+    }
+  ],
+  "behaviorLimitations": [
+    "These are edit visualization meshes only; they do not prove edit-cell pitch, cell selection behavior, placement, support, or collision rules.",
+    "The custom viewer material remains a local rendering adaptation. The Fortnite material graph was not exported by UEMODEL conversion.",
+    "Runtime image presentation and editing interactions still require localhost browser verification."
+  ]
+}

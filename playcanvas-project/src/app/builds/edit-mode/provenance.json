@@ -1022,7 +1022,7 @@
             "currentViewerBehavior": "Shared edit input casts from the cursor in Free camera so existing registered gallery pieces can be edited without Pointer Lock. Player POV edit input still requires capture. This cursor fallback is local viewer behavior, not a Fortnite input claim."
         }
     ],
-    "childManifests": [],
+    "childManifests": ["fortnite-43.11/provenance.json"],
     "androidManualWallMaterials": {
         "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
         "status": "original_android_state_binding_verified",
