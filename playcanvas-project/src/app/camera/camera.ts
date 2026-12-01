@@ -182,8 +182,9 @@ export function enableCameraMovement(
         if (document.pointerLockElement !== pointerLockTarget && document.pointerLockElement !== canvas) return;
         yaw -= event.movementX * mouseSpeedX;
         pitch = Math.max(-75, Math.min(60, pitch - event.movementY * mouseSpeedY));
-        if (mode === 'player') placePlayerCamera();
-        else camera.setEulerAngles(pitch, yaw, 0);
+        // Player mode performs its near-plane collision sweep in the app update
+        // loop. Do not run that physics query once per mouse event as well.
+        if (mode !== 'player') camera.setEulerAngles(pitch, yaw, 0);
     };
     const move = (dt: number) => {
         if (document.body.classList.contains('settings-open')) {
