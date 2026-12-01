@@ -90,6 +90,53 @@
         "relevantCandidate": "EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
         "archivePath": "FortniteGame/Content/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
         "result": "FortnitePorting property load returned Asset could not be loaded. This is an AI EQS context candidate and does not establish a player placement callsite or grid semantics."
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "BuildingPlacementDistanceOffset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "BuildingPlacementDistanceOffset",
+        "extension": ".uasset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "BuildingActorClassData",
+        "extension": ".uasset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "PCBuilding",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "PCBuilding",
+        "extension": ".uasset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "BuildingActor",
+        "count": 30,
+        "checkedAt": "2026-12-02",
+        "interpretation": "The first 30 returned entries are unrelated map props; no player-build placement controller surfaced."
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "FortBuildingGrid",
+        "extension": ".uasset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
       }
     ]
   },
@@ -196,5 +243,10 @@
     "notEstablished": "The field name and per-actor values do not expose the native snapping algorithm, whether they encode lattice pitch versus reach/offset/placement range, builder input/output offsets, pivots, orientation rules, or per-piece placement transforms. The values vary across wall, floor, and ramp/cone actors and must not be used as world-grid pitch without native semantics.",
     "androidCrossReference": "The separate Android 43.10 native SnapToFortBuildingGrid routine exposes a 512 × 512 × 384 cm step with per-builder offsets. It is not evidence that these Windows 43.11 actor properties have that meaning.",
     "runtimeDecision": "Keep Player POV construction gated until the Windows placement transform/grid algorithm is resolved."
+  },
+  "recheck": {
+    "checkedAt": "2026-12-02",
+    "activeMapping": "43.11 Windows",
+    "result": "No player placement callsite, grid transform, offset semantics, or native implementation was exposed by the added asset and file searches. The player placement gate remains closed; independent editing of existing pieces remains available."
   }
 }

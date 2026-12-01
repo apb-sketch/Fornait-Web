@@ -169,11 +169,22 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
             `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGapInInterval.toFixed(1)} ms`,
             `canvas-buffer sample ${pixelSampleCount} | comparisons ${pixelComparisonCount} | changed pixels ${changedPixelCount}/1024${pixelSampleError ? ` | readback error ${pixelSampleError}` : ''}`,
             `mousemove ${mouseMoveEvents} | total delta ${totalMouseMovementX}, ${totalMouseMovementY}`,
+            'Repro: click canvas, camina y mueve el raton; espera 2 s y copia.',
             `pointer lock request error ${pointerLockRequestError ? `${pointerLockRequestError.target}: ${pointerLockRequestError.message}` : 'none'}`
         ].join('\n');
         if (resetRafGap) maxRafGapInInterval = 0;
     };
     const updatePanel = () => renderPanel(false);
+    const worldPose = (name: string) => {
+        const entity = app.root.findByName(name);
+        if (!entity) return null;
+        const position = entity.getPosition();
+        const rotation = entity.getEulerAngles();
+        return {
+            positionMeters: [position.x, position.y, position.z],
+            rotationDegrees: [rotation.x, rotation.y, rotation.z]
+        };
+    };
     const createSnapshot = () => {
         const locked = document.pointerLockElement;
         return {
@@ -190,6 +201,11 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
                 lastMouseMoveAt: lastMouseMoveAt ?? null
             },
             pointerLockRequestError: pointerLockRequestError ?? null,
+            localWorldPose: {
+                interpretation: 'PlayCanvas runtime transforms in meters and degrees; not Fortnite reference values.',
+                player: worldPose('character'),
+                camera: worldPose('camera')
+            },
             webgl: { contextLost, contextRestored },
             canvas: {
                 width: canvas.width,

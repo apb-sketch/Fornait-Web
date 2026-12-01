@@ -567,14 +567,16 @@
     },
     {
       "file": "player-build-placement-distance-audit-43.11.json",
-      "bytes": 7333,
-      "sha256": "f60bdd8efb0e757e28d69047415be8bbd54eeb53fa3f10e009d5eb05c3f6c561",
+      "bytes": 10059,
+      "sha256": "64a43b6090fa35014773eabe82b396c58232c0347bde8fcc342c5f911a16c9b4",
       "status": "source_evidence_only",
       "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
       "parameters": [
         "FortnitePorting MCP confirms player-buildable wall, floor, ramp and cone CDOs serialize BuildingPlacementDistance vectors.",
-        "Does not verify Windows snap/grid semantics or authorize runtime placement."
-      ]
+        "Does not verify Windows snap/grid semantics or authorize runtime placement.",
+        "Additional 43.11 searches for BuildingPlacementDistanceOffset, BuildingActorClassData, PCBuilding, BuildingActor and FortBuildingGrid did not expose a player placement callsite or transform."
+      ],
+      "recheckedAt": "2026-12-02"
     },
     {
       "file": "wall-edit-patterns.json",
