@@ -466,6 +466,23 @@
       "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_S.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [1024, 1024], "pixelFormat": "PF_DXT1", "srgb": false, "materialParameter": "SpecularMasks", "exportTarget": "FortnitePorting AssetsFolder"},
       "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and packed-channel semantics."]
     }
+,
+    {
+      "file": "DefaultBuildingTool-properties-43.11.json",
+      "bytes": 13344,
+      "sha256": "48ddf6fcc952da1872e09f0bc99e16f19c2ff02bc7bea9a63ea66dae35afbcee",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "mcpOriginalPackageHash": "unavailable"
+      },
+      "parameters": [
+        "Complete FortnitePorting 43.11 property response for the DefaultBuildingTool class CDO and its exported package objects. Records source material/texture, paper mesh, animation and camera references without asserting their attachment, runtime use or material-picker ownership.",
+        "The response omits component attachment transforms, material graphs, animation graph body, equip call sites and Creative selector UI path; no runtime binding is derived from these properties."
+      ]
+    }
   ],
   "childManifests": []
 }

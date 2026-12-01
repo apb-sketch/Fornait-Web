@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceBuildEvidence": "The FortnitePorting property/file tools do not return a build identifier; this query was made in the project’s documented 43.11 Windows source context.",
+  "sourceMethod": [
+    "FortnitePorting MCP fortnite_get_asset_properties",
+    "FortnitePorting MCP fortnite_get_file_info"
+  ],
+  "package": {
+    "archivePath": "FortniteGame/Content/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.uasset",
+    "container": [
+      "pakchunk0-WindowsClient.utoc"
+    ],
+    "originalPackageHash": "unavailable from FortnitePorting MCP",
+    "propertyResponseCharacters": 11507,
+    "completePropertyResponse": true
+  },
+  "objectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+  "objects": [
+    {
+      "Type": "BlueprintGeneratedClass",
+      "Name": "DefaultBuildingTool_C",
+      "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'BlueprintGeneratedClass'",
+      "Package": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool",
+      "Properties": {
+        "bHasCookedComponentInstancingData": true,
+        "SimpleConstructionScript": {
+          "ObjectName": "SimpleConstructionScript'DefaultBuildingTool_C:SimpleConstructionScript_0__57659476'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.7"
+        }
+      },
+      "SuperStruct": {
+        "ObjectName": "Class'FortWeap_BuildingTool'",
+        "ObjectPath": "/Script/FortniteGame"
+      },
+      "ClassFlags": "CLASS_Config | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+      "ClassWithin": {
+        "ObjectName": "Class'Object'",
+        "ObjectPath": "/Script/CoreUObject"
+      },
+      "ClassConfigName": "Game",
+      "bCooked": true,
+      "ClassDefaultObject": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      },
+      "EditorTags": {
+        "BlueprintType": "BPTYPE_Normal"
+      }
+    },
+    {
+      "Type": "DefaultBuildingTool_C",
+      "Name": "Default__DefaultBuildingTool_C",
+      "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "BlueprintGeneratedClass'/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C'",
+      "Package": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool",
+      "Properties": {
+        "BlueprintPaperMaterial": {
+          "ObjectName": "MaterialInstanceConstant'ArchitectTools'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Materials/ArchitectTools.0"
+        },
+        "BlueprintDiffuseTextures": {
+          "ObjectName": "Texture2D'T_ArchitectTools_D_Wood'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_D_Wood.0"
+        },
+        "BlueprintDiffuseTextures[1]": {
+          "ObjectName": "Texture2D'T_ArchitectTools_D_Stone'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_D_Stone.0"
+        },
+        "BlueprintDiffuseTextures[2]": {
+          "ObjectName": "Texture2D'T_ArchitectTools_D_Metal'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_D_Metal.0"
+        },
+        "BlueprintEmissiveMaskTextures": {
+          "ObjectName": "Texture2D'T_ArchitectTools_E_Wood'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_E_Wood.0"
+        },
+        "BlueprintEmissiveMaskTextures[1]": {
+          "ObjectName": "Texture2D'T_ArchitectTools_E_Stone'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_E_Stone.0"
+        },
+        "BlueprintEmissiveMaskTextures[2]": {
+          "ObjectName": "Texture2D'T_ArchitectTools_E_Metal'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Textures/T_ArchitectTools_E_Metal.0"
+        },
+        "BlueprintPaperPulseCurve": {
+          "ObjectName": "CurveFloat'HandheldCharacterBlueprintGlowAnimation'",
+          "ObjectPath": "/Game/GameplayCurves/HandheldCharacterBlueprintGlowAnimation.0"
+        },
+        "PencilMeshComponent": {
+          "ObjectName": "StaticMeshComponent'Default__DefaultBuildingTool_C:PencilMeshComponent0'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.9"
+        },
+        "BlueprintPaperSocket": "BluePrintPaper",
+        "BlueprintPencilSocket": "BluePrintPen",
+        "SoundLibraryComponent": {
+          "ObjectName": "FortSoundLibraryComponent'Default__DefaultBuildingTool_C:SoundLibraryComponent'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.5"
+        },
+        "CameraBase1PClass": {
+          "ObjectName": "BlueprintGeneratedClass'PlayerCameraMode1P_C'",
+          "ObjectPath": "/Game/Blueprints/Camera/FirstPerson/PlayerCameraMode1P.0"
+        },
+        "CameraTargeting1PClass": {
+          "ObjectName": "BlueprintGeneratedClass'PlayerCameraMode1P_C'",
+          "ObjectPath": "/Game/Blueprints/Camera/FirstPerson/PlayerCameraMode1P.0"
+        },
+        "PrimaryForceFeedbackEffect": {
+          "ObjectName": "ForceFeedbackEffect'FF_Generic_Build'",
+          "ObjectPath": "/Game/Weapons/ForceFeedback/FF_Generic_Build.0"
+        },
+        "DataStoreManager": {
+          "ObjectName": "FortGenericDataStoreManagerComponent'Default__DefaultBuildingTool_C:GeneralDataStore'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.2"
+        },
+        "SoundIndicatorComponent": {
+          "ObjectName": "FortSoundIndicatorComponent'Default__DefaultBuildingTool_C:SoundIndicatorComponent'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.4"
+        },
+        "WeaponMesh": {
+          "ObjectName": "SkeletalMeshComponentBudgeted'Default__DefaultBuildingTool_C:WeaponMesh0'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.8"
+        },
+        "EquipAnimation": {
+          "ObjectName": "AnimMontage'Blueprint_Equip'",
+          "ObjectPath": "/Game/Animation/Game/MainPlayer/Montages/Blueprint/Blueprint_Equip.0"
+        },
+        "HandGripType": "EFortWeaponHandGripType::TwoHand",
+        "WeaponPawnAnimSet": {
+          "ObjectName": "FortWeaponAnimSet'PaperBlueprint_AnimAsset'",
+          "ObjectPath": "/Game/Animation/Game/MainPlayer/AnimAssets/PaperBlueprint_AnimAsset.0"
+        },
+        "ProceduralLayeringData": {
+          "ProxyTable": {
+            "ObjectName": "ProxyTable'PaperBlueprint_PT'",
+            "ObjectPath": "/Game/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprint_PT.0"
+          }
+        },
+        "RootComponent": {
+          "ObjectName": "SkeletalMeshComponentBudgeted'Default__DefaultBuildingTool_C:WeaponMesh0'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.8"
+        }
+      }
+    },
+    {
+      "Type": "FortGenericDataStoreManagerComponent",
+      "Name": "GeneralDataStore",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'FortGenericDataStoreManagerComponent'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      }
+    },
+    {
+      "Type": "FortQuartzGunfireComponent",
+      "Name": "QuartzGunfireComp",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'FortQuartzGunfireComponent'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      }
+    },
+    {
+      "Type": "FortSoundIndicatorComponent",
+      "Name": "SoundIndicatorComponent",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'FortSoundIndicatorComponent'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      }
+    },
+    {
+      "Type": "FortSoundLibraryComponent",
+      "Name": "SoundLibraryComponent",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'FortSoundLibraryComponent'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_42",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'SCS_Node'",
+      "Outer": {
+        "ObjectName": "SimpleConstructionScript'DefaultBuildingTool_C:SimpleConstructionScript_0__57659476'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.7"
+      },
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'SceneComponent'",
+          "ObjectPath": "/Script/Engine"
+        },
+        "ComponentTemplate": null,
+        "VariableGuid": "56BC9799-C494E6E6-321D4295-7D5EB316",
+        "InternalVariableName": "DefaultSceneRoot"
+      }
+    },
+    {
+      "Type": "SimpleConstructionScript",
+      "Name": "SimpleConstructionScript_0__57659476",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'SimpleConstructionScript'",
+      "Outer": {
+        "ObjectName": "BlueprintGeneratedClass'DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.0"
+      },
+      "Properties": {
+        "DefaultSceneRootNode": {
+          "ObjectName": "SCS_Node'DefaultBuildingTool_C:SimpleConstructionScript_0__57659476.SCS_Node_42'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.6"
+        }
+      }
+    },
+    {
+      "Type": "SkeletalMeshComponentBudgeted",
+      "Name": "WeaponMesh0",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'SkeletalMeshComponentBudgeted'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      },
+      "Properties": {
+        "AnimClass": {
+          "ObjectName": "AnimBlueprintGeneratedClass'Blueprint_Paper_VIM_C'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Meshes/Blueprint_Paper_VIM.0"
+        },
+        "SkeletalMesh": {
+          "ObjectName": "SkeletalMesh'SK_Blueprint_Paper'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Meshes/SK_Blueprint_Paper.0"
+        },
+        "SkinnedAsset": {
+          "ObjectName": "SkeletalMesh'SK_Blueprint_Paper'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Meshes/SK_Blueprint_Paper.0"
+        },
+        "bComponentUseFixedSkelBounds": true,
+        "bEnableUpdateRateOptimizations": true,
+        "bAffectDistanceFieldLighting": false,
+        "CanCharacterStepUpOn": "ECanBeCharacterBase::ECB_Yes",
+        "BodyInstance": {
+          "MassInKgOverride": 0
+        }
+      }
+    },
+    {
+      "Type": "StaticMeshComponent",
+      "Name": "PencilMeshComponent0",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'StaticMeshComponent'",
+      "Outer": {
+        "ObjectName": "DefaultBuildingTool_C'Default__DefaultBuildingTool_C'",
+        "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.1"
+      },
+      "Properties": {
+        "StaticMesh": {
+          "ObjectName": "StaticMesh'Pencil'",
+          "ObjectPath": "/Game/Weapons/FORT_BuildingTools/Meshes/Pencil.1"
+        },
+        "bAffectDistanceFieldLighting": false,
+        "BodyInstance": {
+          "MassInKgOverride": 0,
+          "bAutoWeld": false
+        }
+      }
+    }
+  ],
+  "scope": [
+    "CDO properties link the original two-hand building tool to ArchitectTools, the Wood/Stone/Metal diffuse and emissive mask textures, HandheldCharacterBlueprintGlowAnimation, SK_Blueprint_Paper, Blueprint_Paper_VIM_C, Blueprint_Equip and PlayerCameraMode1P_C.",
+    "The property snapshot does not expose component attachment transforms/socket resolution, material expression graphs, animation graph body, equip/unequip call sites, or the Creative material-picker UI owner.",
+    "This is a construction weapon/build-tool package, not proof of the Creative Emporium or the local quickbar material selector."
+  ],
+  "runtimeStatus": "source_evidence_only; no runtime binding authorized by this package snapshot"
+}
