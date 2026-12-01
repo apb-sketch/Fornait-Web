@@ -1,8 +1,8 @@
 import type { ContainerResource, Material, StandardMaterial } from 'playcanvas';
 import { BLEND_NORMAL, Entity, Ray, Vec3 } from 'playcanvas';
 
-import { rampAndConeEditStudy } from '../reference/provenance.json';
 import editModePatterns from '../reference/fortnite-43.11/build-edit-mode-patterns-43.11.json';
+import { rampAndConeEditStudy } from '../reference/provenance.json';
 import { cornerTransitionRecords, sideCorners } from '../reference/ramp-edit-evidence.json';
 import { manualEditWoodPreview } from '../wood/provenance.json';
 

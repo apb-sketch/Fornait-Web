@@ -17,13 +17,14 @@
         {
             "file": "horizontal-edit.ts",
             "status": "local_project_or_tooling",
-            "bytes": 8407,
-            "sha256": "eaed3c8e7f587194c5cb15fddf31fa95afb4712afcae1a4da2e634c4dab10c97",
-            "currentViewerBehavior": "The shared local cone and floor editor previews source masks and rotations. Commits on release and resets on downward wheel. The committed collision stays in place during preview.",
+            "bytes": 8344,
+            "sha256": "4661a2f943f01c1aba7926799c85c3b65eb2ffd54ee2f8ec2827374ee8d3a7ac",
+            "currentViewerBehavior": "The shared local cone and floor editor previews Windows 43.11 TileData masks and rotations. Commits on release and resets on downward wheel. The committed collision stays in place during preview. Cell spacing, pulse, and cone selection behavior still have separate earlier-version evidence.",
             "parameters": [
-                "Original cone and floor pattern records and authored wood meshes",
+                "TileData from direct Windows 43.11 BuildingEditModeMetadata property snapshots in reference/fortnite-43.11/build-edit-mode-patterns-43.11.json",
+                "Authored meshes and collision sources are tracked separately",
                 "Cooked collision for entering edit",
-                "Two-second opacity curve and Android cone selected-cell displacement"
+                "Cell spacing, pulse, and cone selected-cell displacement still have separate earlier-version evidence"
             ]
         },
         {
@@ -844,9 +845,9 @@
         {
             "file": "structure-edit-study.ts",
             "status": "local_project_or_tooling",
-            "bytes": 10847,
-            "sha256": "a6489db866b3cbfe298d0b3eddbca94453fceb627741016e655b8f31d2c0896a",
-            "currentViewerBehavior": "The local ramp editor uses original StairW/F/T/R shapes and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW while preserving the committed turn and mirror. Collision changes with the confirmed shape and retains its rotation or mirror."
+            "bytes": 10875,
+            "sha256": "d806636caa7079d8499912e76b091523c9a1d26ab805b10c11ccdf9a5c3d1674",
+            "currentViewerBehavior": "The local ramp editor uses Windows 43.11 TileData for StairW/F/T/R and verified arrow states. Valid previews commit on left-button release. Downward wheel resets to StairW while preserving the committed turn and mirror. Collision changes with the confirmed shape and retains its rotation or mirror. The arrow transition table, cell spacing, and pulse still have separate earlier-version evidence."
         },
         {
             "file": "S_BlueprintSlab_Floor.glb",

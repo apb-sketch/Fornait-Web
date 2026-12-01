@@ -132,6 +132,20 @@
             ]
         },
         {
+            "file": "build-edit-mode-patterns-43.11.json",
+            "bytes": 7070,
+            "sha256": "2d883b7231a37be23dd775167ecb98e23f303f7c11df7cde00998fcaaeca79e9",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "parameters": [
+                "TileData for four ramps, five cones, and five floor/balcony patterns from direct FortnitePorting property snapshots of BuildingEditModeMetadata objects referenced by 43.11 Windows build actors",
+                "Serialized values match earlier 43.10 records where present; the base Floor metadata has no TileData property",
+                "ConnectivityCubeData was present but its face arrays are not captured in this file and are not consumed by runtime",
+                "FortnitePorting exposed VFS paths and containers but no original package byte lengths or digests",
+                "Pattern data alone does not verify cell spacing, selection transitions, pulse animation, support, or complete edit behavior"
+            ]
+        },
+        {
             "file": "build-grid-query-context.json",
             "bytes": 3754,
             "sha256": "34ed6f59c64a778f5294760fe664c2cae52424d1b6b0e29b5f9b62302a3d4d60",
