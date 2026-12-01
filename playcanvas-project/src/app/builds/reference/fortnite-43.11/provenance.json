@@ -217,15 +217,15 @@
     },
     {
       "file": "build-material-families-source-43.11.json",
-      "bytes": 16814,
-      "sha256": "a5208a8a47e29dd1c9831492dc6023a27554ab4aeb50cfc17bc21e45c1588239",
+      "bytes": 38405,
+      "sha256": "e55134a8ef4220ef39e69790ff9cf5dc0d985c988eff65bf27fb09955ed5887e",
       "status": "source_candidate_inventory_only",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "method": "FortnitePorting MCP list_directory and search_files; paths and VFS containers only"
       },
       "parameters": [
-        "Brick/Metal structure and material source paths; source material parameters/textures and physical-material references; L1 mesh package object types; truncation captured explicitly."
+        "Persistent Brick/Metal source families, source material inheritance/texture assignments and switches, external model intermediates, texture derivative hashes, and exact block reason for runtime conversion/shader integration."
       ]
     }
   ],

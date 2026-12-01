@@ -314,7 +314,8 @@
     "Locate material and texture source packages by their verified package dependencies.",
     "Verify local exports against target build evidence before runtime integration.",
     "Inspect source mesh property views to identify assigned material slots and bounds before using visual exports.",
-    "Inspect native/mobile material or texture dependencies if desktop material source evaluation is unavailable."
+    "Inspect native/mobile material or texture dependencies if desktop material source evaluation is unavailable.",
+    "Export only the verified mesh and material source candidates into the external local asset folder, then inspect generated derivatives and exact slot names."
   ],
   "materialPropertyFindings": {
     "method": "FortnitePorting MCP fortnite_get_asset_properties",
@@ -510,5 +511,532 @@
         ]
       }
     ]
+  },
+  "sourceMeshProperties": {
+    "method": "FortnitePorting MCP fortnite_get_asset_properties",
+    "limitations": "Large property views were truncated by FortnitePorting. Store only static-material assignments and geometry fields visible in the returned output; other omitted fields remain unknown.",
+    "packages": [
+      {
+        "archivePath": "FortniteGame/Content/Packages/PBW/Metal/L1/PBW_M1_Solid.uasset",
+        "staticMaterialSlots": [
+          {
+            "material": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.0",
+            "slot": "Metal_lvl1_Static_INST",
+            "importedSlot": "metal_T1"
+          },
+          {
+            "material": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST_Mobile.0",
+            "slot": "metal_lp_mat",
+            "importedSlot": "metal_lp_mat"
+          }
+        ],
+        "visibleCollisionBoxCm": {
+          "min": [
+            -256,
+            -8,
+            0
+          ],
+          "max": [
+            256,
+            8,
+            384
+          ]
+        },
+        "viewTruncated": true
+      },
+      {
+        "archivePath": "FortniteGame/Content/Packages/PBW/Metal/L1/PBW_M1_Floor.uasset",
+        "staticMaterialSlots": [
+          {
+            "material": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.0",
+            "slot": "Metal_lvl1_Static_INST",
+            "importedSlot": "Metal_lvl1_Static_INST",
+            "localUVDensity": 683.6022
+          }
+        ],
+        "extendedBounds": {
+          "origin": [
+            0.24865723,
+            257.12433,
+            7.2645926
+          ],
+          "boxExtent": [
+            262.24054,
+            263.70728,
+            14.793026
+          ]
+        },
+        "viewTruncated": true
+      },
+      {
+        "archivePath": "FortniteGame/Content/Packages/PBW/Brick/L1/PBW_B1_Solid.uasset",
+        "staticMaterialSlots": [
+          {
+            "material": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.0",
+            "slot": "Brick_lvl1_Static_INST",
+            "importedSlot": "white"
+          },
+          {
+            "material": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Wall_Mobile.0",
+            "slot": "Brick_lvl1_Wall_Mobile",
+            "importedSlot": "Brick_lvl1_Wall_Mobile"
+          }
+        ],
+        "extendedBounds": {
+          "origin": [
+            -1.830246,
+            -1.0292196,
+            192
+          ],
+          "boxExtent": [
+            258.50458,
+            22.151802,
+            192
+          ]
+        },
+        "viewTruncated": true
+      },
+      {
+        "archivePath": "FortniteGame/Content/Packages/PBW/Brick/L1/PBW_B1_Floor.uasset",
+        "staticMaterialSlots": [
+          {
+            "material": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.0",
+            "slot": "Brick_lvl1_Static_INST",
+            "importedSlot": "lambert25",
+            "localUVDensity": 516.55475
+          },
+          {
+            "material": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Wall_Mobile.0",
+            "slot": "Brick_lvl1_Wall_Mobile",
+            "importedSlot": "Brick_lvl1_Wall_Mobile",
+            "localUVDensity": 559.683
+          }
+        ],
+        "collisionBoxCm": {
+          "min": [
+            -256.00006,
+            -4.170769e-05,
+            -7.9968457
+          ],
+          "max": [
+            256.00003,
+            512.00006,
+            16
+          ]
+        },
+        "extendedBounds": {
+          "origin": [
+            0.25404358,
+            255.51239,
+            5.24421
+          ],
+          "boxExtent": [
+            255.74596,
+            255.97952,
+            13.584974
+          ]
+        },
+        "viewTruncated": true
+      }
+    ]
+  },
+  "mcpExportResults": {
+    "method": "FortnitePorting MCP fortnite_export_asset",
+    "target": "AssetsFolder",
+    "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
+    "successfulExports": [
+      {
+        "name": "PBW_M1_Solid",
+        "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Solid.PBW_M1_Solid",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_M1_Floor",
+        "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Floor.PBW_M1_Floor",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_M1_StairW",
+        "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_StairW.PBW_M1_StairW",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_M1_RoofC",
+        "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_RoofC.PBW_M1_RoofC",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_B1_Solid",
+        "objectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_Solid.PBW_B1_Solid",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_B1_Floor",
+        "objectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_Floor.PBW_B1_Floor",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_B1_StairW",
+        "objectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_StairW.PBW_B1_StairW",
+        "success": true,
+        "exportType": "Mesh"
+      },
+      {
+        "name": "PBW_B1_RoofC",
+        "objectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_RoofC.PBW_B1_RoofC",
+        "success": true,
+        "exportType": "Mesh"
+      }
+    ],
+    "outputFilenamesAndDigests": "Not exposed in the MCP response; local disk inspection is pending.",
+    "originalPackageByteDigests": "Not exposed.",
+    "localIntermediateExports": [
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_Solid.uemodel",
+        "bytes": 144737,
+        "sha256": "427ac1b0341c476a3cad8b34070231323c2a91e5336da7da3b57cabfcac25088",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_Floor.uemodel",
+        "bytes": 85871,
+        "sha256": "d05e3444884d37cb28f67816c0270033b4f8b949dbd44a9eb3cb8606e44694b8",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_StairW.uemodel",
+        "bytes": 150493,
+        "sha256": "8a85f32c481d75fc4e61bb74f5be6b94dc3defd2d1127d24f1b7e26353163502",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_RoofC.uemodel",
+        "bytes": 131907,
+        "sha256": "a0372074f0e40ac54db447e0fbdfd2afa54d28331d506ed74b0e78e1d0ad3ff0",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_Solid.uemodel",
+        "bytes": 29441,
+        "sha256": "756bdcce14e7382f6360f716929191c8a93b8e3969056a4b741c3c615af7131a",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_Floor.uemodel",
+        "bytes": 13230,
+        "sha256": "d1ac699cb0dac9501eb4e24fbf9882c9a3c7f1938e6460488e240c826fdeeb86",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_StairW.uemodel",
+        "bytes": 33964,
+        "sha256": "82b5b65e1a75fdee13a8922bd32bfe783db9c6af35f23861dc3915b6e6a69a1b",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_RoofC.uemodel",
+        "bytes": 33573,
+        "sha256": "2d1914410001bd8047b6cdfbdca96044820cf14f6db0eb6dd966013c822c2892",
+        "containerFormat": "FortnitePorting UEFORMAT UEMODEL export; local derivative, not original package bytes"
+      }
+    ],
+    "derivativeVerification": "Exact local file byte length and SHA-256 calculated. The MCP response provides no original package digest, so these hashes identify only the exported UEFORMAT files.",
+    "blenderTargetProbe": {
+      "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Solid.PBW_M1_Solid",
+      "target": "Blender",
+      "result": "error",
+      "message": "Blender export plugin is not running.",
+      "hint": "Install/start the corresponding Fortnite Porting plugin, then retry."
+    },
+    "blenderTargetProbeScope": "No model was imported to or exported through Blender.",
+    "textureExportProbe": {
+      "objectPath": "/Game/Packages/PBW/Metal/Textures/T_Metal_L1.T_Metal_L1",
+      "success": true,
+      "exportType": "Texture",
+      "target": "AssetsFolder",
+      "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
+      "outputFilenameAndDigest": "Not exposed by MCP response; local disk inspection follows."
+    },
+    "metalTextureExportsPresentOnDisk": [
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\Textures\\T_Metal_L1.png",
+        "bytes": 1284976,
+        "sha256": "1718b89e4fed5cfafdf575a2883be360663db317265709b43596edecec7cb4f1",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\Textures\\T_Metal_L1_N.png",
+        "bytes": 1559595,
+        "sha256": "d035cbfd464ff5e8cf40287888596ee273cf12a992291da523169d750baa27de",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\Textures\\T_Metal_L1_Spec.png",
+        "bytes": 203021,
+        "sha256": "ff397a647606fda71e7ec0db6740275ceb8e8a43ed64aa5a876d29f71e930d43",
+        "pngDimensions": [
+          1024,
+          1024
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\Textures\\T_Metal_L1_WSCP_M.png",
+        "bytes": 67656,
+        "sha256": "a8db61be691a9e342c44cb65ee9111382aba680dcc4866bb21dec85d1c6b1959",
+        "pngDimensions": [
+          1024,
+          1024
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\Textures\\T_MetalColorPalette_D.png",
+        "bytes": 140,
+        "sha256": "97ed690274f5b2d146482c369b644f79b39d48685c63bf9eb8eadeac9fdc8d2c",
+        "pngDimensions": [
+          16,
+          4
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      }
+    ],
+    "brickTextureExportsPresentOnDisk": [
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_D.png",
+        "bytes": 946216,
+        "sha256": "706e25862b3bcd0984f1fc29691f34334b857305c95d13f9c09e83b4a6c7872e",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_Floor_D.png",
+        "bytes": 910991,
+        "sha256": "8a5304182935c5368e0283d7f13c145b3c82c12912072419f4c733ef578e1aa7",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_Floor_N.png",
+        "bytes": 648380,
+        "sha256": "aea21894ad6900c92d27678d174451aec6c2337fb24e068f3b7accc521998c16",
+        "pngDimensions": [
+          1024,
+          1024
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_Floor_S.png",
+        "bytes": 638591,
+        "sha256": "b3061aa2888ffd158b2b70b4d44a7c8442f191980abe2ae754d1de7e54424e6d",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_N.png",
+        "bytes": 229843,
+        "sha256": "b664dbd0e25b11cc826132a8d422d66f323be2840009838c425ceb51ad0825b3",
+        "pngDimensions": [
+          1024,
+          1024
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\BrickT1_S.png",
+        "bytes": 742621,
+        "sha256": "03277980db3eab4b86c432a7bd37144fd351888c4e633e8696671e991eb3b56e",
+        "pngDimensions": [
+          2048,
+          2048
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      },
+      {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\Textures\\T_Brick_L1_Door.png",
+        "bytes": 406075,
+        "sha256": "2c66fdabf11ab4a79f52822a5345a0e6b0c0f89a0bda4620b42068f15b8b2072",
+        "pngDimensions": [
+          1024,
+          1024
+        ],
+        "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
+      }
+    ]
+  },
+  "ueformatConversionReference": {
+    "formatDocumentation": "https://github.com/h4lfheart/UEFormat/blob/main/docs/uemodel.md",
+    "blenderImporterDocumentation": "https://github.com/h4lfheart/UEFormat/blob/main/plugins/blender/README.md",
+    "repository": "https://github.com/h4lfheart/UEFormat",
+    "factsUsed": {
+      "UEModelRootAttributes": [
+        "LODS",
+        "SKELETON",
+        "COLLISION"
+      ],
+      "LodAttributes": [
+        "VERTICES",
+        "NORMALS",
+        "TANGENTS",
+        "TEXCOORDS",
+        "INDICES",
+        "VERTEXCOLORS",
+        "MATERIALS",
+        "WEIGHTS",
+        "MORPHTARGETS"
+      ],
+      "materialSections": [
+        "MaterialName",
+        "MaterialPath",
+        "FirstIndex",
+        "NumFaces"
+      ],
+      "blenderImporterFeatures": [
+        "LOD models",
+        "vertices/indices/normals/UVs/colors/materials",
+        "convex collision"
+      ]
+    },
+    "integrationRole": "Authoritative exchange-format schema and supported importer capabilities. These documents describe UEFORMAT, not original Fortnite gameplay behavior or asset correctness.",
+    "repositoryLicense": "GPL-3.0; documentation only consulted, importer code has not been copied into this project."
+  },
+  "sourceExportFormatInspection": {
+    "inspector": "src/app/animations/reference/inspect-ueformat.py load_container",
+    "sample": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_Solid.uemodel",
+    "result": {
+      "type": "UEMODEL",
+      "formatVersion": 10,
+      "name": "PBW_M1_Solid",
+      "objectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Solid.PBW_M1_Solid",
+      "compressed": true,
+      "compression": "ZSTD",
+      "attributeBytes": {
+        "LODS": 706640,
+        "COLLISION": 260
+      }
+    },
+    "scope": "Container header and attribute byte counts only; project inspector does not yet decode static-mesh LOD geometry."
+  },
+  "sourceStaticMaterialProperties": {
+    "method": "FortnitePorting MCP fortnite_get_asset_properties",
+    "Metal_lvl1_Static_INST": {
+      "objectPath": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.0",
+      "physicalMaterial": "/Game/FortressPhysicalMaterials/Metal.0",
+      "scalars": {
+        "BuildAnimPhase": 190.0,
+        "debug build speed": 0.0525,
+        "TotalNumberOfSubObjects": 190.0,
+        "SpecRoughnessMax": 0.9,
+        "SpecRoughnessMin": 0.0,
+        "Number Of Colors in Color Chart (1/Number of colors)": 0.0,
+        "RefractionDepthBias": 0.0
+      },
+      "textures": {
+        "Blueprint_Outline_Texture": "/Game/Packages/Fortress_SharedMaterials/BlueprintTextureMetal.0",
+        "Diffuse": "/Game/Packages/PBW/Metal/Textures/T_Metal_L1.0",
+        "NormalMap": "/Game/Packages/PBW/Metal/Textures/T_Metal_L1_N.0",
+        "SpecularMasks": "/Game/Packages/PBW/Metal/Textures/T_Metal_L1_Spec.0",
+        "Color Chart": "/Game/Packages/PBW/Metal/Textures/T_MetalColorPalette_D.0",
+        "World Space Color Picker Mask": "/Game/Packages/PBW/Metal/Textures/T_Metal_L1_WSCP_M.0"
+      },
+      "staticSwitches": {
+        "debug build motion": true,
+        "Use 2 Materials": false,
+        "Use 3 Materials": false,
+        "Use 4 Materials": false,
+        "Use 5 Materials": false,
+        "Use 6 Materials": false,
+        "Use multiple diffuse textures": true,
+        "UseNormalMap": true,
+        "Mask World Position Color Picker": true,
+        "Offset Color Index with UV Channel 0 G": true,
+        "Use World Position Coloring": false
+      },
+      "textureStreamingNames": [
+        "T_Curie_NoisePack",
+        "T_Metal_L1",
+        "T_Metal_L1_N",
+        "T_Metal_L1_Spec",
+        "T_PhaseSquare"
+      ],
+      "responseTruncatedByCharacters": 182
+    },
+    "Brick_lvl1_Static_INST": {
+      "objectPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.0",
+      "physicalMaterial": "/Game/FortressPhysicalMaterials/Stone.0",
+      "scalars": {
+        "BuildAnimPhase": 190.0,
+        "TotalNumberOfSubObjects": 190.0,
+        "SpecRoughnessMax": 1.0,
+        "SpecRoughnessMin": 0.0,
+        "RefractionDepthBias": 0.0
+      },
+      "textures": {
+        "Blueprint_Outline_Texture": "/Game/Packages/Fortress_SharedMaterials/BrickBlueprintTexture.0",
+        "Diffuse": "/Game/Packages/PBW/Brick/Textures/BrickT1_D.0",
+        "Diffuse2": "/Game/Packages/PBW/Brick/Textures/BrickT1_Floor_D.0",
+        "Diffuse3": "/Game/Packages/PBW/Brick/Textures/T_Brick_L1_Door.0",
+        "Normals_Texture_2": "/Game/Packages/PBW/Brick/Textures/BrickT1_Floor_N.0",
+        "SpecularMasks_2": "/Game/Packages/PBW/Brick/Textures/BrickT1_Floor_S.0",
+        "NormalMap": "/Game/Packages/PBW/Brick/Textures/BrickT1_N.0",
+        "SpecularMasks": "/Game/Packages/PBW/Brick/Textures/BrickT1_S.0"
+      },
+      "staticSwitches": {
+        "DebugRotation": false,
+        "Use 2 Materials": true,
+        "Use 3 Materials": true,
+        "Use multiple diffuse textures": true,
+        "Use SpecMask 1": true,
+        "Use Normal Texture 2": true,
+        "Use SpecMask 2": true,
+        "UseNormalMap": true
+      },
+      "textureStreamingNames": [
+        "BrickT1_Floor_N",
+        "BrickT1_Floor_S",
+        "BrickT1_N",
+        "T_Brick_L1_Door"
+      ],
+      "responseComplete": true
+    },
+    "limitations": [
+      "Package material graphs and shader code are not exposed by these property views.",
+      "Values and textures document the source instance but are insufficient to reproduce Fortnite material shading or animation exactly without the parent material graph and runtime parameters.",
+      "The board/search UI exposing material selection and its interaction remains unknown."
+    ]
+  },
+  "runtimeIntegrationGate": {
+    "status": "blocked_at_mesh_conversion_and_material_graph",
+    "reason": "FortnitePorting exported the target static meshes as UEFORMAT .uemodel files. The project's current inspection script reads container metadata/skeletons but not static-mesh LOD geometry. The official Blender export path is unavailable because its plugin is not running. Source parameter/texture records alone do not prove a faithful browser shader or in-game selector layout.",
+    "alreadyExportedExternalOriginalDerivedResources": true,
+    "trackedBinaryAssetsAdded": false
   }
 }
