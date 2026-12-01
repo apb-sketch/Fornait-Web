@@ -2,6 +2,11 @@
     "schemaVersion": 1,
     "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
     "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, and fortnite_get_asset_properties; full property response preserved at .codex/source-evidence/IMC_CreativeQuickbar-properties-43.11.json",
+    "fullPropertiesResponse": {
+        "localPath": ".codex/source-evidence/IMC_CreativeQuickbar-properties-43.11.json",
+        "bytes": 18690,
+        "sha256": "7dd750996d205bd7ad4a2355bf5a0081abdf7ead731bcf0f72538388275fd0f7"
+    },
     "mappingContext": {
         "objectPath": "/Game/Input/EnhancedInput/Creative/CreativeMoveToolEquipped/IMC_CreativeQuickbar.IMC_CreativeQuickbar",
         "archivePath": "FortniteGame/Content/Input/EnhancedInput/Creative/CreativeMoveToolEquipped/IMC_CreativeQuickbar.uasset",

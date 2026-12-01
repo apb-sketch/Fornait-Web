@@ -829,8 +829,8 @@
     },
     {
       "file": "reference/creative-quickbar-inputs-43.11.json",
-      "bytes": 5423,
-      "sha256": "1f965148c0179ae22ddc3ec111b648f165ecf40043ed85d460388e5e2e9ad557",
+      "bytes": 5661,
+      "sha256": "f2084397c133c707f38010952485c8c2de5c5ad7df984d6c406897230530e2e6",
       "status": "verified_43_11_source_mapping_with_local_slot_adaptation",
       "versionEvidence": {
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
