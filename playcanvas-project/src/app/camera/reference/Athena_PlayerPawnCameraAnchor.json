@@ -38,5 +38,27 @@
     "creative": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Default__Athena_PlayerCameraModeCreative_C.ViewTargetSpaceViewOffset",
     "melee": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Default__Athena_PlayerCameraModeMelee_C.ViewTargetSpaceViewOffset"
   },
+  "crouchModeSourceAudit": {
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "input": {
+      "archivePath": "FortniteGame/Config/DefaultInput.ini",
+      "section": "ConfigKBM_Athena /Script/FortniteGame.FortPlayerInputSettings",
+      "action": "Crouch",
+      "key": "LeftControl"
+    },
+    "cameraOffsetProperties": {
+      "creative": "Athena_PlayerCameraModeCreative.json:Properties.ViewTargetSpaceViewOffset_Crouch",
+      "melee": "Athena_PlayerCameraModeMelee.json:properties.ViewTargetSpaceViewOffset_Crouch"
+    },
+    "movementComponentSource": {
+      "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic_Parent.uasset",
+      "objectPath": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C:CharMoveComp",
+      "componentClass": "FortMovementComp_CharacterAthena",
+      "propertySnapshot": "No overridden movement properties were returned for this component.",
+      "nativeClassQuery": "Asset could not be loaded for /Script/FortniteGame.FortMovementComp_CharacterAthena",
+      "crouchedCapsuleHalfHeight": "Not exposed by the available source snapshot."
+    },
+    "runtimeStatus": "The input mapping and crouch camera-offset source properties are known, but capsule resizing, movement response, and their transition behavior are not. Crouch is not integrated into the local runtime."
+  },
   "scope": "This aligns the local camera's view-target origin with the verified Windows 43.11 pawn root. It does not claim that the remaining Fortnite camera curves, smoothing, collision response, or runtime output are fully reproduced."
 }

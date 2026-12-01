@@ -4,8 +4,8 @@
   "entries": [
     {
       "file": "Athena_PlayerPawnCameraAnchor.json",
-      "bytes": 2297,
-      "sha256": "3533ac42a500c048a6e6b6adb9d64e9b68ad12a6361c080776a68f9e579684d9",
+      "bytes": 3687,
+      "sha256": "d1fb870a9f907e52d1a9bface3bebf7fc1949d7a4f9682f2751f0186497720f8",
       "status": "mcp_query_snapshot_with_local_transform_derivation",
       "source": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
