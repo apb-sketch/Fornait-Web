@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files",
+  "query": {
+    "query": "SK_Female_Commando_Cine",
+    "extensions": "uasset",
+    "limit": 100
+  },
+  "purpose": "Search for the original retarget-source skeleton referenced by Jog_N_NoWep_CMF_Core, whose absence is an explicit integration blocker in shonestays-43.11-mcp-retarget-audit.json.",
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"query\": \"SK_Female_Commando_Cine\",\r\n  \"root\": \"\",\r\n  \"extensions\": [\r\n    \".uasset\"\r\n  ],\r\n  \"count\": 0,\r\n  \"results\": []\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The VFS returned zero .uasset candidates for this source-skeleton name. No skeleton source pose or compatible runtime retarget can be derived from this lookup.",
+  "integrationStatus": "Still blocked: source skeleton/pose needed for the documented original jog retarget was not present in the search result."
+}

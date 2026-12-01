@@ -690,14 +690,39 @@
       "status": "source_evidence_only",
       "versionEvidence": {
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "source": "FortnitePorting MCP search_assets/search_files",
-        "query": "F_MED_ShoneStays",
-        "sourceRecord": "MCP responses are persisted in the referenced JSON."
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "JSON contains the complete returned MCP content."
       },
       "parameters": [
-        "The asset type filter rejected AnimSequence as an unknown registry category.",
-        "The VFS name search returned 55 uasset candidates including the target AnimBP, skeleton, meshes, material instances and textures.",
-        "No new compatible movement animation was established; the prior retarget integration gate remains."
+        "MCP asset-registry and VFS search responses for ShoneStays, persisted verbatim with integration gate findings."
+      ]
+    },
+    {
+      "file": "fortnite-porting-registry-types-43.11.json",
+      "bytes": 5371,
+      "sha256": "c5671c2fdb18d9d64a816f70949d887e770e845d7f31708c84bc41522e031659",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "Complete MCP response is persisted in the JSON file."
+      },
+      "parameters": [
+        "Reusable FortnitePorting registry search categories and filter semantics from the loaded 43.11 registry."
+      ]
+    },
+    {
+      "file": "female-commando-retarget-source-search-43.11.json",
+      "bytes": 1050,
+      "sha256": "7f406ee97421118a4312684c4908caa574f814ff12c2bd3178bb653167911bf9",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_files",
+        "sourceRecord": "Complete MCP response is persisted in the JSON file."
+      },
+      "parameters": [
+        "Search for the documented Jog_N_NoWep_CMF_Core retarget source SK_Female_Commando_Cine returned zero uasset candidates. No source pose was recovered."
       ]
     }
   ],
