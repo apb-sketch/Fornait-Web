@@ -13,7 +13,12 @@ type Editor = {
     update(dt: number): void;
 };
 
-export function createEditInput(app: AppBase, camera: Entity, collisions: BuildCollisions, isPlayerMode: () => boolean) {
+export function createEditInput(
+    app: AppBase,
+    camera: Entity,
+    collisions: BuildCollisions,
+    isPlayerMode: () => boolean
+) {
     const canvas = app.graphicsDevice.canvas;
     const editors = new Map<Entity, Editor>();
     let active: Editor | undefined;
@@ -113,10 +118,7 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
     }
 
     function onContextMenu(event: MouseEvent) {
-        if (
-            allowed() &&
-            ((bindings.select === 'Mouse2' && selecting) || (bindings.reset === 'Mouse2' && active))
-        )
+        if (allowed() && ((bindings.select === 'Mouse2' && selecting) || (bindings.reset === 'Mouse2' && active)))
             event.preventDefault();
     }
 

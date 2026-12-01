@@ -1012,8 +1012,8 @@
         },
         {
             "file": "edit-input.ts",
-            "bytes": 5922,
-            "sha256": "b7e696b45fd31644cc48da7d8dccfb131b68a154ad31f16e213fdf4e2a762517",
+            "bytes": 5906,
+            "sha256": "016e16aa6a25eddb7bf352969b0923329b221128252b407f55cd0e774b27b82b",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Uses pointer-lock camera-forward rays in Player POV and cursor screen-to-world rays in Free camera.",
