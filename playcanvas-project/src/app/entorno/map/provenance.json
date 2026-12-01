@@ -46,16 +46,16 @@
     },
     {
       "file": "pretests-course.ts",
-      "bytes": 7001,
-      "sha256": "31170274c7ca8a6d56ee7707e64846bd6bd19852e150c311c0f476a7f3699098",
+      "bytes": 7367,
+      "sha256": "aca449406719d6a6c54a468d8e2a9efb218c3012a67979536e3f1536b8bb00f1",
       "status": "local_project_or_tooling",
       "parameters": [
         "Original procedural QA obstacle geometry and materials",
         "Course and fixture meshes use the same coordinates as their convex collision",
         "Editable QA gate exercises shared edit entry, cancellation and collider replacement",
         "Inert pickaxe-test object, target and occlusion wall",
-        "Original spawn and marked QA course bounds",
-        "Restart reloads the current route to restore all scene state"
+        "QA course staged at local X=-40 m, with bounds local to the course entity",
+        "East edge is open to the shared build gallery; leaving the marked X range gives access, while lane overshoot and falling still reload the route"
       ]
     }
   ],

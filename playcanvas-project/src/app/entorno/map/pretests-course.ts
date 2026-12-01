@@ -27,10 +27,12 @@ const rampVertices = [
 const courseHalfWidth = 9;
 const courseBack = 4;
 const courseFarEnd = -32;
+const qaCourseOffsetX = -40;
 
 export function createPretestsCourse(app: AppBase, player: Entity, collisions: BuildCollisions, input: EditInput) {
     const course = new Entity('pretests-course');
-    course.setPosition(0, collisions.groundSurface, 0);
+    // Local QA staging offset keeps the course clear of the shared build gallery at the origin.
+    course.setPosition(qaCourseOffsetX, collisions.groundSurface, 0);
     app.root.addChild(course);
     player.setPosition(course.getPosition());
 
@@ -164,8 +166,11 @@ export function createPretestsCourse(app: AppBase, player: Entity, collisions: B
     };
     const recoverOutsideCourse = () => {
         const { x, y, z } = player.getPosition();
-        const outsideCourseAlongX = Math.abs(x) > courseHalfWidth;
-        const outsideCourseAlongZ = z > courseBack || z < courseFarEnd;
+        const origin = course.getPosition();
+        const localX = x - origin.x;
+        const localZ = z - origin.z;
+        const outsideCourseAlongX = Math.abs(localX) > courseHalfWidth;
+        const outsideCourseAlongZ = localZ > courseBack || localZ < courseFarEnd;
         if ((!outsideCourseAlongX && outsideCourseAlongZ) || y < collisions.groundSurface - 2) {
             restart();
         }

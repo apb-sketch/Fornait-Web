@@ -4,19 +4,19 @@
     "entries": [
         {
             "file": "scene.ts",
-            "bytes": 5711,
-            "sha256": "60b2d5639626406803d063320386ec118efebfa108a77559848f1283091c63e1",
+            "bytes": 5644,
+            "sha256": "2d1a0da32d7cda415a7f25c935739cbad528601eafe3b9ff9b275542477080f8",
             "status": "local_project_or_tooling",
             "parameters": [
                 "viewer camera spawn",
                 "far clip",
                 "clear color",
                 "asset assembly",
-                "build gallery and pretests course assembly",
+                "Shared build gallery/editor assembly in both routes; player placement remains gated",
                 "The reticle texture is retained as non-runtime source evidence until its original use and screen placement are verified.",
                 "Both the normal Free Build scene and QA scene initialize the existing source-configured Player POV camera; Free camera remains available from settings."
             ],
-            "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Starts both scene routes in Player POV, loads the same-origin animation pack and exposes Player POV to its layers. Assembles the original QA course and connects its restart action on the pretests route. Connects the equipment and sprint state to the player HUD."
+            "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Starts both scene routes in Player POV, loads the same-origin animation pack and exposes Player POV to its layers. Assembles the shared existing build gallery/editor in both routes. The pretests-only course is staged at local X=-40 m to avoid overlap, and recovery remains scoped to the marked lane or a fall; player construction placement remains separately gated. Connects the equipment and sprint state to the player HUD."
         },
         {
             "file": "build-gallery.ts",
