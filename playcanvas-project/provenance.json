@@ -102,12 +102,12 @@
         },
         {
             "file": "IMPLEMENTATION_STATUS.md",
-            "bytes": 33862,
-            "sha256": "af0735bc7f4d776f98093065ad57777e5f09e025119b7bb468c911a6fbf154c6",
+            "bytes": 34336,
+            "sha256": "fac90df97ca2c5e5cac492b76d36d67b6aad5a31ed4deb00f085b9ac66d80a2c",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Tracks all 13 implementation phases from the user plan with explicit allowed status labels.",
-                "Records current blockers for Windows 43.11 grid, construction VFX materials, and central reticle integration."
+                "Records current blockers for Windows 43.11 grid, construction VFX materials, and central reticle integration, including the dedicated Reticle extension slot's empty overlay host and unavailable dynamic child."
             ]
         }
     ],

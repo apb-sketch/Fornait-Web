@@ -143,6 +143,27 @@
                 "OnExtensionWidgetCreated(ExtensionSlot, Widget)",
                 "OnExtensionWidgetRemoved(ExtensionSlot, Widget)"
             ],
+            "dedicatedExtensionSlotWidget": {
+                "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
+                "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "packageObjectCount": 9,
+                "classDefaultExtensionSlot": "EUIExtensionSlot::Reticle",
+                "widgetTreeRoot": "Overlay Content",
+                "childrenSerialized": 0,
+                "createdRemovedEvents": [
+                    "OnReticleExtensionWidgetCreated(UserWidget)",
+                    "OnReticleExtensionWidgetRemoved(UserWidget)"
+                ],
+                "scope": "This confirms that the dedicated extension widget hosts dynamic Reticle-slot UserWidgets in an Overlay. It contains no serialized child that identifies the Free Build reticle or its image geometry."
+            },
+            "playlistExtensionSlotsWidget": {
+                "objectPath": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "configuredExtensionSlots": ["EUIExtensionSlot::TopRightCorner"],
+                "scope": "The customizable playlist widget configures TopRightCorner only; it is not the Reticle provider."
+            },
             "reticleSlotIsRegistered": true,
             "concreteFreeBuildChildWidget": "unavailable"
         },
@@ -156,6 +177,21 @@
                 "tool": "FortnitePorting MCP fortnite_list_package_objects",
                 "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
                 "resultCount": 75
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_search_assets",
+                "query": "ExtensionSlot_Reticle",
+                "resultCount": 1
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "path": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
+                "result": "Class defaults identify EUIExtensionSlot::Reticle; WidgetTree root is Overlay Content; no child widget is serialized."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "path": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
+                "result": "The only configured playlist extension is EUIExtensionSlot::TopRightCorner."
             },
             {
                 "tool": "FortnitePorting MCP fortnite_get_asset_properties",
