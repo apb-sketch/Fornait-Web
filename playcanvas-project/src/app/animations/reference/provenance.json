@@ -425,7 +425,146 @@
             "status": "local_project_or_tooling",
             "parameters": ["Offline reader for FortnitePorting UEFORMAT v10 UEMODEL and UEANIM exports; reports source tracks, curves and reproducible skeleton rest-pose comparisons. Requires Python zstandard."]
         }
-    ],
+    ,
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Female/Jog/NoWeapon/Jog_N_NoWep_CMF_Core.ueanim",
+            "bytes": 13188,
+            "sha256": "bf5eadfcc92ac1a19328bb15aac950a41ab5c6c754b15002d0aaba52808d2d8a",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Jog/NoWeapon/Jog_N_NoWep_CMF_Core.uasset",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite animation sequence export; retarget source is recorded where available.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Shotgun_Tactical_CMF.ueanim",
+            "bytes": 17022,
+            "sha256": "7d4f7ca8548da40fd733a46c3c20e2385627cb6ad555889a238ff4e3162ca2b1",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Shotgun_Tactical_CMF.uasset",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite animation sequence export; retarget source is recorded where available.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.ueanim",
+            "bytes": 74512,
+            "sha256": "5e1662b728a81e0adc16acf13fda58044cb002989fd96037ae2c1f36e5307525",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.uasset",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite animation sequence export; retarget source is recorded where available.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.ueanim",
+            "bytes": 27799,
+            "sha256": "f8bcbad92eb5af22595945a1993b813421bd18e93bdcb1106ca54d6488bffc15",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.uasset",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite animation sequence export; retarget source is recorded where available.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.ueanim",
+            "bytes": 43290,
+            "sha256": "c15f7565a74826205d806544f751ca743402214645ef9d6fc47f63e6e2c36bab",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.uasset",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite animation sequence export; retarget source is recorded where available.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.ueanim",
+            "bytes": 18013,
+            "sha256": "5b1b19d3991cc81a27d961a19324ee6c2cf978d8b7322e5bc9090c3eaba17c65",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.Sprint_Default",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite skeletal resource export supporting the recorded animation or target-skeleton comparison.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uemodel",
+            "bytes": 5737,
+            "sha256": "0d3e3b6d6b368d21fec5940af27400e4996768da8692d2bbf2298aa5c16c11e1",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+                "objectPath": "/Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.SK_M_Female_Base_Skeleton",
+                "exportFormat": "UEFORMAT UEMODEL v10"
+            },
+            "parameters": [
+                "Original Fortnite skeletal resource export supporting the recorded animation or target-skeleton comparison.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uemodel",
+            "bytes": 1301646,
+            "sha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+                "objectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.F_MED_ShoneStays",
+                "exportFormat": "UEFORMAT UEMODEL v10"
+            },
+            "parameters": [
+                "Original Fortnite skeletal resource export supporting the recorded animation or target-skeleton comparison.",
+                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+            ]
+        }],
     "childManifests": [],
     "historicalEvidence": [
         {
