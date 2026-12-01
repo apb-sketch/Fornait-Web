@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_export_asset",
+  "material": {
+    "name": "M_UI_HUD_Inventory_Selection_Indicator_Base",
+    "objectPath": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base.M_UI_HUD_Inventory_Selection_Indicator_Base"
+  },
+  "arguments": {
+    "target": "assets_folder"
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"success\": true,\r\n  \"name\": \"M_UI_HUD_Inventory_Selection_Indicator_Base\",\r\n  \"path\": \"/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base.M_UI_HUD_Inventory_Selection_Indicator_Base\",\r\n  \"exportType\": \"MaterialInstance\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The source is an 80x80 Box brush dependency of the inherited quickbar native cell. Export API acknowledged success; local files must be inspected for a usable derivative.",
+  "localOutputInspection": "Recursive AssetsFolder scan found no matching source-name file or selection-indicator derivative; export success did not produce an inspectable local artifact.",
+  "runtimeStatus": "No material is integrated."
+}

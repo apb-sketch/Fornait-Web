@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "Locally parsed full FortnitePorting MCP fortnite_get_asset_properties response saved in athena-quickbar-slot-base-properties-43.11.json",
+  "sourceObjectPath": "/Game/UI/InGame/HUD/AthenaQuickbarSlotBase.AthenaQuickbarSlotBase_C",
+  "classInheritance": [
+    "/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C",
+    "/Game/Athena/HUD/AthenaQuickBarSlot.AthenaQuickBarSlot_C",
+    "/Game/UI/InGame/HUD/AthenaQuickbarSlotBase.AthenaQuickbarSlotBase_C"
+  ],
+  "sourceProperties": {
+    "selectionOffsetCm": {
+      "X": 0.0,
+      "Y": -6.0
+    },
+    "selectionAnimLengthSeconds": 0.125,
+    "emptyCellBrush": {
+      "DrawAs": "ESlateBrushDrawType::Box",
+      "ImageSize": {
+        "X": 80.0,
+        "Y": 80.0
+      },
+      "Margin": {
+        "Left": 0.5,
+        "Top": 0.5,
+        "Right": 0.5,
+        "Bottom": 0.5
+      },
+      "ResourceObject": {
+        "ObjectName": "MaterialInstanceConstant'M_UI_HUD_Inventory_Selection_Indicator_Empty'",
+        "ObjectPath": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Empty.0"
+      }
+    },
+    "selectedCellBrush": {
+      "DrawAs": "ESlateBrushDrawType::Box",
+      "ImageSize": {
+        "X": 80.0,
+        "Y": 80.0
+      },
+      "Margin": {
+        "Left": 0.5,
+        "Top": 0.5,
+        "Right": 0.5,
+        "Bottom": 0.5
+      },
+      "ResourceObject": {
+        "ObjectName": "MaterialInstanceConstant'M_UI_HUD_Inventory_Selection_Indicator_Base'",
+        "ObjectPath": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base.0"
+      }
+    },
+    "defaultDisplayStyle": "ItemDisplayStyle::NewEnumerator3",
+    "animatedBoxScaleFactor": 1.0,
+    "renderTransformPivot": {
+      "X": 0.5,
+      "Y": 1.0
+    },
+    "keybindVerticalSlots": [
+      {
+        "widget": "QuickbarKeybindTop_C'AthenaQuickbarSlotBase_C:WidgetTree.QuickbarKeybindWidgetTop'",
+        "padding": {
+          "Bottom": 16.0
+        },
+        "horizontalAlignment": "EHorizontalAlignment::HAlign_Center"
+      },
+      {
+        "widget": "QuickbarKeybindBottom_C'AthenaQuickbarSlotBase_C:WidgetTree.QuickbarKeybindWidgetBottom'",
+        "padding": {
+          "Top": 4.0
+        },
+        "horizontalAlignment": "EHorizontalAlignment::HAlign_Center"
+      }
+    ],
+    "horizontalSpacers": [
+      {
+        "name": "PaddingLeft",
+        "size": {
+          "X": 2.0,
+          "Y": 1.0
+        }
+      },
+      {
+        "name": "PaddingRight",
+        "size": {
+          "X": 2.0,
+          "Y": 1.0
+        }
+      }
+    ],
+    "sizeBoxes": [
+      {
+        "name": "SizeBox_5",
+        "width": 92.0,
+        "height": 92.0,
+        "content": "SizeBoxSlot'AthenaQuickbarSlotBase_C:WidgetTree.SizeBox_5.SizeBoxSlot_0'"
+      },
+      {
+        "name": "SizeBox_69",
+        "width": 96.0,
+        "height": 96.0,
+        "content": "SizeBoxSlot'AthenaQuickbarSlotBase_C:WidgetTree.SizeBox_69.SizeBoxSlot_0'"
+      }
+    ],
+    "disabledOverlayTint": {
+      "R": 0.0,
+      "G": 0.0,
+      "B": 0.0,
+      "A": 0.4,
+      "Hex": "66000000"
+    }
+  },
+  "animationTracks": [
+    {
+      "name": "GrowAnimation",
+      "displayRate": {
+        "Numerator": 60
+      },
+      "playbackRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 0,
+            "Value": {
+              "Value": 6001
+            }
+          }
+        }
+      },
+      "tracks": "MovieSceneFloatTrack'AthenaQuickbarSlotBase_C:GrowAnimation_INST.GrowAnimation.MovieSceneFloatTrack_0'"
+    },
+    {
+      "name": "Selected",
+      "displayRate": {
+        "Numerator": 20
+      },
+      "playbackRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 0,
+            "Value": {
+              "Value": 6001
+            }
+          }
+        }
+      },
+      "tracks": [
+        "MovieScene2DTransformTrack'AthenaQuickbarSlotBase_C:Selected_INST.Selected.MovieScene2DTransformTrack_1'",
+        "MovieSceneWidgetMaterialTrack'AthenaQuickbarSlotBase_C:Selected_INST.Selected.MovieSceneWidgetMaterialTrack_0'"
+      ]
+    },
+    {
+      "name": "SelectedSecondary",
+      "displayRate": {
+        "Numerator": 20
+      },
+      "playbackRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 0,
+            "Value": {
+              "Value": 6001
+            }
+          }
+        }
+      },
+      "tracks": [
+        "MovieScene2DTransformTrack'AthenaQuickbarSlotBase_C:SelectedSecondary_INST.SelectedSecondary.MovieScene2DTransformTrack_1'",
+        "MovieSceneWidgetMaterialTrack'AthenaQuickbarSlotBase_C:SelectedSecondary_INST.SelectedSecondary.MovieSceneWidgetMaterialTrack_0'"
+      ]
+    }
+  ],
+  "unknowns": [
+    "The main CreativeQuickbarPrimary slot size allocation and full HUD placement remain recorded in creative-quickbar-source-43.11.json; this base class gives internal cell/auxiliary element values.",
+    "SelectedCell_Brush and EmptyCell_Brush material instances have source paths but their render graphs and exportability are separate checks.",
+    "The CSS/application presentation is not approved as original until those material dependencies are available and the effective Creative slot size is resolved."
+  ],
+  "integrationStatus": "Source/layout evidence only; no runtime substitution has been made."
+}
