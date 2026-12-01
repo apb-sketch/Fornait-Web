@@ -208,6 +208,48 @@
         ],
         "scope": "The serialized layout proves a full-fill reticle overlay region and a registered dynamic Reticle extension slot. It does not expose the widget class inserted for the default pickaxe in Free Build, the ReticleImage binding to that widget, the texture's paint size/transform within FortReticle, applied DPI scale, or visibility transition. Full-fill parent slots establish the region only, not the center-dot image's own placement."
     },
+    "centerDotMaterialFunctionCandidate": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+        "archivePath": "FortniteGame/Content/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.uasset",
+        "container": "pakchunk35-WindowsClient.utoc",
+        "objectType": "MaterialFunction",
+        "packageObjectCount": 1,
+        "propertyView": {
+            "exposedFields": ["StateId"],
+            "expressionGraphAvailable": false,
+            "referencedByReticle_CVerified": false
+        },
+        "queries": [
+            {
+                "tool": "FortnitePorting MCP fortnite_search_files",
+                "query": "Reticle_CenterDot",
+                "resultCount": 1
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_search_assets",
+                "query": "MF_Athena_Reticle_CenterDot",
+                "resultCount": 0
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "path": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+                "result": "MaterialFunction properties expose StateId only."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_list_package_objects",
+                "path": "FortniteGame/Content/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.uasset",
+                "resultCount": 1
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_search_files",
+                "query": "FortReticle",
+                "extensions": ".uasset,.umap",
+                "resultCount": 0
+            }
+        ],
+        "scope": "The asset name makes this a source candidate for reticle research only. No package dependency or callsite connects it to Reticle_C or the generic pickaxe ReticleImage, so it is not treated as an established center-dot material."
+    },
     "integrationStatus": {
         "state": "blocked_with_evidence",
         "runtimeTextureIntegrated": false,

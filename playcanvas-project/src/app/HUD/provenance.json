@@ -33,13 +33,14 @@
         },
         {
             "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 13628,
-            "sha256": "702b4fcf4f7c4b0f74ba24c94a517a786efbefe22526c5692193a3ea3b045e95",
+            "bytes": 15732,
+            "sha256": "dd642f0a7fa4ed231d13fa14e655307bc490419a0c8ce109df3d958c08c9fc6d",
             "status": "source_evidence_only",
             "parameters": [
                 "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
                 "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface.",
-                "The 43.11 AthenaHUD_Bacchus package lists 75 objects, registers the Reticle UI extension slot, and serializes the full-fill Overlay_65 → CameraMode_Reticle → FortHUDElementWrapper_Reticle → Overlay_Reticle → OverlayReticleContent chain. The dedicated ExtensionSlot_Reticle widget maps the Reticle slot to an empty Overlay and accepts dynamic UserWidgets; it does not identify the Free Build child or native texture paint placement. HUDPlaylistExtensionSlots configures only TopRightCorner."
+                "The 43.11 AthenaHUD_Bacchus package lists 75 objects, registers the Reticle UI extension slot, and serializes the full-fill Overlay_65 → CameraMode_Reticle → FortHUDElementWrapper_Reticle → Overlay_Reticle → OverlayReticleContent chain. The dedicated ExtensionSlot_Reticle widget maps the Reticle slot to an empty Overlay and accepts dynamic UserWidgets; it does not identify the Free Build child or native texture paint placement. HUDPlaylistExtensionSlots configures only TopRightCorner.",
+                "The file candidate MF_Athena_Reticle_CenterDot exists in pakchunk35, but its package contains one MaterialFunction object and FortnitePorting exposes StateId only; no graph or verified dependency to Reticle_C/the pickaxe ReticleImage is available."
             ]
         },
         {
