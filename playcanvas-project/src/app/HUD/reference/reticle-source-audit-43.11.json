@@ -270,6 +270,42 @@
         ],
         "scope": "The asset name makes this a source candidate for reticle research only. No package dependency or callsite connects it to Reticle_C or the generic pickaxe ReticleImage, so it is not treated as an established center-dot material."
     },
+    "equippedItemReticleWidget": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+        "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "objectType": "WidgetBlueprintGeneratedClass",
+        "packageObjectCount": 39,
+        "defaultClassProperties": {
+            "Icons Size": [128, 128],
+            "DefaultTranslation": [25, 25],
+            "TimeToOutroAnim": 1.5,
+            "bAlwaysShow": true,
+            "ElementTag": "HUD.Athena.AmmoIndicator"
+        },
+        "ammoMeterImage": {
+            "widget": "Image_AmmoMeter",
+            "brushImageSize": [64, 64],
+            "resourceObject": "/Game/Athena/HUD/Materials/M_UI_RadialProgress_Ammo",
+            "renderTransformScale": [-1, -1],
+            "defaultVisibility": "ESlateVisibility::Collapsed"
+        },
+        "queries": [
+            {
+                "tool": "FortnitePorting MCP fortnite_search_files",
+                "query": "AthenaEquippedItemReticleWidget",
+                "path": "FortniteGame/Content/Athena/HUD",
+                "result": "The base Athena equipped-item reticle widget is in pakchunk30."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "path": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+                "result": "The class defaults and Image_AmmoMeter widget properties were inspected directly."
+            }
+        ],
+        "scope": "This is the equipped-item ammo-indicator widget, not proof of the central pickaxe aim-dot widget. Image_AmmoMeter is collapsed by default and uses the ammo radial material. Its 64x64 brush and mirrored render transform must not be copied as center-dot placement data."
+    },
     "integrationStatus": {
         "state": "blocked_with_evidence",
         "runtimeTextureIntegrated": false,
