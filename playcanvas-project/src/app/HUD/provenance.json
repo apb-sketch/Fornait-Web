@@ -751,7 +751,22 @@
                 "Raw 43.11 sprint-meter WidgetAnimation descriptors and complete returned transform keyframe sections for AnimIntro and Anim_Intro_CenterScreenVersion, including the 60,000 tick/s timebase.",
                 "The response omitted 124,553 characters; unavailable animation sections and Blueprint show/hide event bindings remain unknown. No runtime trigger was inferred."
             ]
-        }],
+        },
+        {
+            "file": "reference/hud-responsive-scale-comparison-43.11.json",
+            "bytes": 3154,
+            "sha256": "0b2231c82529fe893f65164426529cf69ffa347e1d0e999d5787bc3be6a368f0",
+            "status": "source_evidence_and_local_formula_comparison",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "DefaultEngine.ini under the archived 43.11 reference tree; CSS formula read from the local HUD stylesheet"
+            },
+            "parameters": [
+                "Records exact serialized UIScaleCurve key values, extrapolation modes, CSS clamp formula and arithmetic deltas at each source key height.",
+                "The native DPI rule and intermediate interpolation are unavailable; no CSS runtime change is authorized by this comparison."
+            ]
+        }
+    ],
     "childManifests": [],
     "reticleRuntimeStatus": {
         "state": "blocked_with_evidence",

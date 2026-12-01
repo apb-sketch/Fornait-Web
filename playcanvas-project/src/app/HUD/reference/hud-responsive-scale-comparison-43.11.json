@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "scope": "Numerical comparison of the CSS height-scale formula against the serialized UIScaleCurve key values; not a runtime verification of Slate or BacchusDPICustomScalingRule.",
+  "source": {
+    "file": "src/app/entorno/map/reference/fortnite-43.11/FortniteGame/Config/DefaultEngine.ini",
+    "lines": [
+      [
+        11107,
+        "UIScaleRule=Custom"
+      ],
+      [
+        11108,
+        "CustomScalingRuleClass=/Script/FortniteUI.BacchusDPICustomScalingRule"
+      ],
+      [
+        11109,
+        "UIScaleCurve=(EditorCurveData=(Keys=((Time=480.000000,Value=0.444000),(Time=720.000000,Value=0.666000),(Time=1080.000000,Value=1.000000),(Time=8640.000000,Value=8.000000)),PreInfinityExtrap=RCCE_Constant,PostInfinityExtrap=RCCE_Constant,DefaultValue=340282346638528859811704183484516925440.000000),ExternalCurve=None)"
+      ]
+    ],
+    "properties": {
+      "UIScaleRule": "Custom",
+      "CustomScalingRuleClass": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+      "curveKeys": [
+        {
+          "height": 480.0,
+          "scale": 0.444
+        },
+        {
+          "height": 720.0,
+          "scale": 0.666
+        },
+        {
+          "height": 1080.0,
+          "scale": 1.0
+        },
+        {
+          "height": 8640.0,
+          "scale": 8.0
+        }
+      ],
+      "preInfinityExtrap": "RCCE_Constant",
+      "postInfinityExtrap": "RCCE_Constant"
+    }
+  },
+  "localCSS": {
+    "file": "src/app/HUD/player-hud-fortnite.css",
+    "declaration": "--hud-unit: clamp(0.444px, 0.0925926vh, 8px)",
+    "formula": "clamp(minimum px, viewportHeight * factorVh / 100, maximum px)",
+    "minimum": 0.444,
+    "factorVh": 0.0925926,
+    "maximum": 8.0
+  },
+  "comparison": [
+    {
+      "viewportHeight": 480,
+      "sourceCurveScale": 0.444,
+      "cssComputedScale": 0.44444448000000003,
+      "cssMinusSource": 0.00044448000000002486
+    },
+    {
+      "viewportHeight": 720,
+      "sourceCurveScale": 0.666,
+      "cssComputedScale": 0.6666667199999999,
+      "cssMinusSource": 0.0006667199999998985
+    },
+    {
+      "viewportHeight": 1080,
+      "sourceCurveScale": 1.0,
+      "cssComputedScale": 1.00000008,
+      "cssMinusSource": 7.999999995789153e-08
+    },
+    {
+      "viewportHeight": 8640,
+      "sourceCurveScale": 8.0,
+      "cssComputedScale": 8.0,
+      "cssMinusSource": 0.0
+    }
+  ],
+  "unknowns": [
+    "The custom native BacchusDPICustomScalingRule implementation and its effective input height are not exposed by the available source tools.",
+    "Per-key interpolation/tangent modes are not recorded in DefaultEngine.ini; intermediate viewport outputs cannot be asserted from this file alone."
+  ],
+  "conclusion": "The CSS formula is not numerically identical to all serialized curve key values: it is above the 480 and 720 keys by about 0.1% (and differs by 8e-8 at 1080 before rounding). It reaches the 8640 maximum after clamping. Keep exact responsive equivalence unverified; do not infer a native rendering match."
+}
