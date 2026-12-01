@@ -102,12 +102,12 @@
         },
         {
             "file": "IMPLEMENTATION_STATUS.md",
-            "bytes": 34336,
-            "sha256": "fac90df97ca2c5e5cac492b76d36d67b6aad5a31ed4deb00f085b9ac66d80a2c",
+            "bytes": 34940,
+            "sha256": "74cbef4268928d87625cd9fd5dbe4d44a8615bca0e670a17be1c52b715066a3c",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Tracks all 13 implementation phases from the user plan with explicit allowed status labels.",
-                "Records current blockers for Windows 43.11 grid, construction VFX materials, and central reticle integration, including the dedicated Reticle extension slot's empty overlay host and unavailable dynamic child."
+                "Records current blockers for Windows 43.11 grid, construction VFX materials, and central reticle integration, including the dedicated Reticle extension slot's empty overlay host and unavailable dynamic child. Also records a local browser capture of the third-person HUD and measured source-unit-to-CSS geometry at viewport 1105x886."
             ]
         }
     ],
