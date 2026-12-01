@@ -31,6 +31,15 @@
             ]
         },
         {
+            "file": "reference/reticle-source-audit-43.11.json",
+            "bytes": 3655,
+            "sha256": "7f64914715b4d57a3c6c406bfd106e0bd583ee10e9c193f75939bc616d3756ea",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Direct FortnitePorting 43.11 property views verify the generic pickaxe reticle assignment, 58x54 source texture, and central reticle widget parent; paint size, UI scale, binding, and visibility state remain unavailable."
+            ]
+        },
+        {
             "file": "reference/local-uasset-verification-43.11.json",
             "bytes": 15736,
             "sha256": "3e81b265544d9d47aa27a6cb72c207cf975a679ad34bb5b80a9fa4a62378c527",

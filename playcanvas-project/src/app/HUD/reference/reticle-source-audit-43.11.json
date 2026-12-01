@@ -1,0 +1,57 @@
+{
+    "evidenceType": "FortnitePorting MCP property views from the installed Fortnite 43.11 build",
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "verificationContext": {
+        "installationManifest": "C:/ProgramData/Epic/EpicGamesLauncher/Data/Manifests",
+        "installLocation": "C:/Fortnite",
+        "fortnitePortingConsole": "Resolved Fortnite Version: 43.11; loaded mappings: 43.11.usmap",
+        "scope": "The following properties were queried directly from the currently loaded 43.11 registry. FortnitePorting does not expose an original package digest for these property views."
+    },
+    "pickaxeReticleAssignment": {
+        "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
+        "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+        "objectType": "BlueprintGeneratedClass",
+        "defaultObject": "Default__B_Athena_Pickaxe_Generic_C",
+        "properties": {
+            "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot",
+            "AutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
+            "MuzzleBlockedReticleImage": "/Game/Athena/HUD/reticles/blockedshot_reticle"
+        },
+        "scope": "The generic pickaxe class default assigns the HUD_Xhair_Dot texture through ReticleImage. This property alone does not establish the widget binding, paint dimensions, screen transform, visibility, or use in every Free Build state."
+    },
+    "pickaxeReticleTexture": {
+        "objectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+        "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectType": "Texture2D",
+        "dimensions": [58, 54],
+        "pixelFormat": "PF_B8G8R8A8",
+        "lodGroup": "TEXTUREGROUP_UI",
+        "convertedLocalExport": "reference/local-fortnite-43.11/HUD_Xhair_Dot.png",
+        "convertedPngSha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+        "hashScope": "The SHA-256 covers the FortnitePorting PNG derivative, not the original Unreal package or in-game paint size."
+    },
+    "reticleWidget": {
+        "objectPath": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+        "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+        "objectType": "WidgetBlueprintGeneratedClass",
+        "nativeParent": "/Script/FortniteUI.FortReticle",
+        "elementTag": "HUD.Center.Reticle",
+        "hiddenVisibility": "ESlateVisibility::Hidden",
+        "bHasScriptImplementedPaint": false,
+        "bHasScriptImplementedTick": false,
+        "serializedWidgetTreeChildren": 0,
+        "scope": "The property view identifies the central HUD widget class and its native parent, but does not expose the FortReticle paint/layout implementation or the widget-to-ReticleImage binding."
+    },
+    "integrationStatus": {
+        "state": "blocked_with_evidence",
+        "runtimeTextureIntegrated": false,
+        "missingRequiredEvidence": [
+            "ReticleImage-to-widget binding in the active Free Build HUD state",
+            "Paint or brush dimensions and alignment/transform",
+            "Fortnite Bacchus DPI/UI scale as applied to this widget",
+            "Visibility and state transitions for the default pickaxe/build mode"
+        ],
+        "reason": "AGENTS.md forbids runtime integration of a visually plausible guess when essential original placement or behavior data is missing. The authentic texture is retained locally as source-only evidence until these values are available."
+    }
+}
