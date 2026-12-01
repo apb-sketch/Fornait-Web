@@ -117,6 +117,14 @@
                 "dimensions": [8, 8],
                 "exportTarget": "Fortnite Porting AssetsFolder",
                 "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+            },
+            "exportDerivativeCrossCheck": {
+                "fortnitePortingAssetsFolderPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\UI\\Fort_HUD\\HUD_Xhair_Dot.png",
+                "bytes": 2759,
+                "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+                "matchesProjectDerivativeBytes": true,
+                "pngHeaderDimensions": [58, 54],
+                "scope": "The project PNG is byte-identical to the current FortnitePorting AssetsFolder export and its PNG header reports 58x54. This hashes the converted PNG derivative, not the original Unreal package or the in-game painted size."
             }
         },
         {
