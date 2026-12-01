@@ -17,7 +17,7 @@
             "sha256": "ed690336a8fea4555a8dd52201aacc3b67a1da3627ec89590d41490a8600cdde",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Adapts the desktop BattleRoyaleGameUI anchors and vital bars to a web viewport. Uses the height/1080 DPI curve from source DefaultEngine.ini and the source UIScene 16:9 maximum-aspect-ratio inset; applies bar edge cuts measured from the user crop.",
+                "Maps source UIScene anchors and the SizeBox_Bar 344x40 container to a web viewport. The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
                 "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export."
             ]
         },
@@ -742,11 +742,13 @@
         "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo",
         "barContainer": {
             "width": 344,
-            "height": 40
+            "height": 40,
+            "source": "SizeBox_Bar WidthOverride/HeightOverride from Fortnite Windows 43.11 widget snapshot"
         },
         "barHeights": {
             "shield": 16,
-            "health": 40
+            "health": 40,
+            "scope": "These are local CSS design-unit values, not confirmed Image_Bar source dimensions. The shield value is mapped from the cropped user image; the health value reuses the 40-unit source SizeBox_Bar container height. Effective Slate/brush bounds are unavailable."
         },
         "healthRowTopPadding": 4,
         "widgetTreeObjectAudit": [
@@ -766,7 +768,7 @@
             }
         ],
         "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
-        "scope": "The local CSS applies the source shield/health sizes and health padding, plus the full-bar edge cuts measured from the user crop. The crop's build, viewport, and DPI are unverified, so the measured silhouette is not asserted as a universal Fortnite layout.",
+        "scope": "The local CSS applies the source SizeBox_Bar container size and health padding, the user-crop-derived shield fill height, and full-bar edge cuts measured from that crop. The crop's build, viewport, and DPI are unverified, and the original Image_Bar brush bounds are unavailable; these values are not asserted as a universal Fortnite layout.",
         "stateDiscrepancy": "The original local baseline came from Epic's Creative sample at health 100/shield 0. Runtime snapshot is set to health 100/shield 100 to match the user-provided visual reference crop; its Fortnite build, map settings, and initial-spawn applicability remain unverified. This is not claimed as the universal Creative starting configuration.",
         "runtimeSnapshotVerification": {
             "date": "2026-12-01",
