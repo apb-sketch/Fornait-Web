@@ -44,7 +44,9 @@
             "bytes": 11015,
             "sha256": "bd75d55d340ab00952c17af41cb03491501ad58d6911a78dc4f6de207fcee78f",
             "status": "local_project_or_tooling",
-            "parameters": ["Offline decoding of cooked graph node indexes and evaluation of recorded blend operators."]
+            "parameters": [
+                "Offline decoding of cooked graph node indexes and evaluation of recorded blend operators."
+            ]
         },
         {
             "file": "animation-layering-evidence.json",
@@ -68,7 +70,9 @@
                 "verifiedContentGameBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
                 "method": "cooked_package_reads_and_resource_references"
             },
-            "parameters": ["Windows 43.10 equip montage, clip, poses, and paper-pencil socket and asset references."]
+            "parameters": [
+                "Windows 43.10 equip montage, clip, poses, and paper-pencil socket and asset references."
+            ]
         },
         {
             "file": "Layering_BodyParts_DA.json",
@@ -88,8 +92,17 @@
                             "name": "Layering_BodyParts_DA",
                             "type": "FortAnimationLayeringBodyPartsDataAsset",
                             "package": "/Game/Characters/Player/DataAssets/Layering_BodyParts_DA",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                            "propertyNames": ["BoneMaskDefinition"]
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
+                            "propertyNames": [
+                                "BoneMaskDefinition"
+                            ]
                         }
                     ]
                 }
@@ -99,8 +112,17 @@
                     "name": "Layering_BodyParts_DA",
                     "type": "FortAnimationLayeringBodyPartsDataAsset",
                     "package": "/Game/Characters/Player/DataAssets/Layering_BodyParts_DA",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                    "propertyNames": ["BoneMaskDefinition"]
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
+                    "propertyNames": [
+                        "BoneMaskDefinition"
+                    ]
                 }
             ]
         },
@@ -122,8 +144,18 @@
                             "name": "PaperBlueprintEdit_PT",
                             "type": "ProxyTable",
                             "package": "/Game/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprintEdit_PT",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                            "propertyNames": ["Keys", "RuntimeValues"]
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
+                            "propertyNames": [
+                                "Keys",
+                                "RuntimeValues"
+                            ]
                         }
                     ]
                 }
@@ -133,8 +165,18 @@
                     "name": "PaperBlueprintEdit_PT",
                     "type": "ProxyTable",
                     "package": "/Game/Animation/Game/MainPlayerFN/ProxyTables/_Default/PaperBlueprintEdit_PT",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                    "propertyNames": ["Keys", "RuntimeValues"]
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
+                    "propertyNames": [
+                        "Keys",
+                        "RuntimeValues"
+                    ]
                 }
             ]
         },
@@ -156,8 +198,20 @@
                             "name": "PaperBlueprintEdit_SourcePose_CT",
                             "type": "ChooserTable",
                             "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprintEdit_SourcePose_CT",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                            "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
+                            "propertyNames": [
+                                "ColumnsStructs",
+                                "ContextData",
+                                "CookedResults",
+                                "OutputObjectType"
+                            ]
                         }
                     ]
                 }
@@ -167,8 +221,20 @@
                     "name": "PaperBlueprintEdit_SourcePose_CT",
                     "type": "ChooserTable",
                     "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprintEdit_SourcePose_CT",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                    "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
+                    "propertyNames": [
+                        "ColumnsStructs",
+                        "ContextData",
+                        "CookedResults",
+                        "OutputObjectType"
+                    ]
                 }
             ]
         },
@@ -190,8 +256,20 @@
                             "name": "PaperBlueprint_Additive_CT",
                             "type": "ChooserTable",
                             "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprint_Additive_CT",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                            "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
+                            "propertyNames": [
+                                "ColumnsStructs",
+                                "ContextData",
+                                "CookedResults",
+                                "OutputObjectType"
+                            ]
                         }
                     ]
                 }
@@ -201,8 +279,20 @@
                     "name": "PaperBlueprint_Additive_CT",
                     "type": "ChooserTable",
                     "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprint_Additive_CT",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                    "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
+                    "propertyNames": [
+                        "ColumnsStructs",
+                        "ContextData",
+                        "CookedResults",
+                        "OutputObjectType"
+                    ]
                 }
             ]
         },
@@ -224,8 +314,20 @@
                             "name": "PaperBlueprint_Layering_CT",
                             "type": "ChooserTable",
                             "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprint_Layering_CT",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                            "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
+                            "propertyNames": [
+                                "ColumnsStructs",
+                                "ContextData",
+                                "CookedResults",
+                                "OutputObjectType"
+                            ]
                         }
                     ]
                 }
@@ -235,8 +337,20 @@
                     "name": "PaperBlueprint_Layering_CT",
                     "type": "ChooserTable",
                     "package": "/Game/Animation/Game/MainPlayerFN/ChooserTables/_Default/PaperBlueprint/PaperBlueprint_Layering_CT",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
-                    "propertyNames": ["ColumnsStructs", "ContextData", "CookedResults", "OutputObjectType"]
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
+                    "propertyNames": [
+                        "ColumnsStructs",
+                        "ContextData",
+                        "CookedResults",
+                        "OutputObjectType"
+                    ]
                 }
             ]
         },
@@ -258,7 +372,14 @@
                             "name": "PaperBlueprint_Layering_DA",
                             "type": "FortAnimationLayeringWeightsDataAsset",
                             "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_Layering_DA",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
                             "propertyNames": [
                                 "ArmL",
                                 "ArmR",
@@ -284,7 +405,14 @@
                     "name": "PaperBlueprint_Layering_DA",
                     "type": "FortAnimationLayeringWeightsDataAsset",
                     "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_Layering_DA",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
                     "propertyNames": [
                         "ArmL",
                         "ArmR",
@@ -322,7 +450,14 @@
                             "name": "PaperBlueprint_ProceduralArmL_DA",
                             "type": "FortProceduralMotionDataAsset",
                             "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_ProceduralArmL_DA",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
                             "propertyNames": [
                                 "Delay",
                                 "IKHandGunInHandSpaceAlpha",
@@ -345,7 +480,14 @@
                     "name": "PaperBlueprint_ProceduralArmL_DA",
                     "type": "FortProceduralMotionDataAsset",
                     "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_ProceduralArmL_DA",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
                     "propertyNames": [
                         "Delay",
                         "IKHandGunInHandSpaceAlpha",
@@ -380,7 +522,14 @@
                             "name": "PaperBlueprint_Procedural_DA",
                             "type": "FortProceduralMotionDataAsset",
                             "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_Procedural_DA",
-                            "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                            "exportFields": [
+                                "Class",
+                                "Flags",
+                                "Name",
+                                "Package",
+                                "Properties",
+                                "Type"
+                            ],
                             "propertyNames": [
                                 "Delay",
                                 "IKHandGunInHandSpaceAlpha",
@@ -402,7 +551,14 @@
                     "name": "PaperBlueprint_Procedural_DA",
                     "type": "FortProceduralMotionDataAsset",
                     "package": "/Game/Animation/Game/MainPlayerFN/DataAssets/_Default/PaperBlueprint/PaperBlueprint_Procedural_DA",
-                    "exportFields": ["Class", "Flags", "Name", "Package", "Properties", "Type"],
+                    "exportFields": [
+                        "Class",
+                        "Flags",
+                        "Name",
+                        "Package",
+                        "Properties",
+                        "Type"
+                    ],
                     "propertyNames": [
                         "Delay",
                         "IKHandGunInHandSpaceAlpha",
@@ -423,9 +579,10 @@
             "bytes": 9113,
             "sha256": "9752b004e66914fe90b5060a4b6784bd7a94d62726989909501d68fd836e8852",
             "status": "local_project_or_tooling",
-            "parameters": ["Offline reader for FortnitePorting UEFORMAT v10 UEMODEL and UEANIM exports; reports source tracks, curves and reproducible skeleton rest-pose comparisons. Requires Python zstandard."]
-        }
-    ,
+            "parameters": [
+                "Offline reader for FortnitePorting UEFORMAT v10 UEMODEL and UEANIM exports; reports source tracks, curves and reproducible skeleton rest-pose comparisons. Requires Python zstandard."
+            ]
+        },
         {
             "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Female/Jog/NoWeapon/Jog_N_NoWep_CMF_Core.ueanim",
             "bytes": 13188,
@@ -486,12 +643,13 @@
                 "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
                 "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
                 "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.KneeSlideInitiate",
                 "exportFormat": "UEFORMAT UEANIM v10"
             },
             "parameters": [
-                "Original Fortnite animation sequence export; retarget source is recorded where available.",
-                "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
-                "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
+                "Original Fortnite AnimSequence referenced by the 43.11 SlidingLayerAnimBP package properties and exported through FortnitePorting.",
+                "Local bytes match this FortnitePorting UEFORMAT export SHA-256; this digest is for the exported derivative, not the original .uasset package.",
+                "Kept outside Git under the existing local-fortnite-43.11 ignore rule. Retarget and runtime integration remain separately gated."
             ]
         },
         {
@@ -580,7 +738,80 @@
                 "Local bytes match the recorded FortnitePorting export SHA-256 after correction of a malformed 65-character digest in the audit. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
                 "Kept outside Git because AGENTS.md reports permission limited to local noncommercial localhost development."
             ]
-        }],
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSliding.ueanim",
+            "bytes": 7322,
+            "sha256": "73416b58dcf9adb5f4ed6e1278388bdb717b8444ee9b843c1312b8050b1dc7d7",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSliding.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSliding.KneeSliding",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite AnimSequence referenced by the 43.11 SlidingLayerAnimBP package properties and exported through FortnitePorting.",
+                "Local bytes match this FortnitePorting UEFORMAT export SHA-256; this digest is for the exported derivative, not the original .uasset package.",
+                "Kept outside Git under the existing local-fortnite-43.11 ignore rule. Retarget and runtime integration remain separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate.ueanim",
+            "bytes": 25920,
+            "sha256": "790b575e41167920629d020d6d506c672b3dddfa8c93f264bcfaaaa107ff4c169",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate.BaseballSlideInitiate",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite AnimSequence referenced by the 43.11 SlidingLayerAnimBP package properties and exported through FortnitePorting.",
+                "Local bytes match this FortnitePorting UEFORMAT export SHA-256; this digest is for the exported derivative, not the original .uasset package.",
+                "Kept outside Git under the existing local-fortnite-43.11 ignore rule. Retarget and runtime integration remain separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSliding.ueanim",
+            "bytes": 7315,
+            "sha256": "238c243d4d63df4ae0f055d17f9bf02e1dff7ca3146d66f0a7bc181e4595ddf1",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSliding.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSliding.BaseballSliding",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite AnimSequence referenced by the 43.11 SlidingLayerAnimBP package properties and exported through FortnitePorting.",
+                "Local bytes match this FortnitePorting UEFORMAT export SHA-256; this digest is for the exported derivative, not the original .uasset package.",
+                "Kept outside Git under the existing local-fortnite-43.11 ignore rule. Retarget and runtime integration remain separately gated."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate_SpineTweak.ueanim",
+            "bytes": 3692,
+            "sha256": "8c2188c38ec47e1ad0b7a1f4f316e422553c5147100d38d5365ecce50804fa07",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate_SpineTweak.uasset",
+                "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/BaseballSlideInitiate_SpineTweak.BaseballSlideInitiate_SpineTweak",
+                "exportFormat": "UEFORMAT UEANIM v10"
+            },
+            "parameters": [
+                "Original Fortnite AnimSequence referenced by the 43.11 SlidingLayerAnimBP package properties and exported through FortnitePorting.",
+                "Local bytes match this FortnitePorting UEFORMAT export SHA-256; this digest is for the exported derivative, not the original .uasset package.",
+                "Kept outside Git under the existing local-fortnite-43.11 ignore rule. Retarget and runtime integration remain separately gated."
+            ]
+        }
+    ],
     "childManifests": [],
     "historicalEvidence": [
         {
@@ -590,7 +821,11 @@
                 "sha256": "baed97269dac41b29aab2d81a845cd6355b6f103e51ed6f5bced0133d2b1b9a7"
             },
             "status": "historical_derived_data",
-            "topLevelParameters": ["source", "rotations", "branches"],
+            "topLevelParameters": [
+                "source",
+                "rotations",
+                "branches"
+            ],
             "derivation": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\pack_edit_pose.py",
             "recordCandidates": [
                 {
@@ -646,19 +881,60 @@
                 "sha256": "edc48dd62320d5a99b95898ed58247aab83fca544b56b89bc5457364a3606cd9"
             },
             "status": "historical_derived_data",
-            "topLevelParameters": ["N", "NE", "E", "SE", "S", "SW", "W", "NW", "idle", "dance"],
+            "topLevelParameters": [
+                "N",
+                "NE",
+                "E",
+                "SE",
+                "S",
+                "SW",
+                "W",
+                "NW",
+                "idle",
+                "dance"
+            ],
             "derivation": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-21\\anal\\work\\web-export\\export.py",
             "parameters": {
-                "N": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "NE": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "E": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "SE": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "S": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "SW": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "W": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "NW": { "scale": 1.0555555820465088, "length": 0.6000000238418579 },
-                "idle": { "scale": 1.0, "length": 0.6000000238418579 },
-                "dance": { "scale": 1.0098038911819458, "length": 3.4000000953674316 }
+                "N": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "NE": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "E": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "SE": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "S": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "SW": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "W": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "NW": {
+                    "scale": 1.0555555820465088,
+                    "length": 0.6000000238418579
+                },
+                "idle": {
+                    "scale": 1,
+                    "length": 0.6000000238418579
+                },
+                "dance": {
+                    "scale": 1.0098038911819458,
+                    "length": 3.4000000953674316
+                }
             }
         }
     ]

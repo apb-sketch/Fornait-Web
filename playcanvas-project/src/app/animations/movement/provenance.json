@@ -827,8 +827,8 @@
     },
     {
       "file": "fortnite-male-avg-player-animblueprint-43.11.json",
-      "bytes": 507718,
-      "sha256": "2a4610f0260ca387053c4910f54f94050d395fed85e78184ff887929497e9d15",
+      "bytes": 833163,
+      "sha256": "4b1041f01c83401443a3b2054e57b035733ae5fdf254e32a32b79aaaf416d8e1",
       "status": "source_evidence_only",
       "versionEvidence": {
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
@@ -836,7 +836,22 @@
         "sourceRecord": "Exact VFS directory listing, package object list, property response and MCP truncation notice are persisted in the JSON file."
       },
       "parameters": [
-        "Source VFS and AnimBlueprint responses for the male average player, linked animation layer names, slide state machine, and referenced original knee/baseball slide assets are saved verbatim, including MCP truncation notices. The source graphs identify Fortnite_M_Avg_Player_Skeleton; this does not prove ShoneStays parent mesh identity or provide a complete executable graph."
+        "Source VFS and AnimBlueprint responses document original movement layer names, slide state machine, and referenced animations; complete exact animation sequence property responses include source skeleton, RetargetSource, lengths, and compression metadata. The parent ShoneStays mesh remains unidentified and the original male retarget source pose is unavailable, so no runtime retarget has been fabricated.",
+        "The original male average player skeleton package object list and truncated property response are preserved. No standalone MPR retarget-source pose was recovered; original slide AnimSequences name MPR_SK_M_MALE_Base_Skeleton as RetargetSource."
+      ]
+    },
+    {
+      "file": "fortnite-playerpawn-athena-properties-43.11.json",
+      "bytes": 546003,
+      "sha256": "c7f99b94dc1c16918ae33b89997a9d56a5ec46e3a73415e89b749126ed0e352c",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "Exact package object list, property response and truncation marker are persisted in the JSON file."
+      },
+      "parameters": [
+        "PlayerPawn_Athena derives from PlayerPawn_Athena_Generic; Generic CharacterMesh0 uses Fortnite_M_Avg_Player and Fortnite_M_Avg_Player_AnimBlueprint_C. Combined with ShoneStays copy-from-attached-parent evidence this supports, but does not fully prove, the source pose chain. The full Blueprint response is MCP-truncated and the runtime retarget source pose/ControlRig graph are still unavailable."
       ]
     }
   ],
