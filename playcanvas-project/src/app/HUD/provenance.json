@@ -13,11 +13,11 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 4739,
-            "sha256": "2ecef3168de1a0f1053b0f7811eb9e72217ed79b9eaa8bc592c9a5bbc7224a88",
+            "bytes": 4894,
+            "sha256": "8b5bb883427fbb3f87990f32882137d7735f293089e228241e3b72e60b634a2b",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport. Applies the source UIScene 16:9 maximum-aspect-ratio inset on ultra-wide viewports.",
+                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport. Applies the source UIScene 16:9 maximum-aspect-ratio inset on ultra-wide viewports and applies bar edge cuts measured from the user crop.",
                 "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export."
             ]
         },
@@ -32,8 +32,8 @@
         },
         {
             "file": "reference/user-hud-crop-715x191.json",
-            "bytes": 1290,
-            "sha256": "bfcb5c2cc8d67238aac7be516a794e372b4d72f901e0136c28b2cb1b146a8134",
+            "bytes": 1502,
+            "sha256": "fab21087434d7e1433366ab0981e2b43c4945dafbd981c081ea013d7a9a4c3e0",
             "status": "source_evidence_only",
             "parameters": [
                 "Thresholded pixel bounds and sample sRGB colors measured from the user-supplied cropped HUD image. The original game viewport and DPI scale are not present in the crop."
@@ -271,7 +271,7 @@
             }
         ],
         "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
-        "scope": "The browser HUD now applies the verified shield/health heights and health padding; Fortnite Slate rendering and its effective DPI scale still require a game capture comparison.",
+        "scope": "The local CSS applies the source shield/health sizes and health padding, plus the full-bar edge cuts measured from the user crop. The crop's build, viewport, and DPI are unverified, so the measured silhouette is not asserted as a universal Fortnite layout.",
         "stateDiscrepancy": "Local baseline from the official Creative sample is health 100/shield 0. The supplied visual reference shows health 100/shield 100; the target map's starting shield state is not established by the widget package."
     },
     "healthBarMaterialMcpVerification": {
@@ -306,7 +306,7 @@
                 "MarkerAngle": 0.015
             }
         },
-        "runtimeStatus": "The browser implementation still renders CSS progress gradients and rectangular fills. Exact source colors and bar heights do not reproduce the original material's shape, marker, shading, damage glow, or Slate output; this material remains incomplete until its graph or a verified 43.11 render is available."
+        "runtimeStatus": "The browser implementation uses CSS progress fills with source color endpoints and screenshot-measured edge cuts. It still lacks the original material graph, marker, shading, damage glow, and Slate output; material fidelity remains incomplete until its graph or a verified 43.11 render is available."
     },
     "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }

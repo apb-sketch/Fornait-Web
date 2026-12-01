@@ -6,10 +6,12 @@
   "sourceBuild": "not independently identified from the cropped image",
   "measurements": {
     "coordinateOrigin": "top-left of the supplied crop",
-    "shieldBlueThreshold": "sRGB B > 170, G > 100, R < 40",
-    "shieldBlueThresholdBoundsInclusive": [98, 50, 512, 69],
-    "healthGreenThreshold": "sRGB G > 150, R < 180, B < 100",
-    "healthGreenThresholdBoundsInclusive": [90, 76, 504, 107],
+    "shieldBlueThreshold": "sRGB R < 70, G > 60, B > 100",
+    "shieldBlueThresholdBoundsInclusive": [97, 50, 512, 69],
+    "shieldBlueEdgeOffsetsPixels": { "topLeft": 5, "bottomLeft": 0, "topRight": 0, "bottomRight": 4 },
+    "healthGreenThreshold": "sRGB G - R > 30, G - B > 30, G > 120",
+    "healthGreenThresholdBoundsInclusive": [90, 76, 507, 107],
+    "healthGreenEdgeOffsetsPixels": { "topLeft": 7, "bottomLeft": 0, "topRight": 0, "bottomRight": 7 },
     "samplePixelsSrgb": {
       "shield_120_60": [0, 102, 195],
       "shield_300_60": [0, 175, 225],

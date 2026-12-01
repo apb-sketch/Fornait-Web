@@ -36,21 +36,24 @@
     height: calc(var(--bar-height, 40) * var(--hud-unit));
     transform: translateY(-50%);
     background: rgb(0 0 0 / 75%);
-    border-radius: 2px;
+    border-radius: 0;
+    clip-path: var(--meter-clip);
 }
 
 .player-hud-fortnite progress::-webkit-progress-bar {
     background: transparent;
-    border-radius: 2px;
+    border-radius: 0;
 }
 
 .player-hud-fortnite .player-hud-health {
     --meter-fill: linear-gradient(90deg, #0acc3b, #9ae123);
+    --meter-clip: polygon(1.67% 0, 100% 0, 98.33% 100%, 0 100%);
     margin-top: calc(4 * var(--hud-unit));
 }
 
 .player-hud-fortnite .player-hud-shield {
     --meter-fill: linear-gradient(90deg, #009ffa, #05bcf3);
+    --meter-clip: polygon(1.2% 0, 100% 0, 99.04% 100%, 0 100%);
     --bar-height: 16;
 }
 
@@ -68,12 +71,12 @@
 
 .player-hud-fortnite progress::-webkit-progress-value {
     background: var(--meter-fill);
-    border-radius: 1px;
+    border-radius: 0;
 }
 
 .player-hud-fortnite progress::-moz-progress-bar {
     background: var(--meter-fill);
-    border-radius: 1px;
+    border-radius: 0;
 }
 
 .player-hud-fortnite .player-hud-number,
