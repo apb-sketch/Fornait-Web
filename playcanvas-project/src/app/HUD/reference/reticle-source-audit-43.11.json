@@ -34,14 +34,36 @@
     "reticleWidget": {
         "objectPath": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
         "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
         "objectType": "WidgetBlueprintGeneratedClass",
         "nativeParent": "/Script/FortniteUI.FortReticle",
         "elementTag": "HUD.Center.Reticle",
+        "defaultClassProperties": {
+            "ReticleWeaponCooldownMI": "/Game/UI/InGame/HUD/HoldFeedbackRadial/M_Cooldown_Radial",
+            "DefaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
+            "DefaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
+            "HUDElementTag": [
+                "HUD.Athena.HideOnBus",
+                "HUD.Athena.Hide.WithRCPawn",
+                "HUD.Athena.Hide.WithMap",
+                "HUD.Athena.Hide.WithInventory",
+                "Athena.Creative.HideForLoading",
+                "HUD.Hide.WhileLoading",
+                "HUD.Athena.HideforRadial",
+                "Athena",
+                "HUD.Athena.HideForPostGame",
+                "HUD.Athena.HideForConversation",
+                "HUD.Athena.HideForBetweenRounds",
+                "HUD.Athena.HideForRespawn",
+                "HUD.Visibility",
+                "Gameplay.Action.Player"
+            ]
+        },
         "hiddenVisibility": "ESlateVisibility::Hidden",
         "bHasScriptImplementedPaint": false,
         "bHasScriptImplementedTick": false,
         "serializedWidgetTreeChildren": 0,
-        "scope": "The property view identifies the central HUD widget class and its native parent, but does not expose the FortReticle paint/layout implementation or the widget-to-ReticleImage binding."
+        "scope": "FortnitePorting property snapshots expose the central widget's default cooldown/autofire properties and HUD visibility tags. The tags identify several hide conditions, including loading, map, inventory, radial, post-game, conversation, and respawn states; they do not prove the widget is active in Free Build. The property view does not expose FortReticle paint/layout implementation or the widget-to-pickaxe ReticleImage binding. Original package bytes and digest are unavailable from MCP."
     },
     "integrationStatus": {
         "state": "blocked_with_evidence",
@@ -50,7 +72,7 @@
             "ReticleImage-to-widget binding in the active Free Build HUD state",
             "Paint or brush dimensions and alignment/transform",
             "Fortnite Bacchus DPI/UI scale as applied to this widget",
-            "Visibility and state transitions for the default pickaxe/build mode"
+            "Active visibility and state transitions for the default pickaxe/build mode"
         ],
         "reason": "AGENTS.md forbids runtime integration of a visually plausible guess when essential original placement or behavior data is missing. The authentic texture is retained locally as source-only evidence until these values are available."
     }
