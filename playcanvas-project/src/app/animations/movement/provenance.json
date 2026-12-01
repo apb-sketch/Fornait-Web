@@ -3,6 +3,21 @@
     "folder": "src/app/animations/movement",
     "entries": [
         {
+            "file": "shonestays-43.11-mcp-retarget-audit.json",
+            "bytes": 5841,
+            "sha256": "3c5b5e9d633b414300dee3b39e7e884011b0b8fa215dbf4075966107667ed2ed",
+            "status": "source_evidence_only",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP 43.11 registry and local AssetsFolder UEFORMAT exports"
+            },
+            "parameters": [
+                "Current 43.11 ShoneStays mesh export and project GLB share all 136 joint names and parent relationships.",
+                "The 43.11 Sprint_Default export has 43 dynamic tracks, of which 39 target the ShoneStays bones; the male source and female target common rest transforms differ, so a verified retarget pose is still required.",
+                "The ShoneStays AnimBlueprint file is discoverable in pakchunk1035, but FortnitePorting property inspection could not load it and its export produced no local artifact."
+            ]
+        },
+        {
             "file": "jog-cycle-markers.json",
             "bytes": 767,
             "sha256": "b7de94b26c4e289dfff2fb4aec1446e13085995f3620410e043a96694d82e7a2",

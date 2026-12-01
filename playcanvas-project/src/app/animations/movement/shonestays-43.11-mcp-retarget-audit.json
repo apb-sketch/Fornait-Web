@@ -1,0 +1,105 @@
+{
+    "schemaVersion": 1,
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "mcpSource": {
+        "provider": "FortnitePorting MCP",
+        "registryAssetCountAtQuery": 564368,
+        "sourceMapping": "43.11.usmap",
+        "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"
+    },
+    "targetSkinMesh": {
+        "sourcePackage": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+            "container": "pakchunk1035-WindowsClient.utoc",
+            "unrealClass": "SkeletalMesh",
+            "objectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.F_MED_ShoneStays"
+        },
+        "fortnitePortingExport": {
+            "file": "BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uemodel",
+            "format": "UEFORMAT UEMODEL v10",
+            "bytes": 1301646,
+            "sha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+            "skeletonPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.F_MED_ShoneStays_Skeleton",
+            "boneCount": 136
+        },
+        "projectBody": {
+            "file": "src/app/skins/F_MED_ShoneStays/body.glb",
+            "bytes": 9004304,
+            "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea",
+            "skinJointCount": 136
+        },
+        "skeletonComparison": {
+            "method": "Compared the decoded UEFORMAT BONES names and parent indices with the single GLTF skin joint list and node parent relationships.",
+            "sameJointNames": true,
+            "sameParentHierarchy": true,
+            "nameMismatches": [],
+            "parentMismatches": [],
+            "scope": "This proves joint-name and hierarchy correspondence only. It does not compare the GLB's rest transforms, bind matrices, mesh vertices, skin weights, materials, or source-package bytes."
+        }
+    },
+    "sprintDefault": {
+        "sourcePackage": {
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "objectPath": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.Sprint_Default"
+        },
+        "fortnitePortingExport": {
+            "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.ueanim",
+            "format": "UEFORMAT UEANIM v10",
+            "bytes": 18013,
+            "sha256": "5b1b19d3991cc81a27d961a19324ee6c2cf978d8b7322e5bc9090c3eaba17c65"
+        },
+        "clip": {
+            "frames": 15,
+            "framesPerSecond": 32.14285659790039,
+            "durationSeconds": 0.4666666745786315,
+            "trackCount": 283,
+            "dynamicTrackCount": 43,
+            "dynamicTrackDetection": "A track is dynamic when position or scale varies by more than 1e-5 serialized units or quaternion orientation differs beyond an absolute-dot tolerance of 1e-6 across keys.",
+            "trackNamesEqualSourceSkeleton": true,
+            "referencePosePath": "",
+            "additiveAnimationType": 0,
+            "referencePoseType": 0,
+            "sourceSkeleton": {
+                "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+                "file": "Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
+                "bytes": 9384,
+                "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b9",
+                "boneCount": 283
+            }
+        },
+        "targetCompatibility": {
+            "targetBoneCount": 136,
+            "allTrackNamesMatchingTarget": 80,
+            "dynamicTrackNamesMatchingTarget": 39,
+            "dynamicTracksWithoutTargetBone": [
+                "ik_foot_l",
+                "ik_foot_r",
+                "ik_hand_gun",
+                "ik_hand_l"
+            ],
+            "targetBonesWithNoTrack": 56,
+            "commonBoneParentMismatches": [],
+            "restTransformComparisonMethod": "Compared serialized local positions, quaternions, and scales of same-name bones in the two UEFORMAT v10 skeleton exports; quaternion angle uses 2*acos(abs(dot)).",
+            "commonBoneRestTransformsDiffering": 64,
+            "restTransformDifferenceThresholds": {
+                "positionSerializedUnits": 0.01,
+                "rotationDegrees": 0.01,
+                "scale": 0.001
+            },
+            "maxCommonPositionDeltaSerializedUnits": 7.210291985999666,
+            "maxCommonRotationDeltaDegrees": 27.108252111009957
+        },
+        "integrationGate": "Do not directly apply Sprint_Default tracks to the ShoneStays skeleton. Although the current 43.11 mesh export and project GLB have identical joint names and parent hierarchy, the source animation uses the 283-bone male base skeleton; its reference-pose path is empty, only 39 of 43 dynamic tracks have target bones, and common rest transforms differ. An original retarget pose or verified retarget mapping is still required."
+    },
+    "characterAnimBlueprintAvailability": {
+        "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_AnimBP.uasset",
+        "container": "pakchunk1035-WindowsClient.utoc",
+        "propertyQuery": "Asset could not be loaded.",
+        "exportAttempt": {
+            "reportedSuccess": true,
+            "exportType": "Mesh",
+            "matchingArtifactFound": false
+        }
+    }
+}
