@@ -412,6 +412,26 @@
             }
         }
     },
+    "vitalBarTextMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
+        "widget": "CurrentValue",
+        "sourceTextStyle": {
+            "fontObject": "/FortUILibrary/Fonts/Burbank",
+            "typeface": "BurbankRegular-Black",
+            "sizePoints": 16.5,
+            "letterSpacing": 30,
+            "fontMaterial": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_Font_PlayerVitals_Value",
+            "outlineSize": 4,
+            "outlineMaterial": "/BattleRoyaleGameUI/Shared/MI_UI_Font_SoftShadow_SmallText",
+            "outlineColor": "FFFFFFFF",
+            "shadowOffset": [0, 0],
+            "justification": "ETextJustify::Right",
+            "renderTransformPivot": [0, 0.75],
+            "pixelSnapping": "EWidgetPixelSnapping::Disabled"
+        },
+        "runtimeStatus": "The local HUD loads the source Burbank font and uses size 16.5, but its CSS tracking conversion, font material, outline, and Slate render scale are not verified; no CSS spacing or outline has been inferred from the integer source value."
+    },
     "runtimeBoundary": "Local browser port. Original textures and SFNT payloads are used only on loopback in Vite development mode.",
     "browserRendering": "The vital icons use channel masks from the packed textures and named distance field parameters. Native material paths, dynamic effects, Slate postprocessing, and the custom BacchusDPICustomScalingRule are not executed in the browser.",
     "textures": {

@@ -25,6 +25,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 ## Hallazgos recientes
 
 - El HUD de vida/escudo usa los datos fuente `HUD.BottomLeft`, anclaje bottom-left, máximo de aspecto 16:9, offset X=40/Y=-54 y contenedor 344×40 UMG. El CSS aplica X=40, 8+46=54, 344×40, padding superior de salud 4 y barra de escudo 16; las cinco igualdades estáticas fuente→CSS pasaron. La escala de viewport y el render final aún requieren comparación visual.
+- El texto `CurrentValue` de la barra fuente usa Burbank `BurbankRegular-Black`, 16,5 pt, `LetterSpacing=30`, material de fuente `M_Font_PlayerVitals_Value` y contorno 4. El port carga la fuente y el tamaño, pero no traduce el tracking/material/contorno a CSS porque no se ha verificado su equivalencia Slate→web.
 - Las cuatro definiciones de construcción 43.11 asignan iconos activos/inactivos y slots 0–3. Los PNG exportados y excluidos de Git están en `src/app/HUD/reference/local-fortnite-43.11/`; sus hashes derivados están en el manifiesto HUD.
 - Los iconos de construcción no se conectan todavía al quickbar local: sus asignaciones de icono/slot son conocidas, pero el tamaño/escala efectivos del widget en Free Build no aparecen en los snapshots disponibles. Las texturas se mantienen locales.
 - Los actores 43.11 enlazan cuatro sistemas de partículas `P_PBW_W_Sparkle_*`. Sus emisores, LODs, materiales, módulos y dependencias de textura están registrados en `src/app/builds/reference/fortnite-43.11/build-sparkle-source.json`. El efecto sigue siendo sólo evidencia.

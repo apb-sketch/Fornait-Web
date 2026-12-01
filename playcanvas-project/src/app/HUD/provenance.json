@@ -23,11 +23,12 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 26724,
-            "sha256": "2888b343f7606bc534fced07c72d4d3de40a6edb137328bdbb6a13bc6fc327f2",
+            "bytes": 27941,
+            "sha256": "59262dec61d1cc79d1466426200cceaee1f836fb91fb426a3e1ddd37bf6f4e8b",
             "status": "source_evidence_only",
             "parameters": [
-                "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion."
+                "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
+                "CurrentValue source typography is BurbankRegular-Black at 16.5 pt with LetterSpacing 30, M_Font_PlayerVitals_Value, and outline size 4. Slate tracking, outline material and browser render scaling remain unmapped."
             ]
         },
         {
