@@ -497,7 +497,7 @@ export async function createBuildGallery(
         });
         function createEditor(kind: BuildKind, root: Entity) {
             if (kind === 'wall') {
-                createEditableWall(camera, root, input, wallAssets);
+                createEditableWall(root, input, wallAssets);
                 return;
             }
             const base = woodByName.get(baseBuildMesh[kind])!.instantiateRenderEntity({ castShadows: false });

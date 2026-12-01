@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "scene.ts",
-            "bytes": 5644,
-            "sha256": "2d1a0da32d7cda415a7f25c935739cbad528601eafe3b9ff9b275542477080f8",
+            "bytes": 5667,
+            "sha256": "7551462ec8241f71687c6a4e8a4085af49d2a9adfa85d92c5f87c65ebc657560",
             "status": "local_project_or_tooling",
             "parameters": [
                 "viewer camera spawn",
@@ -14,14 +14,15 @@
                 "asset assembly",
                 "Shared build gallery/editor assembly in both routes; player placement remains gated",
                 "The reticle texture is retained as non-runtime source evidence until its original use and screen placement are verified.",
-                "Both the normal Free Build scene and QA scene initialize the existing source-configured Player POV camera; Free camera remains available from settings."
+                "Both scene routes initialize the existing source-configured Player POV camera; Free camera remains available from settings.",
+                "Creates camera controls before edit input so uncaptured editor input can be limited to the Free camera mode."
             ],
-            "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Starts both scene routes in Player POV, loads the same-origin animation pack and exposes Player POV to its layers. Assembles the shared existing build gallery/editor in both routes. The pretests-only course is staged at local X=-40 m to avoid overlap, and recovery remains scoped to the marked lane or a fall; player construction placement remains separately gated. Connects the equipment and sprint state to the player HUD."
+            "currentViewerBehavior": "Shares the map dimensions and height with the Rapier floor collider. Starts both scene routes in Player POV, loads the same-origin animation pack and exposes Player POV to its layers. Assembles the shared existing build gallery/editor in both routes. The pretests-only course is staged at local X=-40 m to avoid overlap, and recovery remains scoped to the marked lane or a fall; player construction placement remains separately gated. Connects equipment and sprint state to the player HUD. Uncaptured cursor editing is allowed only in Free camera."
         },
         {
             "file": "build-gallery.ts",
-            "bytes": 27299,
-            "sha256": "3e939a80b3bd0881cd1ff48bf3e71c99919e680c633650755ad04013dc685322",
+            "bytes": 27291,
+            "sha256": "e470019d9a5d740098ba934a1fab2c8a7e585211c00d1563ea3dafc7f418f561",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Display-only presentation and placement of wood exports; same-named assets in builds/wood/fortnite-43.11 override legacy top-level models.",
@@ -34,7 +35,8 @@
                 "Supplies the existing Windows mesh and texture exports to the Android layout and pulse study.",
                 "Editable wall on the left uses existing wood and tile assets. A gallery-only ambient metal contribution uses the existing ambient light for metallic texels when a reflection environment is absent.",
                 "The local gallery/evidence guide is hidden in Player POV and remains available in free-camera mode.",
-                "Player build-placement grid is not supplied until Windows 43.11 player-placement dimensions are verified from original source evidence."
+                "Player build-placement grid is not supplied until Windows 43.11 player-placement dimensions are verified from original source evidence.",
+                "Free-camera cursor editing uses the existing registered gallery editor; it does not activate player placement."
             ],
             "currentViewerBehavior": "The display-only gallery prefers a verified Windows 43.11 mesh export when one exists, currently five PBW_W1 assets, and retains legacy mesh exports for names without a 43.11 replacement. Converted meshes supply geometry and material-section names; Fortnite material graphs remain outside these exports. Player build-placement runtime is gated off because the Windows 43.11 player grid is not verified. The local guide does not overlay Player POV."
         },
@@ -43,7 +45,10 @@
             "bytes": 1242,
             "sha256": "17666af44d29f07d5befa0a3586b3ce90deeea6df06ffef1f83cdbfbdeed0535",
             "status": "local_project_or_tooling",
-            "parameters": ["Viewer gallery direction and evidence guide", "Opacity demonstration swatch"]
+            "parameters": [
+                "Viewer gallery direction and evidence guide",
+                "Opacity demonstration swatch"
+            ]
         },
         {
             "file": "render-diagnostics.ts",

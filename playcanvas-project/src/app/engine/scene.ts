@@ -61,12 +61,12 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
     configureEnvironment(app, character);
     let animation: ReturnType<typeof createCharacterAnimationController> | undefined = undefined;
     const collisions = await createBuildCollisions(app, character, ground);
-    const input = createEditInput(app, camera, collisions);
-    const restartPretest = pretests ? createPretestsCourse(app, character, collisions, input) : undefined;
     const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air, speed) => {
         animation?.setLocomotion(x, z, air, speed);
     });
     controls.setMode('player');
+    const input = createEditInput(app, camera, collisions, controls.isPlayerMode);
+    const restartPretest = pretests ? createPretestsCourse(app, character, collisions, input) : undefined;
     const equipment = enableEquipmentMode(app, controls.isPlayerMode, input, pretests, controls.setPlayerCameraProfile);
     const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);
     createPlayerHud(app, controls, equipment, pretests);

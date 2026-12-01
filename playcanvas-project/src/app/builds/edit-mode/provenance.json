@@ -60,7 +60,10 @@
                     "opaque": 65536,
                     "neutralRGB": 0,
                     "distinctRGBA": 370,
-                    "redCodeRange": [24, 214]
+                    "redCodeRange": [
+                        24,
+                        214
+                    ]
                 }
             }
         },
@@ -78,7 +81,14 @@
                 "packageInspection": {
                     "cookedPixelFormat": "PF_DXT1",
                     "propertyLookup": "These overrides are absent in the decoded cooked properties.",
-                    "absentProperties": ["AddressX", "AddressY", "CompressionSettings", "Filter", "LODGroup", "SRGB"],
+                    "absentProperties": [
+                        "AddressX",
+                        "AddressY",
+                        "CompressionSettings",
+                        "Filter",
+                        "LODGroup",
+                        "SRGB"
+                    ],
                     "decoderDefaults": {
                         "SRGB": true,
                         "Filter": "TF_Default",
@@ -154,7 +164,10 @@
                     "opaque": 65536,
                     "neutralRGB": 0,
                     "distinctRGBA": 284,
-                    "redCodeRange": [0, 214]
+                    "redCodeRange": [
+                        0,
+                        214
+                    ]
                 }
             }
         },
@@ -181,31 +194,31 @@
                     "Spec": 0.3,
                     "Rough": 0.5,
                     "SelectionColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 0.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 0,
                         "Hex": "000000"
                     },
                     "EmissiveColor2": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.031944107,
                         "B": 0.1,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "003259"
                     },
                     "EmissiveColor": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.063888215,
                         "B": 0.2,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "00477C"
                     },
                     "BaseColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 1.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 1,
                         "Hex": "000000"
                     }
                 },
@@ -213,24 +226,24 @@
                     "Spec": 0.3,
                     "Rough": 0.5,
                     "BaseColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 1.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 1,
                         "Hex": "000000"
                     },
                     "EmissiveColor": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.063888215,
                         "B": 0.2,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "00477C"
                     },
                     "EmissiveColor2": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.031944107,
                         "B": 0.1,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "003259"
                     }
                 },
@@ -239,7 +252,15 @@
                     "PropertyConnectedMask": 417
                 }
             },
-            "parameters": ["BaseColor", "EmissiveColor", "EmissiveColor2", "None", "Rough", "SelectionColor", "Spec"]
+            "parameters": [
+                "BaseColor",
+                "EmissiveColor",
+                "EmissiveColor2",
+                "None",
+                "Rough",
+                "SelectionColor",
+                "Spec"
+            ]
         },
         {
             "file": "M_PBW_EditMode_Blocks.uasset",
@@ -264,40 +285,40 @@
                     ]
                 },
                 "compiledSm6Defaults": {
-                    "RefractionDepthBias": 0.0,
-                    "FadeDistance": 5.0,
-                    "OpacityB": 1.0,
+                    "RefractionDepthBias": 0,
+                    "FadeDistance": 5,
+                    "OpacityB": 1,
                     "Opacity-Intersecting": 0.4,
-                    "CustomDepthDivisor": 50000.0,
+                    "CustomDepthDivisor": 50000,
                     "SelectionColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 0.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 0,
                         "Hex": "000000"
                     },
-                    "isblinkingSign": 0.0,
-                    "isX": 0.0,
+                    "isblinkingSign": 0,
+                    "isX": 0,
                     "BlueColor": {
                         "R": 0.012932429,
                         "G": 0.08963752,
                         "B": 0.29,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "1E5493"
                     }
                 },
                 "cachedExpressionParameters": {
-                    "isX": 0.0,
-                    "isblinkingSign": 0.0,
+                    "isX": 0,
+                    "isblinkingSign": 0,
                     "Opacity-Intersecting": 0.4,
-                    "FadeDistance": 5.0,
-                    "OpacityB": 1.0,
-                    "CustomDepthDivisor": 50000.0,
+                    "FadeDistance": 5,
+                    "OpacityB": 1,
+                    "CustomDepthDivisor": 50000,
                     "BlueColor": {
                         "R": 0.012932429,
                         "G": 0.08963752,
                         "B": 0.29,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "1E5493"
                     },
                     "Diffuse": {
@@ -361,7 +382,7 @@
                     "platform": "SP_PCD3D_ES3_1",
                     "programIndex": 4276,
                     "sha256": "cb8cb33060a8e52ad9fe965e21cf4b2398074b3abdde430a11f18af47c4d30f6",
-                    "preshaderDepthCapOperand": 65500.0,
+                    "preshaderDepthCapOperand": 65500,
                     "preshaderDepthCapOperandFloat32Hex": "00dc7f47",
                     "preshaderDepthCapOpHex": "8208002900dc7f47",
                     "materialRegisters": {
@@ -450,39 +471,39 @@
                 },
                 "compiledSm6Defaults": {
                     "SelectionColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 0.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 0,
                         "Hex": "000000"
                     },
-                    "isblinkingSign": 0.0,
-                    "isX": 0.0,
+                    "isblinkingSign": 0,
+                    "isX": 0,
                     "BlueColor": {
                         "R": 0.012932429,
                         "G": 0.08963752,
                         "B": 0.29,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "1E5493"
                     }
                 },
                 "cachedExpressionParameters": {
-                    "InteractParameter": 0.0,
+                    "InteractParameter": 0,
                     "Opacity": 0.75,
-                    "isX": 0.0,
-                    "sineOffset": 1.0,
-                    "SinePeriodPulseSpeed": 1.0,
-                    "isblinkingSign": 0.0,
-                    "FoRealzOpacity": 1.0,
+                    "isX": 0,
+                    "sineOffset": 1,
+                    "SinePeriodPulseSpeed": 1,
+                    "isblinkingSign": 0,
+                    "FoRealzOpacity": 1,
                     "Opacity-Intersecting": 0.4,
-                    "FadeDistance": 5.0,
-                    "OpacityB": 1.0,
-                    "CustomDepthDivisor": 50000.0,
+                    "FadeDistance": 5,
+                    "OpacityB": 1,
+                    "CustomDepthDivisor": 50000,
                     "BlueColor": {
                         "R": 0.012932429,
                         "G": 0.08963752,
                         "B": 0.29,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "1E5493"
                     },
                     "Diffuse": {
@@ -505,7 +526,10 @@
                 },
                 "compiledUniformPreshader": {
                     "shaderMapHash": "4F210F56732EE2F8000000000000000000000000",
-                    "shaderCatalogueIndices": [16450, 16451],
+                    "shaderCatalogueIndices": [
+                        16450,
+                        16451
+                    ],
                     "bytecodeHex": "5103000B80210F",
                     "format": "Preshader2",
                     "uniformWordOffsets": {
@@ -556,15 +580,17 @@
                 "originalEntrySha256": "cf1467f575906689bc6ed68b17be31e4bb5094a4138fe4ba746bfc9dd9e79489",
                 "serializedProperties": {
                     "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
-                    "ReferencedDefaultTextures": [null]
+                    "ReferencedDefaultTextures": [
+                        null
+                    ]
                 },
                 "compiledSm6Defaults": {
-                    "RefractionDepthBias": 0.0,
+                    "RefractionDepthBias": 0,
                     "SelectionColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 0.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 0,
                         "Hex": "000000"
                     }
                 },
@@ -572,24 +598,24 @@
                     "Spec": 0.3,
                     "Rough": 0.5,
                     "BaseColor": {
-                        "R": 0.0,
-                        "G": 0.0,
-                        "B": 0.0,
-                        "A": 1.0,
+                        "R": 0,
+                        "G": 0,
+                        "B": 0,
+                        "A": 1,
                         "Hex": "000000"
                     },
                     "EmissiveColor": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.063888215,
                         "B": 0.2,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "00477C"
                     },
                     "EmissiveColor2": {
-                        "R": 0.0,
+                        "R": 0,
                         "G": 0.031944107,
                         "B": 0.1,
-                        "A": 1.0,
+                        "A": 1,
                         "Hex": "003259"
                     }
                 },
@@ -599,7 +625,9 @@
                 },
                 "compiledUniformPreshader": {
                     "shaderMapHash": "EEFECB6650363B27000000000000000000000000",
-                    "shaderCatalogueIndices": [2969],
+                    "shaderCatalogueIndices": [
+                        2969
+                    ],
                     "bytecodeHex": "",
                     "mapsWithEmptyPreshaderBytecode": 3
                 },
@@ -652,7 +680,14 @@
                 "packageInspection": {
                     "cookedPixelFormat": "PF_DXT1",
                     "propertyLookup": "These overrides are absent in the decoded cooked properties.",
-                    "absentProperties": ["AddressX", "AddressY", "CompressionSettings", "Filter", "LODGroup", "SRGB"],
+                    "absentProperties": [
+                        "AddressX",
+                        "AddressY",
+                        "CompressionSettings",
+                        "Filter",
+                        "LODGroup",
+                        "SRGB"
+                    ],
                     "decoderDefaults": {
                         "SRGB": true,
                         "Filter": "TF_Default",
@@ -714,7 +749,7 @@
                     "ioHash160": "cb00ac4c0aa52065b5cc7792fd80ea3aac43b4f2"
                 },
                 "serializedProperties": {
-                    "EditModeCancelDistance": 930.0,
+                    "EditModeCancelDistance": 930,
                     "EditToolItem": {
                         "AssetPathName": "/Game/Items/Weapons/BuildingTools/EditTool.EditTool",
                         "SubPathString": ""
@@ -754,12 +789,15 @@
                             "TangentWeightMode": "RCTWM_WeightedNone",
                             "Time": 0.00078717247,
                             "Value": -0.0018072315,
-                            "ArriveTangent": 0.0,
-                            "ArriveTangentWeight": 0.0,
-                            "LeaveTangent": 0.0,
-                            "LeaveTangentWeight": 0.0,
+                            "ArriveTangent": 0,
+                            "ArriveTangentWeight": 0,
+                            "LeaveTangent": 0,
+                            "LeaveTangentWeight": 0,
                             "originalByteOffsetOfTimeAndValue": 347,
-                            "float32Bits": ["3A4E5A40", "BAECE0A0"]
+                            "float32Bits": [
+                                "3A4E5A40",
+                                "BAECE0A0"
+                            ]
                         },
                         {
                             "InterpMode": "RCIM_Linear",
@@ -767,12 +805,15 @@
                             "TangentWeightMode": "RCTWM_WeightedNone",
                             "Time": 0.15,
                             "Value": 0.6,
-                            "ArriveTangent": 0.0,
-                            "ArriveTangentWeight": 0.0,
-                            "LeaveTangent": 0.0,
-                            "LeaveTangentWeight": 0.0,
+                            "ArriveTangent": 0,
+                            "ArriveTangentWeight": 0,
+                            "LeaveTangent": 0,
+                            "LeaveTangentWeight": 0,
                             "originalByteOffsetOfTimeAndValue": 374,
-                            "float32Bits": ["3E19999A", "3F19999A"]
+                            "float32Bits": [
+                                "3E19999A",
+                                "3F19999A"
+                            ]
                         },
                         {
                             "InterpMode": "RCIM_Linear",
@@ -780,12 +821,15 @@
                             "TangentWeightMode": "RCTWM_WeightedNone",
                             "Time": 0.19341528,
                             "Value": 0.64319384,
-                            "ArriveTangent": 0.0,
-                            "ArriveTangentWeight": 0.0,
-                            "LeaveTangent": 0.0,
-                            "LeaveTangentWeight": 0.0,
+                            "ArriveTangent": 0,
+                            "ArriveTangentWeight": 0,
+                            "LeaveTangent": 0,
+                            "LeaveTangentWeight": 0,
                             "originalByteOffsetOfTimeAndValue": 401,
-                            "float32Bits": ["3E460EA8", "3F24A85A"]
+                            "float32Bits": [
+                                "3E460EA8",
+                                "3F24A85A"
+                            ]
                         },
                         {
                             "InterpMode": "RCIM_Linear",
@@ -793,25 +837,31 @@
                             "TangentWeightMode": "RCTWM_WeightedNone",
                             "Time": 0.24781364,
                             "Value": 0.6,
-                            "ArriveTangent": 0.0,
-                            "ArriveTangentWeight": 0.0,
-                            "LeaveTangent": 0.0,
-                            "LeaveTangentWeight": 0.0,
+                            "ArriveTangent": 0,
+                            "ArriveTangentWeight": 0,
+                            "LeaveTangent": 0,
+                            "LeaveTangentWeight": 0,
                             "originalByteOffsetOfTimeAndValue": 428,
-                            "float32Bits": ["3E7DC2DC", "3F19999A"]
+                            "float32Bits": [
+                                "3E7DC2DC",
+                                "3F19999A"
+                            ]
                         },
                         {
                             "InterpMode": "RCIM_Linear",
                             "TangentMode": "RCTM_Auto",
                             "TangentWeightMode": "RCTWM_WeightedNone",
                             "Time": 0.4,
-                            "Value": 0.0,
-                            "ArriveTangent": 0.0,
-                            "ArriveTangentWeight": 0.0,
-                            "LeaveTangent": 0.0,
-                            "LeaveTangentWeight": 0.0,
+                            "Value": 0,
+                            "ArriveTangent": 0,
+                            "ArriveTangentWeight": 0,
+                            "LeaveTangent": 0,
+                            "LeaveTangentWeight": 0,
                             "originalByteOffsetOfTimeAndValue": 455,
-                            "float32Bits": ["3ECCCCCD", "00000000"]
+                            "float32Bits": [
+                                "3ECCCCCD",
+                                "00000000"
+                            ]
                         }
                     ]
                 }
@@ -962,14 +1012,14 @@
         },
         {
             "file": "edit-input.ts",
-            "bytes": 4746,
-            "sha256": "d419718da0fa73400e09b064c49a297d101ffd04a3824637e8546564b3fb8571",
+            "bytes": 5922,
+            "sha256": "b7e696b45fd31644cc48da7d8dccfb131b68a154ad31f16e213fdf4e2a762517",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Nearest committed convex-hull ray intersection across editable structures",
-                "Single active editor. The Windows 43.11 default edit binding enters and cancels editing on G; right mouse resets the active edit. Wheel reset remains available as a user override.",
-                "Updates collision when a variant is confirmed, with overlap validation against the player"
-            ]
+                "Uses pointer-lock camera-forward rays in Player POV and cursor screen-to-world rays in Free camera.",
+                "Uncaptured edit controls are scoped to Free camera; player construction placement retains its existing Player POV and verified-grid gates."
+            ],
+            "currentViewerBehavior": "Shared edit input casts from the cursor in Free camera so existing registered gallery pieces can be edited without Pointer Lock. Player POV edit input still requires capture. This cursor fallback is local viewer behavior, not a Fortnite input claim."
         }
     ],
     "childManifests": [],
@@ -997,7 +1047,11 @@
                 "source": "OpenGL ES 3.1 programs 1125 and 1918 and Vulkan programs 5262 and 8958",
                 "equation": "viewPreExposure * max(2 * mix(base, dot(base, luminanceWeights), desaturation), 0)",
                 "base": "mix(BlueColor.rgb, vec3(0.5), Diffuse.r * Diffuse.r)",
-                "luminanceWeights": [0.2126390039920807, 0.7151686549186707, 0.07219231873750687],
+                "luminanceWeights": [
+                    0.2126390039920807,
+                    0.7151686549186707,
+                    0.07219231873750687
+                ],
                 "alternateIncludesDepthBasedOpacity": true
             }
         },
@@ -1008,7 +1062,10 @@
                 "chunkId": "69f84506016d1a3500000001",
                 "ioHash160": "2f9c9797741ff2b51147b24cfc29b916f8aaae68",
                 "pixelFormat": "PF_ASTC_8x8",
-                "resolution": [256, 256],
+                "resolution": [
+                    256,
+                    256
+                ],
                 "bulkContainer": "pakchunk0ondemand-Android_ASTCClient.utoc",
                 "bulkChunkId": "69f84506016d1a3500000002",
                 "bulkSha256": "da7fcc5589e9ff3182e5a16533a8b83dd3143df158f707266d310758b3170c75",
@@ -1025,7 +1082,10 @@
                 "chunkId": "66db51554534bdc500000001",
                 "ioHash160": "113c9cdc3e8571ddd2a11dec61b2190a820b8c92",
                 "pixelFormat": "PF_ASTC_8x8",
-                "resolution": [256, 256],
+                "resolution": [
+                    256,
+                    256
+                ],
                 "bulkContainer": "pakchunk0-Android_ASTCClient.utoc",
                 "bulkChunkId": "66db51554534bdc500000002",
                 "bulkSha256": "e9ce9db33fa5f3453e061452c96a66028e9ec8629b13e98bfc3b42f50b4985e6",
@@ -1090,7 +1150,11 @@
                             "spirvBytes": 2528,
                             "rgbOutputId": 84,
                             "outputTargetCount": 4,
-                            "luminanceBinary32": ["0x3e59be0a", "0x3f37154b", "0x3d93d991"],
+                            "luminanceBinary32": [
+                                "0x3e59be0a",
+                                "0x3f37154b",
+                                "0x3d93d991"
+                            ],
                             "alphaKind": "deferred_target_zero"
                         }
                     }
@@ -1159,7 +1223,11 @@
                             "spirvBytes": 5564,
                             "rgbOutputId": 205,
                             "outputTargetCount": 1,
-                            "luminanceBinary32": ["0x3e59be0a", "0x3f37154b", "0x3d93d991"],
+                            "luminanceBinary32": [
+                                "0x3e59be0a",
+                                "0x3f37154b",
+                                "0x3d93d991"
+                            ],
                             "alphaKind": "depth_based_clip_alpha"
                         }
                     }

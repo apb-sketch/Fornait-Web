@@ -16,7 +16,6 @@ function renderMeshes(entity: Entity): MeshInstance[] {
 }
 
 export function createEditableWall(
-    camera: Entity,
     root: Entity,
     input: EditInput,
     assets: {
@@ -106,8 +105,9 @@ export function createEditableWall(
     const hit = new Vec3();
 
     function aim() {
-        ray.origin.copy(camera.getPosition());
-        ray.direction.copy(camera.forward);
+        const aimed = input.aim();
+        ray.origin.copy(aimed.origin);
+        ray.direction.copy(aimed.direction);
     }
 
     function showSelection() {
