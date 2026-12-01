@@ -6,6 +6,7 @@ import type { attachAnimationLayers } from './animation-pack';
 import type { AnimationInputs } from './layer-graph';
 import { getJogTransitionOffset, getMovementAnimationName, getPackJogCycle, movementStates } from './movement/movement';
 import type { JogCycleMarkers, MovementState } from './movement/movement';
+import { createPickaxeSwingAudio, golfClubSwingSoundTime } from './pickaxe-swing-audio';
 
 const POV_PREFIX = 'pov-';
 // Speed used for the viewer's original jog-cycle measurements.
@@ -59,6 +60,8 @@ export function createCharacterAnimationController(
     layer.play(getBaseState());
 
     let air: AnimationInputs['air'] = 'grounded';
+    const swingAudio = createPickaxeSwingAudio();
+    let swingAudioTime: number | undefined;
     const setLocomotion = (x: number, z: number, nextAir: AnimationInputs['air'], speed: number) => {
         air = nextAir;
         nextLocomotion = getMovementAnimationName(x, z);
@@ -106,6 +109,17 @@ export function createCharacterAnimationController(
         playDance();
     };
     const update = (dt: number) => {
+        const primaryFire = consumePrimaryFire();
+        if (primaryFire) swingAudioTime = 0;
+        if (swingAudioTime !== undefined) {
+            const nextTime = swingAudioTime + dt;
+            if (!isPlayerMode() || equipment() !== 'pickaxe' || document.body.classList.contains('settings-open')) {
+                swingAudioTime = undefined;
+            } else if (swingAudioTime < golfClubSwingSoundTime && nextTime >= golfClubSwingSoundTime) {
+                swingAudio.play();
+                swingAudioTime = undefined;
+            } else swingAudioTime = nextTime;
+        }
         if (layer.activeState === 'Dance' && layer.activeStateCurrentTime >= layer.activeStateDuration) {
             layer.transition(getBaseState(), 0.16);
         }
@@ -114,7 +128,7 @@ export function createCharacterAnimationController(
                 equipment: equipment(),
                 locomotion: nextLocomotion,
                 air,
-                attack: consumePrimaryFire() ? 'primary' : 'idle'
+                attack: primaryFire ? 'primary' : 'idle'
             },
             dt,
             !isPlayerMode() || layer.activeState === 'Dance'
@@ -126,6 +140,7 @@ export function createCharacterAnimationController(
     app.once('destroy', () => {
         window.removeEventListener('keydown', keydown);
         app.off('update', update);
+        swingAudio.destroy();
     });
 
     return { setLocomotion, playDance };

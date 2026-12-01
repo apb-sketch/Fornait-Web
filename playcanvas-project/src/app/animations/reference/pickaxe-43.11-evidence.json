@@ -47,6 +47,70 @@
     { "section": "Bounce1", "clip": "TwoHanded_Loop_Swing1_Bounce", "startSeconds": 1.9999666, "lengthSeconds": 0.4, "next": "None" },
     { "section": "Bounce2", "clip": "TwoHanded_Loop_Swing2_Bounce", "startSeconds": 2.3999667, "lengthSeconds": 0.46666667, "next": "None" }
   ],
+  "primaryFireMontageImpactEvents": {
+    "sourceObjectPath": "/Game/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.PlayerMeleeCombo",
+    "sourcePackage": "FortniteGame/Content/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.uasset",
+    "method": "FortnitePorting MCP fortnite_get_asset_properties; parsed AnimMontage.Properties.Notifies and BranchingPointMarkers",
+    "events": [
+      {
+        "notify": "TriggerAbility",
+        "notifyClass": "FortAnimNotify_TriggerGameplayAbility",
+        "montageSection": "Swing1",
+        "segmentIndex": 0,
+        "segmentBeginSeconds": 0,
+        "localSegmentSeconds": 0.16025792,
+        "montageSeconds": 0.16025792,
+        "montageTickType": "BranchingPoint",
+        "relationship": "WID_Harvest_Pickaxe_GolfClub.PrimaryFireAbility references GAB_Melee_ImpactCombo_Athena; this notify marks a source ability-trigger event. It does not expose the native damage application implementation."
+      },
+      {
+        "notify": "TriggerAbility",
+        "notifyClass": "FortAnimNotify_TriggerGameplayAbility",
+        "montageSection": "Swing2",
+        "segmentIndex": 1,
+        "segmentBeginSeconds": 0.5333,
+        "localSegmentSeconds": 0.20148015,
+        "montageSeconds": 0.73478015,
+        "montageTickType": "BranchingPoint",
+        "relationship": "Second swing's ability-trigger event. Source montage section begins at 0.5333 seconds; global event time is the reproducible sum of segment begin and local segment time."
+      },
+      {
+        "notify": "DecisionWindow",
+        "notifyClass": "FortAnimNotifyState_AbilityDecisionWindow",
+        "montageSection": "Swing1",
+        "segmentIndex": 0,
+        "segmentBeginSeconds": 0,
+        "localSegmentSeconds": 0,
+        "durationSeconds": 0.5333,
+        "relationship": "Serializes a decision window covering the first swing segment; exact input/branch behavior remains unverified."
+      },
+      {
+        "notify": "DecisionWindow",
+        "notifyClass": "FortAnimNotifyState_AbilityDecisionWindow",
+        "montageSection": "Swing2",
+        "segmentIndex": 1,
+        "segmentBeginSeconds": 0.5333,
+        "localSegmentSeconds": 0.0008967519,
+        "durationSeconds": 0.63243663,
+        "relationship": "Serializes a decision window over the second swing segment; exact input/branch behavior remains unverified."
+      },
+      {
+        "notify": "Melee_Swing_R",
+        "montageSection": "Swing1",
+        "segmentIndex": 0,
+        "montageSeconds": 0.02413,
+        "relationship": "Source sound/animation notify name, not identified as the damage application event."
+      },
+      {
+        "notify": "Melee_Swing_L",
+        "montageSection": "Swing2",
+        "segmentIndex": 1,
+        "montageSeconds": 0.55,
+        "relationship": "Source sound/animation notify name, not identified as the damage application event."
+      }
+    ],
+    "interpretation": "The montage now gives source-authored ability-trigger timings for both loop swings. TriggerAbility is not relabeled as confirmed impact/contact timing; effect application, contact outcomes, and native branch handling are still hidden in native ability/notify behavior."
+  },
   "runtimeChanges": {
     "equipPropVisibility": {
       "file": "public/animations/character.json",
@@ -67,7 +131,7 @@
     "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
     "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback.",
-    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row now resolves environmental damage to 50, but the native formula's full application, current-health initialization, and contact timing remain unavailable. Do not infer the missing initialization or invent an impact event time."
+    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable."
   ],
   "additional43_11Queries": {
     "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
