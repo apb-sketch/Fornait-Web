@@ -28,11 +28,22 @@
         "VolumeMultiplier": 0.3,
         "DurationSeconds": 1.2553742,
         "SoundClass": "Fort_WeaponMelee_PSM",
-        "Concurrency": { "MaxCount": 2, "bLimitToOwner": true, "ResolutionRule": "StopOldest" }
+        "Concurrency": {
+          "MaxCount": 2,
+          "bLimitToOwner": true,
+          "ResolutionRule": "StopOldest"
+        }
       },
       "sixSampleNode": {
         "sourceObject": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Swing_Athena_Cue:SoundNodeRandom_2",
-        "weights": [1, 1, 1, 1, 1, 1],
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
         "samples": [
           "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_01.Athena_Pickaxe_GolfClub_Swing_01",
           "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_02.Athena_Pickaxe_GolfClub_Swing_02",
@@ -58,12 +69,42 @@
       "exportMethod": "FortnitePorting MCP fortnite_export_asset(target=assets_folder) for each SoundWave objectPath; copied resulting WAV files into this project byte-for-byte.",
       "exportDirectory": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/BRCosmetics/Sounds/PickAxes/GolfClub",
       "runtimeFiles": [
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_01.wav", "bytes": 136248, "sha256": "0ba3cfe6164399a1e01c234646711d6ea6fd18b96625d919f5410e666fd61bac", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_01" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_02.wav", "bytes": 144044, "sha256": "a0a7be67b27d7b157d46d1e9f0e93678dde65f542ff5a45a52451e7170dd9a45", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_02" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_03.wav", "bytes": 144044, "sha256": "c9dd938fd64f73c35cbb3c4cadcd3ef6107f064b61e0bd0d0b58c64a3d3f26c8", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_03" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_04.wav", "bytes": 144044, "sha256": "69e3fe1b1a2c16591fa2532440a1bd630c318edd187663a119d584f034261c50", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_04" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_05.wav", "bytes": 144044, "sha256": "e77ee9d3ec2141d75cd42e871308e03cc84163471215f211b76a25a3f541da67", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_05" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav", "bytes": 137744, "sha256": "de89d687140fcfde137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_06" }
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_01.wav",
+          "bytes": 136248,
+          "sha256": "0ba3cfe6164399a1e01c234646711d6ea6fd18b96625d919f5410e666fd61bac",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_01"
+        },
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_02.wav",
+          "bytes": 144044,
+          "sha256": "a0a7be67b27d7b157d46d1e9f0e93678dde65f542ff5a45a52451e7170dd9a45",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_02"
+        },
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_03.wav",
+          "bytes": 144044,
+          "sha256": "c9dd938fd64f73c35cbb3c4cadcd3ef6107f064b61e0bd0d0b58c64a3d3f26c8",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_03"
+        },
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_04.wav",
+          "bytes": 144044,
+          "sha256": "69e3fe1b1a2c16591fa2532440a1bd630c318edd187663a119d584f034261c50",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_04"
+        },
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_05.wav",
+          "bytes": 144044,
+          "sha256": "e77ee9d3ec2141d75cd42e871308e03cc84163471215f211b76a25a3f541da67",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_05"
+        },
+        {
+          "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav",
+          "bytes": 137744,
+          "sha256": "de89d687140fcfde137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602",
+          "sourceObject": "Athena_Pickaxe_GolfClub_Swing_06"
+        }
       ]
     },
     "runtimeAdaptation": "At the source SoundLibrary notify time after captured primary fire, the runtime chooses one of the six samples uniformly and applies volume 0.3. It omits the SoundCue's other quality-level children, paired attenuation branches and distance processing. The sample bytes are original exports; this local playback graph is an explicitly reduced adaptation."
@@ -81,18 +122,64 @@
     "blendInSeconds": 0.0667,
     "blendOutSeconds": 0.3374,
     "notifies": [
-      { "name": "HideWeapon_C", "startSeconds": 0, "durationSeconds": 0.13441144 },
-      { "name": "Player_Equip_Melee_Cue", "timeSeconds": 0.014003432 },
-      { "name": "FortPlayReloadFX", "timeSeconds": 0.025162373 }
+      {
+        "name": "HideWeapon_C",
+        "startSeconds": 0,
+        "durationSeconds": 0.13441144
+      },
+      {
+        "name": "Player_Equip_Melee_Cue",
+        "timeSeconds": 0.014003432
+      },
+      {
+        "name": "FortPlayReloadFX",
+        "timeSeconds": 0.025162373
+      }
     ]
   },
   "primaryFireMontageSections": [
-    { "section": "Swing1", "clip": "TwoHanded_Loop_Swing1_InMotion_120fps", "startSeconds": 0, "lengthSeconds": 0.5333, "next": "Swing2" },
-    { "section": "Swing2", "clip": "TwoHanded_Loop_Swing2_InMotion_120fps", "startSeconds": 0.5333, "lengthSeconds": 0.6333333, "next": "Swing1" },
-    { "section": "End1", "clip": "TwoHanded_Loop_Swing1_2Idle_InMotion_120fps", "startSeconds": 1.1666334, "lengthSeconds": 0.53333336, "next": "None" },
-    { "section": "End2", "clip": "TwoHanded_Loop_Swing2_2Idle_InMotion_120fps", "startSeconds": 1.6999667, "lengthSeconds": 0.3, "next": "None" },
-    { "section": "Bounce1", "clip": "TwoHanded_Loop_Swing1_Bounce", "startSeconds": 1.9999666, "lengthSeconds": 0.4, "next": "None" },
-    { "section": "Bounce2", "clip": "TwoHanded_Loop_Swing2_Bounce", "startSeconds": 2.3999667, "lengthSeconds": 0.46666667, "next": "None" }
+    {
+      "section": "Swing1",
+      "clip": "TwoHanded_Loop_Swing1_InMotion_120fps",
+      "startSeconds": 0,
+      "lengthSeconds": 0.5333,
+      "next": "Swing2"
+    },
+    {
+      "section": "Swing2",
+      "clip": "TwoHanded_Loop_Swing2_InMotion_120fps",
+      "startSeconds": 0.5333,
+      "lengthSeconds": 0.6333333,
+      "next": "Swing1"
+    },
+    {
+      "section": "End1",
+      "clip": "TwoHanded_Loop_Swing1_2Idle_InMotion_120fps",
+      "startSeconds": 1.1666334,
+      "lengthSeconds": 0.53333336,
+      "next": "None"
+    },
+    {
+      "section": "End2",
+      "clip": "TwoHanded_Loop_Swing2_2Idle_InMotion_120fps",
+      "startSeconds": 1.6999667,
+      "lengthSeconds": 0.3,
+      "next": "None"
+    },
+    {
+      "section": "Bounce1",
+      "clip": "TwoHanded_Loop_Swing1_Bounce",
+      "startSeconds": 1.9999666,
+      "lengthSeconds": 0.4,
+      "next": "None"
+    },
+    {
+      "section": "Bounce2",
+      "clip": "TwoHanded_Loop_Swing2_Bounce",
+      "startSeconds": 2.3999667,
+      "lengthSeconds": 0.46666667,
+      "next": "None"
+    }
   ],
   "primaryFireMontageImpactEvents": {
     "sourceObjectPath": "/Game/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.PlayerMeleeCombo",
@@ -171,14 +258,94 @@
       "sourceClip": "TwoHanded_Loop_Swing1_InMotion_120fps",
       "convertedClip": "public/animations/melee-original.glb#GolfClub_Swing1",
       "transfer": "Named-joint map; applies source-local rotation deltas to the current rig bind pose and copies translation deltas.",
-      "scope": "One source swing is wired as a one-shot and returns to the equipped pose. It is not the full PlayerMeleeCombo montage."
+      "scope": "The original Swing1 is connected to captured left-click; Swing2 is also available on a further click during the recorded source decision-window span via the documented local adaptation under runtimeChanges.swingCombo. This does not implement impact/contact behavior or native branch semantics."
+    },
+    "swingCombo": {
+      "sourceMontageSections": [
+        {
+          "section": "Swing1",
+          "durationSeconds": 0.5333,
+          "next": "Swing2"
+        },
+        {
+          "section": "Swing2",
+          "durationSeconds": 0.6333333,
+          "next": "Swing1"
+        }
+      ],
+      "sourceDecisionWindows": [
+        {
+          "section": "Swing1",
+          "startSeconds": 0,
+          "durationSeconds": 0.5333
+        },
+        {
+          "section": "Swing2",
+          "startSeconds": 0.5333,
+          "localStartSeconds": 0.0008967519,
+          "durationSeconds": 0.63243663
+        }
+      ],
+      "localBehavior": "A further left-click while a swing section is active transitions to the other source section; otherwise the clip returns to the held pose when complete. The section-to-section input choice is a documented local adaptation using the source decision-window spans; the native branch/press semantics remain unverified. The existing 0.1-second local blend is reused, not attributed to Fortnite.",
+      "sourceClip": {
+        "objectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.TwoHanded_Loop_Swing2_InMotion_120fps",
+        "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "originalPackageBytes": "not exposed by FortnitePorting get_file_info",
+        "originalPackageSha256": "not exposed"
+      },
+      "ueformatExport": {
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Animation\\Game\\MainPlayer\\Combat\\Melee\\TwoHanded\\WideGrip\\UpperBody\\TwoHanded_Loop_Swing2_InMotion_120fps.ueanim",
+        "bytes": 97935,
+        "sha256": "3fafcb02203617307bd53b74eefe9b2b0ad68547e0559f95cd2e93dc70654068",
+        "format": "UEFORMAT UEANIM v10"
+      },
+      "conversion": {
+        "tool": "src/app/animations/reference/convert-ueanim-player-glb.py",
+        "toolBytes": 7540,
+        "toolSha256": "d8b13c05874b8aa6ede9627dca6a905bb58da1ef49f0806ea1e622ed03fb0971",
+        "skeleton": {
+          "path": "src/app/animations/movement/reference/SK_M_MALE_Base_Skeleton.43.11.uemodel",
+          "bytes": 5771,
+          "sha256": "6f60e83c8aec9487bc9ddd425a7d3022bb2f25f287d419283b5d9db89c3e7906"
+        },
+        "targetRig": {
+          "path": "src/app/skins/F_MED_ShoneStays/body.glb",
+          "bytes": 9004304,
+          "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+        },
+        "matchedChannels": 160,
+        "frames": 77,
+        "exportedFrameRate": 121.57894897460938,
+        "sequenceDurationSeconds": 0.6333333249663207,
+        "method": "Named-joint mapping with source-local rotation deltas onto the ShoneStays bind pose; not full Unreal retargeting."
+      },
+      "runtimeClip": {
+        "path": "public/animations/melee-swing2-43.11.glb",
+        "bytes": 235140,
+        "sha256": "e9eb26c6441e03fc98dc90ea74681e50292837bf50de599ea59da268c6d29e0b",
+        "clip": "GolfClub_Swing2",
+        "storage": "local-only, ignored by Git; regenerate from the recorded FortnitePorting source export for a fresh local checkout"
+      },
+      "runtimeManifest": {
+        "path": "public/animations/character.json",
+        "bytes": 24487,
+        "sha256": "4f6c9dfc1acb197953fba3f37a03f7a3bd44217a780c5df673a136250565edc8",
+        "settings": [
+          "GolfClub_Swing2",
+          "swing-pickaxe-2",
+          "pickaxe.attacks includes both source swing clips"
+        ]
+      },
+      "effectScope": "No world hit, damage, contact, trail, or impact effect is claimed or implemented by this animation addition."
     }
   },
   "blockedRuntimeWork": [
-    "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
     "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific impact sounds are not yet bound to local target collision or feedback.",
-    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable. Golf Club swing audio is now integrated using source samples and the SoundLibrary notify, with the reduced local sound graph recorded under swingSoundSourceAndRuntime."
+    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable. Golf Club swing audio is now integrated using source samples and the SoundLibrary notify, with the reduced local sound graph recorded under swingSoundSourceAndRuntime.",
+    "End1, End2, Bounce1 and Bounce2 montage sections remain unintegrated. The Swing1/Swing2 local click chaining is not evidence of native Fortnite branch cadence; impact/contact selection, damage application and current-health initialization remain unresolved.",
+    "Swing2 uses the same named-joint local transfer approach as Swing1 and is not full Unreal retargeting; its visible pose has not been runtime-checked."
   ],
   "additional43_11Queries": {
     "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
@@ -232,6 +399,36 @@
           "PlayerBuildingWood1 under FortniteGame/Content"
         ],
         "finding": "Only AthenaAttributesBuildingSection.uasset was found. The other three searches returned zero files; no separate current-health source was located."
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "TwoHanded_Loop_Swing2_InMotion_120fps",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "TwoHanded_Loop_Swing2_InMotion_120fps",
+        "extension": ".uasset",
+        "count": 1,
+        "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.uasset",
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.TwoHanded_Loop_Swing2_InMotion_120fps",
+        "finding": "AnimSequence; RetargetSource MPR_SK_M_MALE_Base_Skeleton; sequence length 0.6333333 s; PlatformTargetFrameRate 120 fps; Skeleton Fortnite_M_Avg_Player_Skeleton; FortnitePorting property response does not return the original package bytes or hash."
+      },
+      {
+        "tool": "fortnite_export_file",
+        "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.uasset",
+        "target": "assets_folder",
+        "export": "UEFORMAT UEANIM",
+        "exportPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Animation\\Game\\MainPlayer\\Combat\\Melee\\TwoHanded\\WideGrip\\UpperBody\\TwoHanded_Loop_Swing2_InMotion_120fps.ueanim",
+        "exportBytes": 97935,
+        "exportSha256": "3fafcb02203617307bd53b74eefe9b2b0ad68547e0559f95cd2e93dc70654068",
+        "checkedAt": "2026-12-02"
       }
     ]
   }

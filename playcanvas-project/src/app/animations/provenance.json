@@ -4,16 +4,17 @@
     "entries": [
         {
             "file": "character-animation.ts",
-            "bytes": 6091,
-            "sha256": "b8d8fdeeae0b1169456c7a741a1abd6c41f5ee9f865cf55bce29c3c83236514d",
+            "bytes": 6303,
+            "sha256": "2871541c852f14c27020ba5289a170003bcf69896bbc2558b8f6c706453b4e3b",
             "status": "local_project_or_tooling",
             "parameters": [
                 "transition durations",
                 "P binding",
                 "one-shot dance",
-                "locomotion interruption"
+                "locomotion interruption",
+                "Maintains one SoundLibrary-notify playback queue per accepted chained pickaxe swing so rapid Swing1/Swing2 clicks do not overwrite a pending sound."
             ],
-            "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state."
+            "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state. The pickaxe attack layer also alternates the source Swing1 and Swing2 clips on a further click during the recorded source decision-window spans; the local branch adaptation is not claimed to match native Fortnite cadence."
         },
         {
             "file": "pickaxe-swing-audio.ts",
@@ -88,7 +89,7 @@
         "runtimeManifest": "../../public/animations/character.json",
         "runtimeClip": "../../public/animations/melee-original.glb#GolfClub_Swing1",
         "input": "Captured left mouse button while the Golf Club is equipped in Player POV.",
-        "scope": "One source swing plays and returns to the equipped pose. A source Golf Club swing WAV now plays at the Swing1 SoundLibrary notify using one of six equally weighted samples, while omitting quality, distance, and mixer branches. The transfer uses matched bone names and source-local rotation deltas; it is a rough cross-rig adaptation, not full Unreal retargeting. Combo alternation, release sections, hit selection and damage, trails, impact effects, and impact sounds remain pending."
+        "scope": "Captured left-click plays source Swing1 and can chain to the separately converted source Swing2 during each source decision-window span; one SoundLibrary sample is queued per accepted click. The chain rule and reused 0.1 s crossfade are local adaptations. The clips use named-joint transfer rather than full Unreal retargeting. End/Bounce sections, impact/contact effects, damage and current-health initialization remain pending."
     },
     "layerEvaluationReference": {
         "file": "reference/animation-layering-evidence.json",

@@ -61,7 +61,7 @@ export function createCharacterAnimationController(
 
     let air: AnimationInputs['air'] = 'grounded';
     const swingAudio = createPickaxeSwingAudio();
-    let swingAudioTime: number | undefined;
+    const queuedSwingAudio: number[] = [];
     const setLocomotion = (x: number, z: number, nextAir: AnimationInputs['air'], speed: number) => {
         air = nextAir;
         nextLocomotion = getMovementAnimationName(x, z);
@@ -110,15 +110,22 @@ export function createCharacterAnimationController(
     };
     const update = (dt: number) => {
         const primaryFire = consumePrimaryFire();
-        if (primaryFire) swingAudioTime = 0;
-        if (swingAudioTime !== undefined) {
-            const nextTime = swingAudioTime + dt;
+        if (primaryFire) queuedSwingAudio.push(0);
+        if (queuedSwingAudio.length > 0) {
             if (!isPlayerMode() || equipment() !== 'pickaxe' || document.body.classList.contains('settings-open')) {
-                swingAudioTime = undefined;
-            } else if (swingAudioTime < golfClubSwingSoundTime && nextTime >= golfClubSwingSoundTime) {
-                swingAudio.play();
-                swingAudioTime = undefined;
-            } else swingAudioTime = nextTime;
+                queuedSwingAudio.length = 0;
+            } else {
+                for (let index = 0; index < queuedSwingAudio.length; ) {
+                    const nextTime = queuedSwingAudio[index]! + dt;
+                    if (queuedSwingAudio[index]! < golfClubSwingSoundTime && nextTime >= golfClubSwingSoundTime) {
+                        swingAudio.play();
+                        queuedSwingAudio.splice(index, 1);
+                    } else {
+                        queuedSwingAudio[index] = nextTime;
+                        index++;
+                    }
+                }
+            }
         }
         if (layer.activeState === 'Dance' && layer.activeStateCurrentTime >= layer.activeStateDuration) {
             layer.transition(getBaseState(), 0.16);

@@ -76,8 +76,8 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 17386,
-            "sha256": "be07fa018ccd4ac5d032315d77c92e681029dee35112e4c26b8bde4924ba22c6",
+            "bytes": 24515,
+            "sha256": "ad69a12ce34f337cdfc92f31f0e94fd73ab296f39784825df58c420d1bc53763",
             "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
@@ -85,14 +85,20 @@
             },
             "parameters": [
                 "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, swing SoundLibrary notify and samples.",
-                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; the source swing sound uses the six sample variants at its SoundLibrary notify with a reduced local graph. Remaining combo sections, impact behavior, and current-health initialization are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, a building MaxHealth row, and fresh checks confirming no current Health initializer in the queried curve table or actor CDO."
+                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; the source swing sound uses the six sample variants at its SoundLibrary notify with a reduced local graph. Remaining combo sections, impact behavior, and current-health initialization are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, a building MaxHealth row, and fresh checks confirming no current Health initializer in the queried curve table or actor CDO.",
+                "The Swing2 UEFORMAT export and local-only converted GLB are described in pickaxe-43.11-evidence.json#runtimeChanges/swingCombo; the generated GLB is ignored by GitHub storage policy."
             ],
             "runtimeFiles": [
                 {
                     "path": "public/animations/character.json",
                     "bytes": 16836,
                     "sha256": "df220543eaa4f797c00e87cdbb2e3a43347c533189435492df37d99e0afb835f",
-                    "settings": ["pickaxe.hideSeconds", "pickaxe.attacks", "GolfClub_Swing1", "swing-pickaxe"]
+                    "settings": [
+                        "pickaxe.hideSeconds",
+                        "pickaxe.attacks",
+                        "GolfClub_Swing1",
+                        "swing-pickaxe"
+                    ]
                 },
                 {
                     "path": "public/animations/melee-original.glb",
@@ -104,7 +110,11 @@
                     "path": "src/app/animations/pickaxe-swing-audio.ts",
                     "bytes": 1156,
                     "sha256": "42a7159a5f1cf88afb1a443ac5e93a21d2820b18acfe1f1ab56635c225aea0d7",
-                    "settings": ["SoundLibrary notify time 0.099297196", "uniform six sample pool", "volume multiplier 0.3"]
+                    "settings": [
+                        "SoundLibrary notify time 0.099297196",
+                        "uniform six sample pool",
+                        "volume multiplier 0.3"
+                    ]
                 },
                 {
                     "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_01.wav",
