@@ -13,6 +13,16 @@
             ]
         },
         {
+            "file": "reference/creative-emporium-source-43.11.json",
+            "bytes": 5512,
+            "sha256": "76b5d993555b4100d61e8eff3d5a8ce11097153276e6822383c5ad925939cdf6",
+            "status": "source_evidence_only",
+            "parameters": [
+                "FortnitePorting 43.11 source properties for the Creative Emporium browser, filter panel, item tile view, entry widget, and original material package candidates. Includes serialized grid/list/filter values and the export endpoint check.",
+                "MCP VFS results identify pakchunk13 paths but do not expose source package bytes or hashes; material export acknowledged success but produced no matching file in its routed Assets folder. Full browser placement, native category data, material graphs, and input behavior remain unknown; no runtime reproduction is claimed."
+            ]
+        },
+        {
             "file": "player-hud-fortnite.ts",
             "bytes": 1722,
             "sha256": "b6b39d596625c94f4697ab29af9356807ef4b087b531ed773cbca0e3949f19ec",

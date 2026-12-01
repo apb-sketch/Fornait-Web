@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, fortnite_list_package_objects, fortnite_get_asset_properties, and fortnite_export_asset",
+  "sourcePackages": [
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Tabs.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    },
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Filters.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Filters.WBP_Creative_Emporium_Browser_Filters_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    },
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Header.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Header.WBP_Creative_Emporium_Browser_Header_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    },
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_ListView.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.WBP_Creative_Emporium_Browser_ListView_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    },
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_ItemEntry.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.WBP_Creative_Emporium_ItemEntry_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    },
+    {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_SearchBar.uasset",
+      "objectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.WBP_Creative_Emporium_SearchBar_C",
+      "container": "pakchunk13-WindowsClient.utoc"
+    }
+  ],
+  "listView": {
+    "widgetName": "CreativeTileView_ItemOptions",
+    "unrealClass": "AthenaCreativeItemTileView",
+    "entryWidgetClass": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.WBP_Creative_Emporium_ItemEntry_C",
+    "horizontalEntrySpacing": 12.0,
+    "verticalEntrySpacing": 12.0,
+    "returnFocusToSelection": true,
+    "enableScrollAnimation": false,
+    "defaultGridWidth": 6,
+    "gridWidthEvidence": "FortnitePorting property view for the class default object returned GridWidth 6; package bytes and digest are not exposed by the MCP file view."
+  },
+  "filterPanel": {
+    "superClass": "EmporiumBrowserFiltersPanel",
+    "sizeBox_0": {
+      "widthOverride": 350.0,
+      "heightOverride": 72.0
+    },
+    "serializedFunctions": [
+      "OnPopulateCategories",
+      "PopulateCategories",
+      "OnCategoryButtonClicked",
+      "OnSearchTextChanged",
+      "OnClearRequested",
+      "OnSectionExpanded",
+      "OnSideNavTabSelected",
+      "OnSideNavSectionSelectedChange"
+    ]
+  },
+  "listHeader": {
+    "sortButton": {
+      "minWidth": 142.0,
+      "minHeight": 56.0,
+      "text": "Sort"
+    },
+    "filterCountText": "{Count}",
+    "filterCountHeadingNow": 75,
+    "filterCountFontSize": 18
+  },
+  "itemEntry": {
+    "triggerClickedAfterSelection": true,
+    "serializedDelegates": [
+      "HandleOnSelectedChanged",
+      "HandleOnButtonClicked",
+      "HandleOnButtonDoubleClicked",
+      "HandleOnButtonHovered",
+      "HandleOnButtonUnhovered"
+    ]
+  },
+  "originalMaterialCandidates": [
+    {
+      "name": "M_Creative_Emporium_Background",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials/M_Creative_Emporium_Background.uasset"
+    },
+    {
+      "name": "MI_CreativeBrowser_PanelBacking",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials/MI_CreativeBrowser_PanelBacking.uasset"
+    },
+    {
+      "name": "MI_CrBrowser_Backplate_Nav",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials/MI_CrBrowser_Backplate_Nav.uasset"
+    },
+    {
+      "name": "MI_CrBrowser_Backplate_BottomBar",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials/MI_CrBrowser_Backplate_BottomBar.uasset"
+    },
+    {
+      "name": "MI_CrBrowser_Tile_Selected",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials/MI_CrBrowser_Tile_Selected.uasset"
+    }
+  ],
+  "assetExportCheck": {
+    "objectPath": "/CreativeEmporium/Materials/M_Creative_Emporium_Background.M_Creative_Emporium_Background",
+    "target": "AssetsFolder",
+    "toolResult": "success",
+    "routedFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets",
+    "matchingOutputFound": false,
+    "meaning": "The export endpoint acknowledged the request, but no matching output file was present when the routed folder was inspected. The material is a source candidate, not an available project export."
+  },
+  "integrationStatus": "Evidence only. The native category data, complete top-level browser layout and placement, material graphs, and decoded scroll/input behavior are not available in these exports. Do not integrate a guessed runtime browser or claim these properties reproduce the full Free Build screen."
+}
