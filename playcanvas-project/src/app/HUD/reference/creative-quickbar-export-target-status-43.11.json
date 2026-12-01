@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-01",
+  "targetBuildLoadedInFortnitePorting": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_status",
+  "response": {
+    "mcp": {
+      "running": true,
+      "endpoint": "http://127.0.0.1:6010/mcp"
+    },
+    "fortnite": {
+      "ready": true,
+      "loading": false,
+      "status": "",
+      "registryAssets": 564368
+    },
+    "exportTargets": {
+      "blender": {
+        "pluginRunning": false
+      },
+      "unreal": {
+        "pluginRunning": false
+      },
+      "assetsFolder": {
+        "available": true,
+        "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"
+      }
+    }
+  },
+  "scope": "Tool-availability snapshot only; not evidence about the material graph or original package contents."
+}

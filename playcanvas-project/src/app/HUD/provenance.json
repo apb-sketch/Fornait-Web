@@ -591,9 +591,18 @@
           ]
         },
         {
+          "file": "reference/creative-quickbar-export-target-status-43.11.json",
+          "bytes": 826,
+          "sha256": "f47f4ee9939e0be1bd3cc318887de9014b45343cc8f99080a06b5221de8f88fb",
+          "status": "source_evidence_only_tool_status",
+          "parameters": [
+            "FortnitePorting was ready with Fortnite 43.11 loaded; AssetsFolder was available, while Blender and Unreal export plugins were disconnected. This is a tool-state snapshot, not material evidence."
+          ]
+        },
+        {
           "file": "reference/creative-quickbar-skewbox-parent-resolution-43.11.json",
-          "bytes": 2093,
-          "sha256": "2af5818c5db64dfdd51cf8e542edde9b8ebf966d1d5eef120c0168567301f530",
+          "bytes": 2182,
+          "sha256": "fcf836eef2131704d6f05bc0b217e4c2b436673c0b69165fc296f5d169de0ce9",
           "status": "source_evidence_only_material_graph_unavailable",
           "parameters": [
             "Summarizes the corrected parent query, VFS package/container, instance relationship, exact graph/export limitations, empty local artifact scan, and the evidence required before integration."
