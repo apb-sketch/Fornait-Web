@@ -323,7 +323,18 @@
                 "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
                 "container": "pakchunk30-WindowsClient.utoc",
                 "widgetTreeObjectPath": "/Game/UI/InGame/HUD/Reticle.3",
-                "packageObjectAudit": "FortnitePorting returned the WidgetTree object reference; the separately listed WidgetTree package object has no child properties in the snapshot."
+                "packageObjectAudit": "FortnitePorting returned the WidgetTree object reference; the separately listed WidgetTree package object has no child properties in the snapshot.",
+                "objectEnumeration": {
+                    "method": "fortnite_list_package_objects on the original VFS file",
+                    "totalObjects": 4,
+                    "objects": [
+                        { "name": "Default__Reticle_C", "unrealClass": "Reticle_C", "exportType": "None" },
+                        { "name": "Reticle_C", "unrealClass": "WidgetBlueprintGeneratedClass", "exportType": "Mesh" },
+                        { "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0", "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass", "exportType": "None" },
+                        { "name": "WidgetTree", "unrealClass": "WidgetTree", "exportType": "None" }
+                    ],
+                    "scope": "The four-object listing confirms that FortnitePorting recognizes the class and WidgetTree reference but provides no WidgetTree properties, root widget, or child layout. The misleading Mesh export type is not a widget export."
+                }
             },
             "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
             "defaultAutoFireReticleImageSize": [28, 10],
