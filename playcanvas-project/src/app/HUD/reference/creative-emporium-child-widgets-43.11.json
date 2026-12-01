@@ -1,0 +1,1589 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_get_asset_properties (direct package property snapshots; JSON parsed successfully before persistence)",
+  "sourcePackagePaths": [
+    "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.WBP_Creative_Emporium_ItemEntry_C",
+    "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.WBP_Creative_Emporium_SearchBar_C",
+    "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.WBP_Creative_Emporium_Browser_ListView_C"
+  ],
+  "itemEntry": {
+    "sourcePackagePath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.WBP_Creative_Emporium_ItemEntry_C",
+    "completePackageObjects": [
+      {
+        "Type": "WBP_Creative_Emporium_ItemEntry_C",
+        "Name": "Default__WBP_Creative_Emporium_ItemEntry_C",
+        "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "WidgetBlueprintGeneratedClass'/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.WBP_Creative_Emporium_ItemEntry_C'",
+        "Package": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry",
+        "Template": {
+          "ObjectName": "WBP_CreativeBrowser_ItemListEntryWidget_C'Default__WBP_CreativeBrowser_ItemListEntryWidget_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_CreativeBrowser_ItemListEntryWidget.113"
+        },
+        "Properties": {
+          "HoveredBrush": {
+            "TintColor": {
+              "SpecifiedColor": {
+                "R": 1,
+                "G": 1,
+                "B": 1,
+                "A": 1,
+                "Hex": "FFFFFF"
+              }
+            },
+            "ResourceObject": null
+          },
+          "bTriggerClickedAfterSelection": true,
+          "OnSelectedChangedBase": {
+            "InvocationList": [
+              {
+                "Object": {
+                  "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+                  "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+                },
+                "FunctionName": "HandleOnSelectedChanged"
+              }
+            ]
+          },
+          "OnButtonBaseClicked": {
+            "InvocationList": [
+              {
+                "Object": {
+                  "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+                  "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+                },
+                "FunctionName": "HandleOnButtonClicked"
+              }
+            ]
+          },
+          "OnButtonBaseDoubleClicked": {
+            "InvocationList": [
+              {
+                "Object": {
+                  "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+                  "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+                },
+                "FunctionName": "HandleOnButtonDoubleClicked"
+              }
+            ]
+          },
+          "OnButtonBaseHovered": {
+            "InvocationList": [
+              {
+                "Object": {
+                  "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+                  "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+                },
+                "FunctionName": "HandleOnButtonHovered"
+              }
+            ]
+          },
+          "OnButtonBaseUnhovered": {
+            "InvocationList": [
+              {
+                "Object": {
+                  "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+                  "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+                },
+                "FunctionName": "HandleOnButtonUnhovered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Type": "WidgetBlueprintGeneratedClass",
+        "Name": "WBP_Creative_Emporium_ItemEntry_C",
+        "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetBlueprintGeneratedClass'",
+        "Package": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry",
+        "Super": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_CreativeBrowser_ItemListEntryWidget_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_CreativeBrowser_ItemListEntryWidget.117"
+        },
+        "Properties": {
+          "WidgetTree": {
+            "ObjectName": "WidgetTree'WBP_Creative_Emporium_ItemEntry_C:WidgetTree'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.2"
+          }
+        },
+        "ClassFlags": "CLASS_EditInlineNew | CLASS_CompiledFromBlueprint | CLASS_DefaultToInstanced | CLASS_HasInstancedReference",
+        "ClassWithin": {
+          "ObjectName": "Class'Object'",
+          "ObjectPath": "/Script/CoreUObject"
+        },
+        "ClassConfigName": "Engine",
+        "bCooked": true,
+        "ClassDefaultObject": {
+          "ObjectName": "WBP_Creative_Emporium_ItemEntry_C'Default__WBP_Creative_Emporium_ItemEntry_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.0"
+        },
+        "EditorTags": {
+          "BlueprintType": "BPTYPE_Normal"
+        }
+      },
+      {
+        "Type": "WidgetTree",
+        "Name": "WidgetTree",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetTree'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_ItemEntry_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.1"
+        }
+      }
+    ]
+  },
+  "searchBar": {
+    "sourcePackagePath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.WBP_Creative_Emporium_SearchBar_C",
+    "completePackageObjects": [
+      {
+        "Type": "ComponentDelegateBinding",
+        "Name": "ComponentDelegateBinding_0",
+        "Flags": "RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'ComponentDelegateBinding'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "Properties": {
+          "ComponentDelegateBindings": [
+            {
+              "ComponentPropertyName": "Button_Clear",
+              "DelegatePropertyName": "OnButtonBaseClicked",
+              "FunctionNameToBind": "BndEvt__WBP_Creative_Emporium_SearchBar_Button_Icon_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Function",
+        "Name": "BndEvt__WBP_Creative_Emporium_SearchBar_Button_Icon_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "ObjectProperty",
+            "Name": "Button",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'CommonButtonBase'",
+              "ObjectPath": "/Script/CommonUI"
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "BP_OnInputMethodChanged",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "SuperStruct": {
+          "ObjectName": "Class'CommonButtonBase:BP_OnInputMethodChanged'",
+          "ObjectPath": "/Script/CommonUI"
+        },
+        "ChildProperties": [
+          {
+            "Type": "EnumProperty",
+            "Name": "CurrentInputType",
+            "ElementSize": 1,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+            "Enum": {
+              "ObjectName": "Class'ECommonInputType'",
+              "ObjectPath": "/Script/CommonInput"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "Construct",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "SuperStruct": {
+          "ObjectName": "Class'UserWidget:Construct'",
+          "ObjectPath": "/Script/UMG"
+        },
+        "FunctionFlags": "FUNC_BlueprintCosmetic | FUNC_Event | FUNC_Public | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "ExecuteUbergraph_WBP_Creative_Emporium_SearchBar",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "IntProperty",
+            "Name": "EntryPoint",
+            "ElementSize": 4,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "CallFunc_GetLocalPlayerSubsystem_ReturnValue",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'CommonInputSubsystem'",
+              "ObjectPath": "/Script/CommonInput"
+            }
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "CallFunc_GetCurrentInputType_ReturnValue",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ECommonInputType'",
+              "ObjectPath": "/Script/CommonInput"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "TextProperty",
+            "Name": "K2Node_Event_Text",
+            "ElementSize": 16,
+            "PropertyFlags": "ConstParm"
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "K2Node_Event_CurrentInputType",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ECommonInputType'",
+              "ObjectPath": "/Script/CommonInput"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "K2Node_ComponentBoundEvent_Button",
+            "ElementSize": 8,
+            "PropertyFlags": "InstancedReference | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'CommonButtonBase'",
+              "ObjectPath": "/Script/CommonUI"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "CallFunc_GetDynamicMaterial_ReturnValue",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'MaterialInstanceDynamic'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "TextProperty",
+            "Name": "K2Node_CustomEvent_Text",
+            "ElementSize": 16
+          }
+        ],
+        "FunctionFlags": "FUNC_Final | FUNC_UbergraphFunction | FUNC_HasDefaults"
+      },
+      {
+        "Type": "Function",
+        "Name": "HandleInputModeChanged",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "EnumProperty",
+            "Name": "InputType",
+            "ElementSize": 1,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+            "Enum": {
+              "ObjectName": "Class'ECommonInputType'",
+              "ObjectPath": "/Script/CommonInput"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "Temp_bool_Variable",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_EqualEqual_ByteByte_ReturnValue",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "Temp_byte_Variable",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "Temp_byte_Variable_1",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "Temp_bool_Variable_1",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "K2Node_Select_Default",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "FloatProperty",
+            "Name": "Temp_real_Variable",
+            "ElementSize": 4
+          },
+          {
+            "Type": "FloatProperty",
+            "Name": "Temp_real_Variable_1",
+            "ElementSize": 4
+          },
+          {
+            "Type": "FloatProperty",
+            "Name": "K2Node_Select_Default_1",
+            "ElementSize": 4
+          },
+          {
+            "Type": "StructProperty",
+            "Name": "K2Node_MakeStruct_Margin",
+            "ElementSize": 16,
+            "Struct": {
+              "ObjectName": "Class'Margin'",
+              "ObjectPath": "/Script/SlateCore"
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "OnClearRequested__DelegateSignature",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "FunctionFlags": "FUNC_Public | FUNC_Delegate | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "OnTextChanged_Event",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "Super": {
+          "ObjectName": "Function'WBP_UIKit_InputField_Base_C:OnTextChanged_Event'",
+          "ObjectPath": "/FortUILibrary/Systems/InputField/WBP_UIKit_InputField_Base.20"
+        },
+        "ChildProperties": [
+          {
+            "Type": "TextProperty",
+            "Name": "Text",
+            "ElementSize": 16,
+            "PropertyFlags": "ConstParm | BlueprintVisible | BlueprintReadOnly | Parm | OutParm | ReferenceParm"
+          }
+        ],
+        "FunctionFlags": "FUNC_HasOutParms | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "Set Action Hold Progress",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "DoubleProperty",
+            "Name": "Delta",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+          },
+          {
+            "Type": "FloatProperty",
+            "Name": "CallFunc_SetScalarParameterValue_Value_ImplicitCast",
+            "ElementSize": 4
+          }
+        ],
+        "FunctionFlags": "FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "Set Action Icon",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "StructProperty",
+            "Name": "Icon",
+            "ElementSize": 208,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+            "Struct": {
+              "ObjectName": "Class'SlateBrush'",
+              "ObjectPath": "/Script/SlateCore"
+            }
+          },
+          {
+            "Type": "StructProperty",
+            "Name": "K2Node_MakeStruct_SlateBrush",
+            "ElementSize": 208,
+            "Struct": {
+              "ObjectName": "Class'SlateBrush'",
+              "ObjectPath": "/Script/SlateCore"
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_Public | FUNC_HasDefaults | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "SetSearchText",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "TextProperty",
+            "Name": "Text",
+            "ElementSize": 16,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+          }
+        ],
+        "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "Update Text Icon",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "ChildProperties": [
+          {
+            "Type": "ObjectProperty",
+            "Name": "Temp_object_Variable",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Texture2D'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "Temp_object_Variable_1",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Texture2D'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "Temp_bool_Variable",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "Temp_byte_Variable",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "Temp_byte_Variable_1",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "CallFunc_GetLocalPlayerSubsystem_ReturnValue",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'CommonInputSubsystem'",
+              "ObjectPath": "/Script/CommonInput"
+            }
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "CallFunc_GetCurrentInputType_ReturnValue",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ECommonInputType'",
+              "ObjectPath": "/Script/CommonInput"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "CallFunc_GetEditableText_NewParam",
+            "ElementSize": 8,
+            "PropertyFlags": "InstancedReference | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'UIKitEditableText'",
+              "ObjectPath": "/Script/FortniteUI"
+            }
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_EqualEqual_ByteByte_ReturnValue",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "TextProperty",
+            "Name": "CallFunc_GetText_ReturnValue",
+            "ElementSize": 16
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_Not_PreBool_ReturnValue",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_TextIsEmpty_ReturnValue",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "Temp_bool_Variable_1",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_Not_PreBool_ReturnValue_1",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "CallFunc_BooleanAND_ReturnValue",
+            "ElementSize": 1,
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "K2Node_Select_Default",
+            "ElementSize": 8,
+            "PropertyFlags": "UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Texture2D'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "EnumProperty",
+            "Name": "K2Node_Select_Default_1",
+            "ElementSize": 1,
+            "Enum": {
+              "ObjectName": "Class'ESlateVisibility'",
+              "ObjectPath": "/Script/UMG"
+            },
+            "UnderlyingProp": {
+              "Type": "ByteProperty",
+              "Name": "UnderlyingType",
+              "ElementSize": 1,
+              "Enum": null
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_Public | FUNC_HasDefaults | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Image",
+        "Name": "ActionHoldProgressCircle",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Image'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+        },
+        "Properties": {
+          "Brush": {
+            "TintColor": {
+              "SpecifiedColor": {
+                "R": 1,
+                "G": 0,
+                "B": 0,
+                "A": 1,
+                "Hex": "FF0000"
+              }
+            },
+            "ImageType": "ESlateBrushImageType::FullColor",
+            "ImageSize": {
+              "X": 48,
+              "Y": 48
+            },
+            "ResourceObject": {
+              "ObjectName": "Material'HollowCircularProgressBar'",
+              "ObjectPath": "/Game/UI/Materials/HollowCircularProgressBar.0"
+            }
+          },
+          "Slot": {
+            "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon.OverlaySlot_1'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.17"
+          },
+          "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+        }
+      },
+      {
+        "Type": "Image",
+        "Name": "ActionIcon",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Image'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+        },
+        "Properties": {
+          "Brush": {
+            "ImageType": "ESlateBrushImageType::FullColor"
+          },
+          "Slot": {
+            "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon.OverlaySlot_0'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.16"
+          },
+          "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+        }
+      },
+      {
+        "Type": "Overlay",
+        "Name": "Overlay_ActionIcon",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Overlay'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+        },
+        "Properties": {
+          "Slots": [
+            {
+              "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon.OverlaySlot_0'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.16"
+            },
+            {
+              "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon.OverlaySlot_1'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.17"
+            }
+          ],
+          "Slot": {
+            "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional.OverlaySlot_4'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.19"
+          },
+          "bIsVariable": true,
+          "Visibility": "ESlateVisibility::Collapsed"
+        }
+      },
+      {
+        "Type": "Overlay",
+        "Name": "Overlay_Additional",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Overlay'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+        },
+        "Properties": {
+          "Slots": [
+            {
+              "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional.OverlaySlot_4'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.19"
+            },
+            {
+              "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional.OverlaySlot_1'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.18"
+            }
+          ],
+          "bIsVariable": true
+        }
+      },
+      {
+        "Type": "OverlaySlot",
+        "Name": "OverlaySlot_0",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'OverlaySlot'",
+        "Outer": {
+          "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.14"
+        },
+        "Properties": {
+          "Padding": {
+            "Left": 8
+          },
+          "VerticalAlignment": "EVerticalAlignment::VAlign_Center",
+          "Parent": {
+            "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.14"
+          },
+          "Content": {
+            "ObjectName": "Image'WBP_Creative_Emporium_SearchBar_C:WidgetTree.ActionIcon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.13"
+          }
+        }
+      },
+      {
+        "Type": "OverlaySlot",
+        "Name": "OverlaySlot_1",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'OverlaySlot'",
+        "Outer": {
+          "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.14"
+        },
+        "Properties": {
+          "VerticalAlignment": "EVerticalAlignment::VAlign_Center",
+          "Parent": {
+            "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.14"
+          },
+          "Content": {
+            "ObjectName": "Image'WBP_Creative_Emporium_SearchBar_C:WidgetTree.ActionHoldProgressCircle'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.12"
+          }
+        }
+      },
+      {
+        "Type": "OverlaySlot",
+        "Name": "OverlaySlot_1",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'OverlaySlot'",
+        "Outer": {
+          "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.15"
+        },
+        "Properties": {
+          "Padding": {
+            "Right": 32
+          },
+          "HorizontalAlignment": "EHorizontalAlignment::HAlign_Right",
+          "VerticalAlignment": "EVerticalAlignment::VAlign_Center",
+          "Parent": {
+            "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.15"
+          },
+          "Content": {
+            "ObjectName": "WBP_UIKit_Button_Generic_C'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Button_Clear'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.21"
+          }
+        }
+      },
+      {
+        "Type": "OverlaySlot",
+        "Name": "OverlaySlot_4",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'OverlaySlot'",
+        "Outer": {
+          "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.15"
+        },
+        "Properties": {
+          "HorizontalAlignment": "EHorizontalAlignment::HAlign_Fill",
+          "VerticalAlignment": "EVerticalAlignment::VAlign_Fill",
+          "Parent": {
+            "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.15"
+          },
+          "Content": {
+            "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_ActionIcon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.14"
+          }
+        }
+      },
+      {
+        "Type": "WBP_Creative_Emporium_SearchBar_C",
+        "Name": "Default__WBP_Creative_Emporium_SearchBar_C",
+        "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "WidgetBlueprintGeneratedClass'/CreativeEmporium/WBP_Creative_Emporium_SearchBar.WBP_Creative_Emporium_SearchBar_C'",
+        "Package": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar",
+        "Template": {
+          "ObjectName": "WBP_UIKit_InputField_C'Default__WBP_UIKit_InputField_C'",
+          "ObjectPath": "/FortUILibrary/UIKit/InputField/WBP_UIKit_InputField.3"
+        },
+        "Properties": {
+          "UberGraphFrame": {},
+          "OnClearRequested": {
+            "InvocationList": []
+          },
+          "Font": {
+            "FontObject": {
+              "ObjectName": "Font'Burbank'",
+              "ObjectPath": "/FortUILibrary/Fonts/Burbank.0"
+            },
+            "FontMaterial": {
+              "ObjectName": "MaterialInstanceConstant'MI_UI_Creative_Emporium_Search_Text'",
+              "ObjectPath": "/CreativeEmporium/Materials/MI_UI_Creative_Emporium_Search_Text.0"
+            },
+            "TypefaceFontName": "Burbank-PlayerPower"
+          },
+          "TextPadding": {
+            "Left": 24,
+            "Right": 0
+          },
+          "WidthOverride": {
+            "Enable_3_B063D53B491DF2572FE403B2A6860845": true,
+            "Value_4_020FC33445ADC28A639893BBEE6C8D72": 800
+          },
+          "HeightOverride": {
+            "Enable_3_B063D53B491DF2572FE403B2A6860845": true,
+            "Value_4_020FC33445ADC28A639893BBEE6C8D72": 80
+          },
+          "BackgroundClass": {
+            "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_Block_Background_C'",
+            "ObjectPath": "/CreativeEmporium/Materials/WBP_Creative_Emporium_SearchBar_Block_Background.43"
+          },
+          "UseIcon": false,
+          "Icon": {
+            "ObjectName": "Texture2D'T_UI_Icon_UIKit_Search'",
+            "ObjectPath": "/FortUILibrary/Textures/Icons/T_UI_Icon_UIKit_Search.0"
+          },
+          "IconProperties": {
+            "Placement_67_A94CBD4C4E96C298CF51F6B49895AE3D": {
+              "Padding_8_030D86C14EBE7996733C89A951279A61": {
+                "Left": 8,
+                "Right": 24
+              },
+              "Grid_20_3148B55D43C5889FC5D1FF82667A7D01": {
+                "Column_19_EE61B90B4EE25EADECB506AEC3137A46": 2
+              }
+            },
+            "ImageSize_72_3E7C183E49CE6543B65BBEB8E5C3DEF9": {
+              "X": 32,
+              "Y": 32
+            },
+            "Material_75_7A7C63B046ADDD7A04B8F3AB7F3C30C4": {
+              "ObjectName": "MaterialInstanceConstant'MI_UI_Creative_Emporium_SearchBar_Icon'",
+              "ObjectPath": "/CreativeEmporium/Materials/MI_UI_Creative_Emporium_SearchBar_Icon.0"
+            }
+          },
+          "bHideInputAction": true
+        }
+      },
+      {
+        "Type": "WBP_UIKit_Button_Generic_C",
+        "Name": "Button_Clear",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "WidgetBlueprintGeneratedClass'/FortUILibrary/UIKit/Buttons/WBP_UIKit_Button_Generic.WBP_UIKit_Button_Generic_C'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+        },
+        "Template": {
+          "ObjectName": "WBP_UIKit_Button_Generic_C'Default__WBP_UIKit_Button_Generic_C'",
+          "ObjectPath": "/FortUILibrary/UIKit/Buttons/WBP_UIKit_Button_Generic.23"
+        },
+        "Properties": {
+          "ButtonPadding": {
+            "Left": 0,
+            "Right": 0
+          },
+          "Text": {
+            "CultureInvariantString": null
+          },
+          "IconMaterial": {
+            "ObjectName": "MaterialInstanceConstant'MI_UI_Creative_Emporium_SearchBar_Icon'",
+            "ObjectPath": "/CreativeEmporium/Materials/MI_UI_Creative_Emporium_SearchBar_Icon.0"
+          },
+          "Icon": {
+            "ObjectName": "Texture2D'T_UI_Icon_UIKit_Search'",
+            "ObjectPath": "/FortUILibrary/Textures/Icons/T_UI_Icon_UIKit_Search.0"
+          },
+          "MinWidth": 32,
+          "MinHeight": 32,
+          "bShouldUseFallbackDefaultInputAction": false,
+          "Slot": {
+            "ObjectName": "OverlaySlot'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional.OverlaySlot_1'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.18"
+          },
+          "Visibility": "ESlateVisibility::Visible"
+        }
+      },
+      {
+        "Type": "WidgetBlueprintGeneratedClass",
+        "Name": "WBP_Creative_Emporium_SearchBar_C",
+        "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetBlueprintGeneratedClass'",
+        "Package": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar",
+        "Super": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_UIKit_InputField_C'",
+          "ObjectPath": "/FortUILibrary/UIKit/InputField/WBP_UIKit_InputField.4"
+        },
+        "Properties": {
+          "WidgetTree": {
+            "ObjectName": "WidgetTree'WBP_Creative_Emporium_SearchBar_C:WidgetTree'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.24"
+          },
+          "Extensions": [
+            {
+              "ObjectName": "WidgetBlueprintGeneratedClassExtension_StyleClass'WBP_Creative_Emporium_SearchBar_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.23"
+            }
+          ],
+          "NamedSlots": [
+            "Slot_Main"
+          ],
+          "DynamicBindingObjects": [
+            {
+              "ObjectName": "ComponentDelegateBinding'WBP_Creative_Emporium_SearchBar_C:ComponentDelegateBinding_0'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.0"
+            }
+          ],
+          "UberGraphFunction": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:ExecuteUbergraph_WBP_Creative_Emporium_SearchBar'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.4"
+          },
+          "CookedPropertyGuids": [
+            {
+              "Key": "OnClearRequested",
+              "Value": "D9606A37-42D9BF46-6FC36C90-BF67E0EE"
+            },
+            {
+              "Key": "MID_ProgressCircle",
+              "Value": "2A2CE292-4F9ECFBC-8328FAAE-639898CB"
+            },
+            {
+              "Key": "ActionHoldProgressCircle",
+              "Value": "31EC4659-FC003FF6-AE416870-8690C84B"
+            },
+            {
+              "Key": "ActionIcon",
+              "Value": "2F00388E-A1F9364B-97922BCD-25EA2A5A"
+            },
+            {
+              "Key": "Button_Clear",
+              "Value": "3A7081F8-3D7530B4-912BBF1E-7F2F2E2B"
+            },
+            {
+              "Key": "Overlay_ActionIcon",
+              "Value": "45C03992-BB83349C-BCDA8D9D-0B528F8E"
+            },
+            {
+              "Key": "Overlay_Additional",
+              "Value": "D6D9ED7D-CDF03F5A-B2F1F598-D676A257"
+            }
+          ]
+        },
+        "Children": [
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:HandleInputModeChanged'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.5"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Update Text Icon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.11"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Set Action Icon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.9"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Set Action Hold Progress'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.8"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Construct'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.3"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:OnTextChanged_Event'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.7"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:BP_OnInputMethodChanged'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.2"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:BndEvt__WBP_Creative_Emporium_SearchBar_Button_Icon_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.1"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:SetSearchText'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.10"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:ExecuteUbergraph_WBP_Creative_Emporium_SearchBar'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.4"
+          },
+          {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:OnClearRequested__DelegateSignature'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.6"
+          }
+        ],
+        "ChildProperties": [
+          {
+            "Type": "StructProperty",
+            "Name": "UberGraphFrame",
+            "ElementSize": 16,
+            "PropertyFlags": "Transient | DuplicateTransient",
+            "Struct": {
+              "ObjectName": "Class'PointerToUberGraphFrame'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "Overlay_Additional",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | ExportObject | BlueprintReadOnly | DisableEditOnInstance | InstancedReference | RepSkip | PersistentInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Overlay'",
+              "ObjectPath": "/Script/UMG"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "Overlay_ActionIcon",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | ExportObject | BlueprintReadOnly | DisableEditOnInstance | InstancedReference | RepSkip | PersistentInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Overlay'",
+              "ObjectPath": "/Script/UMG"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "Button_Clear",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | ExportObject | BlueprintReadOnly | DisableEditOnInstance | InstancedReference | RepSkip | PersistentInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "WidgetBlueprintGeneratedClass'WBP_UIKit_Button_Generic_C'",
+              "ObjectPath": "/FortUILibrary/UIKit/Buttons/WBP_UIKit_Button_Generic.26"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "ActionIcon",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | ExportObject | BlueprintReadOnly | DisableEditOnInstance | InstancedReference | RepSkip | PersistentInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Image'",
+              "ObjectPath": "/Script/UMG"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "ActionHoldProgressCircle",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | ExportObject | BlueprintReadOnly | DisableEditOnInstance | InstancedReference | RepSkip | PersistentInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Image'",
+              "ObjectPath": "/Script/UMG"
+            }
+          },
+          {
+            "Type": "ObjectProperty",
+            "Name": "MID_ProgressCircle",
+            "ElementSize": 8,
+            "PropertyFlags": "Edit | BlueprintVisible | DisableEditOnInstance | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'MaterialInstanceDynamic'",
+              "ObjectPath": "/Script/Engine"
+            }
+          },
+          {
+            "Type": "MulticastInlineDelegateProperty",
+            "Name": "OnClearRequested",
+            "ElementSize": 24,
+            "PropertyFlags": "Edit | BlueprintVisible | DisableEditOnInstance | BlueprintAssignable | BlueprintCallable",
+            "SignatureFunction": {
+              "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:OnClearRequested__DelegateSignature'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.6"
+            }
+          }
+        ],
+        "FuncMap": {
+          "OnClearRequested__DelegateSignature": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:OnClearRequested__DelegateSignature'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.6"
+          },
+          "ExecuteUbergraph_WBP_Creative_Emporium_SearchBar": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:ExecuteUbergraph_WBP_Creative_Emporium_SearchBar'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.4"
+          },
+          "SetSearchText": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:SetSearchText'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.10"
+          },
+          "BndEvt__WBP_Creative_Emporium_SearchBar_Button_Icon_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:BndEvt__WBP_Creative_Emporium_SearchBar_Button_Icon_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.1"
+          },
+          "BP_OnInputMethodChanged": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:BP_OnInputMethodChanged'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.2"
+          },
+          "OnTextChanged_Event": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:OnTextChanged_Event'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.7"
+          },
+          "Construct": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Construct'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.3"
+          },
+          "Set Action Hold Progress": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Set Action Hold Progress'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.8"
+          },
+          "Set Action Icon": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Set Action Icon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.9"
+          },
+          "Update Text Icon": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:Update Text Icon'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.11"
+          },
+          "HandleInputModeChanged": {
+            "ObjectName": "Function'WBP_Creative_Emporium_SearchBar_C:HandleInputModeChanged'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.5"
+          }
+        },
+        "ClassFlags": "CLASS_EditInlineNew | CLASS_CompiledFromBlueprint | CLASS_DefaultToInstanced | CLASS_HasInstancedReference",
+        "ClassWithin": {
+          "ObjectName": "Class'Object'",
+          "ObjectPath": "/Script/CoreUObject"
+        },
+        "ClassConfigName": "Engine",
+        "bCooked": true,
+        "ClassDefaultObject": {
+          "ObjectName": "WBP_Creative_Emporium_SearchBar_C'Default__WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.20"
+        },
+        "EditorTags": {
+          "BlueprintType": "BPTYPE_Normal"
+        }
+      },
+      {
+        "Type": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+        "Name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+        "Flags": "RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetBlueprintGeneratedClassExtension_StyleClass'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        }
+      },
+      {
+        "Type": "WidgetTree",
+        "Name": "WidgetTree",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetTree'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_SearchBar_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.22"
+        },
+        "Properties": {
+          "NamedSlotBindings": [
+            {
+              "Key": "Slot_Main",
+              "Value": {
+                "ObjectName": "Overlay'WBP_Creative_Emporium_SearchBar_C:WidgetTree.Overlay_Additional'",
+                "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_SearchBar.15"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "listView": {
+    "sourcePackagePath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.WBP_Creative_Emporium_Browser_ListView_C",
+    "sourcePackageObjectCount": 60,
+    "sourcePropertyResponseChars": 107365,
+    "selectedObjects": [
+      {
+        "Type": "AthenaCreativeItemTileView",
+        "Name": "CreativeTileView_ItemOptions",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'AthenaCreativeItemTileView'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.59"
+        },
+        "Properties": {
+          "bReturnFocusToSelection": true,
+          "HorizontalEntrySpacing": 12,
+          "VerticalEntrySpacing": 12,
+          "EntryWidgetClass": {
+            "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_ItemEntry_C'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_ItemEntry.1"
+          },
+          "bEnableScrollAnimation": false,
+          "Slot": {
+            "ObjectName": "WidgetSwitcherSlot'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree.WidgetSwitcherNoItemsinChest.WidgetSwitcherSlot_0'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.57"
+          },
+          "Clipping": "EWidgetClipping::Inherit",
+          "Navigation": {
+            "ObjectName": "WidgetNavigation'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree.CreativeTileView_ItemOptions.WidgetNavigation_0'",
+            "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.54"
+          }
+        }
+      },
+      {
+        "Type": "CommonBorder",
+        "Name": "CommonBorder_0",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'CommonBorder'",
+        "Outer": {
+          "ObjectName": "WidgetTree'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.59"
+        },
+        "Properties": {
+          "Padding": {
+            "Left": 0,
+            "Top": 0,
+            "Right": 0,
+            "Bottom": 0
+          },
+          "Slots": [
+            {
+              "ObjectName": "BorderSlot'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree.CommonBorder_0.BorderSlot_0'",
+              "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.1"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Function",
+        "Name": "BndEvt__FortItemListTileView_51_K2Node_ComponentBoundEvent_2_OnListEntryGeneratedDynamic__DelegateSignature",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_Browser_ListView_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.52"
+        },
+        "ChildProperties": [
+          {
+            "Type": "ObjectProperty",
+            "Name": "Widget",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'UserWidget'",
+              "ObjectPath": "/Script/UMG"
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "BndEvt__FortItemListTileView_51_K2Node_ComponentBoundEvent_3_OnListEntryReleasedDynamic__DelegateSignature",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_Browser_ListView_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.52"
+        },
+        "ChildProperties": [
+          {
+            "Type": "ObjectProperty",
+            "Name": "Widget",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'UserWidget'",
+              "ObjectPath": "/Script/UMG"
+            }
+          }
+        ],
+        "FunctionFlags": "FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "BndEvt__FortItemListTileView_51_K2Node_ComponentBoundEvent_447_OnListItemSelectionChangedDynamic__DelegateSignature",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_Browser_ListView_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.52"
+        },
+        "ChildProperties": [
+          {
+            "Type": "ObjectProperty",
+            "Name": "Item",
+            "ElementSize": 8,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | UObjectWrapper",
+            "PropertyClass": {
+              "ObjectName": "Class'Object'",
+              "ObjectPath": "/Script/CoreUObject"
+            }
+          },
+          {
+            "Type": "BoolProperty",
+            "Name": "bIsSelected",
+            "ElementSize": 1,
+            "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+            "FieldSize": 1,
+            "ByteOffset": 0,
+            "ByteMask": 1,
+            "FieldMask": 255,
+            "BoolSize": 1,
+            "bIsNativeBool": true
+          }
+        ],
+        "FunctionFlags": "FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "Function",
+        "Name": "RegenerateTileView",
+        "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'Function'",
+        "Outer": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'WBP_Creative_Emporium_Browser_ListView_C'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.52"
+        },
+        "FunctionFlags": "FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+      },
+      {
+        "Type": "WBP_Creative_Emporium_Browser_ListView_C",
+        "Name": "Default__WBP_Creative_Emporium_Browser_ListView_C",
+        "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "WidgetBlueprintGeneratedClass'/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.WBP_Creative_Emporium_Browser_ListView_C'",
+        "Package": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView",
+        "Properties": {
+          "UberGraphFrame": {},
+          "Show Playset Item in Detail Panel": {
+            "InvocationList": []
+          },
+          "GridWidth": 6,
+          "bHasScriptImplementedTick": false,
+          "bHasScriptImplementedPaint": false
+        }
+      },
+      {
+        "Type": "WidgetNavigation",
+        "Name": "WidgetNavigation_0",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetNavigation'",
+        "Outer": {
+          "ObjectName": "AthenaCreativeItemTileView'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree.CreativeTileView_ItemOptions'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.0"
+        },
+        "Properties": {
+          "Up": {
+            "Rule": "EUINavigationRule::Custom",
+            "WidgetToFocus": "NavigateToTopButtonBar"
+          },
+          "Down": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Right": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Next": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Previous": {
+            "Rule": "EUINavigationRule::Stop"
+          }
+        }
+      },
+      {
+        "Type": "WidgetNavigation",
+        "Name": "WidgetNavigation_0",
+        "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'WidgetNavigation'",
+        "Outer": {
+          "ObjectName": "CommonTextBlock'WBP_Creative_Emporium_Browser_ListView_C:WidgetTree.QuantityTextBlock'",
+          "ObjectPath": "/CreativeEmporium/WBP_Creative_Emporium_Browser_ListView.5"
+        },
+        "Properties": {
+          "Up": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Down": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Right": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Next": {
+            "Rule": "EUINavigationRule::Stop"
+          },
+          "Previous": {
+            "Rule": "EUINavigationRule::Stop"
+          }
+        }
+      }
+    ]
+  },
+  "limits": [
+    "These property snapshots expose serialized widget properties and callable/function names, not Blueprint bytecode or rendered Slate brush/layout output.",
+    "The list view, item entry, and search bar are child components. The containing tabs widget response exceeds the MCP output cap and is truncated; this file does not establish top-level placement or authorize assembly into the runtime.",
+    "SearchBar's input-mode and text events are named in the property snapshot, but their behavior graph, text styling, and full edit-field visuals are not exposed here.",
+    "The browser list child is not evidence for the Creative build-material selector; that runtime selector path remains unresolved."
+  ]
+}

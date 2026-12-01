@@ -775,6 +775,19 @@
                 "Records exact serialized UIScaleCurve key values, extrapolation modes, CSS clamp formula and arithmetic deltas at each source key height.",
                 "The native DPI rule and intermediate interpolation are unavailable; no CSS runtime change is authorized by this comparison."
             ]
+        },
+        {
+            "file": "reference/creative-emporium-child-widgets-43.11.json",
+            "bytes": 63088,
+            "sha256": "3fe1a4c4d1dd455094321d9db63287b42ae185ad25cc7aa027e8e26a62982538",
+            "status": "source_evidence_only_complete_child_package_properties",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP fortnite_get_asset_properties"
+            },
+            "parameters": [
+                "Persisted complete, parseable 43.11 property snapshots for the Creative Emporium item entry and search bar child packages, plus selected list-view layout/navigation objects. This documents known child properties; it does not fill the truncated parent widget layout, expose Blueprint bodies/material graphs, identify the build material selector, or authorize runtime assembly."
+            ]
         }
     ],
     "childManifests": [],
