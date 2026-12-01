@@ -107,12 +107,77 @@
         ],
         "scope": "The installed 43.11 FortnitePorting registry/property pipeline does not expose this native parent class. These queries do not prove that the Fortnite runtime lacks the class; they confirm that its paint/layout implementation cannot be obtained through the available MCP source surface."
     },
+    "athenaHudReticlePlacement": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "packageObjectCount": 75,
+        "classDefaultRelevantExtensionSlots": ["EUIExtensionSlot::Reticle", "EUIExtensionSlot::CrosshairRight"],
+        "verifiedLayoutChain": [
+            {
+                "widget": "CameraMode_Reticle",
+                "parent": "Overlay_65",
+                "slot": "OverlaySlot_0",
+                "horizontalAlignment": "EHorizontalAlignment::HAlign_Fill",
+                "verticalAlignment": "EVerticalAlignment::VAlign_Fill"
+            },
+            {
+                "widget": "FortHUDElementWrapper_Reticle",
+                "parent": "CameraMode_Reticle",
+                "slot": "OverlaySlot_0",
+                "horizontalAlignment": "EHorizontalAlignment::HAlign_Fill",
+                "verticalAlignment": "EVerticalAlignment::VAlign_Fill",
+                "namedSlotContent": "Overlay_Reticle"
+            },
+            {
+                "widget": "OverlayReticleContent",
+                "parent": "Overlay_Reticle",
+                "slot": "OverlaySlot_1",
+                "horizontalAlignment": "EHorizontalAlignment::HAlign_Fill",
+                "verticalAlignment": "EVerticalAlignment::VAlign_Fill"
+            }
+        ],
+        "extensionLifecycle": {
+            "events": [
+                "OnExtensionWidgetCreated(ExtensionSlot, Widget)",
+                "OnExtensionWidgetRemoved(ExtensionSlot, Widget)"
+            ],
+            "reticleSlotIsRegistered": true,
+            "concreteFreeBuildChildWidget": "unavailable"
+        },
+        "queries": [
+            {
+                "tool": "FortnitePorting MCP fortnite_search_assets",
+                "query": "AthenaHUD_Bacchus",
+                "resultCount": 1
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_list_package_objects",
+                "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+                "resultCount": 75
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "path": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
+                "result": "Loaded class defaults and widget-tree properties; package-level response was filtered locally for the named reticle widgets and slots."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_export_file",
+                "target": "AssetsFolder",
+                "reportedSuccess": true,
+                "reportedExportType": "Mesh",
+                "localMatchingArtifactFound": false
+            }
+        ],
+        "scope": "The serialized layout proves a full-fill reticle overlay region and a registered dynamic Reticle extension slot. It does not expose the widget class inserted for the default pickaxe in Free Build, the ReticleImage binding to that widget, the texture's paint size/transform within FortReticle, applied DPI scale, or visibility transition. Full-fill parent slots establish the region only, not the center-dot image's own placement."
+    },
     "integrationStatus": {
         "state": "blocked_with_evidence",
         "runtimeTextureIntegrated": false,
         "missingRequiredEvidence": [
-            "ReticleImage-to-widget binding in the active Free Build HUD state",
-            "Paint or brush dimensions and alignment/transform",
+            "Concrete default pickaxe widget inserted into the registered Reticle extension slot in the active Free Build state",
+            "ReticleImage-to-widget binding and texture paint dimensions/transform within the native FortReticle implementation",
             "Fortnite Bacchus DPI/UI scale as applied to this widget",
             "Active visibility and state transitions for the default pickaxe/build mode"
         ],

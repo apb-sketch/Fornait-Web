@@ -33,12 +33,13 @@
         },
         {
             "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 7643,
-            "sha256": "a1d76e5f4907497f9ba776094f793c10474bb6e2fefc9dcb8c2515f83131f8a6",
+            "bytes": 10753,
+            "sha256": "e9832de31e5611676e3b931769ee423ddf4301e547f373235919a417d25c8067",
             "status": "source_evidence_only",
             "parameters": [
                 "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
-                "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface."
+                "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface.",
+                "The 43.11 AthenaHUD_Bacchus package lists 75 objects, registers the Reticle UI extension slot, and serializes the full-fill Overlay_65 → CameraMode_Reticle → FortHUDElementWrapper_Reticle → Overlay_Reticle → OverlayReticleContent chain. It does not disclose the dynamically inserted Free Build widget or native texture paint placement."
             ]
         },
         {
@@ -425,7 +426,10 @@
             "packageObjects": 1,
             "packageObjectExportType": "None",
             "getAssetProperties": { "exposedProperties": ["StateId"], "graph": "not exposed" },
-            "exportFileAttempt": { "result": "Fortnite Porting does not have an exporter for this Unreal object type.", "unrealClass": "MaterialFunction" },
+            "exportFileAttempt": {
+                "result": "Fortnite Porting does not have an exporter for this Unreal object type.",
+                "unrealClass": "MaterialFunction"
+            },
             "exportAssetAttempt": { "success": true, "exportType": "None" },
             "assetsFolderArtifactSearchMatches": 0,
             "conclusion": "The available MCP tools do not produce the native expression graph or a renderable derivative for this function. Its call site and relation to the center reticle remain unverified."
@@ -459,7 +463,12 @@
                 },
                 {
                     "archivePath": "FortniteGame/Content/UI/InGame/HUD/WBP_ReticleStatusWidget_Centered.uasset",
-                    "packageObjects": ["Default__WBP_ReticleStatusWidget_Centered_C", "WBP_ReticleStatusWidget_Centered_C", "WidgetBlueprintGeneratedClassExtension_StyleClass_0", "WidgetTree"],
+                    "packageObjects": [
+                        "Default__WBP_ReticleStatusWidget_Centered_C",
+                        "WBP_ReticleStatusWidget_Centered_C",
+                        "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+                        "WidgetTree"
+                    ],
                     "scope": "The WidgetTree has no serialized child objects; it does not expose a reticle image transform."
                 }
             ],
@@ -480,7 +489,11 @@
                     "objects": [
                         { "name": "Default__Reticle_C", "unrealClass": "Reticle_C", "exportType": "None" },
                         { "name": "Reticle_C", "unrealClass": "WidgetBlueprintGeneratedClass", "exportType": "Mesh" },
-                        { "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0", "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass", "exportType": "None" },
+                        {
+                            "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+                            "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+                            "exportType": "None"
+                        },
                         { "name": "WidgetTree", "unrealClass": "WidgetTree", "exportType": "None" }
                     ],
                     "scope": "The four-object listing confirms that FortnitePorting recognizes the class and WidgetTree reference but provides no WidgetTree properties, root widget, or child layout. The misleading Mesh export type is not a widget export."
@@ -681,11 +694,26 @@
                 "container": "pakchunk13-WindowsClient.utoc",
                 "gameType": "EFortGameType::CreativeLTM",
                 "uiExtensions": [
-                    { "slot": "EUIExtensionSlot::Primary", "widgetClass": "/Game/Athena/HUD/LTM/Playground/PlaygroundHUD_Radio.PlaygroundHUD_Radio_C" },
-                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C" },
-                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C" },
-                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/Game/Athena/HUD/BP_Creative_MinigameProgressWidget.BP_Creative_MinigameProgressWidget_C" },
-                    { "slot": "EUIExtensionSlot::CrosshairRight", "widgetClass": "/Game/Athena/HUD/Creative/PowerBar/BP_Creative_PowerBar_HUD.BP_Creative_PowerBar_HUD_C" }
+                    {
+                        "slot": "EUIExtensionSlot::Primary",
+                        "widgetClass": "/Game/Athena/HUD/LTM/Playground/PlaygroundHUD_Radio.PlaygroundHUD_Radio_C"
+                    },
+                    {
+                        "slot": "EUIExtensionSlot::BelowCompass",
+                        "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
+                    },
+                    {
+                        "slot": "EUIExtensionSlot::BelowCompass",
+                        "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
+                    },
+                    {
+                        "slot": "EUIExtensionSlot::BelowCompass",
+                        "widgetClass": "/Game/Athena/HUD/BP_Creative_MinigameProgressWidget.BP_Creative_MinigameProgressWidget_C"
+                    },
+                    {
+                        "slot": "EUIExtensionSlot::CrosshairRight",
+                        "widgetClass": "/Game/Athena/HUD/Creative/PowerBar/BP_Creative_PowerBar_HUD.BP_Creative_PowerBar_HUD_C"
+                    }
                 ]
             },
             "playlistExtensionWidget": {
@@ -699,9 +727,24 @@
                 "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
                 "wrapper": "FortHUDElementWrapper_Reticle",
                 "overlayChain": [
-                    { "parent": "Overlay_65", "slot": "OverlaySlot_0", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" },
-                    { "parent": "CameraMode_Reticle", "slot": "OverlaySlot_0", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" },
-                    { "parent": "Overlay_Reticle", "slot": "OverlaySlot_1", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" }
+                    {
+                        "parent": "Overlay_65",
+                        "slot": "OverlaySlot_0",
+                        "horizontalAlignment": "HAlign_Fill",
+                        "verticalAlignment": "VAlign_Fill"
+                    },
+                    {
+                        "parent": "CameraMode_Reticle",
+                        "slot": "OverlaySlot_0",
+                        "horizontalAlignment": "HAlign_Fill",
+                        "verticalAlignment": "VAlign_Fill"
+                    },
+                    {
+                        "parent": "Overlay_Reticle",
+                        "slot": "OverlaySlot_1",
+                        "horizontalAlignment": "HAlign_Fill",
+                        "verticalAlignment": "VAlign_Fill"
+                    }
                 ],
                 "namedSlotContent": "Overlay_Reticle -> OverlayReticleContent",
                 "finding": "The wrapper is assigned to fill-aligned overlay slots and its reticle content path is a nested Overlay. This establishes the container alignment, not the native child widget's texture paint size, visibility, or DPI scale."
