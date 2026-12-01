@@ -237,7 +237,69 @@
                     "renderableLocalArtifactFound": false
                 }
             },
-            "scope": "The original .uasset package is present locally and its byte length and SHA-256 match the recorded 43.11 source entry. FortnitePorting exposes its material parameters and function dependencies, but not the expression graph or a local renderable export. The CSS stamina fill remains a project approximation and is not verified as equivalent to the original material."
+            "MI_UI_StaminaBar_Glow": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_StaminaBar_Glow.MI_UI_StaminaBar_Glow",
+                "unrealClass": "MaterialInstanceConstant",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_StaminaBar_Glow.uasset",
+                "container": "pakchunk35-WindowsClient.utoc",
+                "localOriginalPackagePresent": false,
+                "parentMaterial": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar",
+                "scalarParameterOverrides": {
+                    "Progress": 0.6,
+                    "Glow_ProgressEmpty_Compensation": 0.0,
+                    "Glow_ProgressFull_Compensation": 1.1,
+                    "GlowCornerRoundess": 0.5,
+                    "GlowOffset": 14.0,
+                    "GlowOpacity": 0.25,
+                    "GlowSmoothing": 1.0,
+                    "GlowThreshold": -0.5,
+                    "RefractionDepthBias": 0.0
+                },
+                "staticSwitchParameters": {
+                    "IsGlow": true
+                },
+                "basePropertyOverrides": {
+                    "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+                    "shadingModel": "EMaterialShadingModel::MSM_Unlit",
+                    "opacityMaskClipValue": 0.3333
+                },
+                "assetsFolderExport": {
+                    "reportedSuccess": true,
+                    "exportType": "MaterialInstance",
+                    "matchingArtifactFound": false,
+                    "searchScope": "The FortnitePorting Assets folder was searched recursively for MI_UI_StaminaBar_Glow; no matching output was found."
+                },
+                "interpretation": "These are serialized material-instance parameter overrides from the FortnitePorting property view, not live dynamic-material values. The default Progress value does not establish the player energy value or the runtime widget binding."
+            },
+            "materialFunctionQueries": [
+                {
+                    "objectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.MF_SDF_Circle",
+                    "description": "Signed distance field for a circle.",
+                    "stateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56"
+                },
+                {
+                    "objectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.MF_UI_AntiAliasing",
+                    "description": "Returns an anti-aliased version of the supplied SDF shape or distance field texture.",
+                    "stateId": "AD494870-4AA2DE79-D28D4795-0FE42857"
+                },
+                {
+                    "objectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.MF_UI_BooleanOperations",
+                    "description": "Compares two scalars and returns 1 or 0 (true or false)",
+                    "stateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C"
+                }
+            ],
+            "materialFunctionGraphAvailability": {
+                "functionBodiesExposedByFortnitePorting": false,
+                "exportAttempt": {
+                    "objectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.MF_SDF_Circle",
+                    "reportedSuccess": true,
+                    "exportType": "None",
+                    "matchingArtifactFound": false
+                },
+                "scope": "The queried functions expose descriptions and StateIds only. The export result and recursive AssetsFolder search produced no local graph artifact."
+            },
+            "scope": "The original M_UI_StaminaBar.uasset is present locally and its byte length and SHA-256 match the recorded 43.11 source entry. The MI_UI_StaminaBar_Glow instance was verified through FortnitePorting but is not present locally; its AssetsFolder export reported success without producing an artifact. FortnitePorting exposes parameter views and function dependencies, but not the expression graph or a local renderable export. The CSS stamina fill remains a project approximation and is not verified as equivalent to the original material."
         },
         "scope": "The original widget dimensions, material assignments, icon texture dimensions, transform and collapsed default visibility were inspected directly. Visibility changes and animation curves are not inferred from the widget's function names."
     },

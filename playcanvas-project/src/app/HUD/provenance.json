@@ -74,8 +74,8 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 47975,
-            "sha256": "0ebaee498dec0c818c6a48824d6ed3709f9610fd698f72aac91145b1b3b8c5af",
+            "bytes": 51962,
+            "sha256": "cef073437ce5efd95f5f63813b1fd04ae12db6e640b3f59151443d10a3aa0d82",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
@@ -84,6 +84,8 @@
                 "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed.",
                 "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding.",
                 "Direct 43.11 sprint-widget properties record a 208x8 stamina bar, original stamina/glow materials, a 64x64 sprint texture with UMG translation (0,6) and scale 1.5, and collapsed default visibility. The original M_UI_StaminaBar.uasset is local and its 22,563 bytes and SHA-256 match the recorded 43.11 source entry; FortnitePorting exposes no expression graph or local renderable material export, so the current CSS fill is not verified as original-equivalent.",
+                "A direct 43.11 MCP query of MI_UI_StaminaBar_Glow exposes its serialized Progress and glow parameter overrides, IsGlow=true, unlit translucent blend override, parent material, and pakchunk35 path. These are instance defaults, not live dynamic-material values. The package is discoverable in FortnitePorting but is not present locally; AssetsFolder export reported success without a matching artifact.",
+                "Direct queries of MF_SDF_Circle, MF_UI_AntiAliasing, and MF_UI_BooleanOperations expose descriptions and StateIds only. Export of MF_SDF_Circle reported success with exportType None, and no matching local graph artifact exists; these results do not supply the stamina material's shader graph.",
                 "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph."
             ]
         },
