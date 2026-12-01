@@ -23,7 +23,7 @@ export function createSettings(
     controls: {
         isPlayerMode: () => boolean;
         setMode: (mode: CameraMode) => void;
-        capturePointer: () => Promise<void>;
+        capturePointer: () => void;
         setMouseSensitivity: (horizontal: number, vertical: number) => void;
     },
     playDance: () => void,

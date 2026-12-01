@@ -367,6 +367,19 @@
       "parameters": [
         "Freshly exported PBW_W1_Floor, PBW_W1_RoofC, PBW_W1_StairW, and PBW_W1_Solid from their Windows 43.11 object paths. All four FortnitePorting UEMODEL intermediates matched the previously recorded local byte counts and hashes; they are derivatives, not UASSET package bytes."
       ]
+    },
+    {
+      "file": "building-item-inventory-probe-43.11.json",
+      "bytes": 13243,
+      "sha256": "a525f9bd4d41df1cbed2dffbed69cf43012af893834d753fe49a3579de69b697",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_get_file_info; complete responses preserved in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Direct properties for the four standard building-item definitions verify PreferredQuickbarSlot indices 0–3 and their original item icon assignments. Inventory configuration distinguishes EquipBuildTools from EquipHarvest; it does not expose a native pickaxe screen slot position."
+      ]
     }
   ],
   "childManifests": []

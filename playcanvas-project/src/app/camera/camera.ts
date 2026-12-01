@@ -159,18 +159,15 @@ export function enableCameraMovement(
     };
     const up = (event: KeyboardEvent) => held.delete(event.code);
     const clear = () => held.clear();
-    const capturePointer = async () => {
+    const capturePointer = () => {
         if (document.body.classList.contains('settings-open') || document.pointerLockElement === canvas) return;
         try {
-            if (mode === 'player') {
-                try {
-                    await canvas.requestPointerLock({ unadjustedMovement: true });
-                    return;
-                } catch (error) {
-                    if (!(error instanceof DOMException) || error.name !== 'NotSupportedError') throw error;
-                }
-            }
-            await canvas.requestPointerLock();
+            // Use the browser's standard, accelerated pointer-lock path. The
+            // unadjustedMovement option can stall mouse delivery in embedded
+            // Chromium hosts even though the canvas has captured the pointer.
+            void canvas.requestPointerLock().catch(() => {
+                // Some embedded browsers reject pointer lock. WASD can still work.
+            });
         } catch {
             // Some embedded browsers reject pointer lock. WASD can still work.
         }

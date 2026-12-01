@@ -3,13 +3,22 @@
     "folder": "src/app/HUD",
     "entries": [
         {
+            "file": "reference/creative-content-browser-discovery-43.11.json",
+            "bytes": 74914,
+            "sha256": "139385d7583642a7ba35b9982571a9ecaee60bbacb687ff1fd1518b79296b52b",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Persisted FortnitePorting 43.11 content-browser discovery: original WBP package names, object lists, CreativeEmporium directory inventory, filter/category tables, and unavailable graph/function details. Kept as source evidence; UI behavior is not guessed from widget names."
+            ]
+        },
+        {
             "file": "reference/creative-quickbar-source-43.11.json",
             "bytes": 8498,
             "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",
             "status": "source_evidence_only",
             "parameters": [
                 "FortnitePorting MCP inspection of the original Fortnite 43.11 CreativeQuickbarHUD and CreativeQuickbarPrimary widget exports, including nine quickbar slots, slot classes and indices, container hierarchy, Hold to replace prompt, and original backplate material references.",
-                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code; the Free Build quickbar has not been integrated into the local runtime.",
+                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code. The local quickbar now uses the verified nine-slot count, four preferred build-item indices, and source slot spacing; native material rendering, selected-slot graph, and full visibility transitions are still not reproduced.",
                 "The latest direct property snapshot records primary and HUD function names, exact serialized slot parent/alignment/padding records, HUD element tags, and the SetQuickbarSizes/SetupBarVisibility names. Function bodies, effective slot dimensions and visibility transitions remain unavailable."
             ]
         },
@@ -54,14 +63,15 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 5999,
-            "sha256": "59323c300cbec311783446b8605a274bd0134b030da030a18c7897ecb9233b44",
+            "bytes": 6216,
+            "sha256": "239ec177b80a0aaeac59a84231fd4b354ccaff0daeaddcdaaa88d2d0894d0969",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Maps the UMG vital row order to three columns: the 24-unit icon at source IconScale 0.85, the 344-unit meter after its 2-unit left padding, then the value. The value gap is 8 source units derived from the supplied crop (10 px over a 416 px bar normalized to 344 units). The source value-slot right padding of -200 is recorded but not translated into CSS.",
                 "The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
                 "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export.",
-                "The 43.11 WBP_BRGameUI_SprintMeter uses Image_SprintIcon with 64x64 brush size, RenderTransform translation (0, 6), and scale (1.5, 1.5); CSS now applies those source transform values to the local texture derivative. The engine DPI conversion remains unverified."
+                "The 43.11 WBP_BRGameUI_SprintMeter uses Image_SprintIcon with 64x64 brush size, RenderTransform translation (0, 6), and scale (1.5, 1.5); CSS now applies those source transform values to the local texture derivative. The engine DPI conversion remains unverified.",
+                "Creative quickbar now renders nine 92-unit source slots with 4-unit spacing and binds Wall, Floor, Stair_W, and Roof_S to PreferredQuickbarSlot indices 0–3. CSS scale and card/backplate remain local approximations because the native material graph was not exported."
             ]
         },
         {
@@ -123,11 +133,11 @@
         },
         {
             "file": "player-hud.ts",
-            "bytes": 6850,
-            "sha256": "e15e0a54e9a2a773dbdf25ba9a5ec033235cf8935fcc0f6b2bdf88978b669a53",
+            "bytes": 7525,
+            "sha256": "8fef090a4fca1c19448912003295619bdc75d27f94ea2e03a4b3fc1a291ed02a",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Windows 43.11 wall, floor, ramp and cone bindings select their corresponding item-definition icons; this does not assert equivalence with the native quickbar material or Creative slot layout. Pickaxe reticle is withheld pending original widget layout and DPI evidence."
+                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown."
             ]
         },
         {
@@ -173,8 +183,8 @@
         },
         {
             "file": "settings.ts",
-            "bytes": 8829,
-            "sha256": "292e9e61f89d1ffec431895703e4664351b7bf5eb5aad0b7462b866ee4a8fc86",
+            "bytes": 8820,
+            "sha256": "adb958f7eaecf5c157ffdca28b2c69a7037053db3aaaf740a3dea1f8ed547673",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Esc",
@@ -184,7 +194,8 @@
                 "Caderas fiesteras",
                 "Escape menu selects the two browser-local presets and applies their sensitivity and key bindings to the viewer.",
                 "Restart action is available in the QA course only.",
-                "Native dialog cancellation on Escape uses the same close path as the Continue button, removing settings-open so the scene blur and hidden player HUD are restored."
+                "Native dialog cancellation on Escape uses the same close path as the Continue button, removing settings-open so the scene blur and hidden player HUD are restored.",
+                "Pointer recapture uses the standard non-awaited capture callback so the browser request remains within the trusted user gesture."
             ]
         },
         {
