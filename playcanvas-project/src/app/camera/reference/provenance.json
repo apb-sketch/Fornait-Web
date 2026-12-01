@@ -336,6 +336,25 @@
       "scope": "The local camera applies the verified third-person melee view-target offset when the player selects the pickaxe; the map/build profile uses the separately recorded Creative offset. Pitch curve, crouch, interpolation, penetration handling and DPI scaling remain pending."
     },
     {
+      "file": "Athena_PlayerCameraMode_Harveting_stock_1P.json",
+      "bytes": 2997,
+      "sha256": "1ece1b7fbb5beef9aed64fa77080752b64d84fab48d4b71279a9c852f78e655e",
+      "status": "mcp_query_snapshot",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Default__Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_get_file_info",
+        "originalEntryHash": "unavailable from MCP file info"
+      },
+      "selectionEvidence": {
+        "weaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+        "CameraBase1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C"
+      },
+      "scope": "Records the pickaxe-linked first-person camera defaults and serialized update-function references. This source snapshot does not establish activation conditions, native update-function semantics, transitions, or pawn visibility, so it remains source-only."
+    },
+    {
       "file": "DefaultInput.ini",
       "bytes": 418914,
       "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4",

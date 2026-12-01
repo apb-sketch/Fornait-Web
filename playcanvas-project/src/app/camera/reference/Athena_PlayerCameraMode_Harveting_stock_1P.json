@@ -1,0 +1,60 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Default__Athena_PlayerCameraMode_Harveting_stock_1P_C",
+    "unrealClass": "Athena_PlayerCameraMode_Harveting_stock_1P_C",
+    "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.Default__Athena_PlayerCameraMode_1P_C",
+    "properties": {
+        "CameraSpaceViewOffset": {
+            "SamplePoints": [
+                {
+                    "PitchAngle": 0,
+                    "ViewOffset": { "X": 0, "Y": 0, "Z": 0 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 }
+                },
+                {
+                    "PitchAngle": -90,
+                    "ViewOffset": { "X": 0, "Y": 0, "Z": 20 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 }
+                },
+                {
+                    "PitchAngle": 90,
+                    "ViewOffset": { "X": 0, "Y": 0, "Z": 0 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 }
+                }
+            ]
+        },
+        "AimedObjectConfig": {
+            "CameraOffset": { "X": 10, "Y": 10, "Z": -15 },
+            "ObjectType": "EAimedObjectType::HighlyAnimated"
+        },
+        "FirstPersonUpdateFunctions": [
+            "Inherit3PAnimationUpdateFunction_0",
+            "ThirdPersonToFirstPersonUpdateFunction_0",
+            "Inherit3PAnimationUpdateFunction_4",
+            "AdjustBodyUpdateFunction_0",
+            "AdjustAimedObjectUpdateFunction_0",
+            "IKHandsUpdateFunction_0"
+        ]
+    },
+    "updateFunctionProperties": {
+        "AdjustAimedObjectUpdateFunction_0": {
+            "Rotation": { "Pitch": -20, "Yaw": 0, "Roll": -10 },
+            "Translation": { "X": 10, "Y": -10, "Z": 0 }
+        },
+        "AdjustBodyUpdateFunction_0": {
+            "Rotation": { "Pitch": 150, "Yaw": 0, "Roll": 0 }
+        },
+        "IKHandsUpdateFunction_0": {
+            "LeftShoulderCameraSpaceOffset": { "X": -30, "Y": -20, "Z": -30 },
+            "RightShoulderCameraSpaceOffset": { "X": -30, "Y": 20, "Z": 0 }
+        }
+    },
+    "pickaxeBinding": {
+        "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+        "CameraBase1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "bindingSource": "Athena_PlayerCameraModeMelee.json"
+    },
+    "runtimeStatus": "Source-only. The pickaxe CDO references this CameraBase1PClass, but the condition that activates it, native update-function semantics, transitions, pawn visibility, and rendered first-person result are not exposed by the property snapshot."
+}
