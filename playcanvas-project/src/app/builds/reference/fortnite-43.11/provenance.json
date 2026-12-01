@@ -179,6 +179,18 @@
                 "The source package SHA-256 is unavailable from FortnitePorting file-info view; the manifest records source paths/container, not a package digest",
                 "Runtime use overrides only these four names; collision response semantics and all non-base variants are not established by this record"
             ]
+        },
+        {
+            "file": "build-mesh-export-audit-43.11.json",
+            "bytes": 3628,
+            "sha256": "ce4d37b61ef0f00880292a24dff81acc7d85db6353012a2082bd72f70c75aace",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "parameters": [
+                "Direct StaticMesh properties, export attempts and local AssetsFolder outputs recorded for the four level-1 wood base pieces",
+                "Export APIs report success, but the available output is .uemodel rather than a version-verified GLB for PlayCanvas; the observations are not integrated as original 43.11 render meshes",
+                "Blender and Unreal export plugins were reported as not running by fortnite_status; rendered mesh parity remains unknown"
+            ]
         }
     ],
     "childManifests": []

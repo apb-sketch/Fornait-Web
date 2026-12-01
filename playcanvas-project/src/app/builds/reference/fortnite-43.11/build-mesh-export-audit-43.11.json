@@ -1,0 +1,89 @@
+{
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourcePlatform": "WindowsClient",
+  "auditMethod": "FortnitePorting MCP asset search, direct StaticMesh BodySetup property views, fortnite_export_asset/assets_folder, fortnite_export_file/assets_folder, fortnite_status; then local file inventory and SHA-256.",
+  "targetAssets": [
+    "PBW_W1_Floor",
+    "PBW_W1_RoofC",
+    "PBW_W1_StairW",
+    "PBW_W1_Solid"
+  ],
+  "sourcePackages": {
+    "container": "pakchunk0-WindowsClient.utoc",
+    "paths": [
+      "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+      "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+      "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+      "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset"
+    ],
+    "propertyViews": "Direct fortnite_get_asset_properties calls returned the current BodySetup collision hulls for all four packages; see build-piece-collisions.json."
+  },
+  "attempts": [
+    {
+      "tool": "fortnite_search_assets",
+      "query": "PBW_W1_Floor",
+      "results": 0
+    },
+    {
+      "tool": "fortnite_export_asset",
+      "target": "assets_folder",
+      "assets": [
+        "Floor",
+        "RoofC",
+        "StairW",
+        "Solid"
+      ],
+      "reportedResult": "success:true, exportType:Mesh"
+    },
+    {
+      "tool": "fortnite_export_file",
+      "target": "assets_folder",
+      "asset": "Floor",
+      "reportedResult": "success:true, unrealClass:StaticMesh, exportType:Mesh"
+    },
+    {
+      "tool": "fortnite_status",
+      "exportTargets": {
+        "blender": "pluginRunning:false",
+        "unreal": "pluginRunning:false",
+        "assetsFolder": "available"
+      }
+    }
+  ],
+  "localAssetFolder": {
+    "path": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Packages/PBW/Wood/L1",
+    "observation": "The files present use .uemodel, not the GLB format consumed by this PlayCanvas project. Export attempts did not provide a versioned GLB that can be compared and integrated. Existing files are recorded as local observations only, not as confirmed 43.11 exports.",
+    "files": [
+      {
+        "name": "PBW_W1_Floor.uemodel",
+        "bytes": 71273,
+        "sha256": "03239e6aefbdfdcfcb4cf54bce4253971eb7845a78bf1ed36bbd0896f9283e30",
+        "lastWriteTimeUtc": "2026-11-21T21:37:20.213Z"
+      },
+      {
+        "name": "PBW_W1_RoofC.uemodel",
+        "bytes": 106613,
+        "sha256": "5c04cae17e6f8ea8537935085ae0d50a52dae7585f8c6ee7fb76fa9368790af9",
+        "lastWriteTimeUtc": "2026-12-01T06:40:34.288Z"
+      },
+      {
+        "name": "PBW_W1_StairW.uemodel",
+        "bytes": 80892,
+        "sha256": "7d25e654d6e1e50902564f5a033e8ca9e05bb43c16234904c78b5e276f8e595b",
+        "lastWriteTimeUtc": "2026-11-21T21:37:20.809Z"
+      },
+      {
+        "name": "PBW_W1_Solid.uemodel",
+        "bytes": 136688,
+        "sha256": "f41e7fd3f730b7bfbc0cc4301f11c7e342057209017cfea7bd25ea698a08b892",
+        "lastWriteTimeUtc": "2026-11-21T21:37:20.661Z"
+      }
+    ]
+  },
+  "conclusions": [
+    "Do not replace the local 43.10 GLBs from these unversioned .uemodel observations.",
+    "The 43.11 collision hulls for the four base pieces are independently source-backed and integrated in build-piece-collisions.json.",
+    "Render-mesh parity remains unknown; this audit does not claim the 43.11 visual meshes differ or match."
+  ],
+  "nextUsefulAction": "Obtain a fresh 43.11 mesh export in a format usable by PlayCanvas or a verifiable converter; separately resolve the player placement grid through an exposed source callsite or native behavior."
+}
