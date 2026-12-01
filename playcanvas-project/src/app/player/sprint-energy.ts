@@ -38,7 +38,9 @@ export function createSprintEnergy() {
         const sprintTime = energy > 0 ? Math.min(dt, timeUntilFallCancel, timeUntilEnergyDepletion) : 0;
         if (airborne) timeAirborne += sprintTime;
         if (!energyUsePaused) energy = Math.max(0, energy - sprintTime * config.costPerSecond);
-        if (sprintTime > 0 || jumped) rechargeDelay = config.rechargeDelaySeconds;
+        if ((sprintTime > 0 && !energyUsePaused) || jumped) {
+            rechargeDelay = config.rechargeDelaySeconds;
+        }
         depleted = energy <= 0;
         active = !depleted && (!airborne || timeAirborne < config.fallingGraceSeconds);
         if (energyUsePaused) {

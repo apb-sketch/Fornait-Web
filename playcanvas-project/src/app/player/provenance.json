@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "sprint-energy.ts",
-            "bytes": 2094,
-            "sha256": "35d2f17fa59262c5798c74093508573ffb84f1b16a599afa8fa155f53302ca94",
+            "bytes": 2140,
+            "sha256": "94472dde838b6d2105d100dce29ee1b0e9b10bbeae281d54a34bcec09d940e99",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Local energy depletion, recharge, jump cost and airborne sprint grace using Battle Royale Build curves.",
