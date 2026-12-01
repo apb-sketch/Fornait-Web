@@ -1146,6 +1146,58 @@
         "Preserves the earlier 67,500-byte partial property response, which ends inside ReferenceSkeleton data and is not valid complete JSON.",
         "Superseded for interpretation by the complete direct ShoneStays Skeleton object response in reference/shonestays-skeleton-object-query-43.11.json; retained as historical evidence, not a complete record."
       ]
+    },
+    {
+      "file": "reference/sprint-default-properties-43.11.json",
+      "bytes": 10704,
+      "sha256": "fb774dbc5a0f7c92822ccae4a921d6b00a702a0c108c9796f319ceaa3dfbeddc",
+      "status": "source_evidence_only_complete_property_response",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties; complete 9,132-character AnimSequence response"
+      },
+      "parameters": [
+        "Persists the original Sprint_Default sequence properties, 0.46666667-second duration, MPR_SK_M_MALE_Base_Skeleton retarget source, 15 compressed frames, authored foot-plant markers, and footstep notifies.",
+        "The response identifies Fortnite_M_Avg_Player_Skeleton as its Skeleton; it does not expose a compatible ShoneStays retarget operation or runtime state assignment."
+      ],
+      "sourceFiles": [
+        {
+          "file": "reference/Sprint_Default.43.11.ueanim",
+          "bytes": 18013,
+          "sha256": "5b1b19d3991cc81a27d961a19324ee6c2cf978d8b7322e5bc9090c3eaba17c65",
+          "sourceArchivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.uasset",
+          "container": "pakchunk0-WindowsClient.utoc",
+          "format": "FortnitePorting UEFORMAT UEANIM v10",
+          "sourcePackageSha256": "Not exposed by FortnitePorting."
+        }
+      ]
+    },
+    {
+      "file": "reference/sprint-default-retarget-audit-43.11.json",
+      "bytes": 7525,
+      "sha256": "a0ae57c08d31008131b5a546480d5b296e936ae4d1ff5da5067e4f4124b445d7",
+      "status": "source_evidence_only_retarget_unverified",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting UEFORMAT v10 animation export, original property response, and ShoneStays mesh rig audit"
+      },
+      "parameters": [
+        "The exported animation has 283 named bone tracks; 80 track names overlap the 136-joint ShoneStays mesh. This name overlap does not establish transform-space, bind-pose, or retarget equivalence.",
+        "The animation declares the unavailable MPR_SK_M_MALE_Base_Skeleton retarget source and has no reference pose path in its UEFORMAT export; no runtime sprint clip is activated."
+      ]
+    },
+    {
+      "file": "reference/female-sprint-search-43.11.json",
+      "bytes": 1780,
+      "sha256": "cb39adb138f4de5470f85abdb7e25f4fa0a7a86a6f6db2ad254b8f1166b09f8f",
+      "status": "source_evidence_only_vfs_search",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_files"
+      },
+      "parameters": [
+        "The direct Female/Sprint folder search returned four weapon-specific sprint sequences and no unarmed Sprint_Default in that queried folder; this does not establish that no compatible female clip exists elsewhere."
+      ]
     }
   ],
   "childManifests": [],
