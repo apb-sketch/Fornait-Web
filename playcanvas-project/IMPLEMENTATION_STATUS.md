@@ -68,3 +68,4 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 ## Verificación acumulada
 
 Para los últimos registros de evidencia se comprobaron JSON, hashes de PNG/JSON, formato Prettier y `git diff --check`. Esto no sustituye la validación visual y funcional completa de las fases.
+- Inspección en Helium de la app Vite local: el árbol de accesibilidad reporta Escudo=100 y Vida=100; la captura muestra HUD y quickbar en Player POV de tercera persona, pero no una mira central. Verifica el snapshot y el render locales, no la equivalencia completa con Fortnite; FOV 80° horizontal sigue respaldado por el CDO 43.11 y la semántica horizontal de PlayCanvas. La mira queda bloqueada según `src/app/HUD/reference/reticle-source-audit-43.11.json` porque faltan enlace, tamaño pintado, escala DPI y estado de visibilidad originales.
