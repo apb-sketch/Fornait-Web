@@ -57,7 +57,7 @@
                 "BuildingEditReset": "RightMouseButton"
             },
             "preferredQuickbarSlotsReference": "../HUD/reference/fortnite-build-item-icons-43.11.json#assets",
-            "scope": "The input defaults and preferred slot values are Windows 43.11 source evidence. Player placement grid behavior remains unverified for Windows 43.11 and still uses a historical Android value in the local placement calculation."
+            "scope": "A local comparison against the recorded ConfigKBM_Athena section confirms the primary defaults implemented in keys/defaults.ts match their source keys. The local single-key Bindings model does not expose the secondary ThumbMouseButton2 alias for HotbarKeyF1 or ThumbMouseButton alias for HotbarKeyF3. Source Crouch=LeftControl and RotatePrimitiveClockwise=R are not implemented. Windows 43.11 player placement grid behavior remains unverified; runtime placement is disabled until it is verified."
         },
         "androidBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
         "windowsBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
