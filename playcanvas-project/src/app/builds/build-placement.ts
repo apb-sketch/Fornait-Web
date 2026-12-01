@@ -5,13 +5,17 @@ import { bindings } from '../mechanics/keys/defaults';
 
 import type { BuildCollisions } from './build-collisions';
 import type { EditInput } from './edit-mode/edit-input';
-import { extendedBuildResearch } from './reference/provenance.json';
 
 export const baseBuildMesh = { wall: 'Solid', ramp: 'StairW', cone: 'RoofC', floor: 'Floor' } as const;
 export type BuildKind = keyof typeof baseBuildMesh;
 
-const [width, depth, levelHeight] = extendedBuildResearch.androidPieceGrid.stepCmXyz.map((cm) => cm / 100);
+const targetBuild = '++Fortnite+Release-43.11-CL-60803671-Windows';
 const buildKinds = Object.keys(baseBuildMesh) as BuildKind[];
+
+export type VerifiedBuildGrid = {
+    sourceBuild: string;
+    stepCmXyz: readonly [number, number, number];
+};
 
 export function enableBuildPlacement(
     app: AppBase,
@@ -21,8 +25,13 @@ export function enableBuildPlacement(
     collisions: BuildCollisions,
     input: EditInput,
     createEditor: (kind: BuildKind, root: Entity) => void,
-    enterBuildMode: () => void
+    enterBuildMode: () => void,
+    grid: VerifiedBuildGrid | undefined
 ) {
+    if (!grid || grid.sourceBuild !== targetBuild || grid.stepCmXyz.some((step) => !Number.isFinite(step) || step <= 0))
+        return;
+    const [width, depth, levelHeight] = grid.stepCmXyz.map((cm) => cm / 100);
+
     const canvas = app.graphicsDevice.canvas;
     const structures = new Entity('player-builds');
     app.root.addChild(structures);

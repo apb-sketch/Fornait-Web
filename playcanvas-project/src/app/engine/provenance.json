@@ -20,8 +20,8 @@
         },
         {
             "file": "build-gallery.ts",
-            "bytes": 26546,
-            "sha256": "aefd09f35e9257fec807c47abe4238028332246d0ac0b9a9e3351eeb45d71b80",
+            "bytes": 26669,
+            "sha256": "31a4c4a4346569244319b289f469b6886b314a604b76db64b9ba35d562926fde",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Display-only presentation and placement of verified builds/wood/PBW_W1_*.glb exports",
@@ -31,7 +31,8 @@
                 "Compiled FortnitePorting package query: BlueprintTest1 and T_PBW_W1_D omit SRGB and CUE4Parse defaults to true. T_PBW_W1_N serializes SRGB=false and TC_Normalmap.",
                 "Supplies the existing Windows mesh and texture exports to the Android layout and pulse study.",
                 "Editable wall on the left uses existing wood and tile assets. A gallery-only ambient metal contribution uses the existing ambient light for metallic texels when a reflection environment is absent.",
-                "The local gallery/evidence guide is hidden in Player POV and remains available in free-camera mode."
+                "The local gallery/evidence guide is hidden in Player POV and remains available in free-camera mode.",
+                "Player build-placement grid is not supplied until Windows 43.11 player-placement dimensions are verified from original source evidence."
             ],
             "currentViewerBehavior": "Editable gallery examples and Player POV placements reuse the same wood, edit assets, and editor factories. Display-only samples retain their source collision wires. The local guide does not overlay Player POV."
         },

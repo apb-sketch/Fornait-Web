@@ -19,14 +19,13 @@
         },
         {
             "file": "build-placement.ts",
-            "bytes": 4728,
-            "sha256": "879e477059dce9df2166ae4d05aeac40908f7ea0fa98e5f5ebf842d6e8401411",
+            "bytes": 4989,
+            "sha256": "3c7f3b1a7fb91bdcbc1280adcb2dba538f03005f71fcd3f9878a487dbe533a78",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Windows 43.11 Z/X/C/V build-slot selection and left-button BuildConfirm input; the selected piece is placed only on confirm.",
-                "Source grid of 512 × 512 × 384 cm from reference/provenance.json#extendedBuildResearch/androidPieceGrid",
-                "Wall at a cell edge. Horizontal GLBs use the source leading-edge asset pivot and half-tile center offset.",
-                "Local placement uses the camera aim and a reach of two tiles from the pawn. One wall per shared edge, one floor per tile and level, and a shared ramp/cone slot. Placement rejects a hull intersecting the pawn capsule."
+                "Runtime accepts a verified Windows 43.11 sourceBuild and stepCmXyz tuple. No grid is supplied because the original player-placement step is not exposed by available source evidence; the module returns before registering controls or creating structures.",
+                "The 512 × 512 × 384 cm grid from Android 43.10 is not used as a Windows 43.11 placement value.",
+                "Placement rules and asset pivots remain unverified for Windows 43.11 and are not activated in runtime."
             ]
         }
     ],

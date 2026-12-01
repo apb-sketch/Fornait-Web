@@ -535,6 +535,7 @@ export async function createBuildGallery(
         wall.setLocalPosition(-projectGallery.blueTileX * 1.5, 0, firstRowZ - projectGallery.rowSpacing / 2);
         gallery.addChild(wall);
         createEditor('wall', wall);
+        // Windows 43.11 player-placement dimensions are unavailable; keep the runtime gate closed.
         enableBuildPlacement(
             app,
             camera,
@@ -543,7 +544,8 @@ export async function createBuildGallery(
             collisions,
             input,
             createEditor,
-            equipment.enterBuildMode
+            equipment.enterBuildMode,
+            undefined
         );
         guide.ready(models.length);
     } catch (error) {
