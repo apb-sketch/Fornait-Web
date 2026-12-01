@@ -505,6 +505,23 @@
                 "HUD.Athena.HideOnBus", "Athena.HideForCapture", "HUD.Athena.HideForGadget", "HUD.Athena.Hide.WithInventory", "HUD.Athena.Hide.WithRCPawn", "HUD.Athena.HideForAbility", "HUD.Event.HideForSpecialEvent", "Athena.Creative.HideForLoading", "HUD.Hide.WhileLoading", "HUD.Athena.HideForPostGame", "HUD.Athena.HideforRadial", "HUD.Athena.HideforVehicle", "HUD.Athena.Hide.WithMap", "Athena.Creative.HUDController.HidePlayerInventory", "HUD.Hide.CreativeJoiningLobby"
             ]
         },
+        "tileImageWidget": {
+            "sourcePackage": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarSlot_Primary.uasset",
+            "widgetObject": "Image_TileImage",
+            "brush": {
+                "imageType": "ESlateBrushImageType::FullColor",
+                "resourceObject": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_UI_QuickBarItemCard_WithVariant.M_UI_QuickBarItemCard_WithVariant",
+                "explicitImageSize": "not serialized in the exposed Image_TileImage brush properties"
+            },
+            "overlaySlot": "Overlay_TileContents.OverlaySlot_7",
+            "containingSizeBox": {
+                "object": "SizeBox_TileContents",
+                "width": 95.0,
+                "height": 110.0
+            },
+            "queryMethod": "FortnitePorting fortnite_get_asset_properties on WBP_BRGameUI_QuickbarSlot_Primary_C; exact Image_TileImage property block inspected",
+            "runtimeIntegrationBoundary": "The four building item definitions assign Icon and InactiveIcon textures, but the quickbar tile renders through M_UI_QuickBarItemCard_WithVariant. Its material graph/item binding and effective image scale are not exposed by the available source export. Do not replace the card with a directly stretched PNG or claim equivalent rendering until that relationship is verified."
+        },
         "slotBase": {
             "itemDisplayStyle": "ItemDisplayStyle::NewEnumerator3",
             "isAthenaQuickbar": true,
