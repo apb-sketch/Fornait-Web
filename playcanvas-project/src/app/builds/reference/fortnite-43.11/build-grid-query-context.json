@@ -37,6 +37,24 @@
             "fileResults": 0
         }
     ],
+    "followUpMcpQueries": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "functionSearches": [
+            { "tool": "fortnite_search_assets", "query": "SnapToFortBuildingGrid", "results": 0 },
+            { "tool": "fortnite_search_files", "query": "SnapToFortBuildingGrid", "extensions": ".uasset", "results": 0 }
+        ],
+        "nativePropertyQueries": [
+            { "tool": "fortnite_get_asset_properties", "path": "/Script/FortniteGame.FortKismetLibrary", "result": "Asset could not be loaded." },
+            { "tool": "fortnite_get_asset_properties", "path": "/Script/FortniteGame.BuildingWall", "result": "Asset could not be loaded." }
+        ],
+        "playerBuildingActorDefaults": [
+            { "file": "PBWA_W1_Solid.properties.json", "superClass": "BuildingWall", "bIsPlayerBuildable": true, "serializedSnapGridFields": [] },
+            { "file": "PBWA_W1_Floor.properties.json", "superClass": "BuildingFloor", "bIsPlayerBuildable": true, "serializedSnapGridFields": [] },
+            { "file": "PBWA_W1_StairW.properties.json", "superClass": "BuildingStairs", "bIsPlayerBuildable": true, "serializedSnapGridFields": [] },
+            { "file": "PBWA_W1_RoofC.properties.json", "superClass": "BuildingRoof", "bIsPlayerBuildable": true, "serializedSnapGridFields": [] }
+        ],
+        "scope": "The four original player-build actor CDO snapshots and native-property queries do not expose the Windows 43.11 grid sizes or SnapToFortBuildingGrid body. The Android 43.10 step remains unsuitable as a 43.11 player-placement value."
+    },
     "scope": "This is an AI Environment Query context, not a player build-placement Blueprint. The property snapshot exposes the call's local return variable but not the Blueprint graph, native function body, input grid pitch, axis transforms, or player placement call site. It does not establish a 43.11 player build step.",
     "runtimeStatus": "Source evidence only. Do not substitute this AI query for the verified player-placement system or infer a grid spacing from its name."
 }
