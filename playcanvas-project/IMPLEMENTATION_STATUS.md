@@ -29,6 +29,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 - Las cuatro definiciones de construcción 43.11 asignan iconos activos/inactivos y slots 0–3. Los PNG exportados y excluidos de Git están en `src/app/HUD/reference/local-fortnite-43.11/`; sus hashes derivados están en el manifiesto HUD.
 - Los iconos de construcción no se conectan todavía al quickbar local: sus asignaciones de icono/slot son conocidas, pero el tamaño/escala efectivos del widget en Free Build no aparecen en los snapshots disponibles. Las texturas se mantienen locales.
 - Los actores 43.11 enlazan cuatro sistemas de partículas `P_PBW_W_Sparkle_*`. Sus emisores, LODs, materiales, módulos y dependencias de textura están registrados en `src/app/builds/reference/fortnite-43.11/build-sparkle-source.json`. El efecto sigue siendo sólo evidencia.
+- Inspección en localhost, 2026-12-01, con el selector POV activo: la cámara sigue al personaje en tercera persona y el HUD local muestra vida 100, escudo 0, quickbar con casillas locales y una guía de controles propia. La referencia adjunta muestra vida 100 y escudo 100, sin esa guía. Esto verifica el modo POV local, pero confirma que el estado y la composición visibles aún no coinciden con la referencia; el inicio original de escudo sigue sin verificarse.
 - Los límites del HUD, del retículo y de la cuadrícula Windows 43.11 descritos arriba impiden afirmar coincidencia exacta o completar integración fiel todavía.
 
 ## Verificación acumulada
