@@ -1006,7 +1006,7 @@
     },
     {
       "file": "reference/hurdle-mantle-export-43.11.json",
-      "bytes": 1977,
+      "bytes": 1940,
       "sha256": "b57df31d7cb7bf908ae6df960ef2d1dae6a1efefbc090c925776fbf696f139a5",
       "status": "source_evidence_only_retarget_unverified",
       "versionEvidence": {
