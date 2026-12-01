@@ -34,7 +34,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 - El MCP contiene CameraSpaceViewOffset.SamplePoints por pitch para Creative y Melee, pero no expone la interpolación nativa; esos puntos siguen sin aplicación runtime.
 - Las llamadas `fortnite_export_asset` y `fortnite_export_file` sobre `Reticle_C`/`Reticle.uasset` devolvieron `success: true` y `exportType: Mesh`, pese a que la segunda identifica la clase Unreal como `WidgetBlueprintGeneratedClass`; no apareció ningún archivo nuevo en la carpeta Assets. No proporcionan el layout del widget y no desbloquean la mira.
 - `ExtensionSlot_Reticle` 43.11 hereda `FortReticleExtensionContainer` y recibe `UserWidget` mediante eventos dinámicos que agregan contenido al `Overlay` `Content`; su paquete no asigna el widget concreto ni muestra su tamaño o transform.
-- La auditoría de los 53 objetos de `B_Athena_Pickaxe_Generic.uasset` confirma `ReticleImage`, `AutoFireReticleImage` y `MuzzleBlockedReticleImage`, pero no una clase de widget ni funciones Blueprint con lógica de retícula; el enlace que falta está en el comportamiento nativo de Fortnite.
+- La auditoría de los 53 objetos de `B_Athena_Pickaxe_Generic.uasset` confirma `ReticleImage`, `AutoFireReticleImage` y `MuzzleBlockedReticleImage`, pero no una clase de widget ni funciones Blueprint con lógica de retícula; el consumidor del `ReticleImage` debe trazarse en el contenedor/base UI o en otro paquete.
 - Los límites del HUD, del retículo y de la cuadrícula Windows 43.11 descritos arriba impiden afirmar coincidencia exacta o completar integración fiel todavía.
 
 ## Verificación acumulada

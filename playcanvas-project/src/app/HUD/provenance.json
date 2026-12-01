@@ -450,7 +450,7 @@
                 },
                 "widgetClassPropertyFound": false,
                 "reticleNamedBlueprintFunctionFound": false,
-                "scope": "fortnite_list_package_objects returned no Reticle-named functions or widget-class assignment. Reticle property consumption is outside this Blueprint package and remains a native Fortnite UI behavior."
+                "scope": "fortnite_list_package_objects returned no Reticle-named functions or widget-class assignment. This package does not expose the ReticleImage consumer; its relationship must be traced in the Fortnite UI container/base class or another package."
             },
             "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
         },
