@@ -130,6 +130,19 @@
             "parameters": [
                 "Keeps local FortnitePorting texture derivatives out of GitHub; the reported project permission is localhost only."
             ]
+        },
+        {
+            "file": "build-grid-query-context.json",
+            "bytes": 2159,
+            "sha256": "988c6ff7f8a3c8d1d1d6a2732caf0c65bc961d1050eae1d88ce67e93b9bf2a89",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "archivePath": "FortniteGame/Content/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
+            "container": "pakchunk40-WindowsClient.utoc",
+            "parameters": [
+                "AI query context calls SnapToFortBuildingGrid for a single location.",
+                "Does not establish the player build-placement grid pitch or algorithm."
+            ]
         }
     ],
     "childManifests": []

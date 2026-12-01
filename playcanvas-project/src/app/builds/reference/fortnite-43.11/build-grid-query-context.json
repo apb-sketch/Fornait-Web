@@ -1,0 +1,42 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "sourceMethod": "FortnitePorting asset search, package object listing, get_asset_properties, and get_file_info",
+    "sourceAsset": {
+        "objectPath": "/Game/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter_C",
+        "archivePath": "FortniteGame/Content/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
+        "container": "pakchunk40-WindowsClient.utoc",
+        "superClass": "/Script/AIModule.EnvQueryContext_BlueprintBase",
+        "originalPackageHash": "unavailable from FortnitePorting file info"
+    },
+    "function": {
+        "name": "ProvideSingleLocation",
+        "parameters": ["QuerierObject: Object", "QuerierActor: Actor", "ResultingLocation: Vector (out)"],
+        "locals": [
+            "CallFunc_K2_GetActorLocation_ReturnValue: Vector",
+            "CallFunc_IsValid_ReturnValue: Boolean",
+            "CallFunc_SnapToFortBuildingGrid_ReturnValue: Vector"
+        ],
+        "evidence": "The compiled Blueprint function declares a local for the return value of SnapToFortBuildingGrid and provides a single location."
+    },
+    "searches": [
+        {
+            "query": "SnappedToBuildingGrid",
+            "assetResults": 1,
+            "fileResults": 1
+        },
+        {
+            "query": "FortBuildingGrid",
+            "assetResults": 0
+        },
+        {
+            "query": "BuildGrid",
+            "fileResults": 0
+        },
+        {
+            "query": "GridSublevel",
+            "fileResults": 0
+        }
+    ],
+    "scope": "This is an AI Environment Query context, not a player build-placement Blueprint. The property snapshot exposes the call's local return variable but not the Blueprint graph, native function body, input grid pitch, axis transforms, or player placement call site. It does not establish a 43.11 player build step.",
+    "runtimeStatus": "Source evidence only. Do not substitute this AI query for the verified player-placement system or infer a grid spacing from its name."
+}
