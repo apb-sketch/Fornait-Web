@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": {
+    "packagePath": "FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.M_UI_SkewBox",
+    "sourcePackageHash": "Not exposed by FortnitePorting."
+  },
+  "persistedQueries": {
+    "materialInstance": "reference/creative-quickbar-backplate-properties-43.11.json",
+    "parentPropertiesAndExports": "reference/creative-quickbar-skewbox-parent-properties-43.11.json",
+    "rejectedObjectSuffixProbe": "reference/creative-quickbar-skewbox-parent-audit-43.11.json"
+  },
+  "findings": {
+    "parentMaterial": "Material; MD_UI; BLEND_TranslucentGreyTransmittance; StateId 7079F46E-4D2DFBBA-1A3E8FB7-83974AC7.",
+    "instance": "M_UI_Creative_SkewBox_QuickBarBackplate uses M_UI_SkewBox and has 11 scalar parameters, Color1/Color2 vectors, GradientAlpha enabled, and no texture values.",
+    "parentProperties": "Cached parameter names and function dependencies are returned, but no material-expression list or graph connections are exposed; LoadedMaterialResources is empty and PropertyConnectedMask is 3.",
+    "export": {
+      "target": "AssetsFolder",
+      "objectExport": "success",
+      "fileExport": "success",
+      "outputInspection": "Recursive scan of C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets returned no filename matching SkewBox."
+    }
+  },
+  "integrationStatus": "Source properties are archived; no renderable material derivative or expression graph was produced. Do not reproduce the quickbar panel by guessing from parameter names.",
+  "nextRequiredEvidence": [
+    "A renderable FortnitePorting material derivative or the original M_UI_SkewBox expression graph and dependencies.",
+    "The effective parent/instance output for the CreativeQuickbarHUD backplate as used at runtime."
+  ]
+}

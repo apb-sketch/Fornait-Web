@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "parentMaterialObjectPath": "/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.0",
+  "queriedAtUtc": "2026-12-01",
+  "mcp": {
+    "properties": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.0\"\r\n}"
+        }
+      ]
+    },
+    "export": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.0\"\r\n}"
+        }
+      ]
+    },
+    "asset": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.0\"\r\n}"
+        }
+      ]
+    }
+  }
+}

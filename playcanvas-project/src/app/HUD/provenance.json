@@ -564,11 +564,30 @@
         },
         {
           "file": "reference/creative-quickbar-skewbox-parent-properties-43.11.json",
-          "bytes": 23189,
-          "sha256": "a585fe0b476c609176fad79fa1e308ff8872ad0acada100596e192df7d1ac5ec",
+          "bytes": 22823,
+          "sha256": "aa086ce7c2b5260385647cb2adc9904e6f2fd4183abb67989ce018be343f4b2c",
           "status": "source_evidence_only",
           "parameters": [
-            "43.11 M_UI_SkewBox master parameters/functions saved; FortnitePorting acknowledged material export, but no matching or expected-directory file was created locally, so the render graph cannot be reproduced."
+            "Correct Windows 43.11 VFS parent package path and raw property/export responses are saved. The parent is MD_UI/translucent; cached parameters and function dependencies are present, but no material-expression list or graph connections are exposed. Both export APIs report success without a matching AssetsFolder artifact."
+          ]
+        }
+        ,
+        {
+          "file": "reference/creative-quickbar-skewbox-parent-audit-43.11.json",
+          "bytes": 1035,
+          "sha256": "839763aa70a472e720fe02c6e29ab6f45013e5965e5d68190f330af46f411701",
+          "status": "source_evidence_only_failed_object_suffix_probe",
+          "parameters": [
+            "Records that the first properties, object, and export queries failed when the parent object path was copied with a .0 suffix from the instance reference. The corrected package path was queried and is preserved separately."
+          ]
+        },
+        {
+          "file": "reference/creative-quickbar-skewbox-parent-resolution-43.11.json",
+          "bytes": 1998,
+          "sha256": "6d63c28a885e1683f874e2c28b1e6be7d58ee5afdc05bde23e9b583ace0fa0c6",
+          "status": "source_evidence_only_material_graph_unavailable",
+          "parameters": [
+            "Summarizes the corrected parent query, VFS package/container, instance relationship, exact graph/export limitations, empty local artifact scan, and the evidence required before integration."
           ]
         }
 ,
