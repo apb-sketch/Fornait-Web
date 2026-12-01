@@ -197,6 +197,23 @@
         "container": "pakchunk35-WindowsClient.utoc",
         "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.WBP_BRGameUI_SprintMeter_C",
         "packageObjectCount": 146,
+        "packageObjectInspection": {
+            "method": "FortnitePorting MCP fortnite_list_package_objects",
+            "relevantFunctionObjects": [
+                "BindToTacticalSprintComponent",
+                "HideSprintMeter",
+                "OnCurrentEnergyChanged",
+                "OnEnergyAdded",
+                "OnOvershieldVisibilityChanged",
+                "SetStaminaProgress",
+                "ShowSprintMeter",
+                "UpdateVisibilityFromState"
+            ],
+            "widgetObjects": ["Image_SprintIcon", "Image_StaminaBar", "Image_StaminaBar_Glow", "InfiniteStamina"],
+            "animationObjects": ["Anim_Intro_CenterScreenVersion", "AnimFullBar", "AnimInfiniteStamina", "AnimIntro", "AnimLow"],
+            "functionBodiesAvailable": false,
+            "interpretationLimit": "These object and function names do not establish visibility triggers, animation timing, energy-to-Progress binding, or shader behavior."
+        },
         "widgets": {
             "Image_StaminaBar": {
                 "material": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar",
@@ -220,6 +237,8 @@
         },
         "materialGraphAvailability": {
             "M_UI_StaminaBar": {
+      "unrealClass": "Material",
+      "exportType": "Material",
                 "originalPackage": {
                     "localEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset",
                     "bytes": 22563,
@@ -227,9 +246,46 @@
                     "matchesSourceEntry": true,
                     "verificationRecord": "local-uasset-verification-43.11.json#results[M_UI_StaminaBar]"
                 },
+      "materialPropertyMetadata": {
+        "StateId": "4D4012E0-4BCECE73-62A30E9D-DD758393",
+        "bCanMaskedBeAssumedOpaque": true,
+        "PixelDepthOffsetMode": "EPixelDepthOffsetMode::PDOM_Legacy",
+        "bIncludedInBaseGame": true,
+        "referencedDefaultTextures": [null, "/Engine/EngineResources/SlatePost0_RT.SlatePost0_RT"]
+      },
                 "materialDomain": "EMaterialDomain::MD_UI",
                 "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
                 "parameterInfoAvailable": true,
+          "cachedExpressionData": {
+            "source": "FortnitePorting MCP fortnite_get_asset_properties; Material.CachedExpressionData",
+            "runtimeEntryParameterInfoSets": [
+              ["FillOpacity", "MarkerWidth", "MarkerAngle", "DeltaProgress", "MarkerSmoothing", "BarPadding", "Progress", "DeltaShadowOpacity", "FillTranslucency", "HighlightProgress", "BackgroundOpacity", "ProgressFill_DropShadowSize", "MarkerShadowAmount", "Fill_ColorWhiteMix", "GlowSmoothing", "GlowThreshold", "GlowCornerRoundess", "GlowOpacity"],
+              ["DeltaColor", "HighlightColor", "Source"],
+              [],
+              ["SlatePost1", "SlatePost0"],
+              [],
+              [],
+              [],
+              [],
+              ["IsGlow"],
+              ["White"],
+              []
+            ],
+            "scalarValues": [1.0, 0.02, 0.0125, 0.0, 0.0, 0.6, 0.1, 1.0, 0.0, 0.75, 0.25, 0.125, 0.25, 0.5, -0.25, 0.5, 0.5, 0.5],
+            "vectorValues": [
+              {"name": "DeltaColor", "R": 0.93011117, "G": 0.086500466, "B": 0.018500218, "A": 1.0, "hex": "F75325"},
+              {"name": "HighlightColor", "R": 0.187821, "G": 0.64448, "B": 0.014444, "A": 1.0, "hex": "78D220"},
+              {"name": "Source", "R": 0.212, "G": 0.212, "B": 0.212, "A": 1.0, "hex": "7F7F7F"}
+            ],
+            "staticSwitchValues": [false],
+            "dynamicSwitchValues": [false],
+            "textureValues": [
+              "/Engine/EngineResources/SlatePost1_RT.SlatePost1_RT",
+              "/Engine/EngineResources/SlatePost0_RT.SlatePost0_RT"
+            ],
+            "parameterCollectionValues": ["/BattleRoyaleGameUI/Shared/MPC_BRGameUI.MPC_BRGameUI"],
+            "scope": "These are serialized cached parameter metadata and default arrays. The parameter-to-render behavior, dynamic runtime values, and expression graph were not exposed."
+          },
                 "expressionGraphAvailable": false,
                 "assetsFolderExport": {
                     "reportedSuccess": true,

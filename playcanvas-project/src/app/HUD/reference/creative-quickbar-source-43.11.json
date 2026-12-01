@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-    "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, and fortnite_get_asset_properties",
+    "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, fortnite_list_package_objects, and fortnite_get_asset_properties",
     "packages": {
         "hud": {
             "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/CreativeQuickbarHUD.uasset",
@@ -60,6 +60,51 @@
         "materials": {
             "backplate": "/FortniteCoreUI/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate",
             "prompt": "/FortniteCoreUI/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarPrompt"
+        },
+        "packageObjectInspection": {
+            "method": "FortnitePorting MCP fortnite_get_asset_properties",
+            "primaryObjectCount": 95,
+            "hudObjectCount": 16,
+            "slots": [
+                {
+                    "name": "QuickbarSlot1",
+                    "class": "AthenaQuickBarSlot_C",
+                    "quickBarType": "EFortQuickBars::Creative",
+                    "defaultVisibility": "ESlateVisibility::Collapsed",
+                    "container": "Overlay_0",
+                    "widgetObjectPath": "/FortniteCoreUI/HUD/CreativeQuickbarPrimary.0"
+                },
+                {
+                    "names": ["QuickbarSlot2", "QuickbarSlot3", "QuickbarSlot4", "QuickbarSlot5", "QuickbarSlot6", "QuickbarSlot7", "QuickbarSlot8", "QuickbarSlot9"],
+                    "class": "CreativeQuickbarSlot_C",
+                    "slotIndices": [1, 2, 3, 4, 5, 6, 7, 8],
+                    "defaultVisibility": "ESlateVisibility::Hidden",
+                    "parent": "HorizontalBox_147",
+                    "alignment": ["EHorizontalAlignment::HAlign_Left", "EVerticalAlignment::VAlign_Top"]
+                }
+            ],
+            "creativeSlotsContainer": {
+                "objectPath": "/FortniteCoreUI/HUD/CreativeQuickbarPrimary.33",
+                "parent": "Overlay_Slots",
+                "parentObjectPath": "/FortniteCoreUI/HUD/CreativeQuickbarPrimary.70",
+                "slotNames": ["HorizontalBoxSlot_21", "HorizontalBoxSlot_22", "HorizontalBoxSlot_23", "HorizontalBoxSlot_24", "HorizontalBoxSlot_25", "HorizontalBoxSlot_26", "HorizontalBoxSlot_27", "HorizontalBoxSlot_30"],
+                "contentPadding": {"Left": 15, "Right": 15},
+                "backplate": {
+                    "widget": "Backplate",
+                    "alignment": ["EHorizontalAlignment::HAlign_Fill", "EVerticalAlignment::VAlign_Fill"]
+                }
+            },
+            "mainLayoutSlots": [
+                {"parent": "HorizontalBox_Quickbars", "content": "VBox_Slots", "padding": {"Left": 20}, "alignment": ["EHorizontalAlignment::HAlign_Left", "EVerticalAlignment::VAlign_Top"]},
+                {"parent": "HorizontalBox_Quickbars", "content": "Overlay_0", "padding": {"Right": 8}, "alignment": ["EVerticalAlignment::VAlign_Bottom"]},
+                {"parent": "VBox_Slots", "content": "Overlay_1", "padding": {"Bottom": 20}},
+                {"parent": "Overlay_1", "content": "Overlay_Slots"}
+            ],
+            "hudElement": {
+                "tag": "HUD.Quickbar.Creative",
+                "visibilityTags": ["HUD.Athena.HideOnBus", "Athena.HideForCapture", "HUD.Athena.HideForGadget", "HUD.Athena.HideOnSpectate", "HUD.Athena.Hide.WithInventory", "HUD.Athena.Hide.WithRCPawn", "HUD.Quickbar.Combat", "Athena.Creative.HideForLoading", "HUD.Hide.WhileLoading"]
+            },
+            "unavailable": "The property view identifies the SetQuickbarSizes and SetupBarVisibility functions but does not expose their bodies; the effective slot dimensions and visibility transitions remain unknown."
         }
     },
     "sourceFindings": {
@@ -70,6 +115,42 @@
             "OnQuickbarContentsChanged",
             "OnQuickBarSlotFocusChanged_Bind"
         ],
+        "primaryWidgetFunctions": [
+            "IsHealthbarHidden",
+            "SetPhonePosition",
+            "HandleCtaFailsafeTimer",
+            "InitTutorialCTA",
+            "UpdateTextMessage",
+            "OnCreativeQuickbarEquippedChanged",
+            "UpdatePhoneClutchTextVisibility",
+            "OnCreativeQuickbarActiveChanged",
+            "OnCreativeQuickbarEnabledChanged",
+            "UpdatePhoneEnabled",
+            "EnablePhoneMode",
+            "HandleKeybindsChanged",
+            "Destruct",
+            "OnQuickBarSlotFocusChanged_Bind",
+            "Event OnCreativeModeEnabledChanged",
+            "Construct",
+            "OnQuickbarContentsChanged",
+            "HandleInputChanged",
+            "OnCreativeSwapPhoneHoldChanged",
+            "ExecuteUbergraph_CreativeQuickbarPrimary"
+        ],
+        "hudWidgetFunctions": [
+            "OnHUDElementVisibilityChanged",
+            "OnInputMethodChanged",
+            "OnCreativeQuickbarEnabledChanged",
+            "OnCreativeModeEnabledChanged",
+            "SetupBarVisibility",
+            "SetQuickbarSizes",
+            "HandleQuickbarSlotFocusSlotChanged",
+            "Construct",
+            "Destruct",
+            "OnMoveToolEquippedChanged",
+            "ExecuteUbergraph_CreativeQuickbarHUD"
+        ],
+        "functionBodiesAvailable": false,
         "queriedExports": "The primary widget export list contains no ScrollBox widget. This does not establish that scrolling or material selection is absent from other widgets, input mappings, or native game code.",
         "materialPicker": "No material-type selector or material list was identified in the queried CreativeQuickbarHUD and CreativeQuickbarPrimary exports. Its owning widget or native behavior remains unknown.",
         "runtimeIntegration": "Evidence only. The local quickbar does not yet reproduce this nine-slot Creative widget. Do not treat the six-slot Battle Royale primary quickbar as the Free Build quickbar."

@@ -4,12 +4,13 @@
     "entries": [
         {
             "file": "reference/creative-quickbar-source-43.11.json",
-            "bytes": 4043,
-            "sha256": "14d4cac52354c5b9ee14d69a314d5cbefc77097ead2310b444dc7ca2a1bbb6c0",
+            "bytes": 8498,
+            "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",
             "status": "source_evidence_only",
             "parameters": [
                 "FortnitePorting MCP inspection of the original Fortnite 43.11 CreativeQuickbarHUD and CreativeQuickbarPrimary widget exports, including nine quickbar slots, slot classes and indices, container hierarchy, Hold to replace prompt, and original backplate material references.",
-                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code; the Free Build quickbar has not been integrated into the local runtime."
+                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code; the Free Build quickbar has not been integrated into the local runtime.",
+                "The latest direct property snapshot records primary and HUD function names, exact serialized slot parent/alignment/padding records, HUD element tags, and the SetQuickbarSizes/SetupBarVisibility names. Function bodies, effective slot dimensions and visibility transitions remain unavailable."
             ]
         },
         {
@@ -76,8 +77,8 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 51962,
-            "sha256": "cef073437ce5efd95f5f63813b1fd04ae12db6e640b3f59151443d10a3aa0d82",
+            "bytes": 55236,
+            "sha256": "01b2d593362ce41936c9541f0425b97726670274359f948155dc1fb7a0eb0447",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
@@ -88,7 +89,8 @@
                 "Direct 43.11 sprint-widget properties record a 208x8 stamina bar, original stamina/glow materials, a 64x64 sprint texture with UMG translation (0,6) and scale 1.5, and collapsed default visibility. The original M_UI_StaminaBar.uasset is local and its 22,563 bytes and SHA-256 match the recorded 43.11 source entry; FortnitePorting exposes no expression graph or local renderable material export, so the current CSS fill is not verified as original-equivalent.",
                 "A direct 43.11 MCP query of MI_UI_StaminaBar_Glow exposes its serialized Progress and glow parameter overrides, IsGlow=true, unlit translucent blend override, parent material, and pakchunk35 path. These are instance defaults, not live dynamic-material values. The package is discoverable in FortnitePorting but is not present locally; AssetsFolder export reported success without a matching artifact.",
                 "Direct queries of MF_SDF_Circle, MF_UI_AntiAliasing, and MF_UI_BooleanOperations expose descriptions and StateIds only. Export of MF_SDF_Circle reported success with exportType None, and no matching local graph artifact exists; these results do not supply the stamina material's shader graph.",
-                "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph."
+                "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph.",
+                "The latest direct M_UI_StaminaBar property snapshot records CachedExpressionData parameter-name sets, scalar/vector default arrays, SlatePost render-target references and MPC_BRGameUI. These serialized values do not expose the material graph or runtime widget binding; SprintMeter function and animation names are documented without inferring their behavior."
             ]
         },
         {
