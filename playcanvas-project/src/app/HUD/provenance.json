@@ -373,6 +373,22 @@
             "slotAlignment": "Fill at each queried overlay slot",
             "scope": "The main HUD source confirms the reticle extension is layered into the screen overlay. It does not reveal the child reticle's own size, centered paint geometry, widget binding, or visibility state for Free Build."
         },
+        "reticleExtensionSlotSource": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
+            "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "nativeParent": "/Script/FortniteUI.FortReticleExtensionContainer",
+            "defaultExtensionSlot": "EUIExtensionSlot::Reticle",
+            "widgetTreeRoot": "Overlay Content",
+            "dynamicWidgetFunctions": [
+                "OnReticleExtensionWidgetCreated(UserWidget)",
+                "OnReticleExtensionWidgetRemoved(UserWidget)",
+                "AddChild(Widget)"
+            ],
+            "sourceFinding": "The HUD's Reticle extension slot is a dynamic container; no child widget or image size is assigned in this package's defaults. The package function signatures show widget creation/removal hooks and overlay insertion but expose no runtime binding, alignment override, or transform.",
+            "evidenceScope": "FortnitePorting get_asset_properties, list_package_objects, and get_file_info; source package identity is recorded, but original uasset bytes and hash were not exposed."
+        },
         "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
         "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
         "verifiedTextureCandidates": [
@@ -425,7 +441,7 @@
             "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
             "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
         },
-        "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, the child center-reticle paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
+        "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, its Reticle extension slot receives child widgets dynamically. The actual Free Build child widget, its ReticleImage binding, paint/layout size, alignment/transform, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
         "ammoIndicatorWidgetQueried": {
             "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
             "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",

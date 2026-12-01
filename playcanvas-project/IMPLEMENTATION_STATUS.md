@@ -33,6 +33,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 - Verificación posterior en POV, viewport 1105×824: los valores DOM y números visibles del escudo y la vida son 100/100 y ambas barras aparecen llenas. Esto verifica el snapshot local; no confirma la configuración de aparición del mapa de Fortnite.
 - El MCP contiene CameraSpaceViewOffset.SamplePoints por pitch para Creative y Melee, pero no expone la interpolación nativa; esos puntos siguen sin aplicación runtime.
 - Las llamadas `fortnite_export_asset` y `fortnite_export_file` sobre `Reticle_C`/`Reticle.uasset` devolvieron `success: true` y `exportType: Mesh`, pese a que la segunda identifica la clase Unreal como `WidgetBlueprintGeneratedClass`; no apareció ningún archivo nuevo en la carpeta Assets. No proporcionan el layout del widget y no desbloquean la mira.
+- `ExtensionSlot_Reticle` 43.11 hereda `FortReticleExtensionContainer` y recibe `UserWidget` mediante eventos dinámicos que agregan contenido al `Overlay` `Content`; su paquete no asigna el widget concreto ni muestra su tamaño o transform.
 - Los límites del HUD, del retículo y de la cuadrícula Windows 43.11 descritos arriba impiden afirmar coincidencia exacta o completar integración fiel todavía.
 
 ## Verificación acumulada
