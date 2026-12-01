@@ -8,17 +8,6 @@
     font-family: 'Local HUD Burbank', sans-serif;
 }
 
-.player-hud-fortnite .player-hud-reticle {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    z-index: 8;
-    width: 58px;
-    height: 54px;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-}
-
 .player-hud-fortnite .player-hud-vitals {
     width: calc(344 * var(--hud-unit));
     margin-bottom: calc(46 * var(--hud-unit));

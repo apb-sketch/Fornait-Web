@@ -45,7 +45,6 @@ export function createPlayerHud(
     ] as const;
     const availableTools = pretests ? tools : tools.slice(0, 1);
     hud.innerHTML = `
-        <img class="player-hud-reticle" alt="" aria-hidden="true" hidden>
         <div class="player-hud-vitals">
             ${rows
                 .map(
@@ -100,8 +99,6 @@ export function createPlayerHud(
         if (energyDisplay.textContent !== rounded) energyDisplay.textContent = rounded;
         if (energyProgress.value !== energy) energyProgress.value = energy;
         const selected = equipment.current();
-        const reticle = hud.querySelector<HTMLImageElement>('.player-hud-reticle')!;
-        reticle.hidden = selected !== 'pickaxe';
         const selectedLabel = slots.find(({ item }) => selected === item)?.label ?? '';
         if (equipped.textContent !== selectedLabel) {
             equipped.textContent = selectedLabel;
