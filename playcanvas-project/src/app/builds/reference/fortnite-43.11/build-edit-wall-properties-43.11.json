@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "retrievedAt": "2026-12-01",
+  "source": "FortnitePorting MCP",
+  "queries": [
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {
+        "path": "FortniteGame/Content/Building/EditModePatterns/Wall/EMP_Wall_Solid.uasset",
+        "limit": 100
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"file\": \"FortniteGame/Content/Building/EditModePatterns/Wall/EMP_Wall_Solid.uasset\",\r\n  \"totalObjects\": 1,\r\n  \"count\": 1,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"EMP_Wall_Solid\",\r\n      \"path\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid.EMP_Wall_Solid\",\r\n      \"unrealClass\": \"BuildingEditModeMetadata_Wall\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid\"\r\n    }\r\n  ]\r\n}"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_get_asset_properties",
+      "arguments": {
+        "path": "/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid.EMP_Wall_Solid",
+        "maxCharacters": 30000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[\r\n  {\r\n    \"Type\": \"BuildingEditModeMetadata_Wall\",\r\n    \"Name\": \"EMP_Wall_Solid\",\r\n    \"Flags\": \"RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted\",\r\n    \"Class\": \"UScriptClass'BuildingEditModeMetadata_Wall'\",\r\n    \"Package\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid\",\r\n    \"Properties\": {\r\n      \"DefaultHotspotConfig\": {\r\n        \"ObjectName\": \"BuildingActorHotSpotConfig'BuildingActorHotSpot_Wall'\",\r\n        \"ObjectPath\": \"/Game/AI/HotSpots/BuildingActorHotSpot_Wall.0\"\r\n      },\r\n      \"ConnectivityCubeData\": {\r\n        \"Front\": [\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Left\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Back\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Right\": [\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Upper\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true\r\n        ],\r\n        \"Lower\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true\r\n        ]\r\n      }\r\n    }\r\n  }\r\n]"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {
+        "path": "FortniteGame/Content/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps.uasset",
+        "limit": 100
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"file\": \"FortniteGame/Content/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps.uasset\",\r\n  \"totalObjects\": 1,\r\n  \"count\": 1,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"EMP_Wall_Solid_NoTraps\",\r\n      \"path\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps.EMP_Wall_Solid_NoTraps\",\r\n      \"unrealClass\": \"BuildingEditModeMetadata_Wall\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps\"\r\n    }\r\n  ]\r\n}"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_get_asset_properties",
+      "arguments": {
+        "path": "/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps.EMP_Wall_Solid_NoTraps",
+        "maxCharacters": 30000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[\r\n  {\r\n    \"Type\": \"BuildingEditModeMetadata_Wall\",\r\n    \"Name\": \"EMP_Wall_Solid_NoTraps\",\r\n    \"Flags\": \"RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted\",\r\n    \"Class\": \"UScriptClass'BuildingEditModeMetadata_Wall'\",\r\n    \"Package\": \"/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid_NoTraps\",\r\n    \"Properties\": {\r\n      \"DefaultHotspotConfig\": {\r\n        \"ObjectName\": \"BuildingActorHotSpotConfig'BuildingActorHotSpot_Wall'\",\r\n        \"ObjectPath\": \"/Game/AI/HotSpots/BuildingActorHotSpot_Wall.0\"\r\n      },\r\n      \"ConnectivityCubeData\": {\r\n        \"Front\": [\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Left\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Back\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Right\": [\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false\r\n        ],\r\n        \"Upper\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true\r\n        ],\r\n        \"Lower\": [\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          false,\r\n          true,\r\n          true,\r\n          true,\r\n          true,\r\n          true\r\n        ]\r\n      }\r\n    }\r\n  }\r\n]"
+          }
+        ]
+      }
+    }
+  ]
+}
