@@ -1,20 +1,19 @@
 import type { ContainerResource, Material, StandardMaterial } from 'playcanvas';
 import { BLEND_NORMAL, Entity, Ray, Vec3 } from 'playcanvas';
 
-import { patterns as floorPatterns } from '../reference/floor-edit-patterns.json';
-import { extendedBuildResearch, rampAndConeEditStudy } from '../reference/provenance.json';
+import { rampAndConeEditStudy } from '../reference/provenance.json';
+import editModePatterns from '../reference/fortnite-43.11/build-edit-mode-patterns-43.11.json';
 import { manualEditWoodPreview } from '../wood/provenance.json';
 
 import { footprintCenterDepth, getEditGridPlacement } from './edit-grid-placement';
 import type { EditInput } from './edit-input';
 
 const roof = rampAndConeEditStudy.cone;
-const conePatterns = Object.entries(extendedBuildResearch.woodVariants.cone).map(
-    ([name, variant]) => [name, variant.tileDataPcAndAndroid] as const
+const conePatterns = Object.entries(editModePatterns.patterns.cone).map(
+    ([name, pattern]) => [name, pattern.tileData] as const
 );
-const floorEditPatterns = Object.entries(floorPatterns).map(
-    ([name, variant]) =>
-        [name, 'TileData' in variant.serializedProperties ? variant.serializedProperties.TileData : []] as const
+const floorEditPatterns = Object.entries(editModePatterns.patterns.floor).map(
+    ([name, pattern]) => [name, 'tileData' in pattern ? pattern.tileData : []] as const
 );
 const pulse = manualEditWoodPreview.Android.nativeActorVisibility.shaderOutput;
 const meanOpacity = (pulse.alphaMinimum + pulse.alphaMaximum) / 2;

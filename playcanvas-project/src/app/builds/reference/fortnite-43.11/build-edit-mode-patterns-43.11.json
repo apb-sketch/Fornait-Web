@@ -1,0 +1,118 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/builds/reference/fortnite-43.11",
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "method": "FortnitePorting property snapshots for BuildingEditModeMetadata assets in the active 43.11 registry, cross-referenced from 43.11 build actor EditModePatternData fields",
+    "sourceLimitations": [
+        "FortnitePorting file info exposes the VFS container but not original .uasset byte length or digest.",
+        "ConnectivityCubeData was present in the queried assets; this runtime snapshot records TileData used for edit patterns, not the 25-cell face connectivity arrays.",
+        "The edit-cell spacing, support algorithm, and transition table are separate behavior questions and are not established by TileData."
+    ],
+    "patterns": {
+        "ramp": {
+            "StairW": {
+                "assetName": "EMP_Stair_StairW",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Stair/EMP_Stair_StairW.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairW.EMP_Stair_StairW",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "tileData": [2, 2, 1, 1],
+                "bSupportNextPieceAssist": true
+            },
+            "StairF": {
+                "assetName": "EMP_Stair_StairF",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Stair/EMP_Stair_StairF.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairF.EMP_Stair_StairF",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": [2, 0, 1, 0]
+            },
+            "StairR": {
+                "assetName": "EMP_Stair_StairR",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Stair/EMP_Stair_StairR.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairR.EMP_Stair_StairR",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": [2, 3, 1, 4]
+            },
+            "StairT": {
+                "assetName": "EMP_Stair_StairT",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Stair/EMP_Stair_StairT.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairT.EMP_Stair_StairT",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": [2, 3, 1, 0]
+            }
+        },
+        "cone": {
+            "RoofC": {
+                "assetName": "EMP_Roof_RoofC",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Roof/EMP_Roof_RoofC.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofC.EMP_Roof_RoofC",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "tileData": ["BTV_Inactive", "BTV_Inactive", "BTV_Inactive", "BTV_Inactive"]
+            },
+            "RoofD": {
+                "assetName": "EMP_Roof_RoofD",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Roof/EMP_Roof_RoofD.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofD.EMP_Roof_RoofD",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Active", "BTV_Inactive", "BTV_Inactive", "BTV_Active"]
+            },
+            "RoofI": {
+                "assetName": "EMP_Roof_RoofI",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Roof/EMP_Roof_RoofI.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofI.EMP_Roof_RoofI",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "tileData": ["BTV_Active", "BTV_Active", "BTV_Inactive", "BTV_Active"]
+            },
+            "RoofO": {
+                "assetName": "EMP_Roof_RoofO",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Roof/EMP_Roof_RoofO.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofO.EMP_Roof_RoofO",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Inactive", "BTV_Active", "BTV_Inactive", "BTV_Inactive"]
+            },
+            "RoofS": {
+                "assetName": "EMP_Roof_RoofS",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Roof/EMP_Roof_RoofS.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofS.EMP_Roof_RoofS",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "tileData": ["BTV_Active", "BTV_Active", "BTV_Inactive", "BTV_Inactive"]
+            }
+        },
+        "floor": {
+            "Floor": {
+                "assetName": "EMP_Floor_Floor",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_Floor.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_Floor.EMP_Floor_Floor",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "tileDataPropertyPresent": false
+            },
+            "BalconyD": {
+                "assetName": "EMP_Floor_BalconyD",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyD.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyD.EMP_Floor_BalconyD",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Active", "BTV_Inactive", "BTV_Inactive", "BTV_Active"]
+            },
+            "BalconyI": {
+                "assetName": "EMP_Floor_BalconyL",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyL.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyL.EMP_Floor_BalconyL",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Active", "BTV_Inactive", "BTV_Active", "BTV_Active"]
+            },
+            "BalconyO": {
+                "assetName": "EMP_Floor_BalconyO",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyO.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyO.EMP_Floor_BalconyO",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Inactive", "BTV_Inactive", "BTV_Active", "BTV_Inactive"]
+            },
+            "BalconyS": {
+                "assetName": "EMP_Floor_BalconyS",
+                "archivePath": "FortniteGame/Content/Building/EditModePatterns/Floor/EMP_Floor_BalconyS.uasset",
+                "objectPath": "/Game/Building/EditModePatterns/Floor/EMP_Floor_BalconyS.EMP_Floor_BalconyS",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "tileData": ["BTV_Inactive", "BTV_Inactive", "BTV_Active", "BTV_Active"]
+            }
+        }
+    }
+}

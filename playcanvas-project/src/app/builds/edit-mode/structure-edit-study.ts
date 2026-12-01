@@ -1,7 +1,8 @@
 import type { ContainerResource, Material, StandardMaterial } from 'playcanvas';
 import { BLEND_NORMAL, Entity, Ray, Vec3 } from 'playcanvas';
 
-import { extendedBuildResearch, rampAndConeEditStudy } from '../reference/provenance.json';
+import { rampAndConeEditStudy } from '../reference/provenance.json';
+import editModePatterns from '../reference/fortnite-43.11/build-edit-mode-patterns-43.11.json';
 import { cornerTransitionRecords, sideCorners } from '../reference/ramp-edit-evidence.json';
 import { manualEditWoodPreview } from '../wood/provenance.json';
 
@@ -9,7 +10,7 @@ import { footprintCenterDepth, getEditGridPlacement } from './edit-grid-placemen
 import type { EditInput } from './edit-input';
 
 const stairs = rampAndConeEditStudy.ramp;
-const sourcePatterns = extendedBuildResearch.woodVariants.ramp;
+const sourcePatterns = editModePatterns.patterns.ramp;
 const pulse = manualEditWoodPreview.Android.nativeActorVisibility.shaderOutput;
 const quarterTurn = [2, 0, 3, 1];
 const reflectX = [1, 0, 3, 2];
@@ -86,7 +87,7 @@ export function createEditableRamp(
     const matches = new Map<string, Pattern>();
     for (const mirrored of [false, true]) {
         for (const name of modelByName.keys()) {
-            const original = sourcePatterns[name].tileDataPcAndAndroid;
+            const original = sourcePatterns[name].tileData;
             let ranks = mirrored ? permute(original, reflectX) : original;
             for (let turn = 0; turn < 4; turn++) {
                 const key = ranks.join();
@@ -108,11 +109,11 @@ export function createEditableRamp(
     const ray = new Ray();
     const hit = new Vec3();
     const candidates = [...corners, ...sides.map(({ meshes }) => meshes)];
-    const straight = matches.get(sourcePatterns.StairW.tileDataPcAndAndroid.join())!;
+    const straight = matches.get(sourcePatterns.StairW.tileData.join())!;
 
     function straightForOrientation(pattern: Pattern): Pattern {
         if (pattern.name === 'StairW') return pattern;
-        const source = sourcePatterns.StairW.tileDataPcAndAndroid;
+        const source = sourcePatterns.StairW.tileData;
         let oriented = pattern.mirrored ? permute([...source], reflectX) : [...source];
         for (let turn = 0; turn < pattern.turn; turn++) oriented = permute(oriented, quarterTurn);
         return { name: 'StairW', ranks: oriented, turn: pattern.turn, mirrored: pattern.mirrored };
