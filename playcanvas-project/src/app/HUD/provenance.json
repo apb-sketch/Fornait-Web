@@ -399,7 +399,29 @@
             "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
             "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
         },
-        "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage, the original HUD widget binding, layout, visibility and DPI scale are unknown. Per AGENTS.md no-evidence-no-integration gate, the source texture is documented but withheld from runtime."
+        "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, the child center-reticle paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
+        "ammoIndicatorWidgetQueried": {
+            "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+            "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+            "elementTag": "HUD.Athena.AmmoIndicator",
+            "classDefaults": {
+                "iconsSize": [128, 128],
+                "defaultTranslation": [25, 25],
+                "alwaysShow": true,
+                "hiddenHudTags": [
+                    "HUD.Visibility.FreeFalling",
+                    "HUD.Visibility.IsGliding",
+                    "Athena.Creative.HUDController.HideReticle"
+                ]
+            },
+            "imageAmmoMeter": {
+                "brushImageSize": [64, 64],
+                "materialObjectPath": "/Game/Athena/HUD/Materials/M_UI_RadialProgress_Ammo.M_UI_RadialProgress_Ammo",
+                "visibility": "ESlateVisibility::Collapsed",
+                "renderTransformScale": [-1, -1]
+            },
+            "scope": "These values belong to the equipped-item ammo indicator and its collapsed radial ammo meter. The Icons Size value does not establish the center pickaxe/build reticle dimensions or paint geometry."
+        }
     },
     "vitalBarsMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
