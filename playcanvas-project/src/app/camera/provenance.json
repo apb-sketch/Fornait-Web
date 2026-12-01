@@ -193,7 +193,12 @@
                     "IKHandsUpdateFunction_0",
                     "Inherit3PAnimationUpdateFunction_0"
                 ],
-                "fortniteGetAssetPropertiesResult": "Asset could not be loaded."
+                "fortniteGetAssetPropertiesResult": "Asset could not be loaded.",
+                "fortniteGetAssetQueries": [
+                    "ThirdPersonToFirstPersonUpdateFunction_0",
+                    "IKHandsUpdateFunction_0"
+                ],
+                "fortniteGetAssetResult": "Asset could not be loaded."
             },
             "finding": "Base/Creative/Melee package listings contain only their class default object and BlueprintGeneratedClass. The two first-person packages also list UpdateFunction child objects, including ThirdPersonToFirstPersonUpdateFunction, but direct property queries on those children fail. The Mesh classification does not provide Blueprint logic.",
             "scope": "This confirms the available package-object view does not expose the pitch-curve evaluator or native camera algorithm. It does not prove that the Fortnite package lacks runtime behavior."
