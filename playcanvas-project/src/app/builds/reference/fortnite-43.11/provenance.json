@@ -137,7 +137,7 @@
       "sha256": "064bb6c5b037d3baecdb40ea62009bf0d38ba91fda4be76a6404417d79d96dc0",
       "status": "local_project_or_tooling",
       "parameters": [
-        "Ignores local-only FortnitePorting converted assets and Python bytecode cache."
+        "Ignores local-only converted meshes and Python bytecode."
       ]
     },
     {
@@ -217,24 +217,24 @@
     },
     {
       "file": "build-material-families-source-43.11.json",
-      "bytes": 55222,
-      "sha256": "b5b3a20b3e2ea25f173dc87ebc0ba6b7433b2de8e05097e732d636de4a2430b7",
+      "bytes": 61316,
+      "sha256": "ce6687161b6413bcafe842e1f6737be588c54632b14b065893e217487253d4f0",
       "status": "source_evidence_and_local_conversion_record",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "method": "FortnitePorting MCP list_directory and search_files; paths and VFS containers only"
       },
       "parameters": [
-        "Brick/Metal sources, UEMODEL-to-GLB geometry conversion, and full Builder_2 source-property summary."
+        "Brick/Metal sources, UEMODEL-to-GLB conversion results/hashes, source geometry/index parity, complete Builder_2 summary, and material export limitation."
       ]
     },
     {
       "file": "convert-uemodel-to-glb.py",
-      "bytes": 15738,
-      "sha256": "ec070350f5e900fbf60569fab7d90d8c2dbb4571a78f5ded4958fa31bfc92cc9",
+      "bytes": 15810,
+      "sha256": "bfca80e65447f42d00ac84b771d89e02be0d806b458521f713d46240832283df",
       "status": "local_project_or_tooling",
       "parameters": [
-        "Reproducible FortnitePorting UEFORMAT v10 static mesh to GLB conversion; transforms and original material-section metadata retained; does not synthesize source material graphs."
+        "Static UEMODEL v10 to GLB converter using the cross-checked axis conversion and preserving source material sections."
       ]
     },
     {
@@ -244,10 +244,10 @@
       "status": "source_evidence_only",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "method": "FortnitePorting MCP fortnite_get_asset_properties"
+        "method": "FortnitePorting MCP fortnite_get_asset_properties; filtered response summary"
       },
       "parameters": [
-        "Builder_2 Material class and cached building parameter names from complete FortPorting property response; shader graph/bytecode absence recorded."
+        "Filtered complete Builder_2 material properties response summary; cached build-related parameter names and explicitly absent graph/bytecode."
       ]
     }
   ],

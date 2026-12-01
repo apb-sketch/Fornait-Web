@@ -1047,7 +1047,7 @@
   },
   "runtimeIntegrationGate": {
     "status": "geometry_conversion_complete_material_shader_and_runtime_integration_pending",
-    "reason": "All eight 43.11-targeted FortnitePorting UEMODEL derivatives now have local GLB conversions with mesh positions/index sequences matched to their source data. Source material instances and texture parameters are documented. The shared Builder_2 class is confirmed as a material base, but its properties response is truncated before shader graph/compiled expression data; no browser shader or in-game material selector has been integrated.",
+    "reason": "All eight target 43.11 FortnitePorting UEMODEL derivatives now have local GLB conversions with positions/index sequences matched to source data. Source material instances and texture parameters are documented. The Builder_2 master is a Material with cached building parameter names, but FortnitePorting exposes no material graph expressions or shader bytecode; no browser shader or in-game material selector has been integrated.",
     "trackedBinaryAssetsAdded": false,
     "runtimeMeshesIntegrated": false,
     "sourceMaterialSectionNamesPreserved": true
@@ -1286,8 +1286,7 @@
         "TotalNumberOfSubObjects": 190.0,
         "SpecRoughnessMax": 1.0,
         "SpecRoughnessMin": 0.3,
-        "RefractionDepthBias": 0.0,
-        "BuildAnimPhase": null
+        "RefractionDepthBias": 0.0
       },
       "textures": {
         "Blueprint_Outline_Texture": "/Game/Packages/Fortress_SharedMaterials/BluePrintTexture04.0",
@@ -1313,7 +1312,8 @@
       "assetsFolderExport": {
         "success": true,
         "target": "AssetsFolder",
-        "path": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.Brick_lvl3_Static_INST"
+        "path": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.Brick_lvl3_Static_INST",
+        "localOutputObservation": "A recursive local inventory at C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets found no file with Brick_lvl3_Static_INST in its name; the MCP success response did not include a material derivative path or digest."
       },
       "unknowns": [
         "This is a material instance, not the underlying material graph.",
@@ -1380,9 +1380,11 @@
       "parameterInfoSetContinuesBeyondVisibleRange": true
     },
     "propertyResponse": {
-      "requestedMaxCharacters": 200000,
-      "returnedCharacters": 109350,
-      "complete": true
+      "initial20kQueryTruncated": true,
+      "expanded200kQueryCharacters": 109350,
+      "expanded200kQueryComplete": true,
+      "materialExpressionGraphExposed": false,
+      "compiledShaderBytecodeExposed": false
     },
     "findings": {
       "sharedParentChainKnownFromMaterialInstanceProperties": true,
@@ -1547,7 +1549,21 @@
         "outwardMotion(WS)"
       ],
       "materialExpressionGraphExposed": false,
-      "compiledShaderBytecodeExposed": false
+      "compiledShaderBytecodeExposed": false,
+      "fullResponseCharacterCount": 109350,
+      "completeResponse": true,
+      "rawFullResponseStored": false,
+      "reasonRawOmitted": "The response is a 109350-character global material property registry. The filtered source summary preserves its relevant material/build parameters and confirms that graph expression nodes and compiled shader bytecode were not exposed.",
+      "materialRootKeys": [
+        "Type",
+        "Name",
+        "Flags",
+        "Class",
+        "Package",
+        "Properties",
+        "LoadedMaterialResources",
+        "CachedExpressionData"
+      ]
     },
     "class": "Material",
     "package": "/Game/Packages/Fortnite_UniqueMaterials_1/Builder_2"
