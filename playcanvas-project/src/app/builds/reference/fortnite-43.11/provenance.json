@@ -399,74 +399,156 @@
       "bytes": 113424,
       "sha256": "e4f485049f8b1e2dea9c1affc87c51cedebfebe6a426fb7e6bd6b682d45921fb",
       "status": "source_evidence_and_local_conversion_record",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.PBW_W1_ArchwayLarge", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
-      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.PBW_W1_ArchwayLarge",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."
+      ]
     },
     {
       "file": "meshes/PBW_W1_Door.glb",
       "bytes": 92376,
       "sha256": "0f1178c30f3e37c5abf88ccf9ab6b90be48e440f7d86162724ff5991f0303ef2",
       "status": "source_evidence_and_local_conversion_record",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.PBW_W1_Door", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
-      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.PBW_W1_Door",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."
+      ]
     },
     {
       "file": "meshes/PBW_W1_StairF.glb",
       "bytes": 194104,
       "sha256": "d6e43aa67201fb8c963575e4f37f4a75476de9af40bfcbc12a12858cbc6b647f",
       "status": "source_evidence_and_local_conversion_record",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.PBW_W1_StairF", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
-      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.PBW_W1_StairF",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."
+      ]
     },
     {
       "file": "meshes/PBW_W1_RoofS.glb",
       "bytes": 125108,
       "sha256": "b471b2c68e13f19a5f702e799f17b3d33a7e6fe080c9e5399e088ffac1837954",
       "status": "source_evidence_and_local_conversion_record",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.PBW_W1_RoofS", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
-      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.PBW_W1_RoofS",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."
+      ]
     },
     {
       "file": "meshes/PBW_W1_BalconyD.glb",
       "bytes": 150448,
       "sha256": "569e25113750c2450eb93c1df2823df95907a7421127bbb1f69d6aa6acbe6704",
       "status": "source_evidence_and_local_conversion_record",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
-      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."
+      ]
     },
     {
       "file": "build-material-texture-exports-43.11.json",
       "bytes": 5895,
       "sha256": "09ea5a4c71bd1f033e61ae2fad158a038f4d154cc4fc6cf3eb2910d34f79a469",
       "status": "source_evidence_only",
-      "versionEvidence": {"method": "FortnitePorting MCP fortnite_export_asset and fortnite_get_asset_properties; outputs preserved verbatim or with recorded export metadata", "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"},
-      "parameters": ["Fresh Windows 43.11 exports for the wood Diffuse, NormalMap, and SpecularMasks textures; local PNG derivatives differ from the previously used project textures. Original material graphs are still unavailable."]
+      "versionEvidence": {
+        "method": "FortnitePorting MCP fortnite_export_asset and fortnite_get_asset_properties; outputs preserved verbatim or with recorded export metadata",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Fresh Windows 43.11 exports for the wood Diffuse, NormalMap, and SpecularMasks textures; local PNG derivatives differ from the previously used project textures. Original material graphs are still unavailable."
+      ]
     },
     {
       "file": "textures/T_PBW_W1_D.png",
       "bytes": 1728947,
       "sha256": "81e0c9a5ade949687fb501c01798fded637c5baae3251e2067315490e35902c7",
       "status": "source_evidence_only_local_export",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_D.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [2048, 2048], "materialParameter": "Diffuse", "exportTarget": "FortnitePorting AssetsFolder"},
-      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and color-space behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_D.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "materialParameter": "Diffuse",
+        "exportTarget": "FortnitePorting AssetsFolder"
+      },
+      "parameters": [
+        "Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and color-space behavior."
+      ]
     },
     {
       "file": "textures/T_PBW_W1_N.png",
       "bytes": 713285,
       "sha256": "dee3f4bcd2bdfbcf2f61cf7d6c6d62e8600f00fe89d963db532fa8cb0b2470ba",
       "status": "source_evidence_only_local_export",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_N.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [1024, 1024], "pixelFormat": "PF_BC5", "srgb": false, "materialParameter": "NormalMap", "exportTarget": "FortnitePorting AssetsFolder"},
-      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and normal-channel decode behavior."]
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_N.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "pixelFormat": "PF_BC5",
+        "srgb": false,
+        "materialParameter": "NormalMap",
+        "exportTarget": "FortnitePorting AssetsFolder"
+      },
+      "parameters": [
+        "Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and normal-channel decode behavior."
+      ]
     },
     {
       "file": "textures/T_PBW_W1_S.png",
       "bytes": 399347,
       "sha256": "b8d09c2a273f71aab41eb22835aa526aefaa224b6cbd5247cb17e1fc132f4c0a",
       "status": "source_evidence_only_local_export",
-      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_S.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [1024, 1024], "pixelFormat": "PF_DXT1", "srgb": false, "materialParameter": "SpecularMasks", "exportTarget": "FortnitePorting AssetsFolder"},
-      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and packed-channel semantics."]
-    }
-,
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_S.uasset",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "pixelFormat": "PF_DXT1",
+        "srgb": false,
+        "materialParameter": "SpecularMasks",
+        "exportTarget": "FortnitePorting AssetsFolder"
+      },
+      "parameters": [
+        "Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and packed-channel semantics."
+      ]
+    },
     {
       "file": "DefaultBuildingTool-properties-43.11.json",
       "bytes": 13344,
@@ -481,6 +563,17 @@
       "parameters": [
         "Complete FortnitePorting 43.11 property response for the DefaultBuildingTool class CDO and its exported package objects. Records source material/texture, paper mesh, animation and camera references without asserting their attachment, runtime use or material-picker ownership.",
         "The response omits component attachment transforms, material graphs, animation graph body, equip call sites and Creative selector UI path; no runtime binding is derived from these properties."
+      ]
+    },
+    {
+      "file": "player-build-placement-distance-audit-43.11.json",
+      "bytes": 7333,
+      "sha256": "f60bdd8efb0e757e28d69047415be8bbd54eeb53fa3f10e009d5eb05c3f6c561",
+      "status": "source_evidence_only",
+      "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "parameters": [
+        "FortnitePorting MCP confirms player-buildable wall, floor, ramp and cone CDOs serialize BuildingPlacementDistance vectors.",
+        "Does not verify Windows snap/grid semantics or authorize runtime placement."
       ]
     }
   ],

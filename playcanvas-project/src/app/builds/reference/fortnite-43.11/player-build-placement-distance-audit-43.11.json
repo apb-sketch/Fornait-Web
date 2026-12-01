@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "status": "source_evidence_only",
+  "method": "FortnitePorting MCP asset registry lookup and CUE4Parse package property query; compared against archived 43.11 property snapshots",
+  "queries": {
+    "assets": [
+      {
+        "tool": "fortnite_search_assets",
+        "query": "PBWA_W1_Solid",
+        "returnedBlueprintGeneratedClass": true
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "PBWA_W1_Floor",
+        "returnedBlueprintGeneratedClass": true
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "PBWA_W1_StairW",
+        "returnedBlueprintGeneratedClass": true
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "PBWA_W1_RoofC",
+        "returnedBlueprintGeneratedClass": true
+      }
+    ],
+    "properties": [
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.PBWA_W1_Solid_C",
+        "sourceSnapshot": "PBWA_W1_Solid.properties.json"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.PBWA_W1_Floor_C",
+        "sourceSnapshot": "PBWA_W1_Floor.properties.json"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.PBWA_W1_StairW_C",
+        "sourceSnapshot": "PBWA_W1_StairW.properties.json"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_RoofC.PBWA_W1_RoofC_C",
+        "sourceSnapshot": "PBWA_W1_RoofC.properties.json"
+      }
+    ],
+    "nativeClasses": [
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Script/FortniteGame.BuildingWall",
+        "result": "Asset could not be loaded."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Script/FortniteGame.BuildingActor",
+        "result": "Asset could not be loaded."
+      }
+    ],
+    "negativeLookups": [
+      {
+        "tool": "fortnite_search_assets",
+        "query": "SnapToFortBuildingGrid",
+        "count": 0
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "BuildingPlacement",
+        "count": 0
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "FortBuildingSMActor",
+        "count": 0
+      }
+    ]
+  },
+  "actors": [
+    {
+      "actor": "PBWA_W1_Solid_C",
+      "classPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.PBWA_W1_Solid_C",
+      "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "originalEntry": {
+        "bytes": 3000,
+        "sha256": "8f08f0398d8967247caec548731aef2d3854f08fedd3bb5f782e75e67481a84e"
+      },
+      "propertySnapshot": {
+        "file": "PBWA_W1_Solid.properties.json",
+        "bytes": 8625,
+        "sha256": "e05a17b8a6cfdbedf5fd2b2e8859a446012e004a31e2f3e293e06146e04be20b"
+      },
+      "parentClass": "Class'BuildingWall'",
+      "buildable": true,
+      "staticMesh": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.1",
+      "buildingPlacementDistanceCm": {
+        "X": 128,
+        "Y": 128,
+        "Z": 384
+      },
+      "serializedClassDataStruct": "UScriptClass'BuildingWallActorClassData'"
+    },
+    {
+      "actor": "PBWA_W1_Floor_C",
+      "classPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.PBWA_W1_Floor_C",
+      "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Floor.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "originalEntry": {
+        "bytes": 2944,
+        "sha256": "29492ae0ab8e2dcc93e5a8daa2af77c153b878f11f9efd6e291035362f86e515"
+      },
+      "propertySnapshot": {
+        "file": "PBWA_W1_Floor.properties.json",
+        "bytes": 8426,
+        "sha256": "6c554348c38fdcf8d59363fc3905e38e2c5f968a7600671f7bd5a3561b93794f"
+      },
+      "parentClass": "Class'BuildingFloor'",
+      "buildable": true,
+      "staticMesh": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.1",
+      "buildingPlacementDistanceCm": {
+        "X": 384,
+        "Y": 384,
+        "Z": 192
+      },
+      "serializedClassDataStruct": "UScriptClass'BuildingFloorActorClassData'"
+    },
+    {
+      "actor": "PBWA_W1_StairW_C",
+      "classPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.PBWA_W1_StairW_C",
+      "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_StairW.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "originalEntry": {
+        "bytes": 2996,
+        "sha256": "d480bd12fbb9c16809cf138243bc4a2429a4e0b513b2416833a729ca6ec50901"
+      },
+      "propertySnapshot": {
+        "file": "PBWA_W1_StairW.properties.json",
+        "bytes": 8608,
+        "sha256": "fa2a66a267a279ccaf86c8d04774e11ab6cdaa652d7119c1c0e527afc1219ada"
+      },
+      "parentClass": "Class'BuildingStairs'",
+      "buildable": true,
+      "staticMesh": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.1",
+      "buildingPlacementDistanceCm": {
+        "X": 512,
+        "Y": 512,
+        "Z": 384
+      },
+      "serializedClassDataStruct": "UScriptClass'BuildingStairsActorClassData'"
+    },
+    {
+      "actor": "PBWA_W1_RoofC_C",
+      "classPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_RoofC.PBWA_W1_RoofC_C",
+      "archivePath": "FortniteGame/Content/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_RoofC.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "originalEntry": {
+        "bytes": 2942,
+        "sha256": "68d57ae95e1e2bd5503e97d9aaeaddea6086826576e93568417be6f839a7ceda"
+      },
+      "propertySnapshot": {
+        "file": "PBWA_W1_RoofC.properties.json",
+        "bytes": 8427,
+        "sha256": "41e72b87b0b801d883a88cefab33b40cb7b29b60b297e5d45865f84a847d5fe4"
+      },
+      "parentClass": "Class'BuildingRoof'",
+      "buildable": true,
+      "staticMesh": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.1",
+      "buildingPlacementDistanceCm": {
+        "X": 512,
+        "Y": 512,
+        "Z": 384
+      },
+      "serializedClassDataStruct": "UScriptClass'BuildingRoofActorClassData'"
+    }
+  ],
+  "interpretation": {
+    "verified": "The Windows 43.11 actor CDO snapshots serialize a BuildingPlacementDistance vector and mark these four actors player-buildable.",
+    "notEstablished": "The field name and per-actor values do not expose the native snapping algorithm, whether they encode lattice pitch versus reach/offset/placement range, builder input/output offsets, pivots, orientation rules, or per-piece placement transforms. The values vary across wall, floor, and ramp/cone actors and must not be used as world-grid pitch without native semantics.",
+    "androidCrossReference": "The separate Android 43.10 native SnapToFortBuildingGrid routine exposes a 512 × 512 × 384 cm step with per-builder offsets. It is not evidence that these Windows 43.11 actor properties have that meaning.",
+    "runtimeDecision": "Keep Player POV construction gated until the Windows placement transform/grid algorithm is resolved."
+  }
+}

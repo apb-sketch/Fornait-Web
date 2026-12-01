@@ -23,13 +23,18 @@
             "sha256": "3c7f3b1a7fb91bdcbc1280adcb2dba538f03005f71fcd3f9878a487dbe533a78",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Runtime accepts a verified Windows 43.11 sourceBuild and stepCmXyz tuple. No grid is supplied because the original player-placement step is not exposed by available source evidence; the module returns before registering controls or creating structures.",
+                "Runtime accepts a verified Windows 43.11 sourceBuild and stepCmXyz tuple. No Windows grid step/placement transform is supplied; see reference/fortnite-43.11/player-build-placement-distance-audit-43.11.json.",
+                "Windows 43.11 actor CDOs expose per-actor BuildingPlacementDistance vectors; their relationship to grid pitch, input/output offsets, pivots and placement transforms is not established by the available source.",
                 "The 512 × 512 × 384 cm grid from Android 43.10 is not used as a Windows 43.11 placement value.",
                 "Placement rules and asset pivots remain unverified for Windows 43.11 and are not activated in runtime."
             ]
         }
     ],
-    "childManifests": ["edit-mode/provenance.json", "reference/provenance.json", "wood/provenance.json"],
+    "childManifests": [
+        "edit-mode/provenance.json",
+        "reference/provenance.json",
+        "wood/provenance.json"
+    ],
     "sourceBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
     "sourceMappings": [
         {
@@ -293,12 +298,20 @@
         "recordedEvidence": {
             "woodModelsAndMaterials": {
                 "manifest": "wood/provenance.json",
-                "files": ["wood/PBW_W1_Solid.glb", "wood/T_PBW_W1_D.png", "wood/T_PBW_W1_N.png", "wood/T_PBW_W1_S.png"],
+                "files": [
+                    "wood/PBW_W1_Solid.glb",
+                    "wood/T_PBW_W1_D.png",
+                    "wood/T_PBW_W1_N.png",
+                    "wood/T_PBW_W1_S.png"
+                ],
                 "scope": "Piezas y variantes registradas, texturas de madera y parámetros de materiales. El shader 6908 documenta el uso de los canales de la máscara."
             },
             "wallGeometryAndPatterns": {
                 "manifest": "reference/provenance.json",
-                "records": ["wallPatternEvidence", "verifiedNativeGridPlacement"],
+                "records": [
+                    "wallPatternEvidence",
+                    "verifiedNativeGridPlacement"
+                ],
                 "scope": "Malla de casilla, UV por cara, grosor local, colisión y orden espacial del patrón de Windows. Android aporta la escala, las posiciones relativas y la separación del editor 43.10."
             },
             "editTileMaterials": {
@@ -370,7 +383,15 @@
     },
     "projectGallery": {
         "scope": "local_playcanvas_gallery_layout",
-        "featuredPieces": ["Solid", "DoorC", "WindowC", "Archway", "Floor", "StairW", "RoofC"],
+        "featuredPieces": [
+            "Solid",
+            "DoorC",
+            "WindowC",
+            "Archway",
+            "Floor",
+            "StairW",
+            "RoofC"
+        ],
         "columns": 6,
         "rowSpacing": 8,
         "columnSpacing": 6.5,
@@ -428,7 +449,9 @@
                 "Pulse formula in Android OpenGL and Vulkan",
                 "Main wall mesh visibility handoff"
             ],
-            "pending": ["Effective invalid-state RGBA and all cancellation branches from the mobile HUD"]
+            "pending": [
+                "Effective invalid-state RGBA and all cancellation branches from the mobile HUD"
+            ]
         },
         "integrationStatus": "visual_study_available",
         "viewerStudy": {
