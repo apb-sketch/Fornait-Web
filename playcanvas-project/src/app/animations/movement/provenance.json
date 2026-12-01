@@ -781,6 +781,21 @@
         "Registry searches for SK_Female_Commando_Cine and MPR_SK_M_MALE_Base_Skeleton returned zero results with limit 100.",
         "A zero-result query bounds these exact registry lookups only; source absence is not established."
       ]
+    },
+    {
+      "file": "shonestays-anim-blueprint-architecture-43.11.json",
+      "bytes": 260383,
+      "sha256": "6c457817666d6ec1e44348db01a985b25d0fd2631cb3b99d75b6882b7900d83e",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "AnimBP and Control Rig package object/property responses are saved verbatim in the JSON file; the Control Rig property response is MCP-truncated."
+      },
+      "parameters": [
+        "The ShoneStays AnimBP default graph copies pose from the attached parent mesh and runs its ShoneStays Control Rig at alpha 1.",
+        "The parent pose source is not identified by the returned properties; Control Rig VM graph was truncated and a direct VM subobject query could not be loaded."
+      ]
     }
   ],
   "childManifests": [],

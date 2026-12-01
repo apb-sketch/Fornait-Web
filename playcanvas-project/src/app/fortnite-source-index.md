@@ -23,6 +23,8 @@ Usa este índice antes de consultar FortnitePorting. La evidencia está organiza
 
 - [Búsqueda registry de skeletons retarget 43.11](animations/movement/retarget-source-registry-search-43.11.json): SK_Female_Commando_Cine y MPR_SK_M_MALE_Base_Skeleton devolvieron cero resultados con límite 100. El resultado delimita esas consultas y no demuestra ausencia global.
 
+- [AnimBP y Control Rig de ShoneStays 43.11](animations/movement/shonestays-anim-blueprint-architecture-43.11.json): el AnimBP copia la pose del mesh padre adjunto y ejecuta el Control Rig de ShoneStays. No se expuso qué componente padre suministra la pose ni el grafo VM completo.
+
 ## Registro de consultas y uso del MCP
 
 - Cada respuesta MCP pertinente se conserva en JSON junto al concepto propietario y se registra su tamaño/SHA-256 local en el `provenance.json` cercano. El hash identifica ese JSON local, no los bytes del `.uasset` salvo que el registro lo diga expresamente.
