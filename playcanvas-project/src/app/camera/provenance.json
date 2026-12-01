@@ -5,7 +5,7 @@
         {
             "file": "camera.ts",
             "bytes": 9138,
-            "sha256": "9333782ce43119d6ace30901fe3df077495896d20e175dbb6a9bae0f491bfe10",
+            "sha256": "588c234b5e370e0032d1471da20ab0f60e92940e5a25c76d755101aabbbb3aa7",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
