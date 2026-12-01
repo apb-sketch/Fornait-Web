@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 9138,
-            "sha256": "588c234b5e370e0032d1471da20ab0f60e92940e5a25c76d755101aabbbb3aa7",
+            "bytes": 10253,
+            "sha256": "6fb9da9e95560bf61977765eed34c227dfbbde8baff9433f99f7b54874039e44",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
@@ -20,7 +20,8 @@
                 "Shared movement key bindings in mechanics/keys/defaults.ts.",
                 "Mouse sensitivity is adjustable as a percentage of the previous viewer gain in both camera modes.",
                 "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane.",
-                "Camera target starts at the source pawn root: 75 cm above the feet-origin local player entity, derived from the Windows 43.11 capsule and mesh transforms."
+                "Camera target starts at the source pawn root: 75 cm above the feet-origin local player entity, derived from the Windows 43.11 capsule and mesh transforms.",
+                "Creative and Melee view-target offsets interpolate per axis with each source profile's ViewTargetSpaceViewOffsetInterpSpeed."
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
@@ -95,7 +96,7 @@
             "derivedLocalFeetToPawnRootMeters": 0.75,
             "scope": "The camera anchor is translated from local feet origin to the source capsule-root origin before applying ViewTargetSpaceViewOffset."
         },
-        "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, and the source-assigned melee offset when the pickaxe is selected. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
+        "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, the source-assigned melee offset when the pickaxe is selected, and per-axis ViewTargetSpaceViewOffsetInterpSpeed during profile changes. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, CameraOriginInterpSpeed, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
     },
     "playerViewInput": {
         "sourceReport": {

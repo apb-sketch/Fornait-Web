@@ -26,7 +26,19 @@ const playerViewTargetOffsets = {
     creative: creativeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset,
     melee: meleeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset
 };
+const playerViewTargetOffsetInterpSpeeds = {
+    creative: creativeCameraDefaults.ViewTargetSpaceViewOffsetInterpSpeed,
+    melee: meleeCameraDefaults.ViewTargetSpaceViewOffsetInterpSpeed
+};
 const PLAYER_CAMERA_DISTANCE = -cameraDefaults.CameraSpaceForwardDistance / 100;
+
+// Match Unreal's distance-scaled FInterpTo using the speed on each source camera profile.
+const interpTo = (current: number, target: number, deltaTime: number, speed: number) => {
+    if (speed <= 0) return target;
+    const distance = target - current;
+    if (distance * distance < 1e-8) return target;
+    return current + distance * Math.max(0, Math.min(deltaTime * speed, 1));
+};
 
 export function enableCameraMovement(
     app: AppBase,
@@ -41,6 +53,11 @@ export function enableCameraMovement(
     const position = new Vec3();
     const cameraPivot = new Vec3();
     const cameraOffset = new Vec3();
+    const viewTargetOffset = new Vec3(
+        playerViewTargetOffsets.creative.X,
+        playerViewTargetOffsets.creative.Y,
+        playerViewTargetOffsets.creative.Z
+    );
     const movePlayer = createPlayerMovement(player, collisions);
     let previousAir = movePlayer.airMotion();
     function reportMovement(x: number, z: number, speed = 0) {
@@ -60,19 +77,25 @@ export function enableCameraMovement(
     const freeFov = cameraComponent.fov;
     const freeHorizontalFov = cameraComponent.horizontalFov;
 
-    const placePlayerCamera = () => {
-        const viewTargetOffset = playerViewTargetOffsets[playerCameraProfile];
+    const placePlayerCamera = (dt = 0) => {
+        const targetOffset = playerViewTargetOffsets[playerCameraProfile];
+        const interpSpeed = playerViewTargetOffsetInterpSpeeds[playerCameraProfile];
+        viewTargetOffset.set(
+            interpTo(viewTargetOffset.x, targetOffset.X, dt, interpSpeed.X),
+            interpTo(viewTargetOffset.y, targetOffset.Y, dt, interpSpeed.Y),
+            interpTo(viewTargetOffset.z, targetOffset.Z, dt, interpSpeed.Z)
+        );
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
         cameraPivot.copy(player.getPosition());
         // The local player origin is at the feet; Fortnite's pawn root is the capsule center.
         cameraPivot.y += PLAYER_ROOT_TO_FEET;
-        cameraPivot.addScaled(player.forward, viewTargetOffset.X / 100);
-        cameraPivot.y += viewTargetOffset.Z / 100;
+        cameraPivot.addScaled(player.forward, viewTargetOffset.x / 100);
+        cameraPivot.y += viewTargetOffset.z / 100;
         cameraOffset
             .copy(camera.forward)
             .mulScalar(-PLAYER_CAMERA_DISTANCE)
-            .addScaled(camera.right, viewTargetOffset.Y / 100);
+            .addScaled(camera.right, viewTargetOffset.y / 100);
 
         // Enclose the near-plane corners while sweeping the full shoulder offset.
         const { nearClip, aspectRatio, fov, horizontalFov } = cameraComponent;
@@ -187,7 +210,7 @@ export function enableCameraMovement(
         const nextPosition = player.getPosition();
         const speed = moving ? Math.hypot(nextPosition.x - x, nextPosition.z - z) / dt : 0;
         reportMovement(moving ? moveX : 0, moving ? moveZ : 0, speed);
-        placePlayerCamera();
+        placePlayerCamera(dt);
     };
 
     window.addEventListener('keydown', down);
