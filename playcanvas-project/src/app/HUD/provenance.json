@@ -582,9 +582,18 @@
           ]
         },
         {
+          "file": "reference/creative-quickbar-skewbox-parent-vfs-43.11.json",
+          "bytes": 2843,
+          "sha256": "d4993a18fb842cffb8f1f6455ca96ce79d403f4284d913702b515b80eb57c183",
+          "status": "source_evidence_only",
+          "parameters": [
+            "Saves the direct 43.11 VFS search, package file info, container identity, and one-object package listing for the exact M_UI_SkewBox material package."
+          ]
+        },
+        {
           "file": "reference/creative-quickbar-skewbox-parent-resolution-43.11.json",
-          "bytes": 1998,
-          "sha256": "6d63c28a885e1683f874e2c28b1e6be7d58ee5afdc05bde23e9b583ace0fa0c6",
+          "bytes": 2093,
+          "sha256": "2af5818c5db64dfdd51cf8e542edde9b8ebf966d1d5eef120c0168567301f530",
           "status": "source_evidence_only_material_graph_unavailable",
           "parameters": [
             "Summarizes the corrected parent query, VFS package/container, instance relationship, exact graph/export limitations, empty local artifact scan, and the evidence required before integration."

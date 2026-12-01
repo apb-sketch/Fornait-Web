@@ -8,6 +8,7 @@
     "sourcePackageHash": "Not exposed by FortnitePorting."
   },
   "persistedQueries": {
+    "parentVfsAndPackageObjects": "reference/creative-quickbar-skewbox-parent-vfs-43.11.json",
     "materialInstance": "reference/creative-quickbar-backplate-properties-43.11.json",
     "parentPropertiesAndExports": "reference/creative-quickbar-skewbox-parent-properties-43.11.json",
     "rejectedObjectSuffixProbe": "reference/creative-quickbar-skewbox-parent-audit-43.11.json"

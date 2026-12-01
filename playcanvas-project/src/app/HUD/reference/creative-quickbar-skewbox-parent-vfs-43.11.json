@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "queries": {
+    "files": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"query\": \"M_UI_SkewBox\",\r\n  \"root\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials\",\r\n  \"extensions\": [\r\n    \".uasset\"\r\n  ],\r\n  \"count\": 4,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"M_UI_SkewBox.uasset\",\r\n      \"path\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk0-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"M_UI_SkewBoxBorder.uasset\",\r\n      \"path\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBoxBorder.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk0-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"M_UI_SkewBox_Background.uasset\",\r\n      \"path\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox_Background.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk35-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"M_UI_SkewBox_Inst.uasset\",\r\n      \"path\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox_Inst.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk30-WindowsClient.utoc\"\r\n    }\r\n  ]\r\n}"
+        }
+      ]
+    },
+    "fileInfo": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"name\": \"M_UI_SkewBox.uasset\",\r\n  \"path\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.uasset\",\r\n  \"type\": \"File\",\r\n  \"fileChildren\": 0,\r\n  \"folderChildren\": 0,\r\n  \"vfs\": [\r\n    \"pakchunk0-WindowsClient.utoc\"\r\n  ]\r\n}"
+        }
+      ]
+    },
+    "packageObjects": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"file\": \"FortniteGame/Content/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.uasset\",\r\n  \"totalObjects\": 1,\r\n  \"count\": 1,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"M_UI_SkewBox\",\r\n      \"path\": \"/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox.M_UI_SkewBox\",\r\n      \"unrealClass\": \"Material\",\r\n      \"exportType\": \"Material\",\r\n      \"outer\": \"/Game/UI/Foundation/Textures/LoadingScreens/LTM/Materials/M_UI_SkewBox\"\r\n    }\r\n  ]\r\n}"
+        }
+      ]
+    }
+  },
+  "interpretation": "VFS package identity and object listing are preserved separately from material property and export responses. No original UASSET byte digest is exposed by these MCP responses."
+}
