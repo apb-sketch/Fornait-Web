@@ -18,6 +18,7 @@ src/app/builds/edit-mode/fortnite-43.11/*.glb
 
 # Fortnite-derived 43.11 swing clip is a localhost-only runtime derivative.
 public/animations/melee-swing2-43.11.glb
+public/animations/melee-end*-43.11.glb
 
 # Editor directories and files
 .vscode/*

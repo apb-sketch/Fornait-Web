@@ -140,6 +140,14 @@
         "GolfClub_Swing2": {
             "file": "melee-swing2-43.11.glb",
             "animation": "GolfClub_Swing2"
+        },
+        "GolfClub_End1": {
+            "file": "melee-end1-43.11.glb",
+            "animation": "GolfClub_End1"
+        },
+        "GolfClub_End2": {
+            "file": "melee-end2-43.11.glb",
+            "animation": "GolfClub_End2"
         }
     },
     "layers": [
@@ -551,6 +559,13 @@
                 },
                 "swing-pickaxe-2": {
                     "clip": "GolfClub_Swing2"
+                },
+                "end-pickaxe-1": {
+                    "clip": "GolfClub_End1"
+                },
+                "end-pickaxe-2": {
+                    "clip": "GolfClub_End2",
+                    "speed": 1.1111111333333332
                 }
             },
             "transitions": [
@@ -686,7 +701,7 @@
                 },
                 {
                     "from": "swing-pickaxe",
-                    "to": "hold-pickaxe",
+                    "to": "end-pickaxe-1",
                     "seconds": 0.1,
                     "easing": "smoothstep",
                     "when": {
@@ -706,6 +721,26 @@
                 },
                 {
                     "from": "swing-pickaxe-2",
+                    "to": "end-pickaxe-2",
+                    "seconds": 0.1,
+                    "easing": "smoothstep",
+                    "when": {
+                        "equipment": "pickaxe"
+                    },
+                    "afterClip": true
+                },
+                {
+                    "from": "end-pickaxe-1",
+                    "to": "hold-pickaxe",
+                    "seconds": 0.1,
+                    "easing": "smoothstep",
+                    "when": {
+                        "equipment": "pickaxe"
+                    },
+                    "afterClip": true
+                },
+                {
+                    "from": "end-pickaxe-2",
                     "to": "hold-pickaxe",
                     "seconds": 0.1,
                     "easing": "smoothstep",
@@ -726,7 +761,9 @@
         "hideSeconds": 0.13441144,
         "attacks": [
             "GolfClub_Swing1",
-            "GolfClub_Swing2"
+            "GolfClub_Swing2",
+            "GolfClub_End1",
+            "GolfClub_End2"
         ]
     },
     "locomotion": {
