@@ -52,17 +52,18 @@
         },
         {
             "file": "render-diagnostics.ts",
-            "bytes": 9313,
-            "sha256": "fd63a9af7dcc79e0f12a8e57e494c99e71319e6facc2ab89cb79b9e71d714e17",
+            "bytes": 11869,
+            "sha256": "659c2c4b5ebbec16c12f5913150d44fc8099362267b063d977a18415df074973",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Opt-in diagnostic panel enabled only by the renderDiagnostics=1 query parameter.",
                 "Separately counts browser requestAnimationFrame, PlayCanvas frameupdate/framerender/postrender, pointer-lock target, page visibility, WebGL context loss/restoration, canvas dimensions, device pixel ratio, mousemove events and aggregate deltas.",
                 "One-click JSON snapshot copies current browser/render diagnostics to the clipboard, with a selectable textarea fallback.",
                 "A rejected pointer-lock request is captured in the panel and JSON snapshot with target and browser error message.",
-                "The snapshot explicitly marks visible canvas pixel changes as unmeasured; render counters do not prove that frames were presented."
+                "Opt-in 32x32 WebGL drawing-buffer readback sampled at most twice per second, compared across samples and included in panel and JSON snapshot.",
+                "Readback changes do not prove browser compositor presentation or visible screen updates; render counters also do not prove that frames were presented."
             ],
-            "currentViewerBehavior": "No panel or diagnostic listeners are installed during ordinary use. When opted in, the panel makes browser scheduling, PlayCanvas render events, Pointer Lock, rejected pointer-lock requests and mouse input observable, and supports copying a JSON snapshot for later review. It does not measure rendered canvas pixels or certify Fortnite behavior."
+            "currentViewerBehavior": "No panel or diagnostic listeners are installed during ordinary use. When opted in, the panel makes browser scheduling, PlayCanvas render events, Pointer Lock, rejected pointer-lock requests and mouse input observable, and supports copying a JSON snapshot for later review. It compares downsampled drawing-buffer pixels across samples to expose whether rendered canvas content changes; it cannot certify compositor presentation or Fortnite behavior."
         }
     ],
     "childManifests": [],

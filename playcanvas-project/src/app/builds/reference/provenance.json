@@ -3,6 +3,19 @@
     "folder": "src/app/builds/reference",
     "entries": [
         {
+            "file": "fortnite-43.11/player-build-placement-distance-audit-43.11.json",
+            "bytes": 8136,
+            "sha256": "6bcb177f1cfa7616ec5bfad44c993ee970ca38c5ca19e286d0fd210c0b3007dc",
+            "status": "source_evidence_only",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "method": "FortnitePorting MCP registry, property snapshots, and targeted negative asset/file queries"
+            },
+            "parameters": [
+                "Buildable piece class properties, negative player-placement grid lookups, and an unloaded AI floor-center grid-context candidate."
+            ]
+        },
+        {
             "file": "build-placement-evidence.json",
             "bytes": 40802,
             "sha256": "eb33e30528fbaa8cee6a25e8fd20e0aa55b09f43d0217087d6c487130da2b1b8",

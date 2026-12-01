@@ -75,6 +75,21 @@
         "tool": "fortnite_search_assets",
         "query": "FortBuildingSMActor",
         "count": 0
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "BuildingGrid",
+        "count": 30,
+        "interpretation": "The first 30 name matches were unrelated assets; no player-build grid implementation surfaced."
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "BuildingGrid",
+        "extension": ".uasset",
+        "count": 6,
+        "relevantCandidate": "EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
+        "archivePath": "FortniteGame/Content/Athena/AI/EQS/Contexts/EnvQueryContext_Querier_SnappedToBuildingGrid_FloorCenter.uasset",
+        "result": "FortnitePorting property load returned Asset could not be loaded. This is an AI EQS context candidate and does not establish a player placement callsite or grid semantics."
       }
     ]
   },

@@ -78,13 +78,51 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     let lastRafTime: number | undefined;
     let contextLost = false;
     let contextRestored = false;
+    const sampleCanvas = document.createElement('canvas');
+    sampleCanvas.width = 32;
+    sampleCanvas.height = 32;
+    const sampleContext = sampleCanvas.getContext('2d', { willReadFrequently: true });
+    let lastPixelSampleAt: number | undefined;
+    let previousPixels: Uint8ClampedArray | undefined;
+    let pixelSampleCount = 0;
+    let pixelComparisonCount = 0;
+    let changedPixelCount = 0;
+    let pixelSampleError: string | undefined;
     let pointerLockRequestError: { at: string; target: string; message: string } | undefined;
     let rafHandle = 0;
     let captureLabelTimer = 0;
 
     const onFrameUpdate = () => frameUpdates++;
     const onFrameRender = () => frameRenders++;
-    const onPostRender = () => postRenders++;
+    const onPostRender = () => {
+        postRenders++;
+        const now = performance.now();
+        if (!sampleContext || (lastPixelSampleAt !== undefined && now - lastPixelSampleAt < 500)) return;
+        lastPixelSampleAt = now;
+        try {
+            sampleContext.drawImage(canvas, 0, 0, sampleCanvas.width, sampleCanvas.height);
+            const pixels = sampleContext.getImageData(0, 0, sampleCanvas.width, sampleCanvas.height).data;
+            pixelSampleCount++;
+            if (previousPixels) {
+                pixelComparisonCount++;
+                let changed = 0;
+                for (let i = 0; i < pixels.length; i += 4) {
+                    if (
+                        pixels[i] !== previousPixels[i] ||
+                        pixels[i + 1] !== previousPixels[i + 1] ||
+                        pixels[i + 2] !== previousPixels[i + 2] ||
+                        pixels[i + 3] !== previousPixels[i + 3]
+                    )
+                        changed++;
+                }
+                changedPixelCount = changed;
+            }
+            previousPixels = new Uint8ClampedArray(pixels);
+            pixelSampleError = undefined;
+        } catch (error) {
+            pixelSampleError = error instanceof Error ? error.message : String(error);
+        }
+    };
     const onPointerLockChange = () => updatePanel();
     const onPointerLockRequestError = (event: Event) => {
         const detail = (event as CustomEvent<{ target?: string; message?: string }>).detail;
@@ -129,6 +167,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
             `RAF ${rafCallbacks} | update ${frameUpdates} | framerender ${frameRenders} | postrender ${postRenders}`,
             `lock ${lockTarget} | page ${document.visibilityState} | WebGL lost ${contextLost} restored ${contextRestored}`,
             `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGapInInterval.toFixed(1)} ms`,
+            `canvas-buffer sample ${pixelSampleCount} | comparisons ${pixelComparisonCount} | changed pixels ${changedPixelCount}/1024${pixelSampleError ? ` | readback error ${pixelSampleError}` : ''}`,
             `mousemove ${mouseMoveEvents} | total delta ${totalMouseMovementX}, ${totalMouseMovementY}`,
             `pointer lock request error ${pointerLockRequestError ? `${pointerLockRequestError.target}: ${pointerLockRequestError.message}` : 'none'}`
         ].join('\n');
@@ -166,7 +205,17 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
                 maxRafGapSinceLastSampleMs: Number(maxRafGapInInterval.toFixed(1)),
                 maxRafGapOverallMs: Number(maxRafGapOverall.toFixed(1))
             },
-            visibleCanvasPixelChangesMeasured: false
+            canvasBufferSamples: {
+                sampleWidth: sampleCanvas.width,
+                sampleHeight: sampleCanvas.height,
+                sampleIntervalMs: 500,
+                sampleCount: pixelSampleCount,
+                comparisonCount: pixelComparisonCount,
+                changedPixelsInLatestComparison: changedPixelCount,
+                lastSampleAtRuntimeMs: lastPixelSampleAt === undefined ? null : Math.round(lastPixelSampleAt - startedAt),
+                readbackError: pixelSampleError ?? null,
+                interpretation: 'Downsampled WebGL drawing-buffer readback only; changing samples do not prove browser compositor presentation or visible screen updates.'
+            }
         };
     };
     const copySnapshot = async () => {
