@@ -154,6 +154,10 @@ export function createSettings(
         dialog.close();
         document.body.classList.remove('settings-open');
     };
+    const cancelDialog = (event: Event) => {
+        event.preventDefault();
+        close();
+    };
     const resume = () => {
         close();
         void controls.capturePointer();
@@ -192,9 +196,11 @@ export function createSettings(
     });
     dialog.querySelector('.settings-resume')?.addEventListener('click', resume);
     if (restartPretest) dialog.querySelector('.settings-restart-pretest')?.addEventListener('click', restartPretest);
+    dialog.addEventListener('cancel', cancelDialog);
     window.addEventListener('keydown', keydown);
     document.addEventListener('pointerlockchange', pointerLockChanged);
     app.once('destroy', () => {
+        dialog.removeEventListener('cancel', cancelDialog);
         window.removeEventListener('keydown', keydown);
         document.removeEventListener('pointerlockchange', pointerLockChanged);
         dialog.remove();

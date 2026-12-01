@@ -150,8 +150,8 @@
         },
         {
             "file": "settings.ts",
-            "bytes": 8615,
-            "sha256": "aaffde1c43317dac7600671e4f0c56be80b08e0ac34eccaaeb17a3d997b62579",
+            "bytes": 8829,
+            "sha256": "292e9e61f89d1ffec431895703e4664351b7bf5eb5aad0b7462b866ee4a8fc86",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Esc",
@@ -160,7 +160,8 @@
                 "Baile",
                 "Caderas fiesteras",
                 "Escape menu selects the two browser-local presets and applies their sensitivity and key bindings to the viewer.",
-                "Restart action is available in the QA course only."
+                "Restart action is available in the QA course only.",
+                "Native dialog cancellation on Escape uses the same close path as the Continue button, removing settings-open so the scene blur and hidden player HUD are restored."
             ]
         },
         {
