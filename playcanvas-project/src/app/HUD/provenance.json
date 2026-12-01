@@ -195,8 +195,8 @@
         },
         {
             "file": "player-hud.ts",
-            "bytes": 7661,
-            "sha256": "63b45446b4a799790871963195128593c7e8ffa5f6c3012ff2cba596b878324a",
+            "bytes": 12206,
+            "sha256": "ad66626463241fea96f2e73bca88aa22938e94e6701ffa58702f541c7d08fa45",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown."
@@ -204,8 +204,8 @@
         },
         {
             "file": "player-hud.css",
-            "bytes": 3874,
-            "sha256": "be2b84e1f4b1334763e1b88cf5d7d2d30f9939a1b99749dbee6371b0510e55db",
+            "bytes": 5219,
+            "sha256": "edcd1b736c0a2e0603622a0ff5a42ae060b5b0c089053613dae3b68220ff99c8",
             "status": "local_project_or_tooling",
             "parameters": ["Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."]
         },
@@ -220,8 +220,8 @@
         },
         {
             "file": "binding-settings.ts",
-            "bytes": 6297,
-            "sha256": "b1395a2881c6c57bd4f2bea66af7e792a1e1bb618765ec9499033bb3c7d9fcec",
+            "bytes": 6246,
+            "sha256": "676485b8560f0bb907dc9fc8657a172234dc2df147ec4e183b437a187b2f8730",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Escape menu binding groups, input capture, conflict handling and reset for the editable profile."

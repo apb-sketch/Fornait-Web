@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "keys/defaults.ts",
-            "bytes": 3037,
-            "sha256": "a4d8ede03ccefe6b6527d3e7be7649b4443491fc4fb983c9f650cdcebf976aac",
+            "bytes": 3144,
+            "sha256": "8e63a7c152c4e2ccc84c830037e75a95b77bed49db6c8c258ab00f7139b46453",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Verified Windows 43.11 ConfigKBM_Athena defaults: edit G, build quickbar Q, pickaxe F, build slots F1-F4 on Z/X/C/V, confirm LeftMouseButton, and edit reset RightMouseButton.",
