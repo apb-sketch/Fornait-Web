@@ -724,6 +724,20 @@
       "parameters": [
         "Search for the documented Jog_N_NoWep_CMF_Core retarget source SK_Female_Commando_Cine returned zero uasset candidates. No source pose was recovered."
       ]
+    },
+    {
+      "file": "commando-cine-variant-search-43.11.json",
+      "bytes": 981,
+      "sha256": "559924337565a460426a966467406c60d67ca22940d357cd19278d612bf2a5cb",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_files",
+        "sourceRecord": "Complete MCP response is persisted in the JSON file."
+      },
+      "parameters": [
+        "Broader Commando_Cine VFS search also returned zero uasset candidates for the documented jog retarget source skeleton."
+      ]
     }
   ],
   "childManifests": [],

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files",
+  "query": {
+    "query": "Commando_Cine",
+    "extensions": "uasset",
+    "limit": 100
+  },
+  "purpose": "Broadened follow-up to female-commando-retarget-source-search-43.11.json, which searched the exact SK_Female_Commando_Cine name documented as Jog_N_NoWep_CMF_Core's retarget source.",
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"query\": \"Commando_Cine\",\r\n  \"root\": \"\",\r\n  \"extensions\": [\r\n    \".uasset\"\r\n  ],\r\n  \"count\": 0,\r\n  \"results\": []\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The VFS returned zero .uasset candidates for the broader Commando_Cine fragment. No alternate-named source skeleton was found.",
+  "integrationStatus": "No new source pose or target-compatible clip. Keep the 43.11 ShoneStays jog runtime integration gated."
+}
