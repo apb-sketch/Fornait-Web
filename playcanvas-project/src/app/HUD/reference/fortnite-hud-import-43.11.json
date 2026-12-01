@@ -432,6 +432,47 @@
         },
         "runtimeStatus": "The local HUD loads the source Burbank font and uses size 16.5, but its CSS tracking conversion, font material, outline, and Slate render scale are not verified; no CSS spacing or outline has been inferred from the integer source value."
     },
+    "vitalBarTextMaterialMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "outlineMaterial": "/BattleRoyaleGameUI/Shared/MI_UI_Font_SoftShadow_SmallText",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Shared/MI_UI_Font_SoftShadow_SmallText.uasset",
+        "sourceInheritance": [
+            {
+                "material": "/BattleRoyaleGameUI/Shared/MI_UI_Font_SoftShadow_SmallText",
+                "parent": "/BattleRoyaleGameUI/Shared/MI_UI_Font_SoftShadow_LargeText",
+                "scalarOverrides": {
+                    "FalloffRate_Index": 0.5,
+                    "Opacity": 1.0,
+                    "RefractionDepthBias": 0.0
+                },
+                "vectorOverrides": {
+                    "Color": "063910FF"
+                },
+                "staticSwitchOverrides": {
+                    "CustomColor": false
+                }
+            },
+            {
+                "material": "/BattleRoyaleGameUI/Shared/MI_UI_Font_SoftShadow_LargeText",
+                "parent": "/BattleRoyaleGameUI/Shared/M_UI_Font_SoftShadow",
+                "scalarOverrides": {
+                    "FalloffRate_Index": 1.0,
+                    "Move_X": 0.0,
+                    "Move_Y": 0.0,
+                    "Opacity": 1.5,
+                    "Smoothing": 1.0,
+                    "Threshold": 0.5,
+                    "RefractionDepthBias": 0.0
+                }
+            }
+        ],
+        "masterMaterialDomain": "EMaterialDomain::MD_UI",
+        "masterMaterialParameterNames": [
+            "Opacity", "Move_X", "Move_Y", "Threshold", "Smoothing", "FalloffRate_Index", "Color", "Color_Falloff", "Source", "SlatePost0", "SlatePost1", "CustomColor"
+        ],
+        "fortnitePortingExport": "Material instance properties are available, but the AssetsFolder export did not produce the native expression graph or a browser-renderable material artifact.",
+        "runtimeStatus": "Exact source instance values and inheritance are recorded. The local CSS text-shadow remains a visual approximation; the Unreal MaterialExpressionFontSignedDistance graph and Slate material render are unavailable, so no equivalence is claimed."
+    },
     "runtimeBoundary": "Local browser port. Original textures and SFNT payloads are used only on loopback in Vite development mode.",
     "browserRendering": "The vital icons use channel masks from the packed textures and named distance field parameters. Native material paths, dynamic effects, Slate postprocessing, and the custom BacchusDPICustomScalingRule are not executed in the browser.",
     "textures": {
