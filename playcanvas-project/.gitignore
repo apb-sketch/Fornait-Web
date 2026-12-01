@@ -16,6 +16,9 @@ dist-ssr
 src/app/builds/edit-mode/fortnite-43.11/*.glb
 .codex/generated-edit-tiles-43.11/
 
+# Fortnite-derived 43.11 swing clip is a localhost-only runtime derivative.
+public/animations/melee-swing2-43.11.glb
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
