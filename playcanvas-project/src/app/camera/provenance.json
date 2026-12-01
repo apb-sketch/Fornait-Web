@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 8342,
-            "sha256": "51e56c468674df616ede796f45337b163c80cde2d098b3927e7b2420335e6219",
+            "bytes": 8823,
+            "sha256": "1e5ec072d1a15b219b17b4280ea00a6103201e6f9176d24d943859c4475575e9",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",

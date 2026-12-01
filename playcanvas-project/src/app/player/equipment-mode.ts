@@ -10,7 +10,7 @@ export function enableEquipmentMode(
     isPlayerMode: () => boolean,
     input: EditInput,
     pretests = false,
-    setPlayerCameraProfile: (profile: 'creative' | 'melee') => void = () => {}
+    setPlayerCameraProfile: (profile: 'creative' | 'melee') => void
 ) {
     let selected: 'none' | 'build' | EquipableItem = 'none';
 

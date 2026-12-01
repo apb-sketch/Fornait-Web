@@ -293,8 +293,8 @@
     },
     {
       "file": "Athena_PlayerCameraModeMelee.json",
-      "bytes": 0,
-      "sha256": "",
+      "bytes": 2965,
+      "sha256": "472eacecf5fe863d502b229f4eba7e7471db429694841fa98fde9692921c0682",
       "status": "mcp_query_snapshot",
       "source": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",

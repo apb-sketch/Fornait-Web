@@ -36,8 +36,8 @@
         },
         {
             "file": "equipment-mode.ts",
-            "bytes": 1891,
-            "sha256": "b7bbb85dfb8d579d64abb9ec2fba3f5254c0a2acd441405d879c0134e85ae51e",
+            "bytes": 2149,
+            "sha256": "f92505a37aca6358b94de1f3bc7d1d1536e42cf742b4cb546e70a2e7c2e8753a",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Shared keyboard and HUD selection of available POV equipment. The active editor temporarily overrides the visible status."

@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "scene.ts",
-            "bytes": 5692,
-            "sha256": "c9a41316df4ee9ab4e8f76adf997a4f68a76f4cfe4d41f82c5a2d6b91d99fd9f",
+            "bytes": 5725,
+            "sha256": "9f9218f6574b5f01993ea264374468576b163a49d29d52f90644811ef83ab470",
             "status": "local_project_or_tooling",
             "parameters": [
                 "viewer camera spawn",
