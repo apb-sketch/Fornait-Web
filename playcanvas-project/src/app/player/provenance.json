@@ -99,6 +99,15 @@
                 "The prior 43.10 package hash records are preserved under historical43_10Inheritance rather than used as 43.11 source proof.",
                 "Local GLB bind pose measurements are recorded separately from capsule geometry"
             ]
+        },
+        {
+            "file": "fortplayerpawnstats-query-43.11.json",
+            "bytes": 605,
+            "sha256": "2b61b79b2992c06333df19f1844208b9956dcaa88bf38bd922b4b3b7a9ad4659",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Negative FortnitePorting MCP lookup: native /Script/FortniteGame.FortPlayerPawnStats failed to load; the returned error is preserved without inferring native behavior."
+            ]
         }
     ],
     "childManifests": [],

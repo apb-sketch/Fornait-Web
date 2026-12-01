@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_get_asset_properties",
+  "query": {
+    "path": "/Script/FortniteGame.FortPlayerPawnStats",
+    "maxCharacters": 200000
+  },
+  "result": {
+    "error": "Asset could not be loaded.",
+    "path": "/Script/FortniteGame.FortPlayerPawnStats"
+  },
+  "interpretation": "The DataTable response exposes this row-struct path, but FortnitePorting cannot load the native script struct directly. This failed lookup provides no native movement component behavior or property defaults."
+}

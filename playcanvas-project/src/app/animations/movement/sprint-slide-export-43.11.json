@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "retrievedAt": "2026-12-01",
+  "source": "FortnitePorting MCP",
+  "exports": [
+    {
+      "tool": "fortnite_export_asset",
+      "arguments": {
+        "path": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.Sprint_Default",
+        "target": "assets_folder"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"success\": true,\r\n  \"name\": \"Sprint_Default\",\r\n  \"path\": \"/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sprint/Sprint_Default.Sprint_Default\",\r\n  \"exportType\": \"Animation\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_export_asset",
+      "arguments": {
+        "path": "/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.KneeSlideInitiate",
+        "target": "assets_folder"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"success\": true,\r\n  \"name\": \"KneeSlideInitiate\",\r\n  \"path\": \"/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.KneeSlideInitiate\",\r\n  \"exportType\": \"Animation\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+          }
+        ]
+      }
+    }
+  ]
+}

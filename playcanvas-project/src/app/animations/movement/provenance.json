@@ -866,6 +866,52 @@
       "parameters": [
         "Direct load of the CollisionCylinder component subobject failed. The authoritative 43.11 capsule dimensions remain available in the saved parent pawn property records; no dimensions were inferred from the failed query."
       ]
+    },
+    {
+      "file": "sprint-slide-source-probe-43.11.json",
+      "bytes": 15620,
+      "sha256": "cee1ba0fdf1e52acbd0109e053255e01571fd7866e2ec445091b617175384def",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Complete FortnitePorting MCP response(s) for original 43.11 sprint and sliding animation candidates; see recorded source build and export result.",
+        "Exported .ueanim derivatives remain in the FortnitePorting local Assets folder; runtime retarget and graph selection are not verified."
+      ]
+    },
+    {
+      "file": "sprint-slide-export-43.11.json",
+      "bytes": 1628,
+      "sha256": "9aaa89bebe59f297b6a73a93c1a10f7a3874e2b48d5337b6d96f8cc78c231293",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting exported the original 43.11 Sprint_Default and KneeSlideInitiate AnimSequence assets as local .ueanim derivatives.",
+        "Sprint_Default source metadata: 0.46666667 seconds, Fortnite_M_Avg_Player_Skeleton, retarget source MPR_SK_M_MALE_Base_Skeleton, source foot sync markers RightPlant=0.226378 and LeftPlant=0.456177 seconds.",
+        "KneeSlideInitiate source metadata: 1.0 seconds, Fortnite_M_Avg_Player_Skeleton, retarget source MPR_SK_M_MALE_Base_Skeleton.",
+        "The user character runtime retarget, original animation graph activation conditions, and slide movement/collision transitions are not verified; these clips remain exported source derivatives and are not activated in runtime."
+      ],
+      "existingIntermediateExports": [
+        {
+          "bytesMatchLocalFile": false,
+          "sha256": "5b1b19d3991cc81a27d961a19324ee6c2cf978d8b7322e5bc9090c3eaba17c65",
+          "bytes": 18013,
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Animation\\Game\\MainPlayer\\Locomotion\\Medium\\Male\\Sprint\\Sprint_Default.ueanim"
+        },
+        {
+          "bytesMatchLocalFile": false,
+          "sha256": "f8bcbad92eb5af22595945a1993b813421bd18e93bdcb1106ca54d6488bffc15",
+          "bytes": 27799,
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Animation\\Game\\MainPlayer\\Locomotion\\Medium\\Male\\Sliding\\KneeSliding\\KneeSlideInitiate.ueanim"
+        }
+      ]
+    },
+    {
+      "file": "knee-slide-source-properties-43.11.json",
+      "bytes": 4707,
+      "sha256": "8ddf12fe53f5ee5069c91d2f6235d3259f000fad48d22c7821e32d8375046922",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Complete FortnitePorting MCP response(s) for original 43.11 sprint and sliding animation candidates; see recorded source build and export result.",
+        "Exported .ueanim derivatives remain in the FortnitePorting local Assets folder; runtime retarget and graph selection are not verified."
+      ]
     }
   ],
   "childManifests": [],
