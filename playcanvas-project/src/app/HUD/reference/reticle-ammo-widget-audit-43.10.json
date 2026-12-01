@@ -1,0 +1,49 @@
+{
+    "evidenceType": "FortnitePorting property-view excerpt",
+    "sourceBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "sourceBuildBasis": "src/app/builds/auditoria-procedencia.json records the currently loaded FortnitePorting installation as Windows 43.10.",
+    "asset": {
+        "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+        "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "unrealClass": "WidgetBlueprintGeneratedClass",
+        "fortnitePortingExportType": "Mesh",
+        "originalPackageHash": "unavailable from FortnitePorting file info"
+    },
+    "properties": {
+        "defaultClassObject": {
+            "Icons Size": [128, 128],
+            "DefaultTranslation": [25, 25],
+            "TimeToOutroAnim": 1.5,
+            "ElementTag": "HUD.Athena.AmmoIndicator",
+            "HUDElementTag": [
+                "HUD.Athena.HideForPostGame",
+                "HUD.Athena.HideforRadial",
+                "HUD.Athena.Hide.WithMap",
+                "Gameplay.Action.Player.DBNOAthena",
+                "HUD.Visibility.FreeFalling",
+                "HUD.Visibility.IsGliding",
+                "Athena.Creative.HUDController.HideReticle"
+            ]
+        },
+        "CommonBorder_AmmoCounter": {
+            "RenderTransformTranslation": [25, 25]
+        },
+        "Image_AmmoMeter": {
+            "brushImageSize": [64, 64],
+            "resourceObject": "/Game/Athena/HUD/Materials/M_UI_RadialProgress_Ammo",
+            "renderTransformScale": [-1, -1],
+            "visibility": "Collapsed"
+        }
+    },
+    "interpretation": {
+        "identifiedRole": "Ammo indicator widget, based on the source ElementTag, widget tree names, and radial ammo material.",
+        "centralReticle": "Not established. These properties do not identify the central dot consumer, its paint size, screen transform, DPI scale, or visibility behavior.",
+        "runtimeUse": "None. This 43.10 snapshot is not promoted to Windows 43.11 evidence and is not integrated into the HUD."
+    },
+    "verificationLimitations": [
+        "FortnitePorting file info did not expose a digest for the original .uasset package.",
+        "fortnite_get_asset classified the widget as Mesh even though its Unreal class is WidgetBlueprintGeneratedClass.",
+        "The installed FortnitePorting registry is audited as Windows 43.10, so this query does not verify the target Windows 43.11 behavior."
+    ]
+}
