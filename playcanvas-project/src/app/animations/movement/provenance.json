@@ -1000,14 +1000,28 @@
         "sourcePackageHash": "Not exposed by FortnitePorting."
       },
       "parameters": [
-        "Original source record identifies RetargetSource=SK_M_Female_Base_Skeleton; the archived UEFORMAT v10 derivative has 39 frames, 30.7895 fps, 134 tracks, and no embedded reference pose path.",
-        "Runtime integration remains blocked: the female base rest pose differs from the ShoneStays target and the original retarget operation/activation conditions are unavailable. Full details are in reference/hurdle-mantle-export-43.11.json."
+        "Original source record identifies RetargetSource=SK_M_Female_Base_Skeleton and reports 134 tracks; the archived UEFORMAT v10 derivative contains 283 unique named tracks, 39 frames, 30.7895 fps, and no embedded reference pose path. The source/export count difference is unresolved.",
+        "Runtime integration remains blocked: the female base rest pose differs from the ShoneStays target and the original retarget operation/activation conditions are unavailable. Full details are in reference/hurdle-mantle-export-43.11.json and reference/hurdle-mantle-track-map-43.11.json."
+      ]
+    },
+    {
+      "file": "reference/hurdle-mantle-track-map-43.11.json",
+      "bytes": 5574,
+      "sha256": "17ea77474a8884f03f8c43dbf79229d4872063972bcc46af80feb2def43678ba",
+      "status": "source_evidence_only_track_mapping_and_pose_unverified",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP source audit plus local UEFORMAT parser and archived source/target rigs"
+      },
+      "parameters": [
+        "Records the 134-versus-283 source/export track-count discrepancy, exact track-name overlap, source mesh Skeleton metadata path, and the 80/105/136 rig coverage without activating the clip.",
+        "The original RetargetSource pose and target conversion behavior remain unavailable; track-name overlap alone is not evidence that local runtime transforms are equivalent."
       ]
     },
     {
       "file": "reference/hurdle-mantle-export-43.11.json",
-      "bytes": 1940,
-      "sha256": "b57df31d7cb7bf908ae6df960ef2d1dae6a1efefbc090c925776fbf696f139a5",
+      "bytes": 1996,
+      "sha256": "4c4fc37345a01cbdb027648a7cdd5979db23932fe4058bbbd5a9b4ca29dfebdf",
       "status": "source_evidence_only_retarget_unverified",
       "versionEvidence": {
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",

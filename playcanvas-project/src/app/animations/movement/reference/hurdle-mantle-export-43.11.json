@@ -17,7 +17,8 @@
   "animationMetadata": {
     "durationSeconds": 1.2666667,
     "frames": 39,
-    "trackCount": 134,
+    "sourceReportedTrackCount": 134,
+    "localUEFORMATUniqueTrackCount": 283,
     "referencePosePath": "",
     "referencePoseType": 0,
     "additiveAnimationType": 0
