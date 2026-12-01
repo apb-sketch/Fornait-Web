@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "mcpSource": "FortnitePorting MCP fortnite_get_asset_properties; FortnitePorting status reported the registry ready with 564368 assets. The MCP status response did not include a build string; 43.11 is the target registry context documented by the adjacent sprint material audit.",
+  "queries": [
+    {
+      "objectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.MF_UI_ColorCorrector",
+      "returnedProperties": {
+        "Type": "MaterialFunction",
+        "Name": "MF_UI_ColorCorrector",
+        "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'MaterialFunction'",
+        "Package": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector",
+        "Properties": {
+          "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D"
+        }
+      }
+    },
+    {
+      "objectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.MF_UI_LowEnd_ValueSwitcher",
+      "returnedProperties": {
+        "Type": "MaterialFunction",
+        "Name": "MF_UI_LowEnd_ValueSwitcher",
+        "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'MaterialFunction'",
+        "Package": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher",
+        "Properties": {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756"
+        }
+      }
+    },
+    {
+      "objectPath": "/BattleRoyaleGameUI/Shared/MF_UI_AdaptiveColors.MF_UI_AdaptiveColors",
+      "returnedProperties": {
+        "Type": "MaterialFunction",
+        "Name": "MF_UI_AdaptiveColors",
+        "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+        "Class": "UScriptClass'MaterialFunction'",
+        "Package": "/BattleRoyaleGameUI/Shared/MF_UI_AdaptiveColors",
+        "Properties": {
+          "StateId": "5FAFA98C-463C1DEF-35E844BA-75D7019D"
+        }
+      }
+    }
+  ],
+  "conclusion": "These recorded dependencies are confirmed MaterialFunction objects, but their returned property views contain no function body, input/output expression graph, or channel mapping. This fills the documented dependency-query gap without resolving the original M_UI_SprintIcon shader. No runtime change is authorized by these results."
+}

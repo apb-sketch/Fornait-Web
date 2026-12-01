@@ -726,6 +726,19 @@
             ]
         },
         {
+            "file": "reference/sprint-icon-material-function-probes-43.11.json",
+            "bytes": 2362,
+            "sha256": "a8f5c758494d67a9d867d0cfe3717bf30d851d70e65bebc26990befc7884b54f",
+            "status": "source_evidence_only_function_graph_unavailable",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP fortnite_get_asset_properties"
+            },
+            "parameters": [
+                "Three MaterialFunction dependencies referenced by M_UI_SprintIcon were queried. The MCP property views return only object identity and StateId, with no function graph or outputs; the exact icon material remains unavailable for faithful runtime correction."
+            ]
+        },
+        {
             "file": "reference/sprint-meter-animations-43.11.json",
             "bytes": 56489,
             "sha256": "e020b2aa860e727010333c87e8731e6af23c081507c6bbdb37289bab308d1338",
