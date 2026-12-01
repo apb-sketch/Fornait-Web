@@ -76,16 +76,16 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 8477,
-            "sha256": "5b29d32b03ee43a50c04c6703926340f75ca1585f47db077ecff48864f296088",
+            "bytes": 16042,
+            "sha256": "71dd1afd4886e624a3830b8317937e5b05f0a3897fc16c5db070a4e7a3538c42",
             "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
                 "method": "Fortnite Porting MCP property snapshots and original animation asset export"
             },
             "parameters": [
-                "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, trail and item-specific sounds.",
-                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; remaining combo sections and impact behavior are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, and a building MaxHealth row; contact timing and current-health initialization remain unresolved."
+                "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, swing SoundLibrary notify and samples.",
+                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; the source swing sound uses the six sample variants at its SoundLibrary notify with a reduced local graph. Remaining combo sections, impact behavior, and current-health initialization are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, and a building MaxHealth row."
             ],
             "runtimeFiles": [
                 {
@@ -99,6 +99,48 @@
                     "bytes": 211484,
                     "sha256": "22394bf140aa9cd8a1da4563c3186ad35bc38fa58bd34883c1b6767e53b01f19",
                     "sourceAnimation": "TwoHanded_Loop_Swing1_InMotion_120fps"
+                },
+                {
+                    "path": "src/app/animations/pickaxe-swing-audio.ts",
+                    "bytes": 1128,
+                    "sha256": "8d845a864bc4fcb365662cd5194f9168c2671b4c3f4b35050664b9194e67d9c8",
+                    "settings": ["SoundLibrary notify time 0.099297196", "uniform six sample pool", "volume multiplier 0.3"]
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_01.wav",
+                    "bytes": 136248,
+                    "sha256": "0ba3cfe6164399a1e01c234646711d6ea6fd18b96625d919f5410e666fd61bac",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_01"
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_02.wav",
+                    "bytes": 144044,
+                    "sha256": "a0a7be67b27d7b157d46d1e9f0e93678dde65f542ff5a45a52451e7170dd9a45",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_02"
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_03.wav",
+                    "bytes": 144044,
+                    "sha256": "c9dd938fd64f73c35cbb3c4cadcd3ef6107f064b61e0bd0d0b58c64a3d3f26c8",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_03"
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_04.wav",
+                    "bytes": 144044,
+                    "sha256": "69e3fe1b1a2c16591fa2532440a1bd630c318edd187663a119d584f034261c50",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_04"
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_05.wav",
+                    "bytes": 144044,
+                    "sha256": "e77ee9d3ec2141d75cd42e871308e03cc84163471215f211b76a25a3f541da67",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_05"
+                },
+                {
+                    "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav",
+                    "bytes": 137744,
+                    "sha256": "de89d687140fcfdef137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602",
+                    "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_06"
                 }
             ]
         },

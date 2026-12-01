@@ -21,6 +21,53 @@
       "ready": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Ready_Athena_Cue.PickAxe_GolfClub_Ready_Athena_Cue"
     }
   },
+  "swingSoundSourceAndRuntime": {
+    "soundCue": {
+      "objectPath": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Swing_Athena_Cue.PickAxe_GolfClub_Swing_Athena_Cue",
+      "sourcePropertySnapshot": {
+        "VolumeMultiplier": 0.3,
+        "DurationSeconds": 1.2553742,
+        "SoundClass": "Fort_WeaponMelee_PSM",
+        "Concurrency": { "MaxCount": 2, "bLimitToOwner": true, "ResolutionRule": "StopOldest" }
+      },
+      "sixSampleNode": {
+        "sourceObject": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Swing_Athena_Cue:SoundNodeRandom_2",
+        "weights": [1, 1, 1, 1, 1, 1],
+        "samples": [
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_01.Athena_Pickaxe_GolfClub_Swing_01",
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_02.Athena_Pickaxe_GolfClub_Swing_02",
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_03.Athena_Pickaxe_GolfClub_Swing_03",
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_04.Athena_Pickaxe_GolfClub_Swing_04",
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_05.Athena_Pickaxe_GolfClub_Swing_05",
+          "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_06.Athena_Pickaxe_GolfClub_Swing_06"
+        ]
+      }
+    },
+    "sourceNotify": {
+      "montage": "/Game/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.PlayerMeleeCombo",
+      "package": "FortniteGame/Content/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.uasset",
+      "notifyName": "SoundLibrary",
+      "notifyClass": "AnimNotify_SoundLibrary",
+      "segment": "Swing1",
+      "segmentIndex": 0,
+      "notifyTimeSeconds": 0.099297196,
+      "sourceMethod": "FortnitePorting MCP fortnite_get_asset_properties; AnimMontage.Properties.Notifies.LinkValue"
+    },
+    "exportAndCopy": {
+      "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "exportMethod": "FortnitePorting MCP fortnite_export_asset(target=assets_folder) for each SoundWave objectPath; copied resulting WAV files into this project byte-for-byte.",
+      "exportDirectory": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/BRCosmetics/Sounds/PickAxes/GolfClub",
+      "runtimeFiles": [
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_01.wav", "bytes": 136248, "sha256": "0ba3cfe6164399a1e01c234646711d6ea6fd18b96625d919f5410e666fd61bac", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_01" },
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_02.wav", "bytes": 144044, "sha256": "a0a7be67b27d7b157d46d1e9f0e93678dde65f542ff5a45a52451e7170dd9a45", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_02" },
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_03.wav", "bytes": 144044, "sha256": "c9dd938fd64f73c35cbb3c4cadcd3ef6107f064b61e0bd0d0b58c64a3d3f26c8", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_03" },
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_04.wav", "bytes": 144044, "sha256": "69e3fe1b1a2c16591fa2532440a1bd630c318edd187663a119d584f034261c50", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_04" },
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_05.wav", "bytes": 144044, "sha256": "e77ee9d3ec2141d75cd42e871308e03cc84163471215f211b76a25a3f541da67", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_05" },
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav", "bytes": 137744, "sha256": "de89d687140fcfdef137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_06" }
+      ]
+    },
+    "runtimeAdaptation": "At the source SoundLibrary notify time after captured primary fire, the runtime chooses one of the six samples uniformly and applies volume 0.3. It omits the SoundCue's other quality-level children, paired attenuation branches and distance processing. The sample bytes are original exports; this local playback graph is an explicitly reduced adaptation."
+  },
   "genericPickaxeActorDefaults": {
     "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
     "equipAnimation": "/Game/Animation/Game/MainPlayer/Montages/Melee/Melee_Equip.Melee_Equip",
@@ -130,8 +177,8 @@
   "blockedRuntimeWork": [
     "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
-    "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback.",
-    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable."
+    "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific impact sounds are not yet bound to local target collision or feedback.",
+    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable. Golf Club swing audio is now integrated using source samples and the SoundLibrary notify, with the reduced local sound graph recorded under swingSoundSourceAndRuntime."
   ],
   "additional43_11Queries": {
     "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
