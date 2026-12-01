@@ -33,8 +33,8 @@
         },
         {
             "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 10753,
-            "sha256": "e9832de31e5611676e3b931769ee423ddf4301e547f373235919a417d25c8067",
+            "bytes": 11167,
+            "sha256": "b74e9c9d48f1852758a407a2768c94e451b18bb5e72078050a8846441ee0d0a9",
             "status": "source_evidence_only",
             "parameters": [
                 "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
