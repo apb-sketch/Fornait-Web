@@ -28,16 +28,24 @@ export function createSprintEnergy() {
         if (jumped) energy = Math.max(0, energy - config.costOnJump);
         const airborne = !grounded || jumped;
         if (!airborne) timeAirborne = 0;
-        const timeAvailable = airborne
+        const energyUsePaused = airborne && config.pauseEnergyUseOnFalling;
+        const timeUntilFallCancel = airborne
             ? Math.max(0, config.fallingGraceSeconds - timeAirborne)
+            : dt;
+        const timeUntilEnergyDepletion = energyUsePaused
+            ? dt
             : energy / config.costPerSecond;
-        const sprintTime = energy > 0 ? Math.min(dt, timeAvailable) : 0;
+        const sprintTime = energy > 0 ? Math.min(dt, timeUntilFallCancel, timeUntilEnergyDepletion) : 0;
         if (airborne) timeAirborne += sprintTime;
-        else energy = timeAvailable <= dt ? 0 : energy - sprintTime * config.costPerSecond;
+        if (!energyUsePaused) energy = Math.max(0, energy - sprintTime * config.costPerSecond);
         if (sprintTime > 0 || jumped) rechargeDelay = config.rechargeDelaySeconds;
         depleted = energy <= 0;
         active = !depleted && (!airborne || timeAirborne < config.fallingGraceSeconds);
-        if (!active) recharge(dt - sprintTime);
+        if (energyUsePaused) {
+            if (!config.stopEnergyRegenerationOnPaused) recharge(dt);
+        } else if (!active) {
+            recharge(dt - sprintTime);
+        }
         return sprintTime;
     }
 
