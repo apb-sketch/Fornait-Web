@@ -55,7 +55,7 @@ export function createPlayerHud(
     ] as const;
     const availableTools = pretests ? [pickaxeTool, ...pretestTools] : [pickaxeTool, ...buildingTools];
     const quickbarTools = pretests ? availableTools : buildingTools;
-    const quickbarItems: Array<(typeof availableTools)[number] | undefined> = Array.from(
+    const quickbarItems: ((typeof availableTools)[number] | undefined)[] = Array.from(
         { length: pretests ? pretestSlotCount : creativeQuickbarSlotCount },
         () => undefined
     );
@@ -144,8 +144,10 @@ export function createPlayerHud(
     if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
         hud.classList.add('player-hud-source-loading');
         void import('./player-hud-fortnite')
-            .then(({ applyLocalFortniteHud }) => {
-                updateOriginalBuildIcons = applyLocalFortniteHud(hud);
+            .then(async ({ applyLocalFortniteHud }) => {
+                const applyBuildIconSelection = await applyLocalFortniteHud(hud);
+                if (!applyBuildIconSelection) return;
+                updateOriginalBuildIcons = applyBuildIconSelection;
                 update();
             })
             .catch((error: unknown) => console.warn('Could not load the local Fortnite HUD assets', error));

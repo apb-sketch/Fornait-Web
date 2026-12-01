@@ -214,6 +214,14 @@ function createGuide(app: AppBase, camera: Entity, isPlayerMode: () => boolean, 
     const android = guide.querySelector<HTMLParagraphElement>('.build-gallery-android')!;
     const [, version, , changelist, platform] = androidBuild.split('-');
     android.textContent = `Muestra técnica 3×3 · ${platform} ${version} · CL ${changelist} · recursos de PC`;
+    const modeLabels = {
+        none: '',
+        build: 'Modo de construcción',
+        edit: 'Editando estructura',
+        pickaxe: 'Pico seleccionado',
+        pulse: 'Emisor seleccionado',
+        striker: 'Percutor seleccionado'
+    };
     const visualGaps = manualWallEditAudit.missingWindowsEvidence
         .filter(({ priority }) => priority === 'visual')
         .map(({ label }) => label);
@@ -228,15 +236,10 @@ function createGuide(app: AppBase, camera: Entity, isPlayerMode: () => boolean, 
         const nearGallery = camera.getPosition().x >= detailsMinCameraX;
         controls.hidden = equipmentHint.hidden = !isPlayerMode();
         const mode = equipment.current();
-        modeHint.hidden = !isPlayerMode() || mode === 'none';
-        const status = {
-            none: '',
-            build: 'Modo de construcción',
-            edit: 'Editando estructura',
-            pickaxe: 'Pico seleccionado',
-            pulse: 'Emisor seleccionado',
-            striker: 'Percutor seleccionado'
-        }[mode];
+        const status =
+            modeLabels[mode as keyof typeof modeLabels] ??
+            (['wall', 'floor', 'ramp', 'cone'].includes(mode) ? 'Modo de construcción' : '');
+        modeHint.hidden = !isPlayerMode() || mode === 'none' || !status;
         if (modeHint.textContent !== status) modeHint.textContent = status;
         for (const { hint, action } of hints) {
             const label = bindingLabel(bindings[action]);

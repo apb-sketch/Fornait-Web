@@ -17,7 +17,9 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
     const editors = new Map<Entity, Editor>();
     let active: Editor | undefined;
 
-    const captured = () => document.pointerLockElement === canvas && !document.body.classList.contains('settings-open');
+    const captured = () =>
+        (document.pointerLockElement === canvas || document.pointerLockElement === document.body) &&
+        !document.body.classList.contains('settings-open');
 
     function begin() {
         const target = collisions.cast(camera.getPosition(), camera.forward, camera.camera!.farClip)?.piece;
