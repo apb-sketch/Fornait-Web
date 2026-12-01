@@ -602,7 +602,16 @@
             "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
             "container": "pakchunk0-WindowsClient.utoc",
             "sourceObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
-            "hashScope": "The PNG digest covers the Fortnite Porting export only; the original .uasset bytes and digest were not exposed."
+            "hashScope": "The PNG digest covers the Fortnite Porting export only; the original .uasset bytes and digest were not exposed.",
+            "latestExportVerification": {
+                "fortnitePortingMcpTool": "fortnite_export_file",
+                "target": "AssetsFolder",
+                "exportedPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/UI/Fort_HUD/HUD_Xhair_Dot.png",
+                "exportedBytes": 2759,
+                "exportedSha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+                "matchesTrackedLocalDerivative": true,
+                "verificationScope": "The current MCP PNG export matches the tracked PNG derivative byte-for-byte; this does not authenticate or hash the original .uasset package."
+            }
         },
         "HUD_Xhair_Autofire.png": {
             "file": "local-fortnite-43.11/HUD_Xhair_Autofire.png",
