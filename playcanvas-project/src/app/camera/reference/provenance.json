@@ -314,8 +314,8 @@
     },
     {
       "file": "Athena_PlayerCameraModeMelee.json",
-      "bytes": 2965,
-      "sha256": "472eacecf5fe863d502b229f4eba7e7471db429694841fa98fde9692921c0682",
+      "bytes": 3121,
+      "sha256": "c76535ac3ed9d866e5e72becb7407a9dec80d0b4590150d83bc85ecaf08c3350",
       "status": "mcp_query_snapshot",
       "source": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
@@ -331,9 +331,11 @@
         "weaponArchivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
         "weaponContainer": "pakchunk0-WindowsClient.utoc",
         "CameraBase3PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Athena_PlayerCameraModeMelee_C",
+        "CameraBase1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "CameraTargeting1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
         "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot"
       },
-      "scope": "The local camera applies the verified third-person melee view-target offset when the player selects the pickaxe; the map/build profile uses the separately recorded Creative offset. Pitch curve, crouch, interpolation, penetration handling and DPI scaling remain pending."
+      "scope": "The local camera applies the verified third-person melee view-target offset when the player selects the pickaxe; the map/build profile uses the separately recorded Creative offset. The pickaxe CDO assigns the same 1P class to CameraBase1PClass and CameraTargeting1PClass, but the snapshots do not establish which state activates either assignment. Pitch curve, crouch, interpolation, penetration handling and DPI scaling remain pending."
     },
     {
       "file": "Athena_PlayerCameraMode_Harveting_stock_1P.json",

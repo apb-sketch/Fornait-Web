@@ -57,6 +57,7 @@
         "container": "pakchunk0-WindowsClient.utoc",
         "CameraBase3PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Athena_PlayerCameraModeMelee_C",
         "CameraBase1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "CameraTargeting1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
         "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
         "ReticleImageDimensions": [58, 54]
     },
