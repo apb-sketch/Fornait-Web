@@ -151,11 +151,31 @@
                 "classDefaultExtensionSlot": "EUIExtensionSlot::Reticle",
                 "widgetTreeRoot": "Overlay Content",
                 "childrenSerialized": 0,
+                "functionSignatures": [
+                    {
+                        "name": "AddChild",
+                        "parameter": "ChildWidget: Widget",
+                        "return": "OverlaySlot"
+                    },
+                    {
+                        "name": "OnExtensionWidgetCreated",
+                        "parameters": ["InUserWidget: UserWidget", "InExtensionSlot: EUIExtensionSlot"]
+                    },
+                    {
+                        "name": "OnReticleExtensionWidgetCreated",
+                        "parameter": "Widget: UserWidget"
+                    },
+                    {
+                        "name": "OnReticleExtensionWidgetRemoved",
+                        "parameter": "Widget: UserWidget"
+                    }
+                ],
+                "blueprintCallGraphAvailable": false,
                 "createdRemovedEvents": [
                     "OnReticleExtensionWidgetCreated(UserWidget)",
                     "OnReticleExtensionWidgetRemoved(UserWidget)"
                 ],
-                "scope": "This confirms that the dedicated extension widget hosts dynamic Reticle-slot UserWidgets in an Overlay. It contains no serialized child that identifies the Free Build reticle or its image geometry."
+                "scope": "The function signatures expose an Overlay AddChild helper and UserWidget lifecycle events. The graph body is unavailable, so it is not verified that the creation event calls AddChild or which widget is supplied in Free Build. The widget contains no serialized child identifying the reticle image geometry."
             },
             "playlistExtensionSlotsWidget": {
                 "objectPath": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
