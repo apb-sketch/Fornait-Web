@@ -43,15 +43,12 @@
             "bytes": 1242,
             "sha256": "17666af44d29f07d5befa0a3586b3ce90deeea6df06ffef1f83cdbfbdeed0535",
             "status": "local_project_or_tooling",
-            "parameters": [
-                "Viewer gallery direction and evidence guide",
-                "Opacity demonstration swatch"
-            ]
+            "parameters": ["Viewer gallery direction and evidence guide", "Opacity demonstration swatch"]
         },
         {
             "file": "render-diagnostics.ts",
-            "bytes": 3827,
-            "sha256": "4f5f8324ac16c1f4333cd14a45253de897a2f9a7fc39b317dc84dad6ee343a9c",
+            "bytes": 8419,
+            "sha256": "7fdf0c51817d7edcda2fc3becf9a7b6df286c7b5ef9f4d00930738e5c6db37d3",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Opt-in diagnostic panel enabled only by the renderDiagnostics=1 query parameter.",

@@ -1,45 +1,42 @@
 {
-  "schemaVersion": 1,
-  "folder": "src",
-  "entries": [
-    {
-      "file": "inspector.css",
-      "bytes": 743,
-      "sha256": "b752f4d91fc82541bdc7194b2792c683277e67f5c98b259b672bb9d1ccce1d92",
-      "status": "local_project_or_tooling",
-      "parameters": []
-    },
-    {
-      "file": "inspector.ts",
-      "bytes": 1310,
-      "sha256": "4dcde015ff0b6cffdeb7395d88509d01a1c96070bd84109b6579130a3d7299ac",
-      "status": "local_project_or_tooling",
-      "parameters": []
-    },
-    {
-      "file": "main.ts",
-      "bytes": 1242,
-      "sha256": "758d534bb338a4edf82f4949c80634b23d64c00531f048cb123216d3c2322d19",
-      "status": "local_project_or_tooling",
-      "parameters": []
-    },
-    {
-      "file": "starter.css",
-      "bytes": 4616,
-      "sha256": "87253816ed98673c71a90299b3ad58b646947da37cf229545e3cad4bdf13a8bd",
-      "status": "local_project_or_tooling",
-      "parameters": []
-    },
-    {
-      "file": "vite-env.d.ts",
-      "bytes": 562,
-      "sha256": "da6339fa1ec86798c88aa5ea8765e3a1da09a9186b61cb88f56a951ec1633274",
-      "status": "local_project_or_tooling",
-      "parameters": []
-    }
-  ],
-  "childManifests": [
-    "app/provenance.json",
-    "assets/provenance.json"
-  ]
+    "schemaVersion": 1,
+    "folder": "src",
+    "entries": [
+        {
+            "file": "inspector.css",
+            "bytes": 743,
+            "sha256": "b752f4d91fc82541bdc7194b2792c683277e67f5c98b259b672bb9d1ccce1d92",
+            "status": "local_project_or_tooling",
+            "parameters": []
+        },
+        {
+            "file": "inspector.ts",
+            "bytes": 1310,
+            "sha256": "4dcde015ff0b6cffdeb7395d88509d01a1c96070bd84109b6579130a3d7299ac",
+            "status": "local_project_or_tooling",
+            "parameters": []
+        },
+        {
+            "file": "main.ts",
+            "bytes": 1355,
+            "sha256": "66122d94516040469349e4e0fadb84215b891af6d1557d689982aa46f511faea",
+            "status": "local_project_or_tooling",
+            "parameters": []
+        },
+        {
+            "file": "starter.css",
+            "bytes": 4616,
+            "sha256": "87253816ed98673c71a90299b3ad58b646947da37cf229545e3cad4bdf13a8bd",
+            "status": "local_project_or_tooling",
+            "parameters": []
+        },
+        {
+            "file": "vite-env.d.ts",
+            "bytes": 562,
+            "sha256": "da6339fa1ec86798c88aa5ea8765e3a1da09a9186b61cb88f56a951ec1633274",
+            "status": "local_project_or_tooling",
+            "parameters": []
+        }
+    ],
+    "childManifests": ["app/provenance.json", "assets/provenance.json"]
 }

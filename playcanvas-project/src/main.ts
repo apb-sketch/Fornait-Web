@@ -12,8 +12,8 @@ import {
     createGraphicsDevice
 } from 'playcanvas';
 
-import { createScene } from './app/engine/scene';
 import { createRenderDiagnostics } from './app/engine/render-diagnostics';
+import { createScene } from './app/engine/scene';
 import './starter.css';
 
 const canvas = document.getElementById('application-canvas') as HTMLCanvasElement;
