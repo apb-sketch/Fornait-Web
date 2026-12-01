@@ -433,6 +433,38 @@
       "status": "source_evidence_and_local_conversion_record",
       "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
       "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+    },
+    {
+      "file": "build-material-texture-exports-43.11.json",
+      "bytes": 4045,
+      "sha256": "6df1edb07e4260bdb6b94bc598807973d7b0161946a6c34827dcf86e3543289c",
+      "status": "source_evidence_only",
+      "versionEvidence": {"method": "FortnitePorting MCP fortnite_export_asset and fortnite_get_asset_properties; outputs preserved verbatim or with recorded export metadata", "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"},
+      "parameters": ["Fresh Windows 43.11 exports for the wood Diffuse, NormalMap, and SpecularMasks textures; local PNG derivatives differ from the previously used project textures. Original material graphs are still unavailable."]
+    },
+    {
+      "file": "textures/T_PBW_W1_D.png",
+      "bytes": 1728947,
+      "sha256": "81e0c9a5ade949687fb501c01798fded637c5baae3251e2067315490e35902c7",
+      "status": "source_evidence_only_local_export",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_D.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [2048, 2048], "materialParameter": "Diffuse", "exportTarget": "FortnitePorting AssetsFolder"},
+      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and color-space behavior."]
+    },
+    {
+      "file": "textures/T_PBW_W1_N.png",
+      "bytes": 713285,
+      "sha256": "dee3f4bcd2bdfbcf2f61cf7d6c6d62e8600f00fe89d963db532fa8cb0b2470ba",
+      "status": "source_evidence_only_local_export",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_N.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [1024, 1024], "pixelFormat": "PF_BC5", "srgb": false, "materialParameter": "NormalMap", "exportTarget": "FortnitePorting AssetsFolder"},
+      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and normal-channel decode behavior."]
+    },
+    {
+      "file": "textures/T_PBW_W1_S.png",
+      "bytes": 399347,
+      "sha256": "b8d09c2a273f71aab41eb22835aa526aefaa224b6cbd5247cb17e1fc132f4c0a",
+      "status": "source_evidence_only_local_export",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_S.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP", "dimensions": [1024, 1024], "pixelFormat": "PF_DXT1", "srgb": false, "materialParameter": "SpecularMasks", "exportTarget": "FortnitePorting AssetsFolder"},
+      "parameters": ["Converted PNG derivative, not original UASSET package bytes. Kept outside runtime pending verified wood material graph and packed-channel semantics."]
     }
   ],
   "childManifests": []

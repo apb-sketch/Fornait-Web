@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourcePlatform": "WindowsClient",
+  "source": "FortnitePorting MCP fortnite_export_asset target assets_folder; direct texture defaults previously captured in wood-materials-43.11.json",
+  "exports": [
+    {
+      "name": "T_PBW_W1_D",
+      "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_D.uasset",
+      "response": {"success": true, "name": "T_PBW_W1_N", "path": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N", "exportType": "Texture", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "sourceProperties": {"importedSize": [2048, 2048], "serializedSize": [2048, 2048], "pixelFormat": "PF_DXT1", "firstMipToSerialize": 0, "materialParameter": "Diffuse"},
+      "exportedDerivative": {"file": "textures/T_PBW_W1_D.png", "bytes": 1728947, "sha256": "81e0c9a5ade949687fb501c01798fded637c5baae3251e2067315490e35902c7", "dimensions": [2048, 2048]},
+      "previousRuntimeDerivative": {"file": "../../wood/T_PBW_W1_D.png", "bytes": 202485, "sha256": "96a519bf4db1071b1bf507646a04e5fbf3889d8f733bf4ec35bec5b6fd8d5544", "dimensions": [512, 512]}
+    },
+    {
+      "name": "T_PBW_W1_N",
+      "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_N.uasset",
+      "response": {"success": true, "name": "T_PBW_W1_S", "path": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S", "exportType": "Texture", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "sourceProperties": {"importedSize": [2048, 2048], "serializedSize": [1024, 1024], "pixelFormat": "PF_BC5", "firstMipToSerialize": 1, "lodBias": 1, "compressionSettings": "TC_Normalmap", "lodGroup": "TEXTUREGROUP_WorldNormalMap", "srgb": false, "materialParameter": "NormalMap"},
+      "exportedDerivative": {"file": "textures/T_PBW_W1_N.png", "bytes": 713285, "sha256": "dee3f4bcd2bdfbcf2f61cf7d6c6d62e8600f00fe89d963db532fa8cb0b2470ba", "dimensions": [1024, 1024]},
+      "previousRuntimeDerivative": {"file": "../../wood/T_PBW_W1_N.png", "bytes": 897474, "sha256": "19d98fc436a2df461f31bd7ce5cdba7b0123422e56aa89471ea574de297da7ea", "dimensions": [1024, 1024]}
+    },
+    {
+      "name": "T_PBW_W1_S",
+      "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_S.uasset",
+      "response": {"success": true, "exportType": "Texture", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
+      "sourceProperties": {"importedSize": [2048, 2048], "serializedSize": [1024, 1024], "pixelFormat": "PF_DXT1", "firstMipToSerialize": 1, "lodBias": 1, "compressionSettings": "TC_Masks", "srgb": false, "materialParameter": "SpecularMasks"},
+      "exportedDerivative": {"file": "textures/T_PBW_W1_S.png", "bytes": 399347, "sha256": "b8d09c2a273f71aab41eb22835aa526aefaa224b6cbd5247cb17e1fc132f4c0a", "dimensions": [1024, 1024]},
+      "previousRuntimeDerivative": {"file": "../../wood/T_PBW_W1_S.png", "bytes": 487581, "sha256": "55d4e5cc4ef2074f0e43f06c55166089b03619ed1444d7c92860438c37e2ca1b", "dimensions": [1024, 1024]}
+    }
+  ],
+  "interpretation": "All three fresh exports differ from the previously used project PNGs. The 43.11 material property record explicitly assigns these objects to Diffuse, NormalMap, and SpecularMasks respectively.",
+  "integrationStatus": "Source-only. The export endpoints produced PNG derivatives, not original UASSET bytes. The parent material expression graphs and packed-channel semantics are unavailable, so these texture files are not substituted into the runtime shader.",
+  "originalPackageHashes": "Unavailable from FortnitePorting MCP; hashes above identify the exported PNG derivatives only."
+}
