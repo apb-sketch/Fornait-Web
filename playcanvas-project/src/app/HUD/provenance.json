@@ -254,6 +254,22 @@
         "barContainer": { "width": 344, "height": 40 },
         "barHeights": { "shield": 16, "health": 40 },
         "healthRowTopPadding": 4,
+        "widgetTreeObjectAudit": [
+            {
+                "object": "Image_Bar",
+                "class": "Image",
+                "path": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C:WidgetTree.Image_Bar",
+                "verifiedBrushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
+                "verifiedOverlaySlot": "Overlay_Bar.OverlaySlot_6"
+            },
+            {
+                "object": "SizeBox_Bar",
+                "class": "SizeBox",
+                "packageObjectListed": true,
+                "layoutPropertiesAvailable": false,
+                "reason": "Fortnite Porting lists the child object but get_asset_properties cannot load individual WidgetTree subobject paths; the parent property snapshot omits this child's dimensions."
+            }
+        ],
         "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
         "scope": "The browser HUD now applies the verified shield/health heights and health padding; Fortnite Slate rendering and its effective DPI scale still require a game capture comparison.",
         "stateDiscrepancy": "Local baseline from the official Creative sample is health 100/shield 0. The supplied visual reference shows health 100/shield 100; the target map's starting shield state is not established by the widget package."
