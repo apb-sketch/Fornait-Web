@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Fortnite-derived 43.11 edit-grid meshes are permitted for localhost use only.
+src/app/builds/edit-mode/fortnite-43.11/*.glb
+.codex/generated-edit-tiles-43.11/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
