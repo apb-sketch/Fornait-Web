@@ -368,6 +368,23 @@
             "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
             "container": "pakchunk30-WindowsClient.utoc",
             "registeredExtensionSlot": "EUIExtensionSlot::Reticle in RelevantExtensionSlots",
+            "relevantExtensionSlotsAtCdo": [
+                "EUIExtensionSlot::Primary",
+                "EUIExtensionSlot::TopRightCorner",
+                "EUIExtensionSlot::GameInfoBox",
+                "EUIExtensionSlot::UnderSquadInfo",
+                "EUIExtensionSlot::UpperCenter",
+                "EUIExtensionSlot::CrosshairRight",
+                "EUIExtensionSlot::PrioritizedContextualSlot",
+                "EUIExtensionSlot::BelowRespawnWidget",
+                "EUIExtensionSlot::BelowCompass",
+                "EUIExtensionSlot::UnderTeammateStatus",
+                "EUIExtensionSlot::ControllerBindingCallout",
+                "EUIExtensionSlot::AboveStormMessageSlot",
+                "EUIExtensionSlot::CustomMinigameCallouts",
+                "EUIExtensionSlot::UnderLocalPlayerInfo",
+                "EUIExtensionSlot::Reticle"
+            ],
             "playlistSlotDefault": "HUDPlaylistExtensionSlots has a cooked property GUID, but no default value is exposed in the CDO snapshot.",
             "wrapper": "FortHUDElementWrapper_Reticle",
             "wrapperTag": "Athena.HUD.ReticleWrapper",
@@ -376,6 +393,17 @@
             "overlayChain": ["Overlay_65", "CameraMode_Reticle", "Overlay_Reticle", "OverlayReticleContent"],
             "slotAlignment": "Fill at each queried overlay slot",
             "scope": "The main HUD source confirms the reticle extension is layered into the screen overlay. It does not reveal the child reticle's own size, centered paint geometry, widget binding, or visibility state for Free Build."
+        },
+        "crosshairRightExtensionSlotSource": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.ExtensionSlot_CrosshairSlot_C",
+            "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.uasset",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "defaultExtensionSlot": "EUIExtensionSlot::CrosshairRight",
+            "widgetTreeRoot": "VerticalBox Content",
+            "alsoRegisteredInAthenaHudRelevantExtensionSlots": true,
+            "relationToCenterReticle": "This is a distinct playlist extension slot from EUIExtensionSlot::Reticle. No source binding from this CrosshairRight container to the pickaxe ReticleImage or center reticle was exposed.",
+            "evidenceScope": "FortnitePorting property snapshots and VFS path; source package identity is recorded, but original uasset bytes and hash were not exposed."
         },
         "reticleExtensionSlotSource": {
             "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
