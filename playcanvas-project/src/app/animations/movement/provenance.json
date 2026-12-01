@@ -1080,6 +1080,72 @@
         "Direct Skeleton object properties still resolve to the package-wide 200,000-character truncated response; MPR pose data is not present in the returned segment.",
         "Both export acknowledgements produced no newer local artifact; the cached UEFORMAT derivative remains the same 9,384-byte file and hash already recorded. This does not prove the original UASSET lacks the pose."
       ]
+    },
+    {
+      "file": "reference/shonestays-skeleton-object-query-43.11.json",
+      "bytes": 113852,
+      "sha256": "8afc1320cd992797b3c466de559f387f787fbd5a0791a7373351505d2ee3d68a",
+      "status": "source_evidence_only_complete_property_response",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties; complete 110,869-character JSON response, four package objects, no truncation"
+      },
+      "parameters": [
+        "Persists the complete ShoneStays Skeleton object including 137 ReferenceSkeleton bone names/parents/poses, 137 BoneTree retarget modes, two socket objects and AnimRetargetSources.",
+        "The MCP package-property response is normalized JSON; the object values are retained. The original UASSET package SHA-256 is not exposed."
+      ]
+    },
+    {
+      "file": "reference/F_MED_ShoneStays.43.11.uemodel",
+      "bytes": 1301646,
+      "sha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+      "status": "source_evidence_only_original_mesh_derivative",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP 43.11 UEFORMAT UEMODEL v10 export, pakchunk1035-WindowsClient.utoc"
+      },
+      "parameters": [
+        "Original ShoneStays SkeletalMesh derivative, 1,301,646 bytes, SHA-256 verified locally against the existing source audit; contains 136 mesh bones. Kept in references, not a second runtime mesh."
+      ],
+      "sourceFiles": [
+        {
+          "file": "reference/F_MED_ShoneStays.43.11.uemodel",
+          "bytes": 1301646,
+          "sha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+          "sourceArchivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+          "container": "pakchunk1035-WindowsClient.utoc",
+          "format": "FortnitePorting UEFORMAT UEMODEL v10",
+          "sourcePackageSha256": "Not exposed by FortnitePorting."
+        }
+      ]
+    },
+    {
+      "file": "reference/shonestays-rig-count-and-bind-pose-audit-43.11.json",
+      "bytes": 3811,
+      "sha256": "722e12a2d566fcc7978d8814e9f19b05b6c6f8bf1aa042038576439b3b8ee0dd",
+      "status": "source_evidence_and_local_rig_comparison",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "UEFORMAT Skeleton/Mesh export plus local body.glb hierarchy and transform comparison"
+      },
+      "parameters": [
+        "Reconciles Skeleton ReferenceSkeleton=137 against SkeletalMesh/GLB skin=136: extra Skeleton-only bone is offset_neckFront_cr at index 136. GLB total nodes=137 for a separate unnamed mesh wrapper.",
+        "All 136 mesh joint names and parent relationships match; source-to-GLB positions and scales agree within recorded float precision. Retarget/runtime animation remains blocked by missing male MPR pose/graph."
+      ]
+    },
+    {
+      "file": "reference/shonestays-skeleton-properties-43.11.json",
+      "bytes": 67500,
+      "sha256": "b6cbef8173f3424159b89db024fb053d8f6ffb46e6d8806d5073645b3fdc11a4",
+      "status": "source_evidence_only_truncated_response",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties; prior package response snapshot"
+      },
+      "parameters": [
+        "Preserves the earlier 67,500-byte partial property response, which ends inside ReferenceSkeleton data and is not valid complete JSON.",
+        "Superseded for interpretation by the complete direct ShoneStays Skeleton object response in reference/shonestays-skeleton-object-query-43.11.json; retained as historical evidence, not a complete record."
+      ]
     }
   ],
   "childManifests": [],
