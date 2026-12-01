@@ -517,6 +517,32 @@
             "check": "DOM progress values and visible numbers both read 100; the shield and health fills render full. This verifies the configured local snapshot only, not Fortnite map spawn settings."
         }
     },
+    "dpiScaleSourceVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "sourceConfig": {
+            "path": "src/app/entorno/map/reference/fortnite-43.11/FortniteGame/Config/DefaultEngine.ini",
+            "archivePath": "FortniteGame/Config/DefaultEngine.ini",
+            "sha256": "e86a9a9ebc2243d614ef6f7bb08bc7ad6f616029fb27385bc2a1a3ce7eeb37f1",
+            "bytes": 929151
+        },
+        "userInterfaceSettings": {
+            "ApplicationScale": 1,
+            "UIScaleRule": "EUIScaleRule::Custom",
+            "CustomScalingRuleClass": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+            "UIScaleCurveKeys": [[480, 0.444], [720, 0.666], [1080, 1], [8640, 8]],
+            "preInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
+            "postInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
+            "keyRelation": "Serialized points are consistent to three decimal places with a height / 1080 slope. The curve's key interpolation modes are not present in the INI serialization, so intermediate outputs are not established."
+        },
+        "localCssMapping": {
+            "file": "src/app/HUD/player-hud-fortnite.css",
+            "expression": "min(clamp(0.444px, 0.0925926vh, 8px), 0.145vw)",
+            "observedViewportPixels": [1105, 824],
+            "derivedScaleFromHeight": 0.76296,
+            "widthCapAtObservedViewport": 1.60225,
+            "scope": "At the inspected desktop viewport the height-based term determines the CSS scale and yields 824/1080=0.76296, consistent with the serialized curve's approximate slope. This is not an independent measurement of BacchusDPICustomScalingRule output. The local 0.145vw width cap and scales under portrait/extreme aspect ratios are not verified against Fortnite."
+        }
+    },
     "healthBarMaterialMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
