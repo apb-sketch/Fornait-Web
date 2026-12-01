@@ -217,15 +217,15 @@
     },
     {
       "file": "build-material-families-source-43.11.json",
-      "bytes": 52517,
-      "sha256": "f2059cc184b258c015c8abec0866da9e37f1a4d026dfa885790fdbdda4738dda",
+      "bytes": 55222,
+      "sha256": "b5b3a20b3e2ea25f173dc87ebc0ba6b7433b2de8e05097e732d636de4a2430b7",
       "status": "source_evidence_and_local_conversion_record",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "method": "FortnitePorting MCP list_directory and search_files; paths and VFS containers only"
       },
       "parameters": [
-        "43.11 Brick/Metal source families, material ancestry/parameters/textures, eight accurate local UEMODEL-to-GLB conversions with local hashes and geometry/index parity checks, and outstanding source shader/runtime gates."
+        "Brick/Metal sources, UEMODEL-to-GLB geometry conversion, and full Builder_2 source-property summary."
       ]
     },
     {
@@ -235,6 +235,19 @@
       "status": "local_project_or_tooling",
       "parameters": [
         "Reproducible FortnitePorting UEFORMAT v10 static mesh to GLB conversion; transforms and original material-section metadata retained; does not synthesize source material graphs."
+      ]
+    },
+    {
+      "file": "Builder_2-material-query-summary-43.11.json",
+      "bytes": 5177,
+      "sha256": "52db6631153eb0908e31bad6c7b41ed904ec08c2efe6d3c7a6f77f52d8c9a198",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "method": "FortnitePorting MCP fortnite_get_asset_properties"
+      },
+      "parameters": [
+        "Builder_2 Material class and cached building parameter names from complete FortPorting property response; shader graph/bytecode absence recorded."
       ]
     }
   ],
