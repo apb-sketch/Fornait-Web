@@ -473,6 +473,96 @@
         "fortnitePortingExport": "Material instance properties are available, but the AssetsFolder export did not produce the native expression graph or a browser-renderable material artifact.",
         "runtimeStatus": "Exact source instance values and inheritance are recorded. The local CSS text-shadow remains a visual approximation; the Unreal MaterialExpressionFontSignedDistance graph and Slate material render are unavailable, so no equivalence is claimed."
     },
+    "quickbarSelectionMaterialMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "queryMethod": "fortnite_get_asset_properties and fortnite_search_files",
+        "sourcePackages": [
+            {
+                "objectPath": "/Game/Athena/HUD/AthenaQuickbarPrimary.AthenaQuickbarPrimary_C",
+                "archivePath": "FortniteGame/Content/Athena/HUD/AthenaQuickbarPrimary.uasset",
+                "container": "pakchunk30-WindowsClient.utoc"
+            },
+            {
+                "objectPath": "/Game/UI/InGame/HUD/AthenaQuickbarSlotBase.AthenaQuickbarSlotBase_C",
+                "archivePath": "FortniteGame/Content/UI/InGame/HUD/AthenaQuickbarSlotBase.uasset",
+                "container": "pakchunk30-WindowsClient.utoc"
+            }
+        ],
+        "quickbarPrimary": {
+            "elementTag": "HUD.Quickbar.Combat",
+            "quickbarTag": "HUD.Quickbar",
+            "slotCount": 6,
+            "slots": [
+                { "name": "QuickbarSlot1", "inventory": "Harvest" },
+                { "name": "QuickbarSlot2", "slotIndex": 1, "checkVisibilityBasedOnInventoryCapacity": true },
+                { "name": "QuickbarSlot3", "slotIndex": 2, "checkVisibilityBasedOnInventoryCapacity": true },
+                { "name": "QuickbarSlot4", "slotIndex": 3, "checkVisibilityBasedOnInventoryCapacity": true },
+                { "name": "QuickbarSlot5", "slotIndex": 4, "checkVisibilityBasedOnInventoryCapacity": true },
+                { "name": "QuickbarSlot6", "slotIndex": 5, "checkVisibilityBasedOnInventoryCapacity": true }
+            ],
+            "scaleBoxUserSpecifiedScale": 0.85,
+            "hideTags": [
+                "HUD.Athena.HideOnBus", "Athena.HideForCapture", "HUD.Athena.HideForGadget", "HUD.Athena.Hide.WithInventory", "HUD.Athena.Hide.WithRCPawn", "HUD.Athena.HideForAbility", "HUD.Event.HideForSpecialEvent", "Athena.Creative.HideForLoading", "HUD.Hide.WhileLoading", "HUD.Athena.HideForPostGame", "HUD.Athena.HideforRadial", "HUD.Athena.HideforVehicle", "HUD.Athena.Hide.WithMap", "Athena.Creative.HUDController.HidePlayerInventory", "HUD.Hide.CreativeJoiningLobby"
+            ]
+        },
+        "slotBase": {
+            "itemDisplayStyle": "ItemDisplayStyle::NewEnumerator3",
+            "isAthenaQuickbar": true,
+            "renderTransformPivot": [0.5, 1.0],
+            "nativeCell": {
+                "selectionOffset": [0.0, -6.0],
+                "selectionAnimationSeconds": 0.125,
+                "emptyCellBrush": {
+                    "drawAs": "ESlateBrushDrawType::Box",
+                    "imageSize": [80.0, 80.0],
+                    "margin": [0.5, 0.5, 0.5, 0.5],
+                    "materialInstance": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Empty"
+                },
+                "selectedCellBrush": {
+                    "drawAs": "ESlateBrushDrawType::Box",
+                    "imageSize": [80.0, 80.0],
+                    "margin": [0.5, 0.5, 0.5, 0.5],
+                    "materialInstance": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base"
+                }
+            }
+        },
+        "selectionMaterials": {
+            "empty": {
+                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Empty.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "parent": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base",
+                "scalarOverrides": { "BorderSize": 0.0625, "RefractionDepthBias": 0.0 },
+                "vectorOverrides": { "BorderColor": "121212FF" },
+                "blendMode": "EBlendMode::BLEND_Additive"
+            },
+            "base": {
+                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "parent": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator",
+                "scalarParameters": {
+                    "AngleEdgeHardness": 32.0,
+                    "AngleRotation": 0.00625,
+                    "AnimateBorder": 1.0,
+                    "AnimateGlow": 0.0,
+                    "BorderEdgeHardness": 8.0,
+                    "BorderRotation": 0.0,
+                    "BorderSize": 0.0625,
+                    "FinalBorderAlpha": 1.0,
+                    "GlowDensity": 1.333,
+                    "GlowRadius": 0.5,
+                    "Offset": 0.75,
+                    "UseAngle": 0.0,
+                    "RefractionDepthBias": 0.0
+                },
+                "vectorParameters": {
+                    "BorderColor": "FFFFFFFF",
+                    "GlowColorA": "006363FF",
+                    "GlowColorB": "003147FF"
+                }
+            }
+        },
+        "runtimeStatus": "FortnitePorting exposes the six source slots, the 0.85 scale box, selection brush sizes, timing/offset, and material instance parameters. The local quickbar still uses CSS-drawn slot fills and selection borders; the native material expression graph/render is unavailable, so visual equivalence has not been implemented or claimed."
+    },
     "runtimeBoundary": "Local browser port. Original textures and SFNT payloads are used only on loopback in Vite development mode.",
     "browserRendering": "The vital icons use channel masks from the packed textures and named distance field parameters. Native material paths, dynamic effects, Slate postprocessing, and the custom BacchusDPICustomScalingRule are not executed in the browser.",
     "textures": {
