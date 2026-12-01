@@ -1,0 +1,101 @@
+{
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "meshExport": {
+    "file": "F_MED_ShoneStays.43.11.uemodel",
+    "bytes": 1301646,
+    "sha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+    "boneCount": 136,
+    "objectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.F_MED_ShoneStays"
+  },
+  "skeletonObject": {
+    "objectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.F_MED_ShoneStays_Skeleton",
+    "referenceBoneCount": 137,
+    "boneTreeEntryCount": 137,
+    "boneTreeTranslationRetargetModes": [
+      "EBoneTranslationRetargetingMode::Animation"
+    ],
+    "animRetargetSources": {},
+    "referenceBonesMissingFromMesh": [
+      "offset_neckFront_cr"
+    ],
+    "meshBonesMissingFromSkeleton": [],
+    "parentMismatchCount": 0,
+    "parentMismatches": [],
+    "commonBoneTransformComparison": {
+      "commonBoneCount": 136,
+      "positionDeltaSerializedUnits": {
+        "above1e-4": 2,
+        "maximum": [
+          "attach_cape",
+          0.012684879166801279
+        ]
+      },
+      "rotationDeltaDegrees": {
+        "above0.01": 30,
+        "maximum": [
+          "foot_l",
+          0.04617751407412486
+        ]
+      },
+      "scaleDelta": {
+        "above0.001": 0,
+        "maximum": [
+          "root",
+          0.0
+        ]
+      }
+    }
+  },
+  "projectGLB": {
+    "skinJointCount": 136,
+    "nodeCount": 137,
+    "nonJointNodes": [
+      {
+        "index": 0,
+        "name": null,
+        "mesh": 0,
+        "skin": 0,
+        "children": [
+          1
+        ]
+      }
+    ],
+    "scope": "GLTF node 0 is an unnamed mesh/skin wrapper; it is not one of the source skeleton bones.",
+    "bindPoseComparison": {
+      "method": "Compared source UEMODEL local bone transforms with the GLB skin nodes by name after the coordinate conversion UE cm (X,Y,Z) to GLTF meters (X,Z,Y), quaternion (-X,-Z,-Y,W).",
+      "sourceBoneCount": 136,
+      "glbSkinJointCount": 136,
+      "missingNames": [],
+      "extraJointNames": [],
+      "parentMismatchCount": 0,
+      "positionDeltaMeters": {
+        "above1e-7": 0,
+        "maximum": [
+          "pelvis",
+          3.5356701884077315e-08
+        ]
+      },
+      "rotationDeltaDegrees": {
+        "above0.001": 31,
+        "maximum": [
+          "hand_l",
+          0.044129583489929944
+        ]
+      },
+      "scaleDelta": {
+        "above1e-6": 0,
+        "maximum": [
+          "root",
+          0.0
+        ]
+      }
+    }
+  },
+  "findings": [
+    "The 137-vs-136 source count is accounted for by the Skeleton ReferenceSkeleton entry offset_neckFront_cr at index 136, which is not present in the SkeletalMesh UEMODEL or the 136-joint GLB skin.",
+    "All 136 SkeletalMesh bones match source Skeleton names and parent relationships; the project GLB skin retains all 136 and reproduces source positions/scales within recorded floating-point precision. The Skeleton CDO pose has two small position deltas and serialized rotation deltas versus the mesh UEMODEL; both comparisons are preserved.",
+    "The GLB has 137 total nodes for a different reason: one unnamed mesh wrapper plus the 136 skin joints. Do not equate that wrapper with offset_neckFront_cr.",
+    "This resolves the local mesh/skeleton count difference, not the missing male MPR retarget pose or animation state graph.",
+    "The local ShoneStays mesh rig is accounted for. Animation retarget remains blocked because this target Skeleton has an empty AnimRetargetSources map and the male animation source MPR pose/graph is still unavailable; this audit does not enable animation runtime integration."
+  ]
+}
