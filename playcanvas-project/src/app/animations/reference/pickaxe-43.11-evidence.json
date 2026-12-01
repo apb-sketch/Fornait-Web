@@ -67,7 +67,7 @@
     "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
     "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback.",
-    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes; the executable native formula and Golf Club damage value are not exposed by the snapshot. Do not apply a guessed damage amount or timing."
+    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row now resolves environmental damage to 50, but the native formula's full application, current-health initialization, and contact timing remain unavailable. Do not infer the missing initialization or invent an impact event time."
   ],
   "additional43_11Queries": {
     "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
@@ -75,12 +75,17 @@
       {
         "tool": "fortnite_get_asset_properties",
         "objectPath": "/Game/Athena/Items/Weapons/Abilities/GAB_Melee_ImpactCombo_Athena.GAB_Melee_ImpactCombo_Athena_C",
-        "finding": "EffectContainers include a Pawns cone overlap with 128 cm range and MaxTargets=1, plus a camera line sweep with 400 cm range. The cooked properties do not disclose the notify/contact timing."
+        "finding": "EffectContainers select Pawns through a 128 cm cone overlap (MaxTargets=1), WeakSpots through a 400 cm camera line sweep, Damageable through a 300 cm camera swept sphere, and World through a 90 cm camera swept line for targeting only. The cooked properties do not disclose a hit-contact notify/time or the native mapping of the linked environment-damage fields into these containers."
       },
       {
         "tool": "fortnite_get_asset_properties",
         "objectPath": "/Game/Abilities/Weapons/Melee/GE_Melee_GenericDamage.GE_Melee_GenericDamage_C",
-        "finding": "Inherits GET_DirectPhysicalDamage; execution class is FortDamageFormulaExecutionCalculation and captures OutgoingBaseAbilityDamageMultiplier. This snapshot does not contain the executable native calculation or a resolved Golf Club damage value."
+        "finding": "Inherits GET_DirectPhysicalDamage; execution class is FortDamageFormulaExecutionCalculation and captures OutgoingBaseAbilityDamageMultiplier. The native execution code is not exposed."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Athena/Items/Weapons/AthenaMeleeWeapons.AthenaMeleeWeapons",
+        "finding": "WID_Harvest_Pickaxe_GolfClub.WID_Harvest_Pickaxe_GolfClub references DataTable AthenaMeleeWeapons row Harvest_Pickaxe_Athena_C_T01. The row serializes SwingTime=0.56666666, DmgPB/Mid/Long/MaxRange=20, EnvDmgPB/Mid/Long/MaxRange=50, RangeVSBuildings2D=288 cm, RangeVSBuildingsZ=384 cm, RangeVSWeakSpots=400 cm, BuildingConeAngle=0, BuildingConeAnglePitch=0, SwingPlaySpeed=1, and SurfaceRatioRowName=AthenaMeleeHarvest. SwingTime is recorded as a source field and is not claimed to be the hit-contact time."
       },
       {
         "tool": "fortnite_get_asset_properties",
