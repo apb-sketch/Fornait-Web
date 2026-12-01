@@ -796,6 +796,34 @@
         "The ShoneStays AnimBP default graph copies pose from the attached parent mesh and runs its ShoneStays Control Rig at alpha 1.",
         "The parent pose source is not identified by the returned properties; Control Rig VM graph was truncated and a direct VM subobject query could not be loaded."
       ]
+    },
+    {
+      "file": "player-anim-root-skeleton-search-43.11.json",
+      "bytes": 2243,
+      "sha256": "7eccc0306ad6bab6cda38fc1581a40dd610cf3db0374aeb8b8c050a72b10d4e2",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "Complete returned MCP payloads, including explicit errors and truncation markers, are persisted in the JSON file."
+      },
+      "parameters": [
+        "Search for Fortnite_M_Avg_Player_Skeleton returned one JumpsuitAdapter AnimBlueprint candidate. Searches for FortPlayerAnimInstance and FortPlayerAnimBP returned zero results. Its follow-up property request failed to load; the lookup does not prove absence from source packages."
+      ]
+    },
+    {
+      "file": "player-linked-animblueprint-properties-43.11.json",
+      "bytes": 477517,
+      "sha256": "edb390cdfb266faaa333dda6312fee832448b2f91846e38df24505c9e4737032",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "Complete returned MCP payloads, including explicit errors and truncation markers, are persisted in the JSON file."
+      },
+      "parameters": [
+        "Source-property responses for the ClassicLocomotionLayer and TacticalState linked AnimBlueprints; original MCP truncation notices and complete returned excerpts are retained. The linked graphs identify Fortnite_M_Avg_Player_Skeleton and expose tactical sprint layer architecture, but do not identify the ShoneStays parent mesh or yield complete graphs."
+      ]
     }
   ],
   "childManifests": [],

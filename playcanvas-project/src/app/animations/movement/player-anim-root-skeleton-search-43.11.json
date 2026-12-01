@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_search_assets and fortnite_get_asset_properties",
+  "queries": [
+    {
+      "query": "Fortnite_M_Avg_Player_Skeleton",
+      "type": null,
+      "limit": 100,
+      "response": {
+        "query": "Fortnite_M_Avg_Player_Skeleton",
+        "type": null,
+        "count": 1,
+        "results": [
+          {
+            "name": "JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint",
+            "assetClass": "AnimBlueprint",
+            "package": "/MeshCosmetics/Jumpsuit/JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint",
+            "objectPath": "/MeshCosmetics/Jumpsuit/JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint.JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint"
+          }
+        ]
+      }
+    },
+    {
+      "query": "FortPlayerAnimInstance",
+      "type": null,
+      "limit": 100,
+      "response": {
+        "query": "FortPlayerAnimInstance",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "query": "FortPlayerAnimBP",
+      "type": null,
+      "limit": 100,
+      "response": {
+        "query": "FortPlayerAnimBP",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    }
+  ],
+  "followUp": {
+    "query": "/MeshCosmetics/Jumpsuit/JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint.JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint",
+    "operation": "fortnite_get_asset_properties",
+    "response": [
+      {
+        "content": [
+          "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/MeshCosmetics/Jumpsuit/JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint.JumpsuitAdapter_Fortnite_M_Avg_Player_Skeleton_AnimBlueprint\"\r\n}"
+        ]
+      }
+    ]
+  },
+  "finding": "The exact registry search for Fortnite_M_Avg_Player_Skeleton returns a JumpsuitAdapter AnimBlueprint candidate only. Searches for FortPlayerAnimInstance and FortPlayerAnimBP return zero. The adapter properties request failed with Asset could not be loaded. These query outcomes do not prove source absence or identify the ShoneStays parent's actual mesh."
+}
