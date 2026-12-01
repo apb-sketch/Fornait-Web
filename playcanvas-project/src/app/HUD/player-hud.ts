@@ -117,7 +117,8 @@ export function createPlayerHud(
 
     update();
     document.body.appendChild(hud);
-    if (import.meta.env.DEV && ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+    if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+        hud.classList.add('player-hud-source-loading');
         void import('./player-hud-fortnite')
             .then(({ applyLocalFortniteHud }) => applyLocalFortniteHud(hud))
             .catch((error: unknown) => console.warn('Could not load the local Fortnite HUD assets', error));

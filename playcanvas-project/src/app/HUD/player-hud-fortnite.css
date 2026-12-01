@@ -1,4 +1,8 @@
 /* UMG dimensions are converted to CSS pixels with a viewport fit for the local viewer. */
+.player-hud-source-loading {
+    visibility: hidden;
+}
+
 .player-hud-fortnite {
     --hud-unit: clamp(0.444px, 0.0925926vh, 8px);
     --hud-max-aspect-inset: max(0px, calc(50vw - 88.8889vh));

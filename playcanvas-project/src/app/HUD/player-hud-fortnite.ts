@@ -16,7 +16,7 @@ export async function applyLocalFortniteHud(hud: HTMLElement) {
         'burbanksmall-black.ttf'
     ];
     const urls = await Promise.all(sources.map((name) => assets[directory + name]?.()));
-    if (urls.some((url) => !url)) return;
+    if (urls.some((url) => !url)) throw new Error('A required local Fortnite HUD asset is missing');
     const [health, shield, sprint, pickaxe, regular, small] = urls;
     const replacements = [
         ['.player-hud-health svg', health],
@@ -44,4 +44,5 @@ export async function applyLocalFortniteHud(hud: HTMLElement) {
     for (const font of fonts) document.fonts.add(font);
     for (const { element, image } of images) element?.replaceWith(image);
     hud.classList.add('player-hud-fortnite');
+    hud.classList.remove('player-hud-source-loading');
 }
