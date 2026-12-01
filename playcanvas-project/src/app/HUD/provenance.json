@@ -539,6 +539,18 @@
             "postInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
             "keyRelation": "Serialized points are consistent to three decimal places with a height / 1080 slope. The curve's key interpolation modes are not present in the INI serialization, so intermediate outputs are not established."
         },
+        "nativeRuleInspection": {
+            "searchAssets": { "query": "BacchusDPICustomScalingRule", "resultCount": 0 },
+            "getAssetProperties": {
+                "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+                "error": "Asset could not be loaded."
+            },
+            "getAsset": {
+                "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+                "error": "Asset could not be loaded."
+            },
+            "scope": "The custom rule is named in the exact 43.11 config but is native and unavailable from the Fortnite Porting asset registry/property tools."
+        },
         "localCssMapping": {
             "file": "src/app/HUD/player-hud-fortnite.css",
             "expression": "min(clamp(0.444px, 0.0925926vh, 8px), 0.145vw)",
