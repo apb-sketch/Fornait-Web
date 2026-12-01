@@ -50,6 +50,21 @@ const woodModels = import.meta.glob<string>('../builds/wood/PBW_W1_*.glb', {
     import: 'default',
     query: '?url'
 });
+const fortnite4311WoodModels = import.meta.glob<string>('../builds/wood/fortnite-43.11/PBW_W1_*.glb', {
+    eager: true,
+    import: 'default',
+    query: '?url'
+});
+const woodModelUrls = new Map<string, string>(
+    Object.entries(woodModels).map(([path, url]) => [
+        path.slice('../builds/wood/PBW_W1_'.length, -'.glb'.length),
+        url
+    ])
+);
+for (const [path, url] of Object.entries(fortnite4311WoodModels)) {
+    const name = path.slice('../builds/wood/fortnite-43.11/PBW_W1_'.length, -'.glb'.length);
+    woodModelUrls.set(name, url);
+}
 const { featuredPieces, columns, rowSpacing, columnSpacing, firstRowZ, firstColumnX, detailsMinCameraX } =
     projectGallery;
 
@@ -268,8 +283,7 @@ export async function createBuildGallery(
     gallery.setPosition(0, app.root.findByName('ground')?.getPosition().y ?? 0, 0);
     try {
         const order = new Map(featuredPieces.map((name, index) => [name, index]));
-        const models = Object.entries(woodModels)
-            .map(([path, url]) => ({ name: path.slice('../builds/wood/PBW_W1_'.length, -'.glb'.length), url }))
+        const models = Array.from(woodModelUrls, ([name, url]) => ({ name, url }))
             .sort((a, b) => {
                 const aIndex = order.get(a.name) ?? featuredPieces.length;
                 const bIndex = order.get(b.name) ?? featuredPieces.length;

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "folder": "src/app/builds/wood/fortnite-43.11",
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "entries": [
+    {
+      "file": "PBW_W1_Archway.glb",
+      "bytes": 145572,
+      "sha256": "c8076f2a2259e3abbee860b3dfb48ab15dca15d4461955e851d623f8396bc5f4",
+      "status": "source_evidence_and_local_conversion_record",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Archway.uasset",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway",
+        "sourceClass": "StaticMesh",
+        "mcpExportType": "Mesh",
+        "sourcePackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Archway.uemodel",
+          "bytes": 72243,
+          "sha256": "f4e9c74dd612e38928b26e607061e9587998d23f99922ea0f6ab4a68f7ea7aaf",
+          "bytesMatchLocalFile": false
+        }
+      ],
+      "parameters": [
+        "FortnitePorting MCP export_asset created the UEMODEL v10 intermediate from the 43.11 StaticMesh object; convert-uemodel-to-glb.py produced this local GLB.",
+        "The converter preserves mesh geometry, UV channels, vertex colors, and material section names and converts Fortnite centimetres/axes into the PlayCanvas coordinate convention.",
+        "The output GLB records sourceObjectPath /Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway and material section Wood_lvl1_Static.",
+        "The Fortnite material graph is not included by the UEMODEL conversion. The existing viewer applies its separately recorded wood material stages."
+      ]
+    }
+  ],
+  "childManifests": []
+}

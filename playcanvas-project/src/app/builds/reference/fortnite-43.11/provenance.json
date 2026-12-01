@@ -249,6 +249,111 @@
       "parameters": [
         "Filtered complete Builder_2 material properties response summary; cached build-related parameter names and explicitly absent graph/bytecode."
       ]
+    },
+    {
+      "file": "build-grid-followup-search-43.11.json",
+      "bytes": 21105,
+      "sha256": "d46c6dd628c4b4539b317d9884781633c447e864a4a431fc9aff0a2ded954668",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "FortnitePorting searches for BuildingGrid, FortPlayerPawnAthena, and BuildingActor. The registry returned two BuildingGrid candidates, zero FortPlayerPawnAthena matches, and broad unrelated BuildingActor results; no player-placement step was found."
+      ]
+    },
+    {
+      "file": "build-edit-wall-mcp-search-43.11.json",
+      "bytes": 2236,
+      "sha256": "58b12bec2e31578a7fbf81f5e09d596fd61957c651b0874031fadee26697b269",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "FortnitePorting Windows 43.11 file search located EMP_Wall_Solid and EMP_Wall_Solid_NoTraps; the asset-registry query returned zero. The same-directory metadata-name query returned no matches."
+      ]
+    },
+    {
+      "file": "build-edit-wall-properties-43.11.json",
+      "bytes": 10261,
+      "sha256": "3017bf227818eaec8e654d38c3faf4e034f7c9ce372fe095f2f9c7dc03419b91",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Complete FortnitePorting property snapshots for all 51 .uasset children in the Windows 43.11 wall edit-pattern directory. 47 contain nine TileData values; Curved, Sloped, Solid, and Solid_NoTraps do not expose TileData in these snapshots."
+      ]
+    },
+    {
+      "file": "wall-edit-archway-probe-43.11.json",
+      "bytes": 23640,
+      "sha256": "43fc3f33077175dfa645f7268052a1373ef0842b974c3631c1360c315cafed1b",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Directory, package-object, and direct property responses for the Windows 43.11 EMP_Wall_Archway metadata asset. TileData has nine entries; source package hashes are not returned by the MCP."
+      ]
+    },
+    {
+      "file": "simple-edit-controller-properties-43.11.json",
+      "bytes": 48371,
+      "sha256": "5f863dc85502eed99bfd4e8262c97647439b47edcc47f54195a20704c79306ab",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Direct package object and Blueprint properties response for BP_SimpleEditControllerComponent, including its QuickEditWallPatterns, QuickEditFloorPatterns, QuickEditRoofPatterns, and QuickEditStairsPatterns defaults. The response exposes no serialized graph connections for the full edit input behavior."
+      ]
+    },
+    {
+      "file": "edit-mode-widget-search-43.11.json",
+      "bytes": 30995,
+      "sha256": "6f52c8f44d1e3e96c83071b5cef67d0d39f87774734d736ab33c36fb25567452",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Directory listing of the SimpleEdit plugin and Windows 43.11 EditMode file search, persisted to guide future source-backed editor UI work."
+      ]
+    },
+    {
+      "file": "pbw-w1-archway-export-43.11.json",
+      "bytes": 1341,
+      "sha256": "c1b0a3ee913d7ccff891c909e817fdb38526259d5aa330acee2605abbe822834",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP; complete response persisted in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "FortnitePorting confirmed PBW_W1_Archway is a StaticMesh and acknowledged a Windows 43.11 AssetsFolder export. The generated UEMODEL intermediate and its hash are documented in the wood/fortnite-43.11 child manifest."
+      ]
+    },
+    {
+      "file": "wall-edit-pattern-properties-43.11.json",
+      "bytes": 249517,
+      "sha256": "f3164d20c535f965a3242e4933cc17729f81c93c3b3d38f9d7a45a69328c48fb",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP fortnite_list_directory and fortnite_get_asset_properties; complete per-package responses preserved",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "51 Windows 43.11 wall edit metadata package property responses. 47 source TileData arrays have nine cells each; four assets omit TileData in the returned properties.",
+        "Property values are evidence only; Windows 43.11 cell-to-screen mapping, selection state transitions, grid spacing, and support behavior remain separate questions."
+      ]
     }
   ],
   "childManifests": []
