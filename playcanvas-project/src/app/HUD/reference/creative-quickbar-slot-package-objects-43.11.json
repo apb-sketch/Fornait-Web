@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_list_package_objects",
+  "query": {
+    "path": "FortniteGame/Content/Athena/HUD/CreativeQuickbarSlot.uasset",
+    "limit": 100
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"file\": \"FortniteGame/Content/Athena/HUD/CreativeQuickbarSlot.uasset\",\r\n  \"totalObjects\": 10,\r\n  \"count\": 10,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"Default__CreativeQuickbarSlot_C\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.Default__CreativeQuickbarSlot_C\",\r\n      \"unrealClass\": \"CreativeQuickbarSlot_C\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"/Game/Athena/HUD/CreativeQuickbarSlot\"\r\n    },\r\n    {\r\n      \"name\": \"Construct\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:Construct\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"ExecuteUbergraph_CreativeQuickbarSlot\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:ExecuteUbergraph_CreativeQuickbarSlot\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"OnCreativeQuickbarActiveChanged\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:OnCreativeQuickbarActiveChanged\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"OnRefreshItem\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:OnRefreshItem\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"OnSlotTouched__DelegateSignature\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:OnSlotTouched__DelegateSignature\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"OnTouchStarted\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:OnTouchStarted\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"RefreshItemIfSlotIndexMatches\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:RefreshItemIfSlotIndexMatches\",\r\n      \"unrealClass\": \"Function\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    },\r\n    {\r\n      \"name\": \"CreativeQuickbarSlot_C\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C\",\r\n      \"unrealClass\": \"WidgetBlueprintGeneratedClass\",\r\n      \"exportType\": \"Mesh\",\r\n      \"outer\": \"/Game/Athena/HUD/CreativeQuickbarSlot\"\r\n    },\r\n    {\r\n      \"name\": \"WidgetTree\",\r\n      \"path\": \"/Game/Athena/HUD/CreativeQuickbarSlot.CreativeQuickbarSlot_C:WidgetTree\",\r\n      \"unrealClass\": \"WidgetTree\",\r\n      \"exportType\": \"None\",\r\n      \"outer\": \"CreativeQuickbarSlot_C\"\r\n    }\r\n  ]\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The source package contains a WidgetBlueprintGeneratedClass, WidgetTree, CDO, Construct, OnCreativeQuickbarActiveChanged, OnRefreshItem, OnTouchStarted and RefreshItemIfSlotIndexMatches functions. Listing identifies the source objects but does not expose function bodies or slot layout.",
+  "runtimeStatus": "Source package inventory only; widget properties need inspection before UI integration."
+}
