@@ -513,6 +513,22 @@
                 "resourceObject": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_UI_QuickBarItemCard_WithVariant.M_UI_QuickBarItemCard_WithVariant",
                 "explicitImageSize": "not serialized in the exposed Image_TileImage brush properties"
             },
+            "materialInspection": {
+                "unrealClass": "Material",
+                "materialDomain": "EMaterialDomain::MD_UI",
+                "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+                "exposedParameterNames": [
+                    "Icon", "IsSelected", "IsEmpty", "IsIconLoaded", "IsHarvestingTool", "IconYOffset", "IsIconMasked", "IsSpecialStyling", "CooldownProgress", "AnimCoolDownComplete", "IsAmmoEmpty", "DigiTiling", "TimeOffset", "FXIntensity", "LinesOpacity", "TileLayer2_Opacity", "TileLayer1_Opacity", "isRoundedMask", "Rarity 1", "Rarity 2", "Rarity 3", "Rarity 4", "SelectedTileConfig", "DefaultTileConfig", "Source", "SlatePost1", "SlatePost0", "White", "Red"
+                ],
+                "referencedDefaultIcon": "/Game/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-DefaultMarkIIIPickaxe-L",
+                "expressionGraph": "not exposed by Fortnite Porting property output",
+                "assetsFolderExport": {
+                    "reportedSuccess": true,
+                    "exportType": "Material",
+                    "targetDirectory": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets",
+                    "matchingArtifactCountAfterExport": 0
+                }
+            },
             "overlaySlot": "Overlay_TileContents.OverlaySlot_7",
             "containingSizeBox": {
                 "object": "SizeBox_TileContents",
@@ -520,7 +536,7 @@
                 "height": 110.0
             },
             "queryMethod": "FortnitePorting fortnite_get_asset_properties on WBP_BRGameUI_QuickbarSlot_Primary_C; exact Image_TileImage property block inspected",
-            "runtimeIntegrationBoundary": "The four building item definitions assign Icon and InactiveIcon textures, but the quickbar tile renders through M_UI_QuickBarItemCard_WithVariant. Its material graph/item binding and effective image scale are not exposed by the available source export. Do not replace the card with a directly stretched PNG or claim equivalent rendering until that relationship is verified."
+            "runtimeIntegrationBoundary": "The four building item definitions assign Icon and InactiveIcon textures, but the quickbar tile renders through M_UI_QuickBarItemCard_WithVariant. The material exposes Icon, IsSelected, IsEmpty, IconYOffset, and other parameters, but its expression graph/item binding and effective image scale are not available. The AssetsFolder export reported success without producing a matching local artifact. Do not replace the card with a directly stretched PNG or claim equivalent rendering until that relationship is verified."
         },
         "slotBase": {
             "itemDisplayStyle": "ItemDisplayStyle::NewEnumerator3",

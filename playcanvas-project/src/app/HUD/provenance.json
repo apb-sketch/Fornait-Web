@@ -23,12 +23,13 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 36975,
-            "sha256": "c3a7279a9b53cfe292dd188959d29bcf15fcdf83106e598034900f27a4b4f19d",
+            "bytes": 38380,
+            "sha256": "1d5fca68c8bf147bdfa081dbbb73cc9ca1747fa6c83eec2d4a510d05bfd503ad",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
-                "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence."
+                "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
+                "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable."
             ]
         },
         {
