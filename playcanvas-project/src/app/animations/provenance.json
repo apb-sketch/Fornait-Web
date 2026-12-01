@@ -7,7 +7,12 @@
             "bytes": 6091,
             "sha256": "b8d8fdeeae0b1169456c7a741a1abd6c41f5ee9f865cf55bce29c3c83236514d",
             "status": "local_project_or_tooling",
-            "parameters": ["transition durations", "P binding", "one-shot dance", "locomotion interruption"],
+            "parameters": [
+                "transition durations",
+                "P binding",
+                "one-shot dance",
+                "locomotion interruption"
+            ],
             "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state."
         },
         {
@@ -95,7 +100,8 @@
             "Chromium on the running localhost:5173 server loaded a temporary test pack without a query string, used the user-reported equipment and edit bindings, and separately verified an ordinary launch without the installed manifest.",
             "Historical 43.10 pack: Tested the installed production-shaped pack on the unmodified localhost:5173 URL, including the user-reported POV controls and separate torso/leg motion while running or airborne.",
             "Historical 43.10 pack: Local browser verified the installed Golf Club asset, tracked visibility before and after the authored hide window, and measured the holding pose against the extracted wrist distance.",
-            "Headless PlayCanvas verification with a synthetic pack checked frame sampling through the renamed body root, the POV idle and eight jogs, foot phase synchronization, the outside-POV base, intact layer inputs, and the emote return."
+            "Headless PlayCanvas verification with a synthetic pack checked frame sampling through the renamed body root, the POV idle and eight jogs, foot phase synchronization, the outside-POV base, intact layer inputs, and the emote return.",
+            "Static pack integrity check (2026-12-02): all 28 manifest clips resolve by name in the two referenced GLBs, character.glb and melee-original.glb. Main and pretests routes both call the shared createScene/animation-pack loader; this check does not verify playback, retarget fidelity, or visible behavior."
         ],
         "activation": "The installed public/animations/character.json activates the local custom UE 5.4.4 retarget in Player POV. A query override selects another pack.",
         "installedRuntimeEvidence": "reference/pov-animation-ue54-evidence.json"

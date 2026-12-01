@@ -575,8 +575,7 @@
         "FortnitePorting MCP confirms player-buildable wall, floor, ramp and cone CDOs serialize BuildingPlacementDistance vectors.",
         "Does not verify Windows snap/grid semantics or authorize runtime placement.",
         "Additional 43.11 searches for BuildingPlacementDistanceOffset, BuildingActorClassData, PCBuilding, BuildingActor and FortBuildingGrid did not expose a player placement callsite or transform."
-      ],
-      "recheckedAt": "2026-12-02"
+      ]
     },
     {
       "file": "wall-edit-patterns.json",
