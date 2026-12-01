@@ -529,7 +529,12 @@
             "ApplicationScale": 1,
             "UIScaleRule": "EUIScaleRule::Custom",
             "CustomScalingRuleClass": "/Script/FortniteUI.BacchusDPICustomScalingRule",
-            "UIScaleCurveKeys": [[480, 0.444], [720, 0.666], [1080, 1], [8640, 8]],
+            "UIScaleCurveKeys": [
+                [480, 0.444],
+                [720, 0.666],
+                [1080, 1],
+                [8640, 8]
+            ],
             "preInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
             "postInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
             "keyRelation": "Serialized points are consistent to three decimal places with a height / 1080 slope. The curve's key interpolation modes are not present in the INI serialization, so intermediate outputs are not established."
