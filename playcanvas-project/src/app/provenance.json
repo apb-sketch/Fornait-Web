@@ -1,16 +1,26 @@
 {
-    "schemaVersion": 1,
-    "folder": "src/app",
-    "entries": [],
-    "childManifests": [
-        "HUD/provenance.json",
-        "animations/provenance.json",
-        "builds/provenance.json",
-        "camera/provenance.json",
-        "engine/provenance.json",
-        "entorno/provenance.json",
-        "player/provenance.json",
-        "skins/provenance.json",
-        "mechanics/provenance.json"
-    ]
+  "schemaVersion": 1,
+  "folder": "src/app",
+  "entries": [
+    {
+      "file": "fortnite-source-index.md",
+      "bytes": 5355,
+      "sha256": "c5e672d0b89508834655bbb789388bba1068a222170abc326e984d6008901b54",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Central index linking the concept-owned Fortnite 43.11 source records and the MCP reuse policy requested by the user."
+      ]
+    }
+  ],
+  "childManifests": [
+    "HUD/provenance.json",
+    "animations/provenance.json",
+    "builds/provenance.json",
+    "camera/provenance.json",
+    "engine/provenance.json",
+    "entorno/provenance.json",
+    "player/provenance.json",
+    "skins/provenance.json",
+    "mechanics/provenance.json"
+  ]
 }
