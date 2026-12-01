@@ -68,6 +68,13 @@
         "runtimeStatus": "former_43_10_player_pov_pack",
         "existingClipCheck": "Both forearm rotation channels are constant within the eight embedded locomotion clips."
     },
+    "golfClubPickaxe43_11": {
+        "sourceEvidence": "reference/pickaxe-43.11-evidence.json",
+        "runtimeManifest": "../../public/animations/character.json",
+        "runtimeClip": "../../public/animations/melee-original.glb#GolfClub_Swing1",
+        "input": "Captured left mouse button while the Golf Club is equipped in Player POV.",
+        "scope": "One source swing plays and returns to the equipped pose. The transfer uses matched bone names and source-local rotation deltas; it is a rough cross-rig adaptation, not full Unreal retargeting. Combo alternation, release sections, hits, trails, impact effects and original Golf Club sounds remain pending."
+    },
     "layerEvaluationReference": {
         "file": "reference/animation-layering-evidence.json",
         "scope": "Publicly documented pose operations and locally verified mathematics only. Custom animation packs choose all clips, masks and transitions.",

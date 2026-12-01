@@ -117,6 +117,7 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
         bodyResource,
         danceResource,
         equipment.current,
+          equipment.consumePrimaryFire,
         controls.isPlayerMode,
         layers
     );

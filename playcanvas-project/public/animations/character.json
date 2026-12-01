@@ -46,6 +46,7 @@
         "Pose_Blueprint_Edit_CMF": { "file": "character.glb", "animation": "Pose_Blueprint_Edit_CMF" },
         "Melee_WideGrip_Equip_CMM": { "file": "character.glb", "animation": "Melee_WideGrip_Equip_CMM" },
         "Pose_Melee_TwoHanded_CMF": { "file": "character.glb", "animation": "Pose_Melee_TwoHanded_CMF" },
+        "GolfClub_Swing1": { "file": "melee-original.glb", "animation": "GolfClub_Swing1" },
         "POV_NoWep_JumpUp_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpUp_UE54" },
         "POV_NoWep_JumpApex_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpApex_UE54" },
         "POV_NoWep_JumpFall_UE54": { "file": "character.glb", "animation": "POV_NoWep_JumpFall_UE54" },
@@ -259,6 +260,7 @@
                 "base": {},
                 "draw-pickaxe": { "clip": "Melee_WideGrip_Equip_CMM" },
                 "hold-pickaxe": { "clip": "Pose_Melee_TwoHanded_CMF" },
+                "swing-pickaxe": { "clip": "GolfClub_Swing1" },
                 "draw-blueprint": { "clip": "Blueprint_Equip" },
                 "hold-blueprint": { "clip": "Pose_Blueprint_Place_CMF" },
                 "edit": { "clip": "Pose_Blueprint_Edit_CMF" }
@@ -343,6 +345,21 @@
                     "afterClip": true
                 },
                 {
+                    "from": "hold-pickaxe",
+                    "to": "swing-pickaxe",
+                    "seconds": 0.1,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe", "attack": "primary" }
+                },
+                {
+                    "from": "swing-pickaxe",
+                    "to": "hold-pickaxe",
+                    "seconds": 0.1,
+                    "easing": "smoothstep",
+                    "when": { "equipment": "pickaxe" },
+                    "afterClip": true
+                },
+                {
                     "from": "draw-blueprint",
                     "to": "hold-blueprint",
                     "seconds": 0.105,
@@ -359,7 +376,8 @@
         "node": "pov_weapon_r",
         "draw": "Melee_WideGrip_Equip_CMM",
         "hold": "Pose_Melee_TwoHanded_CMF",
-        "hideSeconds": 0.13441144
+        "hideSeconds": 0.13441144,
+        "attacks": ["GolfClub_Swing1"]
     },
     "locomotion": {
         "idle": "NoWep_Stand_Idle_Loop",

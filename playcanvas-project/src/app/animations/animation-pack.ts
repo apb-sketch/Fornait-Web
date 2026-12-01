@@ -233,6 +233,7 @@ export function attachAnimationLayers(app: AppBase, root: Entity, authoredRootNa
                         const clip = layer.states[playback.state].clip;
                         return (
                             clip === attachment.hold ||
+                            (clip !== undefined && (attachment.attacks?.includes(clip) ?? false)) ||
                             (clip === attachment.draw && playback.time >= attachment.hideSeconds)
                         );
                     })

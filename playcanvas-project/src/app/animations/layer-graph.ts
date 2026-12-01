@@ -10,6 +10,7 @@ export type AnimationInputs = {
     equipment: ReturnType<EquipmentMode['current']>;
     locomotion: MovementState;
     air: AirPhase;
+    attack: 'idle' | 'primary';
 };
 
 type Clip = { file: string; animation: string; reference?: { clip: string; time: number } };
@@ -41,6 +42,7 @@ export type PickaxeAttachment = {
     draw: string;
     hold: string;
     hideSeconds: number;
+    attacks?: string[];
 };
 type Pack = {
     version: 1;
@@ -52,7 +54,8 @@ type Pack = {
 const inputValues: Record<keyof AnimationInputs, readonly string[]> = {
     equipment: ['none', 'build', 'edit', 'pickaxe', 'pulse', 'striker'],
     locomotion: movementStates,
-    air: ['grounded', 'rising', 'falling', 'landed']
+    air: ['grounded', 'rising', 'falling', 'landed'],
+    attack: ['idle', 'primary']
 };
 
 function object(value: unknown): value is Record<string, unknown> {
@@ -100,6 +103,9 @@ export function parsePack(value: unknown): Pack {
                 Object.hasOwn(clips, prop.draw) &&
                 text(prop.hold) &&
                 Object.hasOwn(clips, prop.hold) &&
+                (prop.attacks === undefined ||
+                    (Array.isArray(prop.attacks) &&
+                        prop.attacks.every((name: unknown) => text(name) && Object.hasOwn(clips, name)))) &&
                 finite(prop.hideSeconds) &&
                 prop.hideSeconds >= 0,
             'pickaxe asset, attachment and clip timing'

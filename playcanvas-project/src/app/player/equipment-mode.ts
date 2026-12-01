@@ -15,6 +15,7 @@ export function enableEquipmentMode(
     setPlayerCameraProfile: (profile: 'creative' | 'melee') => void
 ) {
     let selected: 'none' | 'build' | EquipableItem = 'none';
+    let primaryFireQueued = false;
 
     function equip(item: EquipableItem) {
         if (
@@ -77,12 +78,38 @@ export function enableEquipmentMode(
         }
     }
 
+    function onMouseDown(event: MouseEvent) {
+        if (
+            event.button === 0 &&
+            isPlayerMode() &&
+            input.captured() &&
+            selected === 'pickaxe' &&
+            !document.body.classList.contains('settings-open')
+        )
+            primaryFireQueued = true;
+    }
+
+    function onBlur() {
+        primaryFireQueued = false;
+    }
+
     window.addEventListener('keydown', onKey);
-    app.once('destroy', () => window.removeEventListener('keydown', onKey));
+    window.addEventListener('mousedown', onMouseDown);
+    window.addEventListener('blur', onBlur);
+    app.once('destroy', () => {
+        window.removeEventListener('keydown', onKey);
+        window.removeEventListener('mousedown', onMouseDown);
+        window.removeEventListener('blur', onBlur);
+    });
 
     return {
         equip,
         current: () => (input.busy() ? ('edit' as const) : selected),
+        consumePrimaryFire() {
+            const queued = primaryFireQueued;
+            primaryFireQueued = false;
+            return queued;
+        },
         enterBuildMode() {
             if (!buildItems.includes(selected as (typeof buildItems)[number])) selected = 'build';
             setPlayerCameraProfile('creative');

@@ -28,6 +28,7 @@ export function createCharacterAnimationController(
     characterResource: ContainerResource,
     danceResource: ContainerResource,
     equipment: () => AnimationInputs['equipment'],
+    consumePrimaryFire: () => boolean,
     isPlayerMode: () => boolean,
     layers?: ReturnType<typeof attachAnimationLayers>
 ) {
@@ -109,7 +110,12 @@ export function createCharacterAnimationController(
             layer.transition(getBaseState(), 0.16);
         }
         layers?.update(
-            { equipment: equipment(), locomotion: nextLocomotion, air },
+            {
+                equipment: equipment(),
+                locomotion: nextLocomotion,
+                air,
+                attack: consumePrimaryFire() ? 'primary' : 'idle'
+            },
             dt,
             !isPlayerMode() || layer.activeState === 'Dance'
         );

@@ -53,11 +53,19 @@
       "setting": "pickaxe.hideSeconds",
       "valueSeconds": 0.13441144,
       "meaning": "Time before the held Golf Club becomes visible, matching the source HideWeapon_C notify duration."
+    },
+    "primarySwing": {
+      "input": "captured left mouse button while Golf Club is equipped",
+      "layerState": "swing-pickaxe",
+      "sourceClip": "TwoHanded_Loop_Swing1_InMotion_120fps",
+      "convertedClip": "public/animations/melee-original.glb#GolfClub_Swing1",
+      "transfer": "Named-joint map; applies source-local rotation deltas to the current rig bind pose and copies translation deltas.",
+      "scope": "One source swing is wired as a one-shot and returns to the equipped pose. It is not the full PlayerMeleeCombo montage."
     }
   },
   "blockedRuntimeWork": [
-    "The source PlayerMeleeCombo decision windows, trigger notifies, hit-selection containers, and effects are not yet bound to local input, target collision, or impact feedback.",
-    "Fortnite Porting exported one original swing sequence as a .ueanim file, but the project has no verified conversion/retarget route from that export to the installed PlayCanvas GLB rig.",
-    "Do not synthesize the swing, combo cadence, contact time, impact effects, or trails until the source montage/callsite and usable original clip data are connected."
+    "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
+    "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
+    "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback."
   ]
 }

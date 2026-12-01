@@ -76,36 +76,53 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 4165,
-            "sha256": "85cfbe0d2039e6793260bad5e22ed9d92ec18892166d96f30c65080f3d960935",
-            "status": "source_evidence_only_with_one_notify_timing_integrated",
+            "bytes": 4658,
+            "sha256": "512c0bb3f667f3f4128767c55cffd31b8c90c3d238a109598f54a90bcd7760ce",
+            "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
                 "method": "Fortnite Porting MCP property snapshots and original animation asset export"
             },
             "parameters": [
                 "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, trail and item-specific sounds.",
-                "The local held-weapon visibility delay now uses the verified HideWeapon_C duration. Primary-fire montage execution remains unintegrated."
+                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; remaining combo sections and impact behavior are pending."
             ],
-            "runtimeFile": {
-                "path": "public/animations/character.json",
-                "bytes": 16061,
-                "sha256": "a38b2fb892adc2efcd384938d27c67c79914ebe04c96c1adeab7f74c750f3654",
-                "setting": "pickaxe.hideSeconds"
-            }
+            "runtimeFiles": [
+                {
+                    "path": "public/animations/character.json",
+                    "bytes": 16836,
+                    "sha256": "df220543eaa4f797c00e87cdbb2e3a43347c533189435492df37d99e0afb835f",
+                    "settings": ["pickaxe.hideSeconds", "pickaxe.attacks", "GolfClub_Swing1", "swing-pickaxe"]
+                },
+                {
+                    "path": "public/animations/melee-original.glb",
+                    "bytes": 211484,
+                    "sha256": "22394bf140aa9cd8a1da4563c3186ad35bc38fa58bd34883c1b6767e53b01f19",
+                    "sourceAnimation": "TwoHanded_Loop_Swing1_InMotion_120fps"
+                }
+            ]
+        },
+        {
+            "file": "convert-ueanim-player-glb.py",
+            "bytes": 7540,
+            "sha256": "d8b13c05874b8aa6ede9627dca6a905bb58da1ef49f0806ea1e622ed03fb0971",
+            "status": "local_conversion_tooling",
+            "parameters": [
+                "Converts UEFORMAT UEANIM source keys to a GLB track on the viewer rig using matched joint names and source-local pose deltas; this is a pragmatic transfer, not full Unreal retargeting."
+            ]
         },
         {
             "file": "exports/TwoHanded_Loop_Swing1_InMotion_120fps.ueanim",
             "bytes": 89282,
             "sha256": "bf9d2fcdbc32da8cbdc4df0941f868e10f5e1e30efb19ec7dc08b1c4a5b22a13",
-            "status": "original_43_11_animation_export_not_converted_for_runtime",
+            "status": "original_43_11_animation_export_converted_to_runtime_glb",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
                 "sourceAsset": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing1_InMotion_120fps.TwoHanded_Loop_Swing1_InMotion_120fps",
                 "exportMethod": "Fortnite Porting MCP AssetsFolder animation export"
             },
             "parameters": [
-                "First source swing sequence. Fortnite Porting emitted UE animation export format; the project does not yet have a verified conversion and rig-retarget path for it."
+                "First source swing sequence, consumed by the local named-joint converter."
             ]
         },
         {
