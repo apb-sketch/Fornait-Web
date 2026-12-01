@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "retrievedAt": "2026-12-01",
+  "source": "FortnitePorting MCP",
+  "queries": [
+    {
+      "tool": "fortnite_get_asset",
+      "arguments": {
+        "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"name\": \"PBW_W1_Archway\",\r\n  \"path\": \"/Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway\",\r\n  \"unrealClass\": \"StaticMesh\",\r\n  \"outer\": \"/Game/Packages/PBW/Wood/L1/PBW_W1_Archway\",\r\n  \"exportType\": \"Mesh\"\r\n}"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_export_asset",
+      "arguments": {
+        "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway",
+        "target": "assets_folder"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\r\n  \"success\": true,\r\n  \"name\": \"PBW_W1_Archway\",\r\n  \"path\": \"/Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway\",\r\n  \"exportType\": \"Mesh\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+          }
+        ]
+      }
+    }
+  ]
+}
