@@ -788,6 +788,23 @@
         }
       ],
       "note": "Historical field offsets apply only to the 602750-byte snapshot. The current local snapshot is 647300 bytes, so those offsets are rejected. This reference contains no current personal setting values and does not establish effective camera gain."
+    },
+    {
+      "file": "Athena_PlayerController-camera-audit.json",
+      "bytes": 2620,
+      "sha256": "2002856abbb1a2fb7eb568abff004ca41809a5e3b9ad406c92399d7fcbed348b",
+      "status": "mcp_query_negative_finding",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Athena/Athena_PlayerController.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Athena/Athena_PlayerController.Default__Athena_PlayerController_C",
+        "originalEntryHash": "unavailable from MCP"
+      },
+      "parameters": [
+        "The exposed controller Blueprint CDO and class metadata contain no serialized player camera pitch, view target, look clamp, sensitivity, or camera manager selection.",
+        "The search did not expose the native FortPlayerControllerAthena implementation, so this is not evidence that the game lacks those behaviors."
+      ]
     }
   ],
   "childManifests": [],

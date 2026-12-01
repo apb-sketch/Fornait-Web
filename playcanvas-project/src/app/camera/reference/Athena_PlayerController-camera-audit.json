@@ -1,0 +1,49 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/camera/reference",
+    "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "versionVerification": "FortnitePorting Console displayed Resolved Fortnite Version: 43.11 and Loaded Mappings: 43.11.usmap during this audit.",
+        "archivePath": "FortniteGame/Content/Athena/Athena_PlayerController.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Athena/Athena_PlayerController.Default__Athena_PlayerController_C",
+        "objectType": "Athena_PlayerController_C",
+        "superStruct": "/Script/FortniteGame.FortPlayerControllerAthena",
+        "originalPackageDigest": "not exposed by FortnitePorting MCP"
+    },
+    "queries": {
+        "fortnite_get_asset_properties": {
+            "defaultObjectProperties": [
+                "UberGraphFrame",
+                "BladeWielderTag",
+                "InteractionTags",
+                "PawnPossessedDispatcher"
+            ],
+            "cameraLookPitchOrViewTargetPropertyNames": [],
+            "relatedClassMemberMatches": [
+                "Function'Athena_PlayerController_C:ReplicateRotationScaleReset'",
+                "SkydiveFeedbackComponent.RotOscPitchMinAmplitude",
+                "SkydiveFeedbackComponent.RotOscPitchMaxAmplitude",
+                "SkydiveFeedbackComponent.RotOscPitchMinFreq",
+                "SkydiveFeedbackComponent.RotOscPitchMaxFreq"
+            ]
+        },
+        "fortnite_search_assets": {
+            "query": "FortPlayerControllerAthena",
+            "resultCount": 0
+        },
+        "fortnite_search_files": {
+            "query": "FortPlayerControllerAthena",
+            "extension": ".uasset",
+            "resultCount": 0
+        },
+        "fortnite_get_file_info": {
+            "vfsContainer": "pakchunk0-WindowsClient.utoc"
+        }
+    },
+    "scope": {
+        "finding": "The serialized Athena_PlayerController Blueprint snapshot does not expose a default camera pitch, view target offset, look clamp, mouse sensitivity, or camera manager selection. Its native FortPlayerControllerAthena parent behavior is not represented by these Blueprint properties.",
+        "runtimeDecision": "No camera constant or POV behavior was changed from this query. The current local mouse gain and free-camera pitch remain project values without matching Fortnite defaults established by this source.",
+        "limitation": "This negative finding applies only to the queried Blueprint CDO and exposed class metadata; it does not prove that the native controller has no such behavior."
+    }
+}
