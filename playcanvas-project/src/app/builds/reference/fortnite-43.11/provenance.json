@@ -61,8 +61,8 @@
         },
         {
             "file": "build-sparkle-source.json",
-            "bytes": 188385,
-            "sha256": "669a0ef8d467af4905e256b22d46d70b42648bb32dad97ac6911439a2bae5b41",
+            "bytes": 189350,
+            "sha256": "720537ac74b95aadffc35ae1cabfa4e991db497fa8668326cff25bdefe172a39",
             "status": "source_evidence_only",
             "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
             "parameters": [

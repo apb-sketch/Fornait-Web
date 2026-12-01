@@ -4650,7 +4650,7 @@
             "bIncludedInBaseGame": true
         }
     },
-    "exportLimitations": "ParticleSystem assets returned exportType None; material exports returned success but no material files in AssetsFolder. Texture exports were created. Material expression graphs are not present in the returned material property snapshots; these exports are evidence only, not runtime reproductions.",
+    "exportLimitations": "FortnitePorting property snapshots expose the emitter/module values and the referenced textures, but not the material expression graphs. fortnite_export_asset reported success for the ParticleSystem with exportType None; fortnite_export_file explicitly returned “does not have an exporter for this Unreal object type.” Asset-folder export of both Materials reported success but produced no material file. list_package_objects returned one Material object and no expression objects for each material. The PNG textures are source-only local derivatives; no runtime effect has been invented.",
     "assignments": {
         "wall": {
             "actorProperties": "PBWA_W1_Solid.properties.json",
@@ -4684,6 +4684,29 @@
             "objectPath": "/Game/Global/Textures/Default/Tileable_Patterns/T_Tornado_Tile.T_Tornado_Tile",
             "dimensions": [1024, 1024],
             "lodGroup": "TextureGroup::TEXTUREGROUP_Effects"
+        }
+    },
+    "exportAttempts": {
+        "particleSystem": {
+            "assetExport": {
+                "success": true,
+                "exportType": "None"
+            },
+            "fileExport": {
+                "error": "Fortnite Porting does not have an exporter for this Unreal object type."
+            }
+        },
+        "materials": {
+            "assetFolderExport": {
+                "success": true,
+                "filesProduced": 0
+            },
+            "fileExport": {
+                "success": true,
+                "filesProduced": 0
+            },
+            "packageObjectsPerMaterial": 1,
+            "expressionsExposed": false
         }
     }
 }
