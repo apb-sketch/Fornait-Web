@@ -197,9 +197,16 @@
             "matchesSourceEntry": true
         }
     ],
+    "FortnitePortingMcpLocalPathProbe": {
+        "targetFile": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset",
+        "fortnite_list_package_objects": "Failed to load package objects: no game file with the supplied absolute local path.",
+        "fortnite_get_asset_properties": "Asset could not be loaded from the supplied absolute local path.",
+        "interpretation": "The MCP probes require a package path in the loaded Fortnite VFS; they did not parse these verified local 43.11 files. The installed FortnitePorting registry is audited as Windows 43.10 in src/app/builds/auditoria-procedencia.json."
+    },
     "limitations": [
         "The stored source-entry values are compared exactly as recorded; this check does not authenticate any external source-dump transport beyond those records.",
         "Matching Unreal package bytes do not prove material graph reconstruction, Slate layout behavior, native reticle paint size, or runtime DPI/visibility.",
+        "FortnitePorting MCP cannot use the local absolute .uasset path as a substitute for the missing Windows 43.11 IoStore package context.",
         "The original HUD source packages remain local under the existing source directory and are not copied into the runtime asset bundle."
     ]
 }
