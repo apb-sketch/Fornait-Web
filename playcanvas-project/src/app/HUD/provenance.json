@@ -439,6 +439,19 @@
             "sourceDimensions": [58, 54],
             "hudElementTag": "HUD.Center.Reticle",
             "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
+            "sourcePackageAudit": {
+                "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "packageObjectCount": 53,
+                "reticleProperties": {
+                    "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+                    "AutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+                    "MuzzleBlockedReticleImage": "/Game/Athena/HUD/reticles/blockedshot_reticle.blockedshot_reticle"
+                },
+                "widgetClassPropertyFound": false,
+                "reticleNamedBlueprintFunctionFound": false,
+                "scope": "fortnite_list_package_objects returned no Reticle-named functions or widget-class assignment. Reticle property consumption is outside this Blueprint package and remains a native Fortnite UI behavior."
+            },
             "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
         },
         "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, its Reticle extension slot receives child widgets dynamically. The actual Free Build child widget, its ReticleImage binding, paint/layout size, alignment/transform, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
