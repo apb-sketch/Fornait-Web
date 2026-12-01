@@ -82,6 +82,81 @@
       "HandleOnButtonUnhovered"
     ]
   },
+  "filterDataTables": {
+    "categories": {
+      "archivePath": "FortniteGame/Content/UI/Inventory/CreativeTagCategories.uasset",
+      "objectPath": "/Game/UI/Inventory/CreativeTagCategories.CreativeTagCategories",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "rowCount": 9,
+      "rows": [
+        { "key": "Theme", "label": "Theme", "sortPriority": 1.0 },
+        { "key": "Building", "label": "Building", "sortPriority": 2.0 },
+        { "key": "Devices", "label": "Devices", "sortPriority": 3.0 },
+        { "key": "WeaponType", "label": "Weapon Type", "sortPriority": 1.0 },
+        { "key": "Consumables", "label": "Consumables", "sortPriority": 1.0 },
+        { "key": "Misc", "label": "Misc", "sortPriority": 1.0 },
+        { "key": "FeatureSet", "label": "FeatureSet", "sortPriority": 1.0 },
+        { "key": "Main", "label": "Main", "sortPriority": 1.0 },
+        { "key": "AI", "label": "AI", "sortPriority": 1.0 }
+      ],
+      "icons": "All nine serialized Icon.AssetPathName values are empty."
+    },
+    "tags": {
+      "archivePath": "FortniteGame/Content/UI/Inventory/CreativeTags.uasset",
+      "objectPath": "/Game/UI/Inventory/CreativeTags.CreativeTags",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "rowCount": 280,
+      "categoryBuckets": [
+        "Building",
+        "Consumables",
+        "WeaponType",
+        "Theme",
+        "Devices",
+        "Misc",
+        "Main",
+        "AI"
+      ],
+      "buildingRows": [
+        { "key": "Window", "label": "Window", "category": "Building", "sortPriority": 2.0 },
+        { "key": "Floor", "label": "Floor", "category": "Building", "sortPriority": 3.0 },
+        { "key": "BuildingGallery", "label": "Building", "category": "Building", "sortPriority": 0.001 },
+        { "key": "CustomizableGallery", "label": "Customizable", "category": "Building", "sortPriority": 0.0015 },
+        { "key": "PropGallery", "label": "Props", "category": "Building", "sortPriority": 0.002 },
+        { "key": "FurnitureGallery", "label": "Furniture", "category": "Building", "sortPriority": 0.06 },
+        { "key": "GameGallery", "label": "Game", "category": "Building", "sortPriority": 0.07 },
+        { "key": "LightGallery", "label": "Lights", "category": "Building", "sortPriority": 0.12 },
+        { "key": "MusicGallery", "label": "Music", "category": "Building", "sortPriority": 0.13 },
+        { "key": "NatureGallery", "label": "Nature", "category": "Building", "sortPriority": 0.14 },
+        { "key": "ParticleGallery", "label": "Particle", "category": "Building", "sortPriority": 0.16 },
+        { "key": "ShapeGallery", "label": "Shape", "category": "Building", "sortPriority": 0.19 },
+        { "key": "TerrainGallery", "label": "Terrain", "category": "Building", "sortPriority": 0.2 },
+        { "key": "VehicleGallery", "label": "Vehicle", "category": "Building", "sortPriority": 0.22 }
+      ],
+      "buildingMaterialsTag": {
+        "key": "Building",
+        "label": "Building Materials",
+        "category": "Consumables",
+        "sortPriority": 0.271
+      }
+    },
+    "seasonalTags": {
+      "archivePath": "FortniteGame/Content/UI/Inventory/CreativeTags_Seasons_BR.uasset",
+      "objectPath": "/Game/UI/Inventory/CreativeTags_Seasons_BR.CreativeTags_Seasons_BR",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "rowCount": 42,
+      "categoryBuckets": ["Theme"]
+    },
+    "registry": {
+      "archivePath": "FortniteGame/Content/DataRegistries/FortCreativeTagsRegistry.uasset",
+      "objectPath": "/Game/DataRegistries/FortCreativeTagsRegistry.FortCreativeTagsRegistry",
+      "registryType": "CreativeTags",
+      "dataTables": [
+        "/Game/UI/Inventory/CreativeTags.CreativeTags",
+        "/Game/UI/Inventory/CreativeTags_Seasons_BR.CreativeTags_Seasons_BR"
+      ]
+    },
+    "materialTypePicker": "Neither CreativeTagCategories nor CreativeTags contains Wood/Stone/Metal material selection rows in the inspected 43.11 properties; this is not evidence that a different table, native provider, or widget lacks them."
+  },
   "originalMaterialCandidates": [
     {
       "name": "M_Creative_Emporium_Background",

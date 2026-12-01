@@ -14,8 +14,8 @@
         },
         {
             "file": "reference/creative-emporium-source-43.11.json",
-            "bytes": 5512,
-            "sha256": "76b5d993555b4100d61e8eff3d5a8ce11097153276e6822383c5ad925939cdf6",
+            "bytes": 9562,
+            "sha256": "be594508925218c6d86fa1866168c7535cd995939a31a376da5f18817c9d40d2",
             "status": "source_evidence_only",
             "parameters": [
                 "FortnitePorting 43.11 source properties for the Creative Emporium browser, filter panel, item tile view, entry widget, and original material package candidates. Includes serialized grid/list/filter values and the export endpoint check.",
