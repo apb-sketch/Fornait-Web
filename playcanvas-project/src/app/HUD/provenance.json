@@ -3,6 +3,16 @@
     "folder": "src/app/HUD",
     "entries": [
         {
+            "file": "reference/creative-quickbar-source-43.11.json",
+            "bytes": 4043,
+            "sha256": "14d4cac52354c5b9ee14d69a314d5cbefc77097ead2310b444dc7ca2a1bbb6c0",
+            "status": "source_evidence_only",
+            "parameters": [
+                "FortnitePorting MCP inspection of the original Fortnite 43.11 CreativeQuickbarHUD and CreativeQuickbarPrimary widget exports, including nine quickbar slots, slot classes and indices, container hierarchy, Hold to replace prompt, and original backplate material references.",
+                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code; the Free Build quickbar has not been integrated into the local runtime."
+            ]
+        },
+        {
             "file": "player-hud-fortnite.ts",
             "bytes": 1722,
             "sha256": "b6b39d596625c94f4697ab29af9356807ef4b087b531ed773cbca0e3949f19ec",

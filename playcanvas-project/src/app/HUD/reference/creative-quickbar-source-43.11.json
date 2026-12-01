@@ -1,0 +1,77 @@
+{
+    "schemaVersion": 1,
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, and fortnite_get_asset_properties",
+    "packages": {
+        "hud": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/CreativeQuickbarHUD.uasset",
+            "objectPath": "/FortniteCoreUI/HUD/LTM/Playground/CreativeQuickbarHUD.CreativeQuickbarHUD_C",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "fileInfo": "The MCP VFS lists the package and container, but does not expose original package bytes or a digest."
+        },
+        "primary": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/CreativeQuickbarPrimary.uasset",
+            "objectPath": "/FortniteCoreUI/HUD/CreativeQuickbarPrimary.CreativeQuickbarPrimary_C",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "exportObjectsReturned": 95,
+            "fileInfo": "The MCP VFS lists the package and container, but does not expose original package bytes or a digest."
+        },
+        "slot": {
+            "archivePath": "FortniteGame/Content/Athena/HUD/CreativeQuickbarSlot.uasset",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "fileInfo": "The MCP VFS lists the package and container, but does not expose original package bytes or a digest."
+        }
+    },
+    "verifiedWidgetTree": {
+        "quickbarSlots": {
+            "count": 9,
+            "slot1": {
+                "widgetClass": "AthenaQuickBarSlot_C",
+                "quickbarType": "EFortQuickBars::Creative",
+                "defaultVisibility": "ESlateVisibility::Collapsed"
+            },
+            "slots2Through9": {
+                "widgetClass": "CreativeQuickbarSlot_C",
+                "slotIndices": [1, 2, 3, 4, 5, 6, 7, 8],
+                "defaultVisibility": "ESlateVisibility::Hidden"
+            }
+        },
+        "layoutChain": ["HorizontalBox_Quickbars", "VBox_Slots", "Overlay_1", "Overlay_Slots", "HorizontalBox_147"],
+        "creativeSlotContainer": {
+            "widget": "HorizontalBox_147",
+            "parent": "Overlay_Slots",
+            "childSlotObjects": [
+                "HorizontalBoxSlot_21",
+                "HorizontalBoxSlot_22",
+                "HorizontalBoxSlot_23",
+                "HorizontalBoxSlot_24",
+                "HorizontalBoxSlot_25",
+                "HorizontalBoxSlot_26",
+                "HorizontalBoxSlot_27",
+                "HorizontalBoxSlot_30"
+            ]
+        },
+        "holdToReplace": {
+            "text": "Hold to replace",
+            "fontObject": "/FortUILibrary/Fonts/BurbankSmall",
+            "fontSize": 18,
+            "shadowOffset": [2, 1]
+        },
+        "materials": {
+            "backplate": "/FortniteCoreUI/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate",
+            "prompt": "/FortniteCoreUI/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarPrompt"
+        }
+    },
+    "sourceFindings": {
+        "quickbarHudFunctions": [
+            "OnCreativeQuickbarActiveChanged",
+            "OnCreativeQuickbarEnabledChanged",
+            "OnCreativeQuickbarEquippedChanged",
+            "OnQuickbarContentsChanged",
+            "OnQuickBarSlotFocusChanged_Bind"
+        ],
+        "queriedExports": "The primary widget export list contains no ScrollBox widget. This does not establish that scrolling or material selection is absent from other widgets, input mappings, or native game code.",
+        "materialPicker": "No material-type selector or material list was identified in the queried CreativeQuickbarHUD and CreativeQuickbarPrimary exports. Its owning widget or native behavior remains unknown.",
+        "runtimeIntegration": "Evidence only. The local quickbar does not yet reproduce this nine-slot Creative widget. Do not treat the six-slot Battle Royale primary quickbar as the Free Build quickbar."
+    }
+}
