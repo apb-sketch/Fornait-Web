@@ -3,6 +3,10 @@
   "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
   "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_asset_properties, fortnite_export_file to AssetsFolder, then local UEMODEL conversion",
   "registryMapping": "43.11.usmap",
+  "storageScope": {
+    "authorizedUse": "Local localhost project use, following AGENTS.md project permission context.",
+    "githubBackup": "The four derived GLB runtime assets are excluded from GitHub backup by the project .gitignore; the evidence and provenance JSON remain tracked. A workspace restoring only Git-tracked files must re-export and convert these four meshes before building."
+  },
   "sourcePackageDigest": "FortnitePorting file info does not expose original UASSET SHA-256; only the exported UEMODEL intermediates and runtime GLB derivatives are hashed here.",
   "conversion": {
     "tool": "../../reference/fortnite-43.11/convert-uemodel-to-glb.py",
