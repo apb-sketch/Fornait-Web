@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "query": {
+    "method": "FortnitePorting MCP fortnite_export_asset",
+    "path": "/Game/Athena/HUD/Materials/M_UI_QuickBarItemCard_WithVariant.M_UI_QuickBarItemCard_WithVariant",
+    "target": "assets_folder"
+  },
+  "response": {
+    "error": "Asset could not be loaded.",
+    "path": "/Game/Athena/HUD/Materials/M_UI_QuickBarItemCard_WithVariant.M_UI_QuickBarItemCard_WithVariant"
+  },
+  "integrationStatus": "The original card material export failed. No derivative was produced or integrated; the existing browser styling cannot be described as the original Fortnite material."
+}
