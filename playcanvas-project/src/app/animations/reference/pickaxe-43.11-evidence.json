@@ -286,7 +286,7 @@
           "durationSeconds": 0.63243663
         }
       ],
-      "localBehavior": "A further left-click while a swing section is active transitions to the other source section; otherwise the clip returns to the held pose when complete. The section-to-section input choice is a documented local adaptation using the source decision-window spans; the native branch/press semantics remain unverified. The existing 0.1-second local blend is reused, not attributed to Fortnite.",
+      "localBehavior": "A further left-click while a swing section is active transitions to the other source section; after the active swing completes without another input, its matching End1/End2 recovery clip plays and then returns to held pose. Section-to-section input choice is a documented local adaptation using source decision-window spans; native branch/press semantics remain unverified. Recovery playback and the 0.1-second local blend are adaptations and are not attributed to Fortnite.",
       "sourceClip": {
         "objectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.TwoHanded_Loop_Swing2_InMotion_120fps",
         "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_InMotion_120fps.uasset",
@@ -362,8 +362,8 @@
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
     "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific impact sounds are not yet bound to local target collision or feedback.",
     "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes. The linked AthenaMeleeWeapons row resolves environmental damage to 50. PlayerMeleeCombo contains TriggerAbility branching-point notifies at 0.16025792 seconds in Swing1 and 0.20148015 seconds into Swing2; these are recorded as ability-trigger times, not asserted as contact times. Current-health initialization and native damage application behavior remain unavailable. Golf Club swing audio is now integrated using source samples and the SoundLibrary notify, with the reduced local sound graph recorded under swingSoundSourceAndRuntime.",
-    "End1, End2, Bounce1 and Bounce2 montage sections remain unintegrated. The Swing1/Swing2 local click chaining is not evidence of native Fortnite branch cadence; impact/contact selection, damage application and current-health initialization remain unresolved.",
-    "Swing2 uses the same named-joint local transfer approach as Swing1 and is not full Unreal retargeting; its visible pose has not been runtime-checked."
+    "Swing2 uses the same named-joint local transfer approach as Swing1 and is not full Unreal retargeting; its visible pose has not been runtime-checked.",
+    "Current FortHealthSet.Health initialization could not be resolved: search-assets probes for FortHealthSet, HealthInit, and BuildingInitialHealth returned zero; FortHealthSet CDO property load failed. Do not initialize/damage pieces from an invented value."
   ],
   "additional43_11Queries": {
     "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
@@ -447,7 +447,119 @@
         "exportBytes": 97935,
         "exportSha256": "3fafcb02203617307bd53b74eefe9b2b0ad68547e0559f95cd2e93dc70654068",
         "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "FortHealthSet",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "HealthInit",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "BuildingInitialHealth",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "queries": [
+          "FortHealthSet",
+          "HealthInit",
+          "BuildingInitialHealth"
+        ],
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Script/FortniteGame.FortHealthSet",
+        "finding": "Asset could not be loaded; no default current Health initializer exposed.",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "TwoHanded_Loop_Swing1_2Idle_InMotion_120fps; TwoHanded_Loop_Swing2_2Idle_InMotion_120fps",
+        "count": 2,
+        "archivePaths": [
+          "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing1_2Idle_InMotion_120fps.uasset",
+          "FortniteGame/Content/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_2Idle_InMotion_120fps.uasset"
+        ],
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "checkedAt": "2026-12-02"
       }
     ]
+  },
+  "endAnimations": {
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "montageObjectPath": "/Game/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.PlayerMeleeCombo",
+    "montagePackage": "FortniteGame/Content/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.uasset",
+    "fullMontagePropertyDump": "Not saved; full MCP response exceeded output context. Distilled segment fields below were extracted from the response.",
+    "conversion": {
+      "targetRig": "src/app/skins/F_MED_ShoneStays/body.glb",
+      "tool": "src/app/animations/reference/convert-ueanim-player-glb.py",
+      "skeletonPath": "src/app/animations/reference/local-fortnite-43.11/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
+      "method": "Named-joint map; applies source-local rotation deltas to target bind pose and copies translation deltas; not full Unreal retargeting.",
+      "skeletonSha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b"
+    },
+    "clips": [
+      {
+        "montageAnimPlayRate": 1,
+        "montageStartSeconds": 1.1666334,
+        "sourceObjectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing1_2Idle_InMotion_120fps.TwoHanded_Loop_Swing1_2Idle_InMotion_120fps",
+        "montageSegmentLengthSeconds": 0.53333336,
+        "localAdaptation": "Runtime returns to hold-pickaxe after the clip; 0.1 s local blend is not attributed to Fortnite.",
+        "skeleton": "Fortnite_M_Avg_Player_Skeleton",
+        "output": "public/animations/melee-end1-43.11.glb",
+        "sequenceLengthSeconds": 0.53333336,
+        "section": "End1",
+        "clip": "GolfClub_End1",
+        "outputSha256": "31df7498e60fa05aeb369efbfac217ec435ec6782904da1523f6fa3b4b3e90b6",
+        "frames": 65,
+        "ueanimSha256": "9d20973c64c95ff57a33446dd74ba7087bd00926cfd24290130b3c769d453186",
+        "ueanimBytes": 83523,
+        "matchedChannels": 160,
+        "outputBytes": 200808
+      },
+      {
+        "montageAnimPlayRate": 1,
+        "montageStartSeconds": 1.6999667,
+        "sourceObjectPath": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing2_2Idle_InMotion_120fps.TwoHanded_Loop_Swing2_2Idle_InMotion_120fps",
+        "montageSegmentLengthSeconds": 0.3,
+        "localAdaptation": "The full 0.33333334 s sequence is played at 1.11111113x to fit the 0.3 s montage segment, then returns to hold-pickaxe after the 0.1 s local blend. Source clip playback itself is not accelerated.",
+        "skeleton": "Fortnite_M_Avg_Player_Skeleton",
+        "output": "public/animations/melee-end2-43.11.glb",
+        "sequenceLengthSeconds": 0.33333334,
+        "section": "End2",
+        "clip": "GolfClub_End2",
+        "outputSha256": "5b9e4f1b01b931c37e98a2d2bf791193cb18cdcb1a73683d4f7d0dbf88b31fa0",
+        "frames": 41,
+        "ueanimSha256": "3d49c5ef677f21ba9eaf282ce57eefd781c6064095ae6c4be00d5d6e26fd9dba",
+        "ueanimBytes": 54695,
+        "matchedChannels": 160,
+        "outputBytes": 160940
+      }
+    ],
+    "sections": [
+      {
+        "section": "End1",
+        "next": "None",
+        "lengthSeconds": 0.53333336,
+        "startSeconds": 1.1666334
+      },
+      {
+        "section": "End2",
+        "next": "None",
+        "lengthSeconds": 0.3,
+        "startSeconds": 1.6999667
+      }
+    ],
+    "behavior": "Both recovery clips are integrated after their matching swing. Input can still chain Swing1/Swing2 only through the documented local adaptation using source decision-window spans; native branch semantics are unverified. These recovery transitions are local afterClip transitions; no claim that source montage branches or notify semantics are reproduced.",
+    "scope": "No collision/contact, damage, current-health initialization, trail, or hit effect is implemented."
   }
 }

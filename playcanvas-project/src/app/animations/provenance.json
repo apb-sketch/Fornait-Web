@@ -1,110 +1,138 @@
 {
-    "schemaVersion": 1,
-    "folder": "src/app/animations",
-    "entries": [
-        {
-            "file": "character-animation.ts",
-            "bytes": 6372,
-            "sha256": "56f2bf6c551f1fcd7b59569d93d06d790864d867df6b26a24a9ad3907e8f165b",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "transition durations",
-                "P binding",
-                "one-shot dance",
-                "locomotion interruption",
-                "Maintains one SoundLibrary-notify playback queue per accepted chained pickaxe swing so rapid Swing1/Swing2 clicks do not overwrite a pending sound."
-            ],
-            "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state. The pickaxe attack layer also alternates the source Swing1 and Swing2 clips on a further click during the recorded source decision-window spans; the local branch adaptation is not claimed to match native Fortnite cadence."
-        },
-        {
-            "file": "pickaxe-swing-audio.ts",
-            "bytes": 1156,
-            "sha256": "42a7159a5f1cf88afb1a443ac5e93a21d2820b18acfe1f1ab56635c225aea0d7",
-            "status": "local_source_asset_integration",
-            "parameters": [
-                "Plays one of six original Golf Club swing samples at the source montage SoundLibrary notify time, using equal random weights from the source six-entry SoundNodeRandom child pool."
-            ],
-            "currentViewerBehavior": "The captured primary-fire input queues a Golf Club swing sound at the 0.099297196-second SoundLibrary notify; the source SoundCue volume multiplier 0.3 is applied. The runtime keeps the six sample pool but omits the original quality layers, distance attenuation, and mixer branches."
-        },
-        {
-            "file": "pose-layer.ts",
-            "bytes": 6271,
-            "sha256": "49f6ac6041bec82ffca75f29b09bc2669dd1b41164afc87b88e771b55f4f94ac",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Generic skeletal pose blending. Uses normalized quaternion interpolation, ordered branch masks, and local/mesh-space transform math."
-            ],
-            "currentViewerBehavior": "Generic skeletal pose math for normalized rotations, inherited branch masks, absolute poses, and local or mesh-space additive blending."
-        },
-        {
-            "file": "layer-graph.ts",
-            "bytes": 11343,
-            "sha256": "ad3b4ffab256339f75199d0fdade611d3f72eb6f1be754b1b953bf34e000d92e",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Viewer-defined states, transition conditions, timings and interruption rules for animation packs."
-            ],
-            "currentViewerBehavior": "Evaluates animation graph transitions and validates the optional locomotion and pickaxe attachment descriptors."
-        },
-        {
-            "file": "animation-pack.ts",
-            "bytes": 12736,
-            "sha256": "0acb23e529df8ff76968ea5e0532f9223fbbfd712057bb53117d00a03df6e203",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Resolves the installed same-origin character animation pack at ordinary startup, with an explicit query override for previews. It binds skeletal channels by full hierarchy."
-            ],
-            "currentViewerBehavior": "Loads the installed GLB animation pack and Golf Club model. Exposes the nine configured base locomotion clips and binds skeletal channels by full hierarchy. The optional prop attachment follows keyed weapon transforms and serialized initial hide timing."
-        },
-        {
-            "file": "animation-packs.md",
-            "bytes": 3652,
-            "sha256": "7d4bde6ce93d91a42cbaf328426771f522ad410454927279b5c9449d7dd2e3ba",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Authoring format, automatic default location and testing override for original or authorized animation packs."
-            ],
-            "currentViewerBehavior": "Documents the same-origin pack format, optional POV locomotion set and testing override."
-        }
-    ],
-    "childManifests": [
-        "emotes/provenance.json",
-        "movement/provenance.json",
-        "reference/provenance.json",
-        "sprays/provenance.json"
-    ],
-    "playerJumpAndEquippedLocomotion": {
-        "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
-        "sourceReport": {
-            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
-            "bytes": 50128,
-            "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
-        },
-        "golfPickaxeDefinition": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
-        "runtimeStatus": "former_43_10_player_pov_pack",
-        "existingClipCheck": "Both forearm rotation channels are constant within the eight embedded locomotion clips."
+  "schemaVersion": 1,
+  "folder": "src/app/animations",
+  "entries": [
+    {
+      "file": "character-animation.ts",
+      "bytes": 6372,
+      "sha256": "56f2bf6c551f1fcd7b59569d93d06d790864d867df6b26a24a9ad3907e8f165b",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "transition durations",
+        "P binding",
+        "one-shot dance",
+        "locomotion interruption",
+        "Maintains one SoundLibrary-notify playback queue per accepted chained pickaxe swing so rapid Swing1/Swing2 clicks do not overwrite a pending sound."
+      ],
+      "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state. The pickaxe attack layer also alternates the source Swing1 and Swing2 clips on a further click during the recorded source decision-window spans; the local branch adaptation is not claimed to match native Fortnite cadence."
     },
-    "golfClubPickaxe43_11": {
-        "sourceEvidence": "reference/pickaxe-43.11-evidence.json",
-        "runtimeManifest": "../../public/animations/character.json",
-        "runtimeClip": "../../public/animations/melee-original.glb#GolfClub_Swing1",
-        "input": "Captured left mouse button while the Golf Club is equipped in Player POV.",
-        "scope": "Captured left-click plays source Swing1 and can chain to the separately converted source Swing2 during each source decision-window span; one SoundLibrary sample is queued per accepted click. The chain rule and reused 0.1 s crossfade are local adaptations. The clips use named-joint transfer rather than full Unreal retargeting. End/Bounce sections, impact/contact effects, damage and current-health initialization remain pending."
+    {
+      "file": "pickaxe-swing-audio.ts",
+      "bytes": 1156,
+      "sha256": "42a7159a5f1cf88afb1a443ac5e93a21d2820b18acfe1f1ab56635c225aea0d7",
+      "status": "local_source_asset_integration",
+      "parameters": [
+        "Plays one of six original Golf Club swing samples at the source montage SoundLibrary notify time, using equal random weights from the source six-entry SoundNodeRandom child pool."
+      ],
+      "currentViewerBehavior": "The captured primary-fire input queues a Golf Club swing sound at the 0.099297196-second SoundLibrary notify; the source SoundCue volume multiplier 0.3 is applied. The runtime keeps the six sample pool but omits the original quality layers, distance attenuation, and mixer branches."
     },
-    "layerEvaluationReference": {
-        "file": "reference/animation-layering-evidence.json",
-        "scope": "Publicly documented pose operations and locally verified mathematics only. Custom animation packs choose all clips, masks and transitions.",
-        "verification": [
-            "Numeric checks of branch mask order, mesh scale, mesh rotation, local and mesh additive transforms, and interrupted transitions.",
-            "A local Chromium session loaded a synthetic GLB pack through the viewer, drove keyboard controls, and sampled PlayCanvas joints during equipment, locomotion, jump and landing, edit and dance.",
-            "A synthetic track with an incompatible joint path was rejected and the base idle continued.",
-            "Chromium on the running localhost:5173 server loaded a temporary test pack without a query string, used the user-reported equipment and edit bindings, and separately verified an ordinary launch without the installed manifest.",
-            "Historical 43.10 pack: Tested the installed production-shaped pack on the unmodified localhost:5173 URL, including the user-reported POV controls and separate torso/leg motion while running or airborne.",
-            "Historical 43.10 pack: Local browser verified the installed Golf Club asset, tracked visibility before and after the authored hide window, and measured the holding pose against the extracted wrist distance.",
-            "Headless PlayCanvas verification with a synthetic pack checked frame sampling through the renamed body root, the POV idle and eight jogs, foot phase synchronization, the outside-POV base, intact layer inputs, and the emote return.",
-            "Static pack integrity check (2026-12-02): all 28 manifest clips resolve by name in the two referenced GLBs, character.glb and melee-original.glb. Main and pretests routes both call the shared createScene/animation-pack loader; this check does not verify playback, retarget fidelity, or visible behavior."
-        ],
-        "activation": "The installed public/animations/character.json activates the local custom UE 5.4.4 retarget in Player POV. A query override selects another pack.",
-        "installedRuntimeEvidence": "reference/pov-animation-ue54-evidence.json"
+    {
+      "file": "pose-layer.ts",
+      "bytes": 6271,
+      "sha256": "49f6ac6041bec82ffca75f29b09bc2669dd1b41164afc87b88e771b55f4f94ac",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Generic skeletal pose blending. Uses normalized quaternion interpolation, ordered branch masks, and local/mesh-space transform math."
+      ],
+      "currentViewerBehavior": "Generic skeletal pose math for normalized rotations, inherited branch masks, absolute poses, and local or mesh-space additive blending."
+    },
+    {
+      "file": "layer-graph.ts",
+      "bytes": 11343,
+      "sha256": "ad3b4ffab256339f75199d0fdade611d3f72eb6f1be754b1b953bf34e000d92e",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Viewer-defined states, transition conditions, timings and interruption rules for animation packs."
+      ],
+      "currentViewerBehavior": "Evaluates animation graph transitions and validates the optional locomotion and pickaxe attachment descriptors."
+    },
+    {
+      "file": "animation-pack.ts",
+      "bytes": 12736,
+      "sha256": "0acb23e529df8ff76968ea5e0532f9223fbbfd712057bb53117d00a03df6e203",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Resolves the installed same-origin character animation pack at ordinary startup, with an explicit query override for previews. It binds skeletal channels by full hierarchy."
+      ],
+      "currentViewerBehavior": "Loads the installed GLB animation pack and Golf Club model. Exposes the nine configured base locomotion clips and binds skeletal channels by full hierarchy. The optional prop attachment follows keyed weapon transforms and serialized initial hide timing."
+    },
+    {
+      "file": "animation-packs.md",
+      "bytes": 3652,
+      "sha256": "7d4bde6ce93d91a42cbaf328426771f522ad410454927279b5c9449d7dd2e3ba",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Authoring format, automatic default location and testing override for original or authorized animation packs."
+      ],
+      "currentViewerBehavior": "Documents the same-origin pack format, optional POV locomotion set and testing override."
     }
+  ],
+  "childManifests": [
+    "emotes/provenance.json",
+    "movement/provenance.json",
+    "reference/provenance.json",
+    "sprays/provenance.json"
+  ],
+  "playerJumpAndEquippedLocomotion": {
+    "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "sourceReport": {
+      "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+      "bytes": 50128,
+      "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+    },
+    "golfPickaxeDefinition": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+    "runtimeStatus": "former_43_10_player_pov_pack",
+    "existingClipCheck": "Both forearm rotation channels are constant within the eight embedded locomotion clips."
+  },
+  "golfClubPickaxe43_11": {
+    "sourceEvidence": "reference/pickaxe-43.11-evidence.json",
+    "runtimeManifest": "../../public/animations/character.json",
+    "runtimeClip": "../../public/animations/melee-original.glb#GolfClub_Swing1",
+    "input": "Captured left mouse button while the Golf Club is equipped in Player POV.",
+    "scope": "Captured primary fire plays 43.11 Golf Club Swing1 and can chain to Swing2 during recorded decision-window spans, then follows the corresponding source End1/End2 recovery clips before returning to held pose. Chaining, 0.1 s crossfades, and End2 speed 1.11111113x to fit its 0.3 s montage segment are local adaptations. Clips use named-joint transfer rather than full Unreal retargeting. The swing audio uses six original samples in a reduced local graph. No contact, damage, current-health initialization, trail, or hit effect is claimed.",
+    "runtimeClips": [
+      {
+        "storage": "Tracked original local runtime clip",
+        "clip": "GolfClub_Swing1",
+        "file": "../../public/animations/melee-original.glb"
+      },
+      {
+        "storage": "Ignored local-only derivative",
+        "clip": "GolfClub_Swing2",
+        "file": "../../public/animations/melee-swing2-43.11.glb",
+        "bytes": 235140,
+        "sha256": "c4e78b363e81fe00261e45d73591270496b94e7ae884f1ae1155e8ddd980e16a"
+      },
+      {
+        "storage": "Ignored local-only derivative",
+        "clip": "GolfClub_End1",
+        "file": "../../public/animations/melee-end1-43.11.glb",
+        "bytes": 200808,
+        "sha256": "31df7498e60fa05aeb369efbfac217ec435ec6782904da1523f6fa3b4b3e90b6"
+      },
+      {
+        "storage": "Ignored local-only derivative",
+        "clip": "GolfClub_End2",
+        "file": "../../public/animations/melee-end2-43.11.glb",
+        "bytes": 160940,
+        "sha256": "5b9e4f1b01b931c37e98a2d2bf791193cb18cdcb1a73683d4f7d0dbf88b31fa0"
+      }
+    ]
+  },
+  "layerEvaluationReference": {
+    "file": "reference/animation-layering-evidence.json",
+    "scope": "Publicly documented pose operations and locally verified mathematics only. Custom animation packs choose all clips, masks and transitions.",
+    "verification": [
+      "Numeric checks of branch mask order, mesh scale, mesh rotation, local and mesh additive transforms, and interrupted transitions.",
+      "A local Chromium session loaded a synthetic GLB pack through the viewer, drove keyboard controls, and sampled PlayCanvas joints during equipment, locomotion, jump and landing, edit and dance.",
+      "A synthetic track with an incompatible joint path was rejected and the base idle continued.",
+      "Chromium on the running localhost:5173 server loaded a temporary test pack without a query string, used the user-reported equipment and edit bindings, and separately verified an ordinary launch without the installed manifest.",
+      "Historical 43.10 pack: Tested the installed production-shaped pack on the unmodified localhost:5173 URL, including the user-reported POV controls and separate torso/leg motion while running or airborne.",
+      "Historical 43.10 pack: Local browser verified the installed Golf Club asset, tracked visibility before and after the authored hide window, and measured the holding pose against the extracted wrist distance.",
+      "Headless PlayCanvas verification with a synthetic pack checked frame sampling through the renamed body root, the POV idle and eight jogs, foot phase synchronization, the outside-POV base, intact layer inputs, and the emote return.",
+      "Static pack integrity check (2026-12-02): all 28 manifest clips resolve by name in the two referenced GLBs, character.glb and melee-original.glb. Main and pretests routes both call the shared createScene/animation-pack loader; this check does not verify playback, retarget fidelity, or visible behavior."
+    ],
+    "activation": "The installed public/animations/character.json activates the local custom UE 5.4.4 retarget in Player POV. A query override selects another pack.",
+    "installedRuntimeEvidence": "reference/pov-animation-ue54-evidence.json"
+  }
 }
