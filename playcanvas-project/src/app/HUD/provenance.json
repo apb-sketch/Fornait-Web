@@ -330,6 +330,40 @@
             "conclusion": "The available MCP tools do not produce the native expression graph or a renderable derivative for this function. Its call site and relation to the center reticle remain unverified."
         },
         "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+        "alternateReticlePathAudit": {
+            "vfsSearches": [
+                { "query": "Reticle", "extensions": "uasset", "limit": 250 },
+                { "query": "FortReticle", "extensions": "uasset", "resultCount": 0 },
+                { "query": "Crosshair", "extensions": "uasset", "limit": 100 },
+                { "query": "HUD_Xhair_Dot", "extensions": "uasset", "resultCount": 3 },
+                { "query": "reticle_dot", "extensions": "uasset", "resultCount": 7 }
+            ],
+            "nativeClassQuery": {
+                "class": "/Script/FortniteUI.FortReticle",
+                "fortnite_get_asset": "Asset could not be loaded.",
+                "fortnite_get_asset_properties": "Asset could not be loaded.",
+                "fortnite_search_assets": { "count": 0 }
+            },
+            "alternateWidgetsInspected": [
+                {
+                    "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+                    "packageObjects": 39,
+                    "reticleRelatedObjects": ["Image_AmmoMeter", "CommonBorder_AmmoCounter"],
+                    "scope": "The serialized widgets are an ammo/weapon status display; no central reticle image or paint geometry is exposed."
+                },
+                {
+                    "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/AthenaEquippedItemReticleWidget_Slot.uasset",
+                    "packageObjects": 3,
+                    "scope": "The WidgetTree has no serialized child objects."
+                },
+                {
+                    "archivePath": "FortniteGame/Content/UI/InGame/HUD/WBP_ReticleStatusWidget_Centered.uasset",
+                    "packageObjects": ["Default__WBP_ReticleStatusWidget_Centered_C", "WBP_ReticleStatusWidget_Centered_C", "WidgetBlueprintGeneratedClassExtension_StyleClass_0", "WidgetTree"],
+                    "scope": "The WidgetTree has no serialized child objects; it does not expose a reticle image transform."
+                }
+            ],
+            "conclusion": "These alternate UI assets do not expose the central reticle's native paint/layout behavior. They do not rule out the Reticle_C widget's native FortReticle implementation, which remains unavailable through the MCP."
+        },
         "centerReticleWidgetFinding": {
             "elementTag": "HUD.Center.Reticle",
             "nativeParent": "/Script/FortniteUI.FortReticle",
