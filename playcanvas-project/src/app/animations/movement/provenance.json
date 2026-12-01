@@ -738,21 +738,36 @@
       "parameters": [
         "Broader Commando_Cine VFS search also returned zero uasset candidates for the documented jog retarget source skeleton."
       ]
+    },
+    {
+      "file": "mpr-male-base-skeleton-search-43.11.json",
+      "bytes": 777,
+      "sha256": "4994375675c3b39b55917ab193979544d3e039b14f0484d7ff65ec94085f5079",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_files"
+      },
+      "parameters": [
+        "Focused VFS search for MPR_SK_M_MALE_Base_Skeleton returned zero .uasset candidates; this bounds only that query."
+      ]
+    },
+    {
+      "file": "skeleton-properties-43.11.json",
+      "bytes": 167131,
+      "sha256": "d3ec496e50fcdc1a4ef3acc8baa54b5c192f43eebe2b1b6de32d731fc449fadb",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties",
+        "sourceRecord": "Complete property responses for both queried objects are persisted in the JSON file."
+      },
+      "parameters": [
+        "ShoneStays Skeleton package properties include BoneTree, Sockets, AssetUserData; no RetargetSources field is exposed.",
+        "Female base SkeletalMesh package properties do not expose a retarget source pose in this query."
+      ]
     }
-  ,
-        {
-            "file": "mpr-male-base-skeleton-search-43.11.json",
-            "bytes": 777,
-            "sha256": "4994375675c3b39b55917ab193979544d3e039b14f0484d7ff65ec94085f5079",
-            "status": "source_evidence_only",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_search_files"
-            },
-            "parameters": [
-                "Focused VFS search for MPR_SK_M_MALE_Base_Skeleton returned zero .uasset candidates; this bounds only that query."
-            ]
-        }],
+  ],
   "childManifests": [],
   "note": "The previous Unreal import remapped joints, retained target limb translations and applied source pelvis motion. Idle was generated in the local Unreal project. These GLBs are derived, not original animation packages."
 }
