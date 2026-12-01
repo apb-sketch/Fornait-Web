@@ -64,8 +64,16 @@
                 "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
                 "file": "Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
                 "bytes": 9384,
-                "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b9",
-                "boneCount": 283
+                "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+                "boneCount": 283,
+                "previousAuditSha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b9",
+                "localExportHashVerification": {
+                    "method": "SHA-256 computed over the local FortnitePorting AssetsFolder UEFORMAT UEMODEL v10 export bytes",
+                    "sourcePath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
+                    "bytes": 9384,
+                    "computedSha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+                    "correctionReason": "The previous audit value had 65 hexadecimal characters and cannot be a SHA-256 digest; the source export bytes were available and hashed directly."
+                }
             }
         },
         "targetCompatibility": {
@@ -117,12 +125,20 @@
             "positionDifferingCountAt0_01": 2,
             "rotationDifferingCountAt0_01Degrees": 43,
             "scaleDifferingCountAt0_001": 0,
-            "maximumPositionDelta": { "bone": "attach_cape", "serializedUnits": 0.012685172377627793 },
-            "maximumRotationDelta": { "bone": "upperarm_l", "degrees": 20.289649797063092 },
+            "maximumPositionDelta": {
+                "bone": "attach_cape",
+                "serializedUnits": 0.012685172377627793
+            },
+            "maximumRotationDelta": {
+                "bone": "upperarm_l",
+                "degrees": 20.289649797063092
+            },
             "translationRetargetingModes": {
                 "value": "Animation",
                 "boneTreeEntries": 137,
-                "uniqueValues": ["EBoneTranslationRetargetingMode::Animation"],
+                "uniqueValues": [
+                    "EBoneTranslationRetargetingMode::Animation"
+                ],
                 "source": "FortnitePorting raw Skeleton property view for F_MED_ShoneStays_Skeleton"
             },
             "result": "Source pose and target hierarchy overlap, but rest rotations differ; the original retarget operation and pose are not recoverable from these records alone."
@@ -179,7 +195,7 @@
             "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.uasset",
             "container": "pakchunk35-WindowsClient.utoc",
             "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
-            "durationSeconds": 1.0,
+            "durationSeconds": 1,
             "frames": 31,
             "trackCount": 126,
             "fortnitePortingExport": {

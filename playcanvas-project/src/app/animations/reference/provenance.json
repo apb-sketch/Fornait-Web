@@ -564,6 +564,22 @@
                 "Local bytes match the recorded FortnitePorting export SHA-256. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
                 "Kept outside Git because the permission in AGENTS.md is limited to local noncommercial localhost development. Runtime integration remains separately gated."
             ]
+        },
+        {
+            "file": "local-fortnite-43.11/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
+            "bytes": 9384,
+            "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+            "status": "source_evidence_only_local_export",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting AssetsFolder UEFORMAT UEMODEL v10 export copied to local-only cache",
+                "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset"
+            },
+            "parameters": [
+                "Original male base skeleton export supporting the Sprint_Default source clip; 283 bones as recorded in shonestays-43.11-mcp-retarget-audit.json.",
+                "Local bytes match the recorded FortnitePorting export SHA-256 after correction of a malformed 65-character digest in the audit. This is the exported derivative hash, not the original .uasset package hash; original package hash unavailable.",
+                "Kept outside Git because AGENTS.md reports permission limited to local noncommercial localhost development."
+            ]
         }],
     "childManifests": [],
     "historicalEvidence": [
