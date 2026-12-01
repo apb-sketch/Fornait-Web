@@ -4,10 +4,14 @@
     "entries": [
         {
             "file": "keys/defaults.ts",
-            "bytes": 3016,
-            "sha256": "a79e965034e0738e4c1533a4cf5b1e66745534e68ffe1c882e26f684a80795dc",
+            "bytes": 3037,
+            "sha256": "a4d8ede03ccefe6b6527d3e7be7649b4443491fc4fb983c9f650cdcebf976aac",
             "status": "local_project_or_tooling",
-            "parameters": ["Local default controls, validated preset overrides and reset to defaults."]
+            "parameters": [
+                "Verified Windows 43.11 ConfigKBM_Athena defaults: edit G, build quickbar Q, pickaxe F, build slots F1-F4 on Z/X/C/V, confirm LeftMouseButton, and edit reset RightMouseButton.",
+                "Build piece mapping uses the source PreferredQuickbarSlot values: Wall 0, Floor 1, Ramp 2, Cone 3.",
+                "Other movement, pretest and viewer bindings remain local defaults; validated preset overrides and reset to defaults are retained."
+            ]
         },
         {
             "file": "wall-edit/patterns.ts",
@@ -25,13 +29,36 @@
             "sha256": "3d45b836498c2dc606b98d6708c402ab0afc839a34918033895d7f885b046ce8",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Local preview, left-button drag selection locked to the initial tile state, confirmation on release, and two-step downward-wheel reset."
+                "Local preview and left-button drag selection locked to the initial tile state, with confirmation on release.",
+                "The default reset control follows Windows 43.11 BuildingEditReset on right mouse; mouse wheel can still be assigned as a local override."
             ],
             "currentViewerBehavior": "Registers original collision hulls including a closed door leaf where applicable. Uses the shared edit picker, holds the committed collision during previews, and updates it at confirmation."
         }
     ],
     "childManifests": [],
     "sourceRecords": {
+        "windows43_11KeyboardDefaults": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "sourceFile": "../camera/reference/DefaultInput.ini",
+            "sourceSection": "ConfigKBM_Athena /Script/FortniteGame.FortPlayerInputSettings",
+            "buildPieceKeys": {
+                "HotbarKeyF1": { "key": "Z", "preferredQuickbarSlot": 0, "piece": "wall" },
+                "HotbarKeyF2": { "key": "X", "preferredQuickbarSlot": 1, "piece": "floor" },
+                "HotbarKeyF3": { "key": "C", "preferredQuickbarSlot": 2, "piece": "ramp" },
+                "HotbarKeyF4": { "key": "V", "preferredQuickbarSlot": 3, "piece": "cone" }
+            },
+            "otherActions": {
+                "SwitchQuickbar": "Q",
+                "TogglePickAxe": "F",
+                "PerformBuildingEditInteraction": "G",
+                "CompleteBuildingEditInteraction": "G",
+                "BuildConfirm": "LeftMouseButton",
+                "EditSelect": "LeftMouseButton",
+                "BuildingEditReset": "RightMouseButton"
+            },
+            "preferredQuickbarSlotsReference": "../HUD/reference/fortnite-build-item-icons-43.11.json#assets",
+            "scope": "The input defaults and preferred slot values are Windows 43.11 source evidence. Player placement grid behavior remains unverified for Windows 43.11 and still uses a historical Android value in the local placement calculation."
+        },
         "androidBuild": "++Fortnite+Release-43.10-CL-60118918-Android",
         "windowsBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
         "grid": "../builds/reference/provenance.json#verifiedNativeGridPlacement/Android",

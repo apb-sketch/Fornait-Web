@@ -67,8 +67,8 @@
         },
         {
             "file": "binding-settings.ts",
-            "bytes": 6107,
-            "sha256": "5ef16c609cae669418f2e7242c9e0428e0305297f4531b092c75e146f9e710c5",
+            "bytes": 6297,
+            "sha256": "b1395a2881c6c57bd4f2bea66af7e792a1e1bb618765ec9499033bb3c7d9fcec",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Escape menu binding groups, input capture, conflict handling and reset for the editable profile."

@@ -954,12 +954,12 @@
         },
         {
             "file": "edit-input.ts",
-            "bytes": 4342,
-            "sha256": "9b86fd9a9e7e8b1ed32013c0c6fa33b78245a78c545741ca02e804862c321073",
+            "bytes": 4679,
+            "sha256": "6f22768863bab82210e12d99a521f54175750fa2782fdc08791c2159180f29f2",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Nearest committed convex-hull ray intersection across editable structures",
-                "Single active editor. The edit binding enters and cancels editing for every piece. Downward-wheel enter/reset uses the shared input handler.",
+                "Single active editor. The Windows 43.11 default edit binding enters and cancels editing on G; right mouse resets the active edit. Wheel reset remains available as a user override.",
                 "Updates collision when a variant is confirmed, with overlap validation against the player"
             ]
         }

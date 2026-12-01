@@ -84,7 +84,7 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
             button.className = 'settings-option binding-button';
             fields.set(action, { button, label });
             button.addEventListener('click', (event) => {
-                if (pending === action && event.detail > 0 && action === 'select') {
+                if (pending === action && event.detail > 0 && (action === 'select' || action === 'reset')) {
                     assign('Mouse0');
                     return;
                 }
