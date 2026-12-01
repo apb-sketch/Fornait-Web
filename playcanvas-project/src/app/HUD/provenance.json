@@ -576,7 +576,21 @@
             "Original selected indicator export acknowledged by MCP, but recursive AssetsFolder inspection found no matching output file."
           ]
         }
-    ],
+    ,
+        {
+            "file": "reference/sprint-meter-animations-43.11.json",
+            "bytes": 55939,
+            "sha256": "dbc113fdd68c7207582e866c16de0554d09741b5681ef4419fe8ac80214a11d7",
+            "status": "source_evidence_only",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP fortnite_get_asset_properties; complete relevant MovieScene descriptors and transform sections retained; overall package response was truncated."
+            },
+            "parameters": [
+                "Raw 43.11 sprint-meter WidgetAnimation descriptors and complete returned transform keyframe sections for AnimIntro and Anim_Intro_CenterScreenVersion, including the 60,000 tick/s timebase.",
+                "The response omitted 124,553 characters; unavailable animation sections and Blueprint show/hide event bindings remain unknown. No runtime trigger was inferred."
+            ]
+        }],
     "childManifests": [],
     "reticleRuntimeStatus": {
         "state": "blocked_with_evidence",
