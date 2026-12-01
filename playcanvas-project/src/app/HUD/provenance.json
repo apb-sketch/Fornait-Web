@@ -579,8 +579,8 @@
     ,
         {
             "file": "reference/sprint-meter-animations-43.11.json",
-            "bytes": 55939,
-            "sha256": "dbc113fdd68c7207582e866c16de0554d09741b5681ef4419fe8ac80214a11d7",
+            "bytes": 56489,
+            "sha256": "e020b2aa860e727010333c87e8731e6af23c081507c6bbdb37289bab308d1338",
             "status": "source_evidence_only",
             "versionEvidence": {
                 "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "query": {
+    "provider": "FortnitePorting MCP",
+    "tool": "fortnite_search_files",
+    "query": "MPR_SK_M_MALE_Base_Skeleton",
+    "extensions": [
+      ".uasset"
+    ],
+    "limit": 20
+  },
+  "response": {
+    "count": 0,
+    "results": []
+  },
+  "scope": "This exact VFS query returned no .uasset candidate. It does not show the source skeleton is absent outside this search. The locally available Fortnite_M_Avg_Player_Skeleton.uemodel is a different named export and is not substituted for the MPR skeleton.",
+  "runtimeStatus": "Source-only. Jump, knee-slide, and hurdle-mantle clips that require the MPR retarget skeleton remain blocked from original-skeleton integration."
+}

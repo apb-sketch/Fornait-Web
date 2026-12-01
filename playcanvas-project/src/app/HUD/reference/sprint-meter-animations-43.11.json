@@ -1812,5 +1812,16 @@
       }
     }
   ],
-  "integrationStatus": "Source-only. AnimIntro has complete recorded bar and sprint-icon transform sections, but trigger bindings in ShowSprintMeter/HideSprintMeter and other Blueprint function bodies remain unavailable; do not activate a guessed event mapping."
+  "integrationStatus": "Source-only. AnimIntro has complete recorded bar and sprint-icon transform sections, but trigger bindings in ShowSprintMeter/HideSprintMeter and other Blueprint function bodies remain unavailable; do not activate a guessed event mapping.",
+  "queryAttempts": [
+    {
+      "tool": "fortnite_get_asset_properties",
+      "path": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.68",
+      "response": {
+        "error": "Asset could not be loaded.",
+        "path": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.68"
+      },
+      "interpretation": "The exposed package subobject identifier cannot be loaded independently. The complete transform-section records already retained from the package response remain the available evidence."
+    }
+  ]
 }
