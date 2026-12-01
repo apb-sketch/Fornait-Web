@@ -832,9 +832,14 @@
         {
             "file": "collision-study.ts",
             "status": "local_project_or_tooling",
-            "bytes": 2160,
-            "sha256": "36260856e48071bbc91c8355306c19339b910abedb94c8f01c53190b739a6115",
-            "currentViewerBehavior": "Exposes the cooked Unreal hull records to player/build collision. The gallery wire and edit-grid height calculations use the same asset-local X,Z,Y metres."
+            "bytes": 2613,
+            "sha256": "2d889d752853070880b816cc891da24f054c8aac87765701bafe5ecbc80117c8",
+            "currentViewerBehavior": "Provides 43.11 source BodySetup convex hulls for Floor, RoofC, StairW, and Solid to player/build collision and edit-grid calculations; remaining variants use the separate Windows 43.10 study. Unreal asset-local X,Y,Z centimetres are mapped to viewer X,Z,Y metres.",
+            "parameters": [
+                "Live Windows 43.11 BodySetup.AggGeom.ConvexElems records in reference/fortnite-43.11/build-piece-collisions.json override the four active base-piece hulls",
+                "Other build variants remain sourced from reference/provenance.json#wallCollisionStudy (Windows 43.10); their 43.11 equivalence is unverified",
+                "Unreal asset-local X,Y,Z centimetres to viewer X,Z,Y metres"
+            ]
         },
         {
             "file": "structure-edit-study.ts",

@@ -8,7 +8,7 @@
             "sha256": "29b6be8850188f7a9cf1bb7e67d1430a7e7008d63dc2a2e6e0c071a4dada085b",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Windows 43.10 cooked per-variant convex hulls in reference/provenance.json#wallCollisionStudy",
+                "Windows 43.11 cooked per-variant convex hulls for Floor, RoofC, StairW, and Solid from reference/fortnite-43.11/build-piece-collisions.json; non-base variants still use the Windows 43.10 study in reference/provenance.json#wallCollisionStudy",
                 "Inherited Athena CollisionCylinder in ../player/collision-reference.json",
                 "Unreal asset-local X,Y,Z centimetres to viewer X,Z,Y metres",
                 "Local Rapier character sweep and slide. Ramp autostep uses the Windows 43.11 PBW_W1_StairW collision profile in reference/fortnite-43.11/build-piece-bounds.json: 0.16 m low rim plus the 384/512 slope across one capsule radius, with 0.002 m contact offset. This is a Rapier adaptation, not a verified Unreal autostep equivalence.",

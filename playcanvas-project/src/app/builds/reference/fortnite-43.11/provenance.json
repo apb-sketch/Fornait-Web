@@ -160,6 +160,25 @@
                 "Live FortnitePorting 43.11 BodySetup collision bounds place the floor, cone, and ramp's asset-local Y footprint from 0 to 512 cm; the shared overlay center is 256 cm.",
                 "This asset-local footprint offset is not the player build-grid pitch or SnapToFortBuildingGrid behavior."
             ]
+        },
+        {
+            "file": "build-piece-collisions.json",
+            "bytes": 6684,
+            "sha256": "cbd266eee4b2354be9bfba085a6e4ac719adeb6b260ba2f736f895cc69627596",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "archivePaths": [
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset"
+            ],
+            "container": "pakchunk0-WindowsClient.utoc",
+            "parameters": [
+                "Live FortnitePorting 43.11 BodySetup.AggGeom.ConvexElems vertices and indices for four level-1 wood base meshes",
+                "The source package SHA-256 is unavailable from FortnitePorting file-info view; the manifest records source paths/container, not a package digest",
+                "Runtime use overrides only these four names; collision response semantics and all non-base variants are not established by this record"
+            ]
         }
     ],
     "childManifests": []

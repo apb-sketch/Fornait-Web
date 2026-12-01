@@ -58,6 +58,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 - Los límites del HUD, del retículo y de la cuadrícula Windows 43.11 descritos arriba impiden afirmar coincidencia exacta o completar integración fiel todavía.
 - La cuadrícula Windows 43.11 se exige como entrada etiquetada con su build fuente en `build-placement.ts`; la escena no proporciona una cuadrícula porque la evidencia de jugador disponible no revela el paso. La colocación no registra controles ni crea estructuras con medidas de Android 43.10.
 - El autostep local de Rapier ya no calcula la rampa desde el paso de rejilla Android 43.10: usa el perfil de colisión `PBW_W1_StairW` consultado en FortnitePorting 43.11 (run 512 cm, rise 384 cm, low rim 16 cm). Es una adaptación geométrica local, no una verificación de equivalencia con CharacterMovement de Unreal; el paso de colocación del jugador sigue sin estar expuesto.
+- Los hulls Windows 43.11 de `PBW_W1_Floor`, `PBW_W1_RoofC`, `PBW_W1_StairW` y `PBW_W1_Solid` se consultaron en `BodySetup.AggGeom.ConvexElems` y ahora alimentan esas cuatro colisiones locales. Coinciden con los hulls activos previos. Evidencia: `src/app/builds/reference/fortnite-43.11/build-piece-collisions.json`. El hash original de los paquetes no está disponible en el MCP; no se presenta como verificado. Las variantes no base siguen en evidencia 43.10.
 
 ## Verificación acumulada
 
