@@ -30,6 +30,114 @@
         "The output GLB records sourceObjectPath /Game/Packages/PBW/Wood/L1/PBW_W1_Archway.PBW_W1_Archway and material section Wood_lvl1_Static.",
         "The Fortnite material graph is not included by the UEMODEL conversion. The existing viewer applies its separately recorded wood material stages."
       ]
+    },
+    {
+      "file": "PBW_W1_Floor.glb",
+      "bytes": 126880,
+      "sha256": "7b35e62ca86603fa2639d68eaaf51832f2c61b633d61c5a34c7219c89582f355",
+      "status": "source_evidence_and_local_conversion_record",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.PBW_W1_Floor",
+        "sourceClass": "StaticMesh",
+        "mcpExportType": "Mesh",
+        "sourcePackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Floor.uemodel",
+          "bytes": 71273,
+          "sha256": "03239e6aefbdfdcfcb4cf54bce4253971eb7845a78bf1ed36bbd0896f9283e30",
+          "bytesMatchLocalFile": false
+        }
+      ],
+      "parameters": [
+        "Fresh FortnitePorting MCP export_asset response is persisted in reference/fortnite-43.11/build-mesh-exports-followup-43.11.json; its UEMODEL intermediate size and digest match the local export.",
+        "convert-uemodel-to-glb.py produced this GLB. The converter preserves geometry, UV channels, vertex colors, and material section names and converts Unreal centimetres/axes into the PlayCanvas coordinate convention.",
+        "Fortnite material graphs are not included by the UEMODEL conversion."
+      ]
+    },
+    {
+      "file": "PBW_W1_RoofC.glb",
+      "bytes": 181076,
+      "sha256": "acf88b7a919e5d762522f1b8b9c0ec6c2aec3582de9671fb2bdee9783f4b51e1",
+      "status": "source_evidence_and_local_conversion_record",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.PBW_W1_RoofC",
+        "sourceClass": "StaticMesh",
+        "mcpExportType": "Mesh",
+        "sourcePackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_RoofC.uemodel",
+          "bytes": 106613,
+          "sha256": "5c04cae17e6f8ea8537935085ae0d50a52dae7585f8c6ee7fb76fa9368790af9",
+          "bytesMatchLocalFile": false
+        }
+      ],
+      "parameters": [
+        "Fresh FortnitePorting MCP export_asset response is persisted in reference/fortnite-43.11/build-mesh-exports-followup-43.11.json; its UEMODEL intermediate size and digest match the local export.",
+        "convert-uemodel-to-glb.py produced this GLB. The converter preserves geometry, UV channels, vertex colors, and material section names and converts Unreal centimetres/axes into the PlayCanvas coordinate convention.",
+        "Fortnite material graphs are not included by the UEMODEL conversion."
+      ]
+    },
+    {
+      "file": "PBW_W1_StairW.glb",
+      "bytes": 132244,
+      "sha256": "c5a2d6ee71fb42619bdd88df56eb28a79cbb492d2215529c5805e46d0b71086b",
+      "status": "source_evidence_and_local_conversion_record",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.PBW_W1_StairW",
+        "sourceClass": "StaticMesh",
+        "mcpExportType": "Mesh",
+        "sourcePackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_StairW.uemodel",
+          "bytes": 80892,
+          "sha256": "7d25e654d6e1e50902564f5a033e8ca9e05bb43c16234904c78b5e276f8e595b",
+          "bytesMatchLocalFile": false
+        }
+      ],
+      "parameters": [
+        "Fresh FortnitePorting MCP export_asset response is persisted in reference/fortnite-43.11/build-mesh-exports-followup-43.11.json; its UEMODEL intermediate size and digest match the local export.",
+        "convert-uemodel-to-glb.py produced this GLB. The converter preserves geometry, UV channels, vertex colors, and material section names and converts Unreal centimetres/axes into the PlayCanvas coordinate convention.",
+        "Fortnite material graphs are not included by the UEMODEL conversion."
+      ]
+    },
+    {
+      "file": "PBW_W1_Solid.glb",
+      "bytes": 248780,
+      "sha256": "d84f1b0ff612faf1bfea840c8239b114f226acfa699506f6bebe83d707b2f1e2",
+      "status": "source_evidence_and_local_conversion_record",
+      "versionEvidence": {
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset",
+        "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.PBW_W1_Solid",
+        "sourceClass": "StaticMesh",
+        "mcpExportType": "Mesh",
+        "sourcePackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "existingIntermediateExports": [
+        {
+          "path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Solid.uemodel",
+          "bytes": 136688,
+          "sha256": "f41e7fd3f730b7bfbc0cc4301f11c7e342057209017cfea7bd25ea698a08b892",
+          "bytesMatchLocalFile": false
+        }
+      ],
+      "parameters": [
+        "Fresh FortnitePorting MCP export_asset response is persisted in reference/fortnite-43.11/build-mesh-exports-followup-43.11.json; its UEMODEL intermediate size and digest match the local export.",
+        "convert-uemodel-to-glb.py produced this GLB. The converter preserves geometry, UV channels, vertex colors, and material section names and converts Unreal centimetres/axes into the PlayCanvas coordinate convention.",
+        "Fortnite material graphs are not included by the UEMODEL conversion."
+      ]
     }
   ],
   "childManifests": []

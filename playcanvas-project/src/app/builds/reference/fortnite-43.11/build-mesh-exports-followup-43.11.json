@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourcePlatform": "WindowsClient",
+  "tool": "FortnitePorting MCP fortnite_export_asset target assets_folder",
+  "sourceBuildEvidence": "Matches the 43.11 Windows MCP source build documented in the neighboring FortnitePorting reference records; fortnite_status itself reports readiness but does not expose a build identifier.",
+  "exports": [
+    {
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.PBW_W1_Floor",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+      "response": {"success": true, "name": "PBW_W1_Floor", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.PBW_W1_Floor", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"},
+      "intermediate": {"path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Floor.uemodel", "bytes": 71273, "sha256": "03239e6aefbdfdcfcb4cf54bce4253971eb7845a78bf1ed36bbd0896f9283e30"}
+    },
+    {
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.PBW_W1_RoofC",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+      "response": {"success": true, "name": "PBW_W1_RoofC", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.PBW_W1_RoofC", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"},
+      "intermediate": {"path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_RoofC.uemodel", "bytes": 106613, "sha256": "5c04cae17e6f8ea8537935085ae0d50a52dae7585f8c6ee7fb76fa9368790af9"}
+    },
+    {
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.PBW_W1_StairW",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+      "response": {"success": true, "name": "PBW_W1_StairW", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.PBW_W1_StairW", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"},
+      "intermediate": {"path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_StairW.uemodel", "bytes": 80892, "sha256": "7d25e654d6e1e50902564f5a033e8ca9e05bb43c16234904c78b5e276f8e595b"}
+    },
+    {
+      "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.PBW_W1_Solid",
+      "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset",
+      "response": {"success": true, "name": "PBW_W1_Solid", "path": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.PBW_W1_Solid", "exportType": "Mesh", "target": "AssetsFolder", "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"},
+      "intermediate": {"path": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Solid.uemodel", "bytes": 136688, "sha256": "f41e7fd3f730b7bfbc0cc4301f11c7e342057209017cfea7bd25ea698a08b892"}
+    }
+  ],
+  "interpretation": "Each export succeeded and the local intermediate byte counts and hashes match the existing observations. These intermediate hashes identify FortnitePorting UEMODEL derivatives, not the original Unreal package bytes. Their fresh export response now ties these exact derivatives to the returned source object paths.",
+  "limits": [
+    "The FortnitePorting export response does not return the original UASSET package hash.",
+    "Material graphs and player placement/runtime rules are not established by these mesh exports."
+  ]
+}

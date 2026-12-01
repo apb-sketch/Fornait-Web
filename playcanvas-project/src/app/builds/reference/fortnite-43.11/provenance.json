@@ -354,6 +354,19 @@
         "51 Windows 43.11 wall edit metadata package property responses. 47 source TileData arrays have nine cells each; four assets omit TileData in the returned properties.",
         "Property values are evidence only; Windows 43.11 cell-to-screen mapping, selection state transitions, grid spacing, and support behavior remain separate questions."
       ]
+    },
+    {
+      "file": "build-mesh-exports-followup-43.11.json",
+      "bytes": 3669,
+      "sha256": "bf13d7de3d40d517141d7c87daf997707b15d4446d2d654d6fd16f010b627fdf",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "method": "FortnitePorting MCP fortnite_export_asset; complete success responses and matching local intermediate size/SHA-256 recorded in this file",
+        "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"
+      },
+      "parameters": [
+        "Freshly exported PBW_W1_Floor, PBW_W1_RoofC, PBW_W1_StairW, and PBW_W1_Solid from their Windows 43.11 object paths. All four FortnitePorting UEMODEL intermediates matched the previously recorded local byte counts and hashes; they are derivatives, not UASSET package bytes."
+      ]
     }
   ],
   "childManifests": []

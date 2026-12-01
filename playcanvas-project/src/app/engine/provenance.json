@@ -25,6 +25,7 @@
             "status": "local_project_or_tooling",
             "parameters": [
                 "Display-only presentation and placement of wood exports; same-named assets in builds/wood/fortnite-43.11 override legacy top-level models.",
+                "The versioned gallery replacements currently include PBW_W1_Archway, PBW_W1_Floor, PBW_W1_RoofC, PBW_W1_StairW, and PBW_W1_Solid, each with a documented Windows 43.11 FortnitePorting export and local UEMODEL-to-GLB conversion.",
                 "PBW_W1_Archway uses a UEMODEL v10 derivative exported from the Windows 43.11 MCP asset path. The source material graph is not included in the conversion.",
                 "Viewer material using verified Wood_lvl1_Static Diffuse, NormalMap, and shader 6908 SpecularMasks G and B for base metalness and roughness.",
                 "MGreen SM6 color stage on the edit slab using BlueprintTest1 and BlueprintTestX for the two states. The preshader computes saturate(isX + isblinkingSign).",
@@ -35,14 +36,17 @@
                 "The local gallery/evidence guide is hidden in Player POV and remains available in free-camera mode.",
                 "Player build-placement grid is not supplied until Windows 43.11 player-placement dimensions are verified from original source evidence."
             ],
-            "currentViewerBehavior": "The gallery prefers a verified Windows 43.11 mesh export when one exists, currently PBW_W1_Archway, and retains legacy mesh exports for names without a 43.11 replacement. The converted source mesh supplies geometry and material-section names; Fortnite material graphs remain outside that export. Player build-placement runtime is gated off because the Windows 43.11 player grid is not verified. The local guide does not overlay Player POV."
+            "currentViewerBehavior": "The display-only gallery prefers a verified Windows 43.11 mesh export when one exists, currently five PBW_W1 assets, and retains legacy mesh exports for names without a 43.11 replacement. Converted meshes supply geometry and material-section names; Fortnite material graphs remain outside these exports. Player build-placement runtime is gated off because the Windows 43.11 player grid is not verified. The local guide does not overlay Player POV."
         },
         {
             "file": "build-gallery.css",
             "bytes": 1242,
             "sha256": "17666af44d29f07d5befa0a3586b3ce90deeea6df06ffef1f83cdbfbdeed0535",
             "status": "local_project_or_tooling",
-            "parameters": ["Viewer gallery direction and evidence guide", "Opacity demonstration swatch"]
+            "parameters": [
+                "Viewer gallery direction and evidence guide",
+                "Opacity demonstration swatch"
+            ]
         }
     ],
     "childManifests": [],
