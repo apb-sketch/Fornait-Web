@@ -132,6 +132,29 @@
             },
             "scope": "The source pawn property snapshot names the movement subobject but FortnitePorting does not expose its defaults. Crouch capsule resizing and movement values therefore remain unverified."
         },
+        "packageObjectProbe": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "tool": "FortnitePorting MCP fortnite_list_package_objects",
+            "packages": [
+                {
+                    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.uasset",
+                    "objects": ["Default__Athena_PlayerCameraModeBase_C", "Athena_PlayerCameraModeBase_C"],
+                    "exportTypes": ["None", "Mesh"]
+                },
+                {
+                    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.uasset",
+                    "objects": ["Default__Athena_PlayerCameraModeCreative_C", "Athena_PlayerCameraModeCreative_C"],
+                    "exportTypes": ["None", "Mesh"]
+                },
+                {
+                    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.uasset",
+                    "objects": ["Default__Athena_PlayerCameraModeMelee_C", "Athena_PlayerCameraModeMelee_C"],
+                    "exportTypes": ["None", "Mesh"]
+                }
+            ],
+            "finding": "Each package listing contains only its class default object and BlueprintGeneratedClass. No serialized function or camera behavior export was returned; the Mesh classification does not provide Blueprint logic.",
+            "scope": "This confirms the available package-object view does not expose the pitch-curve evaluator or native camera algorithm. It does not prove that the Fortnite package lacks runtime behavior."
+        },
         "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, the source-assigned melee offset when the pickaxe is selected, and per-axis ViewTargetSpaceViewOffsetInterpSpeed during profile changes. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, CameraOriginInterpSpeed, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
     },
     "playerViewInput": {
