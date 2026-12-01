@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 10946,
-            "sha256": "a80d8961be8684ea51ecdb47ae082e447d0ac7236e4a2b7fd9b31ec5b5eb933d",
+            "bytes": 11403,
+            "sha256": "000bb2828a0dea6cdcbf0f427427a3821b15e226d1ff4b5581a1f3f88cb0bd70",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
@@ -23,7 +23,8 @@
                 "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane.",
                 "Camera target starts at the source pawn root: 75 cm above the feet-origin local player entity, derived from the Windows 43.11 capsule and mesh transforms.",
                 "Creative and Melee view-target offsets interpolate per axis with each source profile's ViewTargetSpaceViewOffsetInterpSpeed.",
-                "POV capture uses the standard browser pointer-lock path; player-camera placement and its near-plane collision sweep now run in the app update loop rather than for every mouse event, avoiding duplicate high-frequency physics work."
+                "POV capture uses the standard browser pointer-lock path; player-camera placement and its near-plane collision sweep now run in the app update loop rather than for every mouse event, avoiding duplicate high-frequency physics work.",
+                "A rejected pointer-lock promise emits an opt-in diagnostic event with its target and browser message; this does not add a fallback camera control or imply capture success."
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
