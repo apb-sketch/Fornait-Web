@@ -149,6 +149,153 @@
                 "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
             },
             "runtime": "Not integrated. Reticle_C references this as its default autofire image, but Free Build equipped-item applicability, effective size and visibility were not verified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_128.png",
+            "bytes": 16267,
+            "sha256": "9d2163cc3e6c0809c112e577e626ff812ceca0047ac76d1bdf08f380ad932bd0",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.T_BuildMode_Prefab_Wall_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_Inactive_128.png",
+            "bytes": 15042,
+            "sha256": "9891ec1c09aec43feffe40bb76dfd988ac99bb0be522a7566186e1eb94031fb3",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.T_BuildMode_Prefab_Wall_Inactive_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_128.png",
+            "bytes": 19616,
+            "sha256": "5f948e090210e1a45311381bd5dca6c6cea359b7c345aa86f7bb024d238b0092",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.T_BuildMode_Prefab_Floor_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_Inactive_128.png",
+            "bytes": 19414,
+            "sha256": "fe12a977f9b3d867d9f265698c42b5aa40b2862cf3b061b11cded5409ee5a686",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.T_BuildMode_Prefab_Floor_Inactive_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_128.png",
+            "bytes": 21384,
+            "sha256": "73628f2351ec87dac00cf2204a516871d9273a588e066efecb564a593dc3d813",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.T_BuildMode_Prefab_Stair_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_Inactive_128.png",
+            "bytes": 20293,
+            "sha256": "11b4ba744356457d83dc2ca94cffec71f146212d42c350bc48cfc738e39ecd3f",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.T_BuildMode_Prefab_Stair_Inactive_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_128.png",
+            "bytes": 16950,
+            "sha256": "b7ac869ad1d4c0b72f2926456e81a8cfa67f254241c5ad7e023f2694ae993487",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.T_BuildMode_Prefab_Ceiling_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_Inactive_128.png",
+            "bytes": 17866,
+            "sha256": "044cc7c497a766dd485c66de2227d866b5b34b4799205ee86ed5ce929817e29e",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.T_BuildMode_Prefab_Ceiling_Inactive_128",
+                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "dimensions": [128, 128],
+                "pixelFormat": "PF_DXT5",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+        },
+        {
+            "file": "reference/fortnite-build-item-icons-43.11.json",
+            "bytes": 12688,
+            "sha256": "719f21244e1b3b78b9aadb586587657ac1374749aedb09cb646bd7e348f238f0",
+            "status": "source_evidence_only",
+            "parameters": [
+                "FortBuildingItemDefinition Icon/InactiveIcon mappings for Wall, Floor, Ramp, and Cone in Windows 43.11 CL-60803671.",
+                "Verified PreferredQuickbarSlot indices: Wall 0, Floor 1, Ramp 2, Cone 3.",
+                "Texture dimensions and PF_DXT5 are source properties; hashes cover local FortnitePorting PNG derivatives only."
+            ]
         }
     ],
     "childManifests": [],
@@ -257,8 +404,14 @@
     "vitalBarsMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo",
-        "barContainer": { "width": 344, "height": 40 },
-        "barHeights": { "shield": 16, "health": 40 },
+        "barContainer": {
+            "width": 344,
+            "height": 40
+        },
+        "barHeights": {
+            "shield": 16,
+            "health": 40
+        },
         "healthRowTopPadding": 4,
         "widgetTreeObjectAudit": [
             {

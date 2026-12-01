@@ -1,0 +1,201 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "sourceContainer": "pakchunk30-WindowsClient.utoc",
+    "sourceMethod": "FortnitePorting MCP property queries, VFS file info, and AssetsFolder texture exports",
+    "usageScope": "FortBuildingItemDefinition Icon and InactiveIcon assignments for the four standard building items; quickbar slot values are source PreferredQuickbarSlot properties.",
+    "assets": {
+        "wall": {
+            "itemDefinition": {
+                "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Wall.BuildingItemData_Wall",
+                "archivePath": "FortniteGame/Content/Items/Weapons/BuildingTools/BuildingItemData_Wall.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "buildItemDefinitionClass": "FortBuildingItemDefinition",
+                "buildingMetadata": "/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid.EMP_Wall_Solid",
+                "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+                "preferredQuickbarSlot": 0
+            },
+            "icons": {
+                "active": {
+                    "file": "T_BuildMode_Prefab_Wall_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.T_BuildMode_Prefab_Wall_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5",
+                        "lodGroup": "TextureGroup::TEXTUREGROUP_UI"
+                    },
+                    "itemDefinitionProperty": "Icon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 16267,
+                        "derivedPngSha256": "9d2163cc3e6c0809c112e577e626ff812ceca0047ac76d1bdf08f380ad932bd0",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                },
+                "inactive": {
+                    "file": "T_BuildMode_Prefab_Wall_Inactive_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.T_BuildMode_Prefab_Wall_Inactive_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5"
+                    },
+                    "itemDefinitionProperty": "InactiveIcon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 15042,
+                        "derivedPngSha256": "9891ec1c09aec43feffe40bb76dfd988ac99bb0be522a7566186e1eb94031fb3",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                }
+            }
+        },
+        "floor": {
+            "itemDefinition": {
+                "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Floor.BuildingItemData_Floor",
+                "archivePath": "FortniteGame/Content/Items/Weapons/BuildingTools/BuildingItemData_Floor.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "buildItemDefinitionClass": "FortBuildingItemDefinition",
+                "buildingMetadata": "/Game/Building/EditModePatterns/Floor/EMP_Floor_Floor.EMP_Floor_Floor",
+                "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+                "preferredQuickbarSlot": 1
+            },
+            "icons": {
+                "active": {
+                    "file": "T_BuildMode_Prefab_Floor_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.T_BuildMode_Prefab_Floor_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5",
+                        "lodGroup": "TextureGroup::TEXTUREGROUP_UI"
+                    },
+                    "itemDefinitionProperty": "Icon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 19616,
+                        "derivedPngSha256": "5f948e090210e1a45311381bd5dca6c6cea359b7c345aa86f7bb024d238b0092",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                },
+                "inactive": {
+                    "file": "T_BuildMode_Prefab_Floor_Inactive_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.T_BuildMode_Prefab_Floor_Inactive_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5"
+                    },
+                    "itemDefinitionProperty": "InactiveIcon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 19414,
+                        "derivedPngSha256": "fe12a977f9b3d867d9f265698c42b5aa40b2862cf3b061b11cded5409ee5a686",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                }
+            }
+        },
+        "ramp": {
+            "itemDefinition": {
+                "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Stair_W.BuildingItemData_Stair_W",
+                "archivePath": "FortniteGame/Content/Items/Weapons/BuildingTools/BuildingItemData_Stair_W.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "buildItemDefinitionClass": "FortBuildingItemDefinition",
+                "buildingMetadata": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairW.EMP_Stair_StairW",
+                "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+                "preferredQuickbarSlot": 2
+            },
+            "icons": {
+                "active": {
+                    "file": "T_BuildMode_Prefab_Stair_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.T_BuildMode_Prefab_Stair_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5",
+                        "lodGroup": "TextureGroup::TEXTUREGROUP_UI"
+                    },
+                    "itemDefinitionProperty": "Icon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 21384,
+                        "derivedPngSha256": "73628f2351ec87dac00cf2204a516871d9273a588e066efecb564a593dc3d813",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                },
+                "inactive": {
+                    "file": "T_BuildMode_Prefab_Stair_Inactive_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.T_BuildMode_Prefab_Stair_Inactive_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5"
+                    },
+                    "itemDefinitionProperty": "InactiveIcon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 20293,
+                        "derivedPngSha256": "11b4ba744356457d83dc2ca94cffec71f146212d42c350bc48cfc738e39ecd3f",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                }
+            }
+        },
+        "cone": {
+            "itemDefinition": {
+                "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_RoofS.BuildingItemData_RoofS",
+                "archivePath": "FortniteGame/Content/Items/Weapons/BuildingTools/BuildingItemData_RoofS.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "buildItemDefinitionClass": "FortBuildingItemDefinition",
+                "buildingMetadata": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofC.EMP_Roof_RoofC",
+                "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+                "preferredQuickbarSlot": 3
+            },
+            "icons": {
+                "active": {
+                    "file": "T_BuildMode_Prefab_Ceiling_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.T_BuildMode_Prefab_Ceiling_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5",
+                        "lodGroup": "TextureGroup::TEXTUREGROUP_UI"
+                    },
+                    "itemDefinitionProperty": "Icon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 16950,
+                        "derivedPngSha256": "b7ac869ad1d4c0b72f2926456e81a8cfa67f254241c5ad7e023f2694ae993487",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                },
+                "inactive": {
+                    "file": "T_BuildMode_Prefab_Ceiling_Inactive_128.png",
+                    "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.T_BuildMode_Prefab_Ceiling_Inactive_128",
+                    "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.uasset",
+                    "container": "pakchunk30-WindowsClient.utoc",
+                    "sourceTexture": {
+                        "dimensions": [128, 128],
+                        "pixelFormat": "PF_DXT5"
+                    },
+                    "itemDefinitionProperty": "InactiveIcon",
+                    "export": {
+                        "method": "FortnitePorting AssetsFolder texture export",
+                        "derivedPngBytes": 17866,
+                        "derivedPngSha256": "044cc7c497a766dd485c66de2227d866b5b34b4799205ee86ed5ce929817e29e",
+                        "originalPackageBytesAndSha256": "unavailable from FortnitePorting file info"
+                    }
+                }
+            }
+        }
+    },
+    "scope": "The source records establish image identity, 128x128 texture dimensions, pixel format, item assignment, and quickbar slot index. They do not establish rendered widget size, slot layout, DPI scaling, or all runtime selection/visibility transitions. PNG hashes cover only the local FortnitePorting exports, not original .uasset bytes."
+}
