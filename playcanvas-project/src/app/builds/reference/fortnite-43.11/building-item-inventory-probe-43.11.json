@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP",
+  "searches": [
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "SnapToFortBuildingGrid",
+        "limit": 30
+      },
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "FortBuildingGrid",
+        "limit": 30
+      },
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "FortBuildingPlacement",
+        "limit": 30
+      },
+      "result": {
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "BuildingItemData",
+        "limit": 30
+      },
+      "result": {
+        "count": 11,
+        "results": [
+          {
+            "name": "BuildingItemData_Floor",
+            "assetClass": "FortBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Floor",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Floor.BuildingItemData_Floor"
+          },
+          {
+            "name": "BuildingItemData_RoofS",
+            "assetClass": "FortBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_RoofS",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_RoofS.BuildingItemData_RoofS"
+          },
+          {
+            "name": "BuildingItemData_SmartBox",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartBox",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartBox.BuildingItemData_SmartBox"
+          },
+          {
+            "name": "BuildingItemData_SmartBridge",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartBridge",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartBridge.BuildingItemData_SmartBridge"
+          },
+          {
+            "name": "BuildingItemData_SmartProtectedRamp",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartProtectedRamp",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartProtectedRamp.BuildingItemData_SmartProtectedRamp"
+          },
+          {
+            "name": "BuildingItemData_SmartTower",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartTower",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_SmartTower.BuildingItemData_SmartTower"
+          },
+          {
+            "name": "BuildingItemData_Stair_W",
+            "assetClass": "FortBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Stair_W",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Stair_W.BuildingItemData_Stair_W"
+          },
+          {
+            "name": "BuildingItemData_Wall",
+            "assetClass": "FortBuildingItemDefinition",
+            "package": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Wall",
+            "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Wall.BuildingItemData_Wall"
+          },
+          {
+            "name": "BuildingItemData_SmartAuto",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartAuto",
+            "objectPath": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartAuto.BuildingItemData_SmartAuto"
+          },
+          {
+            "name": "BuildingItemData_SmartRoof",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartRoof",
+            "objectPath": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartRoof.BuildingItemData_SmartRoof"
+          },
+          {
+            "name": "BuildingItemData_SmartStair",
+            "assetClass": "FortSmartBuildingItemDefinition",
+            "package": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartStair",
+            "objectPath": "/SaveTheWorld/Items/Weapons/BuildingTools/BuildingItemData_SmartStair.BuildingItemData_SmartStair"
+          }
+        ]
+      }
+    }
+  ],
+  "buildItemProperties": {
+    "tool": "fortnite_get_asset_properties",
+    "items": [
+      {
+        "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Wall.BuildingItemData_Wall",
+        "class": "FortBuildingItemDefinition",
+        "buildingMetaData": "/Game/Building/EditModePatterns/Wall/EMP_Wall_Solid.EMP_Wall_Solid",
+        "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+        "preferredQuickbarSlot": 0,
+        "icon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.T_BuildMode_Prefab_Wall_128",
+        "inactiveIcon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.T_BuildMode_Prefab_Wall_Inactive_128",
+        "tags": [
+          "phoebe.items.BuildingTool",
+          "Building.Type.Player.Wall"
+        ]
+      },
+      {
+        "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Floor.BuildingItemData_Floor",
+        "class": "FortBuildingItemDefinition",
+        "buildingMetaData": "/Game/Building/EditModePatterns/Floor/EMP_Floor_Floor.EMP_Floor_Floor",
+        "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+        "preferredQuickbarSlot": 1,
+        "icon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.T_BuildMode_Prefab_Floor_128",
+        "inactiveIcon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.T_BuildMode_Prefab_Floor_Inactive_128",
+        "tags": [
+          "phoebe.items.BuildingTool",
+          "Building.Type.Player.Floor"
+        ]
+      },
+      {
+        "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_Stair_W.BuildingItemData_Stair_W",
+        "class": "FortBuildingItemDefinition",
+        "buildingMetaData": "/Game/Building/EditModePatterns/Stair/EMP_Stair_StairW.EMP_Stair_StairW",
+        "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+        "preferredQuickbarSlot": 2,
+        "icon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.T_BuildMode_Prefab_Stair_128",
+        "inactiveIcon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.T_BuildMode_Prefab_Stair_Inactive_128",
+        "tags": [
+          "phoebe.items.BuildingTool",
+          "Building.Type.Player.Stair"
+        ]
+      },
+      {
+        "objectPath": "/Game/Items/Weapons/BuildingTools/BuildingItemData_RoofS.BuildingItemData_RoofS",
+        "class": "FortBuildingItemDefinition",
+        "buildingMetaData": "/Game/Building/EditModePatterns/Roof/EMP_Roof_RoofC.EMP_Roof_RoofC",
+        "weaponActorClass": "/Game/Weapons/FORT_BuildingTools/Blueprints/DefaultBuildingTool.DefaultBuildingTool_C",
+        "preferredQuickbarSlot": 3,
+        "icon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.T_BuildMode_Prefab_Ceiling_128",
+        "inactiveIcon": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.T_BuildMode_Prefab_Ceiling_Inactive_128",
+        "tags": [
+          "phoebe.items.BuildingTool",
+          "Building.Type.Player.Roof"
+        ]
+      }
+    ]
+  },
+  "equipmentPropertyProbes": {
+    "tool": "fortnite_get_asset_properties",
+    "queries": [
+      {
+        "objectPath": "/Game/Athena/Items/Cosmetics/PickAxes/DefaultPickaxe.DefaultPickaxe",
+        "properties": {
+          "class": "AthenaPickaxeItemDefinition",
+          "weaponDefinition": "/Game/Athena/Items/Weapons/WID_Harvest_Pickaxe_Athena_C_T01.WID_Harvest_Pickaxe_Athena_C_T01",
+          "icon": "/Game/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-DefaultMarkIIIPickaxe.T-Icon-Pickaxes-DefaultMarkIIIPickaxe",
+          "itemShortDescription": "Pickaxe"
+        }
+      },
+      {
+        "objectPath": "/Game/Athena/Items/Weapons/WID_Harvest_Pickaxe_Athena_C_T01.WID_Harvest_Pickaxe_Athena_C_T01",
+        "properties": {
+          "class": "FortWeaponMeleeItemDefinition",
+          "weaponActorClass": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
+          "weaponMeshOverride": "/Game/Weapons/FORT_Melee/Pickaxe_Default_Mark_III/Meshes/Default_Mark_III_Axe.Default_Mark_III_Axe",
+          "primaryFireAbility": "/Game/Athena/Items/Weapons/Abilities/GAB_Melee_ImpactCombo_Athena.GAB_Melee_ImpactCombo_Athena_C",
+          "itemType": "EFortItemType::WeaponHarvest",
+          "icon": "/Game/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-DefaultMarkIIIPickaxe.T-Icon-Pickaxes-DefaultMarkIIIPickaxe",
+          "tags": [
+            "Weapon.Melee.Impact.Pickaxe",
+            "Gameplay.DamageSource.Weapon",
+            "Bacchus.Harvest.Pickaxe",
+            "phoebe.items.pickaxe"
+          ]
+        }
+      },
+      {
+        "objectPath": "/Itemization/BRStyle/ItemizationConfiguration_FNBR.ItemizationConfiguration_FNBR",
+        "properties": {
+          "class": "ItemizationConfigurationAsset",
+          "playerInventorySetup": "/Itemization/Configuration/InventoryConfiguration_Player_FNBR.InventoryConfiguration_Player_FNBR",
+          "inputMappingContexts": []
+        }
+      },
+      {
+        "objectPath": "/Itemization/Configuration/InventoryConfiguration_Player_FNBR.InventoryConfiguration_Player_FNBR",
+        "properties": {
+          "class": "InventoryConfigurationAsset",
+          "debugSetupClass": "InventorySetupDataNativeBasic",
+          "inventoryList": [
+            {
+              "inventoryName": "EquipEditMode",
+              "totalSlotsOverride": 30,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_inventory_edit_mode_component"
+            },
+            {
+              "inventoryName": "EquipBuildTools",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_build_hotbar_component"
+            },
+            {
+              "inventoryName": "EquipHarvest",
+              "totalSlotsOverride": 1,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_harvest_tool_component"
+            },
+            {
+              "inventoryName": "EquipHotbarWeapon",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_weapon_hotbar_component"
+            },
+            {
+              "inventoryName": "InventoryCurrencies",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_inventory_currencies_component"
+            },
+            {
+              "inventoryName": "InventoryResources",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_inventory_resources_component"
+            },
+            {
+              "inventoryName": "InventoryAmmo",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_inventory_ammo_component"
+            },
+            {
+              "inventoryName": "InventoryCollection",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_inventory_collectibles_component"
+            },
+            {
+              "inventoryName": "InventoryTrap",
+              "totalSlotsOverride": 0,
+              "inventoryClass": "/Itemization/_Verse/VNI/ItemizationRuntime.fort_br_inventory_trap_component"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "findings": [
+    "BuildingItemData source definitions map Wall/Floor/Stair/Roof to PreferredQuickbarSlot indices 0/1/2/3 and the original solid/floor/stair/roof edit metadata assets.",
+    "DefaultPickaxe points to a separate WeaponHarvest definition and its Fortnite itemization configuration exposes EquipBuildTools and EquipHarvest as distinct inventory components. The property view does not identify a UI slot for the harvest item.",
+    "The Creative quickbar source has nine widget slots; the local HUD currently has five total cells and places pickaxe before all four building definitions. A nine-slot Creative grid with build items at their source slots can be implemented; exact pickaxe rendering/placement remains unresolved.",
+    "No placement grid dimensions or snapping function were returned by the searched asset names."
+  ]
+}

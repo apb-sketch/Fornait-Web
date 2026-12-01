@@ -1,0 +1,1705 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP",
+  "queries": [
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "CreativeContentBrowser",
+        "limit": 40
+      },
+      "response": {
+        "query": "CreativeContentBrowser",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "CreativeInventoryPanel",
+        "limit": 40
+      },
+      "response": {
+        "query": "CreativeInventoryPanel",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "CreativeMaterialPicker",
+        "limit": 40
+      },
+      "response": {
+        "query": "CreativeMaterialPicker",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "MaterialGallery",
+        "limit": 40
+      },
+      "response": {
+        "query": "MaterialGallery",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_search_files",
+      "arguments": {
+        "query": "ContentBrowser",
+        "path": "FortniteGame/Plugins/GameFeatures/Creative",
+        "extensions": ".uasset",
+        "limit": 60
+      },
+      "response": {
+        "query": "ContentBrowser",
+        "root": "FortniteGame/Plugins/GameFeatures/Creative",
+        "extensions": [
+          ".uasset"
+        ],
+        "count": 3,
+        "results": [
+          {
+            "name": "WBP_ContentBrowserQuickbar.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowserQuickbar.uasset",
+            "extension": ".uasset",
+            "vfs": "pakchunk13-WindowsClient.utoc"
+          },
+          {
+            "name": "WBP_ContentBrowser_ItemInfo.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_ItemInfo.uasset",
+            "extension": ".uasset",
+            "vfs": "pakchunk13-WindowsClient.utoc"
+          },
+          {
+            "name": "WBP_ContentBrowser_PrimaryQuickbar.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_PrimaryQuickbar.uasset",
+            "extension": ".uasset",
+            "vfs": "pakchunk13-WindowsClient.utoc"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_search_files",
+      "arguments": {
+        "query": "CreativeInventory",
+        "path": "FortniteGame/Plugins/GameFeatures/Creative",
+        "extensions": ".uasset",
+        "limit": 60
+      },
+      "response": {
+        "query": "CreativeInventory",
+        "root": "FortniteGame/Plugins/GameFeatures/Creative",
+        "extensions": [
+          ".uasset"
+        ],
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {
+        "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowserQuickbar.uasset",
+        "limit": 250
+      },
+      "response": {
+        "file": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowserQuickbar.uasset",
+        "totalObjects": 51,
+        "count": 51,
+        "results": [
+          {
+            "name": "CommonTextBlock_Quickbar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.CommonTextBlock_Quickbar",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "CommonTextBlock_Traps",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.CommonTextBlock_Traps",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Switcher_QuickBars",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Switcher_QuickBars",
+            "unrealClass": "CommonWidgetSwitcherLegacy",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "ComponentDelegateBinding_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:ComponentDelegateBinding_0",
+            "unrealClass": "ComponentDelegateBinding",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "AthenaQuickbar_Creative",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.AthenaQuickbar_Creative",
+            "unrealClass": "Cr_ContentBrowserCreativeQuickBar_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "AthenaQuickbar_Trap",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.AthenaQuickbar_Trap",
+            "unrealClass": "cr_ContentBrowserTrapQuickBar_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BndEvt__WBP_ContentBrowserQuickbar_Switcher_QuickBars_K2Node_ComponentBoundEvent_0_OnActiveWidgetChanged__DelegateSignature",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:BndEvt__WBP_ContentBrowserQuickbar_Switcher_QuickBars_K2Node_ComponentBoundEvent_0_OnActiveWidgetChanged__DelegateSignature",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "Construct",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:Construct",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "ExecuteUbergraph_WBP_ContentBrowserQuickbar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:ExecuteUbergraph_WBP_ContentBrowserQuickbar",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnPrimarySlotActivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnPrimarySlotActivated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnQuickBarDrop",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnQuickBarDrop",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnSlotActivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnSlotActivated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnTrapQuickbarDrop",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnTrapQuickbarDrop",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnTrapSlotActivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnTrapSlotActivated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "OnWorldInventoryChanged",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:OnWorldInventoryChanged",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "UpdatePrimaryQuickBarState",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:UpdatePrimaryQuickBarState",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "HorizontalBox_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.HorizontalBox_0",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.HorizontalBox_0.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_0"
+          },
+          {
+            "name": "HorizontalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.HorizontalBox_0.HorizontalBoxSlot_1",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_0"
+          },
+          {
+            "name": "BarHighlight_Buttons_L",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.BarHighlight_Buttons_L",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BarHighlight_Buttons_R",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.BarHighlight_Buttons_R",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "QuickbarBgColor",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.QuickbarBgColor",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BarActivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:BarActivated_INST.BarActivated",
+            "unrealClass": "MovieScene",
+            "exportType": "None",
+            "outer": "BarActivated_INST"
+          },
+          {
+            "name": "CompiledData",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:BarActivated_INST.CompiledData",
+            "unrealClass": "MovieSceneCompiledData",
+            "exportType": "None",
+            "outer": "BarActivated_INST"
+          },
+          {
+            "name": "Overlay_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_0",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_1",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_Cr_QuickBar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_Cr_QuickBar",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_Trap_QuickBar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_Trap_QuickBar",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_0.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_0"
+          },
+          {
+            "name": "OverlaySlot_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_0.OverlaySlot_3",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_0"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_1.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_1"
+          },
+          {
+            "name": "OverlaySlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_Cr_QuickBar.OverlaySlot_1",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_Cr_QuickBar"
+          },
+          {
+            "name": "OverlaySlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_Cr_QuickBar.OverlaySlot_2",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_Cr_QuickBar"
+          },
+          {
+            "name": "OverlaySlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Overlay_Trap_QuickBar.OverlaySlot_2",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_Trap_QuickBar"
+          },
+          {
+            "name": "SizeBox",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.SizeBox",
+            "unrealClass": "SizeBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SizeBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.SizeBox.SizeBoxSlot_0",
+            "unrealClass": "SizeBoxSlot",
+            "exportType": "None",
+            "outer": "SizeBox"
+          },
+          {
+            "name": "VerticalBox_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_0",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_1",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_0.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_0"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_0.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_0"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_1.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_1"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.VerticalBox_1.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_1"
+          },
+          {
+            "name": "PrimaryQuickbar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.PrimaryQuickbar",
+            "unrealClass": "WBP_ContentBrowser_PrimaryQuickbar_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Default__WBP_ContentBrowserQuickbar_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.Default__WBP_ContentBrowserQuickbar_C",
+            "unrealClass": "WBP_ContentBrowserQuickbar_C",
+            "exportType": "None",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar"
+          },
+          {
+            "name": "BarActivated_INST",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:BarActivated_INST",
+            "unrealClass": "WidgetAnimation",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "WBP_ContentBrowserQuickbar_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C",
+            "unrealClass": "WidgetBlueprintGeneratedClass",
+            "exportType": "Mesh",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar"
+          },
+          {
+            "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          },
+          {
+            "name": "WidgetSwitcherSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Switcher_QuickBars.WidgetSwitcherSlot_0",
+            "unrealClass": "WidgetSwitcherSlot",
+            "exportType": "None",
+            "outer": "Switcher_QuickBars"
+          },
+          {
+            "name": "WidgetSwitcherSlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Switcher_QuickBars.WidgetSwitcherSlot_2",
+            "unrealClass": "WidgetSwitcherSlot",
+            "exportType": "None",
+            "outer": "Switcher_QuickBars"
+          },
+          {
+            "name": "WidgetSwitcherSlot_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree.Switcher_QuickBars.WidgetSwitcherSlot_3",
+            "unrealClass": "WidgetSwitcherSlot",
+            "exportType": "None",
+            "outer": "Switcher_QuickBars"
+          },
+          {
+            "name": "WidgetTree",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowserQuickbar.WBP_ContentBrowserQuickbar_C:WidgetTree",
+            "unrealClass": "WidgetTree",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowserQuickbar_C"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {
+        "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_ItemInfo.uasset",
+        "limit": 250
+      },
+      "response": {
+        "file": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_ItemInfo.uasset",
+        "totalObjects": 99,
+        "count": 99,
+        "results": [
+          {
+            "name": "ItemStatsWidget",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ItemStatsWidget",
+            "unrealClass": "AthenaInventoryItemStats_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "ItemIcon",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ItemIcon",
+            "unrealClass": "AthenaItemIconLoadout_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "ItemTierWidget",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ItemTierWidget",
+            "unrealClass": "AthenaItemTierWidget_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BackgroundBlur_100",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.BackgroundBlur_100",
+            "unrealClass": "BackgroundBlur",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BackgroundBlur_244",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.BackgroundBlur_244",
+            "unrealClass": "BackgroundBlur",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Border_ItemType",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Border_ItemType",
+            "unrealClass": "Border",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "IconAreaScale",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.IconAreaScale",
+            "unrealClass": "Border",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "PanelScale",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PanelScale",
+            "unrealClass": "Border",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "BorderSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Border_ItemType.BorderSlot_0",
+            "unrealClass": "BorderSlot",
+            "exportType": "None",
+            "outer": "Border_ItemType"
+          },
+          {
+            "name": "BorderSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.IconAreaScale.BorderSlot_1",
+            "unrealClass": "BorderSlot",
+            "exportType": "None",
+            "outer": "IconAreaScale"
+          },
+          {
+            "name": "BorderSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PanelScale.BorderSlot_0",
+            "unrealClass": "BorderSlot",
+            "exportType": "None",
+            "outer": "PanelScale"
+          },
+          {
+            "name": "Text_Empty",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Text_Empty",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Text_ItemCategory",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Text_ItemCategory",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Text_ItemDescription",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Text_ItemDescription",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Text_ItemName",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Text_ItemName",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Text_ItemRarity",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Text_ItemRarity",
+            "unrealClass": "CommonTextBlock",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SwitcherInfoContent",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SwitcherInfoContent",
+            "unrealClass": "CommonVisibilitySwitcher",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "CommonVisibilitySwitcherSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SwitcherInfoContent.CommonVisibilitySwitcherSlot_0",
+            "unrealClass": "CommonVisibilitySwitcherSlot",
+            "exportType": "None",
+            "outer": "SwitcherInfoContent"
+          },
+          {
+            "name": "CommonVisibilitySwitcherSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SwitcherInfoContent.CommonVisibilitySwitcherSlot_1",
+            "unrealClass": "CommonVisibilitySwitcherSlot",
+            "exportType": "None",
+            "outer": "SwitcherInfoContent"
+          },
+          {
+            "name": "Image_RechargeableIcon",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Image_RechargeableIcon",
+            "unrealClass": "FortLazyImage",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "AddExtensionWidget",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:AddExtensionWidget",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "ExecuteUbergraph_WBP_ContentBrowser_ItemInfo",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:ExecuteUbergraph_WBP_ContentBrowser_ItemInfo",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "OnExtensionWidgetAdded",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:OnExtensionWidgetAdded",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "OnItemCategoryIconUpdated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:OnItemCategoryIconUpdated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "OnItemRarityUpdated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:OnItemRarityUpdated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "OnPostItemToRepresentChanged",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:OnPostItemToRepresentChanged",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "PreConstruct",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:PreConstruct",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "SetRarityColors",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:SetRarityColors",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "SetRarityGlowColors",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:SetRarityGlowColors",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "UpdateRarityInfoVisibility",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:UpdateRarityInfoVisibility",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "HBox_RarityInfo",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBox_RarityInfo",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HBoxExtensionWidgets_BelowItemType",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxExtensionWidgets_BelowItemType",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HBoxExtensionWidgets_ExtendedInspect",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxExtensionWidgets_ExtendedInspect",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HBoxExtensionWidgets_InspectPreview",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxExtensionWidgets_InspectPreview",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HBoxModsLocalization_Handler",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxModsLocalization_Handler",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HorizontalBox_139",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HorizontalBox_139",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "PlaceholderItemType",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PlaceholderItemType",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBox_RarityInfo.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HBox_RarityInfo"
+          },
+          {
+            "name": "HorizontalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBox_RarityInfo.HorizontalBoxSlot_1",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HBox_RarityInfo"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxModsLocalization_Handler.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HBoxModsLocalization_Handler"
+          },
+          {
+            "name": "HorizontalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HBoxModsLocalization_Handler.HorizontalBoxSlot_1",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HBoxModsLocalization_Handler"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HorizontalBox_139.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_139"
+          },
+          {
+            "name": "HorizontalBoxSlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.HorizontalBox_139.HorizontalBoxSlot_2",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_139"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PlaceholderItemType.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "PlaceholderItemType"
+          },
+          {
+            "name": "HorizontalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PlaceholderItemType.HorizontalBoxSlot_1",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "PlaceholderItemType"
+          },
+          {
+            "name": "Image_HeaderBlackBacking",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Image_HeaderBlackBacking",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Image_ItemCategory",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Image_ItemCategory",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Image_RarityGlow",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Image_RarityGlow",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "PanelBlackBacking",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.PanelBlackBacking",
+            "unrealClass": "Image",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "ExpandedPanel",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ExpandedPanel",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_0",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_EmptyState",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_EmptyState",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_FilledState",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_FilledState",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Overlay_InspectPreview",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_InspectPreview",
+            "unrealClass": "Overlay",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ExpandedPanel.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "ExpandedPanel"
+          },
+          {
+            "name": "OverlaySlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ExpandedPanel.OverlaySlot_1",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "ExpandedPanel"
+          },
+          {
+            "name": "OverlaySlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.ExpandedPanel.OverlaySlot_2",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "ExpandedPanel"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_0.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_0"
+          },
+          {
+            "name": "OverlaySlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_0.OverlaySlot_1",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_0"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_EmptyState.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_EmptyState"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_FilledState.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_FilledState"
+          },
+          {
+            "name": "OverlaySlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_FilledState.OverlaySlot_1",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_FilledState"
+          },
+          {
+            "name": "OverlaySlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_InspectPreview.OverlaySlot_0",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_InspectPreview"
+          },
+          {
+            "name": "OverlaySlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_InspectPreview.OverlaySlot_1",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_InspectPreview"
+          },
+          {
+            "name": "OverlaySlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Overlay_InspectPreview.OverlaySlot_2",
+            "unrealClass": "OverlaySlot",
+            "exportType": "None",
+            "outer": "Overlay_InspectPreview"
+          },
+          {
+            "name": "RarityBadge",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.RarityBadge",
+            "unrealClass": "ScaleBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "ScaleBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.RarityBadge.ScaleBoxSlot_0",
+            "unrealClass": "ScaleBoxSlot",
+            "exportType": "None",
+            "outer": "RarityBadge"
+          },
+          {
+            "name": "InfoPaddingAmount",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.InfoPaddingAmount",
+            "unrealClass": "SizeBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SizeBox_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_0",
+            "unrealClass": "SizeBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SizeBox_Header",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_Header",
+            "unrealClass": "SizeBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SizeBox_ItemIcon",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_ItemIcon",
+            "unrealClass": "SizeBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "SizeBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_0.SizeBoxSlot_0",
+            "unrealClass": "SizeBoxSlot",
+            "exportType": "None",
+            "outer": "SizeBox_0"
+          },
+          {
+            "name": "SizeBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_Header.SizeBoxSlot_0",
+            "unrealClass": "SizeBoxSlot",
+            "exportType": "None",
+            "outer": "SizeBox_Header"
+          },
+          {
+            "name": "SizeBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.SizeBox_ItemIcon.SizeBoxSlot_0",
+            "unrealClass": "SizeBoxSlot",
+            "exportType": "None",
+            "outer": "SizeBox_ItemIcon"
+          },
+          {
+            "name": "Spacer_131",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.Spacer_131",
+            "unrealClass": "Spacer",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_0",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_1",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_2",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_217",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_217",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_3",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBox_98",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_98",
+            "unrealClass": "VerticalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_0.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_0"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_0.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_0"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_1.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_1"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_1.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_1"
+          },
+          {
+            "name": "VerticalBoxSlot_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_1.VerticalBoxSlot_3",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_1"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_2.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_2"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_2.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_2"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_217.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_217"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_217.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_217"
+          },
+          {
+            "name": "VerticalBoxSlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_217.VerticalBoxSlot_2",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_217"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_3.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_3"
+          },
+          {
+            "name": "VerticalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_3.VerticalBoxSlot_1",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_3"
+          },
+          {
+            "name": "VerticalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_98.VerticalBoxSlot_0",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_98"
+          },
+          {
+            "name": "VerticalBoxSlot_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree.VerticalBox_98.VerticalBoxSlot_3",
+            "unrealClass": "VerticalBoxSlot",
+            "exportType": "None",
+            "outer": "VerticalBox_98"
+          },
+          {
+            "name": "Default__WBP_ContentBrowser_ItemInfo_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.Default__WBP_ContentBrowser_ItemInfo_C",
+            "unrealClass": "WBP_ContentBrowser_ItemInfo_C",
+            "exportType": "None",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo"
+          },
+          {
+            "name": "WBP_ContentBrowser_ItemInfo_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C",
+            "unrealClass": "WidgetBlueprintGeneratedClass",
+            "exportType": "Mesh",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo"
+          },
+          {
+            "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          },
+          {
+            "name": "WidgetTree",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_ItemInfo.WBP_ContentBrowser_ItemInfo_C:WidgetTree",
+            "unrealClass": "WidgetTree",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_ItemInfo_C"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {
+        "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_PrimaryQuickbar.uasset",
+        "limit": 250
+      },
+      "response": {
+        "file": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets/WBP_ContentBrowser_PrimaryQuickbar.uasset",
+        "totalObjects": 23,
+        "count": 23,
+        "results": [
+          {
+            "name": "EquipSlot1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.EquipSlot1",
+            "unrealClass": "AthenaInventoryEquipSlot_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "EquipSlot2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.EquipSlot2",
+            "unrealClass": "AthenaInventoryEquipSlot_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "EquipSlot3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.EquipSlot3",
+            "unrealClass": "AthenaInventoryEquipSlot_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "EquipSlot4",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.EquipSlot4",
+            "unrealClass": "AthenaInventoryEquipSlot_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "EquipSlot5",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.EquipSlot5",
+            "unrealClass": "AthenaInventoryEquipSlot_C",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "Construct",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:Construct",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "ExecuteUbergraph_WBP_ContentBrowser_PrimaryQuickbar",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:ExecuteUbergraph_WBP_ContentBrowser_PrimaryQuickbar",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "OnOwnerActivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:OnOwnerActivated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "OnOwnerDeactivated",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:OnOwnerDeactivated",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "OnQuickbarSlotActivated__DelegateSignature",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:OnQuickbarSlotActivated__DelegateSignature",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "OnSlotReleased",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:OnSlotReleased",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "SetItemInSlot",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:SetItemInSlot",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "UpdateSlotVisibilities",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:UpdateSlotVisibilities",
+            "unrealClass": "Function",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "HorizontalBox_49",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49",
+            "unrealClass": "HorizontalBox",
+            "exportType": "None",
+            "outer": "WidgetTree"
+          },
+          {
+            "name": "HorizontalBoxSlot_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49.HorizontalBoxSlot_0",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_49"
+          },
+          {
+            "name": "HorizontalBoxSlot_1",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49.HorizontalBoxSlot_1",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_49"
+          },
+          {
+            "name": "HorizontalBoxSlot_2",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49.HorizontalBoxSlot_2",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_49"
+          },
+          {
+            "name": "HorizontalBoxSlot_3",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49.HorizontalBoxSlot_3",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_49"
+          },
+          {
+            "name": "HorizontalBoxSlot_4",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree.HorizontalBox_49.HorizontalBoxSlot_4",
+            "unrealClass": "HorizontalBoxSlot",
+            "exportType": "None",
+            "outer": "HorizontalBox_49"
+          },
+          {
+            "name": "Default__WBP_ContentBrowser_PrimaryQuickbar_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.Default__WBP_ContentBrowser_PrimaryQuickbar_C",
+            "unrealClass": "WBP_ContentBrowser_PrimaryQuickbar_C",
+            "exportType": "None",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar"
+          },
+          {
+            "name": "WBP_ContentBrowser_PrimaryQuickbar_C",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C",
+            "unrealClass": "WidgetBlueprintGeneratedClass",
+            "exportType": "Mesh",
+            "outer": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar"
+          },
+          {
+            "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          },
+          {
+            "name": "WidgetTree",
+            "path": "/CreativeEmporium/Widgets/WBP_ContentBrowser_PrimaryQuickbar.WBP_ContentBrowser_PrimaryQuickbar_C:WidgetTree",
+            "unrealClass": "WidgetTree",
+            "exportType": "None",
+            "outer": "WBP_ContentBrowser_PrimaryQuickbar_C"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_list_directory",
+      "arguments": {
+        "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content",
+        "limit": 250
+      },
+      "response": {
+        "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content",
+        "totalChildren": 31,
+        "offset": 0,
+        "count": 31,
+        "results": [
+          {
+            "name": "Materials",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Materials",
+            "type": "Folder",
+            "fileChildren": 47,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "Widgets",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/Widgets",
+            "type": "Folder",
+            "fileChildren": 18,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "GameFeatureData.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "GameplayEvent_SidePanelFocused.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameplayEvent_SidePanelFocused.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CrBrowser_Details.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CrBrowser_Details.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CrBrowser_FilterEntryWidget.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CrBrowser_FilterEntryWidget.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CrBrowser_SideNavigation_Button.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CrBrowser_SideNavigation_Button.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CrBrowser_SideNavigation_HeaderButton.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CrBrowser_SideNavigation_HeaderButton.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CreativeBrowser_ItemListEntryWidget.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CreativeBrowser_ItemListEntryWidget.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_CreativeTag.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_CreativeTag.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Browser_Filters.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Filters.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Browser_Header.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Header.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Browser_ListView.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_ListView.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Browser_Tabs.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Tabs.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Button_Checkmark.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Button_Checkmark.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Button_FilterCategoryHeader.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Button_FilterCategoryHeader.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Button_FilterHomeHeader.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Button_FilterHomeHeader.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Button_FilterSectionHeader.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Button_FilterSectionHeader.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_DetailsPanel.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_DetailsPanel.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_FilterCategory.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_FilterCategory.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_FilterHome.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_FilterHome.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_FilterSection.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_FilterSection.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_Filters_SubPanel.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Filters_SubPanel.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_HomeTabListEntry.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_HomeTabListEntry.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_HomeTabPanel.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_HomeTabPanel.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_ItemEntry.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_ItemEntry.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_ItemInfo.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_ItemInfo.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_LevelManagementListEntry.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_LevelManagementListEntry.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_LevelManagerPanel.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_LevelManagerPanel.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_PlaysetDetailsPanel.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_PlaysetDetailsPanel.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          },
+          {
+            "name": "WBP_Creative_Emporium_SearchBar.uasset",
+            "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_SearchBar.uasset",
+            "type": "File",
+            "fileChildren": 0,
+            "folderChildren": 0,
+            "vfs": [
+              "pakchunk13-WindowsClient.utoc"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "interpretation": {
+    "contentBrowserWidgetFiles": [
+      "WBP_ContentBrowserQuickbar.uasset",
+      "WBP_ContentBrowser_ItemInfo.uasset",
+      "WBP_ContentBrowser_PrimaryQuickbar.uasset"
+    ],
+    "creativeEmporiumContentChildren": 31,
+    "folderContents": {
+      "Materials": 47,
+      "Widgets": 18
+    },
+    "limits": "The MCP discovery identifies source files and widget exports, but does not reveal the owning native screen input binding, full browser placement, or all active graphs. No local UI is integrated based on this discovery record alone."
+  }
+}
