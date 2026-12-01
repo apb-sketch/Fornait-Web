@@ -637,6 +637,35 @@
         }
     ,
         {
+            "file": "reference/sprint-icon-material-audit-43.11.json",
+            "bytes": 3534,
+            "sha256": "7d339d5ceed2024c767d432b987ffc3c9d55a7105d4152414969e0f8e11b692b",
+            "status": "source_evidence_only",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
+            },
+            "parameters": [
+                "The 43.11 sprint widget uses M_UI_SprintIcon with T_UI_SprintIcon, a 64x64 source brush, render scale 1.5, translation (0,6), and collapsed default visibility.",
+                "FortnitePorting confirms the material is MD_UI with TranslucentGreyTransmittance blend, but exposes no expression graph; AssetsFolder reports Material export success without a renderable artifact.",
+                "The existing white G-channel derivative is pixel-verified locally, but its output is not claimed equivalent to the missing source material graph."
+            ]
+        },
+        {
+            "file": "reference/m-ui-sprint-icon-properties-43.11.json",
+            "bytes": 18989,
+            "sha256": "f2d16a5409b7b37d968aaa897009420a8a2f77ec9d45721b104b1c5c6fb64a0c",
+            "status": "complete_source_property_response",
+            "versionEvidence": {
+                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "source": "FortnitePorting MCP fortnite_get_asset_properties"
+            },
+            "parameters": [
+                "Preserves the full property JSON response for M_UI_SprintIcon, including material domain, blend mode, StateId, default texture references, and base-game inclusion.",
+                "The response exposes no material expression graph or channel-to-output mapping."
+            ]
+        },
+        {
             "file": "reference/sprint-meter-animations-43.11.json",
             "bytes": 56489,
             "sha256": "e020b2aa860e727010333c87e8731e6af23c081507c6bbdb37289bab308d1338",

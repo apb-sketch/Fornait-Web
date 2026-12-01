@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "widget": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+    "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.WBP_BRGameUI_SprintMeter_C",
+    "iconWidget": "Image_SprintIcon",
+    "sourceTexture": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon",
+    "sourceTextureDimensions": [64, 64],
+    "renderTransform": {
+      "translation": [0, 6],
+      "scale": [1.5, 1.5]
+    },
+    "defaultVisibility": "ESlateVisibility::Collapsed"
+  },
+  "material": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset",
+    "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.M_UI_SprintIcon",
+    "container": "pakchunk35-WindowsClient.utoc",
+    "originalPackage": {
+      "localFile": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset",
+      "bytes": 18100,
+      "sha256": "a9ff9f4c0f0b5531ca1a32979dbb991aceb5533b005bac8804d4ae322bee953b",
+      "localHashMatchesRecordedSource": true
+    },
+    "fortnitePortingPropertyView": {
+      "rawResponse": "reference/m-ui-sprint-icon-properties-43.11.json",
+      "materialDomain": "EMaterialDomain::MD_UI",
+      "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+      "stateId": "4CC53171-422AAB37-8F2C4D93-C350AAFA",
+      "referencedDefaultTextures": [
+        "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.0",
+        null,
+        "/Engine/EngineResources/SlatePost0_RT.0",
+        null
+      ],
+      "expressionGraphAvailable": false
+    },
+    "assetsFolderExport": {
+      "reportedSuccess": true,
+      "exportType": "Material",
+      "matchingRenderableArtifactFound": false
+    }
+  },
+  "textureDerivative": {
+    "sourceFile": "reference/local-fortnite-43.11/source/T_UI_SprintIcon.png",
+    "sourceBytes": 1291,
+    "sourceSha256": "96611878ad294e9f99d7b0a2097628ba6dac1d2debe6a551d7491d08a61e90e8",
+    "dimensions": [64, 64],
+    "runtimeFile": "reference/local-fortnite-43.11/sprint.png",
+    "runtimeBytes": 932,
+    "runtimeSha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
+    "transform": "Copy the source G channel to alpha; set RGB to white.",
+    "pixelVerification": "Every derivative pixel is RGB (255,255,255) with alpha equal to the corresponding source G channel.",
+    "scope": "This verifies the local derivative operation, not that it reproduces the unavailable M_UI_SprintIcon expression graph."
+  },
+  "implementationStatus": "The runtime already uses this source-texture derivative and applies the recorded 64x64 widget source size, 1.5 scale, and (0,6) translation. The direct material query and AssetsFolder export provide no shader graph or renderable material, so the reported icon mismatch cannot be corrected faithfully from these MCP results alone.",
+  "blockedData": [
+    "The material expression graph and its channel-to-output mapping are unavailable.",
+    "The runtime conditions that reveal or hide Image_SprintIcon are unavailable; the source widget defaults to Collapsed.",
+    "The full material rendering and dynamic parameter state are not available as a browser-ready original resource."
+  ]
+}

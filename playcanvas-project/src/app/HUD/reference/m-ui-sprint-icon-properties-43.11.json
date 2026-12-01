@@ -1,0 +1,536 @@
+[
+  {
+    "Type": "Material",
+    "Name": "M_UI_SprintIcon",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Material'",
+    "Package": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon",
+    "Properties": {
+      "MaterialDomain": "EMaterialDomain::MD_UI",
+      "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+      "bAutomaticallySetUsageInEditor": false,
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4CC53171-422AAB37-8F2C4D93-C350AAFA",
+      "ReferencedDefaultTextures": [
+        {
+          "ObjectName": "Texture2D'T_UI_SprintIcon'",
+          "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.0"
+        },
+        null,
+        {
+          "ObjectName": "TextureRenderTarget2D'SlatePost0_RT'",
+          "ObjectPath": "/Engine/EngineResources/SlatePost0_RT.0"
+        },
+        null
+      ],
+      "bIncludedInBaseGame": true
+    },
+    "LoadedMaterialResources": [],
+    "CachedExpressionData": {
+      "RuntimeEntries": {
+        "ParameterInfoSet": [
+          {
+            "Name": "Fadeout_Opacity",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "Gradient_MinPosition",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "Gradient_MaxPosition",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "Shadow_X_Offset",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "Shadow_Y_Offset",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "ShadowScale",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "OverallIconScale",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "ShadowOpacity",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[1]": {
+        "ParameterInfoSet": [
+          {
+            "Name": "Source",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[2]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[3]": {
+        "ParameterInfoSet": [
+          {
+            "Name": "SlatePost1",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "SlatePost0",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[4]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[5]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[6]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[7]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[8]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[9]": {
+        "ParameterInfoSet": [
+          {
+            "Name": "White",
+            "Association": "EMaterialParameterAssociation::GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[10]": {
+        "ParameterInfoSet": []
+      },
+      "ScalarPrimitiveDataIndexValues": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "VectorPrimitiveDataIndexValues": [
+        -1
+      ],
+      "ScalarValues": [
+        0.75,
+        0.1,
+        0.95,
+        0.025,
+        0.025,
+        1.0,
+        0.75,
+        0.125
+      ],
+      "StaticSwitchValues": [],
+      "DynamicSwitchValues": [],
+      "VectorValues": [
+        {
+          "R": 0.212,
+          "G": 0.212,
+          "B": 0.212,
+          "A": 1.0,
+          "Hex": "7F7F7F"
+        }
+      ],
+      "DoubleVectorValues": [],
+      "TextureValues": [
+        {
+          "AssetPathName": "/Engine/EngineResources/SlatePost1_RT.SlatePost1_RT",
+          "SubPathString": ""
+        },
+        {
+          "AssetPathName": "/Engine/EngineResources/SlatePost0_RT.SlatePost0_RT",
+          "SubPathString": ""
+        }
+      ],
+      "TextureCollectionValues": [],
+      "ParameterCollectionValues": [
+        {
+          "AssetPathName": "/BattleRoyaleGameUI/Shared/MPC_BRGameUI.MPC_BRGameUI",
+          "SubPathString": ""
+        }
+      ],
+      "FontValues": [],
+      "FontPageValues": [],
+      "RuntimeVirtualTextureValues": [],
+      "SparseVolumeTextureValues": [],
+      "ToonProfileValues": [],
+      "ReferencedTextureCollections": [],
+      "ReferencedExternalCodeExpressionClasses": [
+        {
+          "ObjectName": "Class'MaterialExpressionScreenPosition'",
+          "ObjectPath": "/Script/Engine"
+        }
+      ],
+      "FunctionInfos": [
+        {
+          "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+          "Function": {
+            "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+            "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+          }
+        },
+        {
+          "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+          }
+        },
+        {
+          "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+          }
+        },
+        {
+          "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+          }
+        },
+        {
+          "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+          }
+        },
+        {
+          "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+          }
+        },
+        {
+          "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+          }
+        },
+        {
+          "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+          }
+        },
+        {
+          "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+          }
+        },
+        {
+          "StateId": "D06BBF42-4563146F-F50E1BA1-A2663154",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "311B9A91-4603FB96-981449B7-E933EEC8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "E96E7AF1-438194FA-72887AB8-EC515672",
+          "Function": {
+            "ObjectName": "MaterialFunction'GetSlatePost1'",
+            "ObjectPath": "/Engine/Functions/UserInterface/GetSlatePost1.0"
+          }
+        },
+        {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+          }
+        },
+        {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+          }
+        },
+        {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+          }
+        },
+        {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+          }
+        },
+        {
+          "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+          }
+        },
+        {
+          "StateId": "D06BBF42-4563146F-F50E1BA1-A2663154",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+          "Function": {
+            "ObjectName": "MaterialFunction'sRGBToLinear'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+          }
+        },
+        {
+          "StateId": "311B9A91-4603FB96-981449B7-E933EEC8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "078A7407-4081F76D-31EC51AF-4D2F424D",
+          "Function": {
+            "ObjectName": "MaterialFunction'GetSlatePost0'",
+            "ObjectPath": "/Engine/Functions/UserInterface/GetSlatePost0.0"
+          }
+        },
+        {
+          "StateId": "5FAFA98C-463C1DEF-35E844BA-75D7019D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_AdaptiveColors'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_AdaptiveColors.0"
+          }
+        },
+        {
+          "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+          "Function": {
+            "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+            "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+          }
+        },
+        {
+          "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+            "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+          }
+        },
+        {
+          "StateId": "22DADBDB-40F87C73-5DFD43AD-510A7E06",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter.0"
+          }
+        },
+        {
+          "StateId": "22DADBDB-40F87C73-5DFD43AD-510A7E06",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter.0"
+          }
+        }
+      ],
+      "FunctionInfosStateCRC": 3898974335,
+      "ParameterCollectionInfos": [
+        {
+          "StateId": "54572142-49F1C509-AD3ED3A0-4B94B86E",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_BRGameUI'",
+            "ObjectPath": "/BattleRoyaleGameUI/Shared/MPC_BRGameUI.0"
+          }
+        }
+      ],
+      "NamedGrassTypes": [],
+      "MaterialCacheTags": [],
+      "MaterialLayers": {
+        "Layers": [],
+        "Blends": []
+      },
+      "DynamicParameterNames": [],
+      "QualityLevelsUsed": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "MaterialCacheUVCoordinatesUsedMask": 0,
+      "bHasMaterialLayers": false,
+      "bHasRuntimeVirtualTextureOutput": false,
+      "bHasFirstPersonOutput": false,
+      "bUsesTemporalResponsiveness": false,
+      "bUsesMotionVectorWorldOffset": false,
+      "bSamplesMaterialCache": false,
+      "bHasMaterialCacheOutput": false,
+      "bMaterialCacheHasNonUVDerivedExpression": false,
+      "bHasSceneColor": false,
+      "bHasPerInstanceCustomData": false,
+      "bHasPerInstanceRandom": false,
+      "bHasVertexInterpolator": false,
+      "bHasCustomizedUVs": false,
+      "bHasMeshPaintTexture": false,
+      "bHasWorldPosition": false,
+      "PropertyConnectedMask": 35
+    }
+  }
+]
