@@ -1,0 +1,4689 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "method": "FortnitePorting property snapshots and AssetsFolder texture export",
+    "effects": {
+        "wall": [
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_0",
+                "properties": {
+                    "peakActiveParticles": 23,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_0"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_1",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_1"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_8"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_2",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 26,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_2"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "peakActiveParticles": 53,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_3"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_4",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_7"
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleColor",
+                "name": "ParticleModuleColor_1",
+                "properties": {
+                    "StartColor": {
+                        "MinValue": 1,
+                        "MaxValue": 3,
+                        "MinValueVec": {
+                            "X": 3,
+                            "Y": 2,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 3,
+                            "Y": 3,
+                            "Z": 2
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [3, 2, 1, 3, 3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartAlpha": {
+                        "MinValue": 0.1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.1, 1],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorOverLife",
+                "name": "ParticleModuleColorOverLife_0",
+                "properties": {
+                    "ColorOverLife": {
+                        "MinValue": 108.38385,
+                        "MaxValue": 450.0141,
+                        "MinValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "MaxValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": 0.25914195,
+                            "Values": [450.0141, 209.30348, 108.38385],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaOverLife": {
+                        "MaxValue": 0.023066323,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": -0.005407987,
+                            "Values": [0.023066323],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorScaleOverLife",
+                "name": "ParticleModuleColorScaleOverLife_0",
+                "properties": {
+                    "ColorScaleOverLife": {
+                        "MinValue": 4.4418125,
+                        "MaxValue": 25.593842,
+                        "MinValueVec": {
+                            "X": 4.605685,
+                            "Y": 4.4418125,
+                            "Z": 11.6284
+                        },
+                        "MaxValueVec": {
+                            "X": 25.593842,
+                            "Y": 18.501827,
+                            "Z": 11.6284
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 3.4736648,
+                            "TimeBias": 0.0016505183,
+                            "Values": [25.593842, 18.501827, 11.6284, 4.605685, 4.4418125, 11.6284],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaScaleOverLife": {
+                        "MaxValue": 1.7733823,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 62.461536,
+                            "TimeBias": -0.010029711,
+                            "Values": [
+                                0, 0.12955682, 0.4531961, 0.8749798, 1.2989697, 1.6292276, 1.7712241, 1.7500546,
+                                1.722884, 1.694324, 1.6644433, 1.6333106, 1.600995, 1.5675657, 1.5330914, 1.4976412,
+                                1.461284, 1.4240887, 1.3861246, 1.3474602, 1.3081647, 1.2683071, 1.2279563, 1.1871811,
+                                1.1460508, 1.104634, 1.0630002, 1.0212178, 0.97935593, 0.9374836, 0.89566994,
+                                0.85398364, 0.81249374, 0.7712692, 0.73037905, 0.68989253, 0.64987785, 0.6104045,
+                                0.5715415, 0.53335774, 0.4959219, 0.45930305, 0.42357054, 0.38879317, 0.35503945,
+                                0.32237872, 0.29088, 0.2606123, 0.23164424, 0.20404509, 0.17788363, 0.15322886,
+                                0.13014981, 0.10871529, 0.08899493, 0.07105659, 0.054969873, 0.040803943, 0.028627463,
+                                0.01850916, 0.010518394, 0.0047237216, 0.0011947908, 0
+                            ],
+                            "Op": 1,
+                            "EntryCount": 64,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_0",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 0.2,
+                        "MaxValue": 0.4,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.2, 0.4],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_3",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 1.3,
+                        "MaxValue": 2,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1.3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_0",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 400,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": 0,
+                            "Z": -100
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 0,
+                            "Z": 400
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, 0, -100, 250, 0, 400],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_3",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 420,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": -10,
+                            "Z": -100
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 10,
+                            "Z": 420
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, -10, -100, 250, 10, 420],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_0",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Sparkle2"
+                    },
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_0.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_3",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Glitter"
+                    },
+                    "screenAlignment": "EParticleScreenAlignment::PSA_Velocity",
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleRequired_3.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_0",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": 12,
+                        "MaxValue": 32,
+                        "MinValueVec": {
+                            "X": 12,
+                            "Y": 12,
+                            "Z": 12
+                        },
+                        "MaxValueVec": {
+                            "X": 32,
+                            "Y": 32,
+                            "Z": 32
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [12, 12, 12, 32, 32, 32],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_3",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": -100,
+                        "MaxValue": 60,
+                        "MinValueVec": {
+                            "X": 20,
+                            "Y": -100,
+                            "Z": 20
+                        },
+                        "MaxValueVec": {
+                            "X": 60,
+                            "Y": -300,
+                            "Z": 60
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [20, -100, 20, 60, -300, 60],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_0",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.95547414,
+                        "MaxValue": 6.157645,
+                        "MinValueVec": {
+                            "X": 0.95547414,
+                            "Y": 0.95547414,
+                            "Z": 0.95547414
+                        },
+                        "MaxValueVec": {
+                            "X": 6.157645,
+                            "Y": 6.157645,
+                            "Z": 6.157645
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 0.9831443,
+                            "TimeBias": -0.024700645,
+                            "Values": [0.95547414, 0.95547414, 0.95547414, 6.157645, 6.157645, 6.157645],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_4",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.028738258,
+                        "MaxValue": 1,
+                        "MinValueVec": {
+                            "X": 1,
+                            "Y": 0.028738258,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 1,
+                            "Y": 0.99182767,
+                            "Z": 1
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 6.9771028,
+                            "TimeBias": 1.3969839e-9,
+                            "Values": [
+                                1, 0.028738258, 1, 1, 0.3540122, 1, 1, 0.59734434, 1, 1, 0.7703619, 1, 1, 0.88469183, 1,
+                                1, 0.95196146, 1, 1, 0.9837976, 1, 1, 0.99182767, 1
+                            ],
+                            "Op": 1,
+                            "EntryCount": 8,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_0",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 20,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_1",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_2",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 25,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_3",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 50,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_7",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_7.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_8",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleModuleSpawn_8.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleVelocity",
+                "name": "ParticleModuleVelocity_2",
+                "properties": {
+                    "StartVelocity": {
+                        "MinValue": -200,
+                        "MinValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -200
+                        },
+                        "MaxValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -80
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, -200, 0, 0, -80],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartVelocityRadial": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_0",
+                "properties": {
+                    "emitterName": "Burst",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_0.ParticleLODLevel_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_0.ParticleLODLevel_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_0.ParticleLODLevel_3"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_3",
+                "properties": {
+                    "emitterName": "Fall",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_3.ParticleLODLevel_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_3.ParticleLODLevel_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_3.ParticleLODLevel_4"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSystem",
+                "name": "P_PBW_W_Sparkle_Solid",
+                "properties": {
+                    "lodDistances": [0, 900, 2900],
+                    "bounds": {
+                        "Min": {
+                            "X": -250,
+                            "Y": -50,
+                            "Z": -400
+                        },
+                        "Max": {
+                            "X": 250,
+                            "Y": 50,
+                            "Z": 400
+                        },
+                        "IsValid": 1
+                    },
+                    "useFixedBounds": true,
+                    "emitters": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Solid:ParticleSpriteEmitter_3"
+                        }
+                    ]
+                }
+            }
+        ],
+        "floor": [
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_0",
+                "properties": {
+                    "peakActiveParticles": 23,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_0"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_1",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_1"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_8"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_2",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 26,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_2"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "peakActiveParticles": 53,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_3"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_4",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 6,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_7"
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleColor",
+                "name": "ParticleModuleColor_1",
+                "properties": {
+                    "StartColor": {
+                        "MinValue": 1,
+                        "MaxValue": 3,
+                        "MinValueVec": {
+                            "X": 3,
+                            "Y": 2,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 3,
+                            "Y": 3,
+                            "Z": 2
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [3, 2, 1, 3, 3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartAlpha": {
+                        "MinValue": 0.1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.1, 1],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorOverLife",
+                "name": "ParticleModuleColorOverLife_0",
+                "properties": {
+                    "ColorOverLife": {
+                        "MinValue": 108.38385,
+                        "MaxValue": 450.0141,
+                        "MinValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "MaxValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": 0.25914195,
+                            "Values": [450.0141, 209.30348, 108.38385],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaOverLife": {
+                        "MaxValue": 0.023066323,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": -0.005407987,
+                            "Values": [0.023066323],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorScaleOverLife",
+                "name": "ParticleModuleColorScaleOverLife_0",
+                "properties": {
+                    "ColorScaleOverLife": {
+                        "MinValue": 4.4418125,
+                        "MaxValue": 25.593842,
+                        "MinValueVec": {
+                            "X": 4.605685,
+                            "Y": 4.4418125,
+                            "Z": 11.6284
+                        },
+                        "MaxValueVec": {
+                            "X": 25.593842,
+                            "Y": 18.501827,
+                            "Z": 11.6284
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 3.4736648,
+                            "TimeBias": 0.0016505183,
+                            "Values": [25.593842, 18.501827, 11.6284, 4.605685, 4.4418125, 11.6284],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaScaleOverLife": {
+                        "MaxValue": 1.7733823,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 62.461536,
+                            "TimeBias": -0.010029711,
+                            "Values": [
+                                0, 0.12955682, 0.4531961, 0.8749798, 1.2989697, 1.6292276, 1.7712241, 1.7500546,
+                                1.722884, 1.694324, 1.6644433, 1.6333106, 1.600995, 1.5675657, 1.5330914, 1.4976412,
+                                1.461284, 1.4240887, 1.3861246, 1.3474602, 1.3081647, 1.2683071, 1.2279563, 1.1871811,
+                                1.1460508, 1.104634, 1.0630002, 1.0212178, 0.97935593, 0.9374836, 0.89566994,
+                                0.85398364, 0.81249374, 0.7712692, 0.73037905, 0.68989253, 0.64987785, 0.6104045,
+                                0.5715415, 0.53335774, 0.4959219, 0.45930305, 0.42357054, 0.38879317, 0.35503945,
+                                0.32237872, 0.29088, 0.2606123, 0.23164424, 0.20404509, 0.17788363, 0.15322886,
+                                0.13014981, 0.10871529, 0.08899493, 0.07105659, 0.054969873, 0.040803943, 0.028627463,
+                                0.01850916, 0.010518394, 0.0047237216, 0.0011947908, 0
+                            ],
+                            "Op": 1,
+                            "EntryCount": 64,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_0",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 0.2,
+                        "MaxValue": 0.4,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.2, 0.4],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_3",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 1.3,
+                        "MaxValue": 2,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1.3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_0",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 500,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": 0,
+                            "Z": 0
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 500,
+                            "Z": 20
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, 0, 0, 250, 500, 20],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_3",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 500,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": 0,
+                            "Z": 0
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 500,
+                            "Z": 50
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, 0, 0, 250, 500, 50],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_0",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Sparkle2"
+                    },
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_0.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_3",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Glitter"
+                    },
+                    "screenAlignment": "EParticleScreenAlignment::PSA_Velocity",
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleRequired_3.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_0",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": 12,
+                        "MaxValue": 32,
+                        "MinValueVec": {
+                            "X": 12,
+                            "Y": 12,
+                            "Z": 12
+                        },
+                        "MaxValueVec": {
+                            "X": 32,
+                            "Y": 32,
+                            "Z": 32
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [12, 12, 12, 32, 32, 32],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_3",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": -100,
+                        "MaxValue": 60,
+                        "MinValueVec": {
+                            "X": 20,
+                            "Y": -100,
+                            "Z": 20
+                        },
+                        "MaxValueVec": {
+                            "X": 60,
+                            "Y": -300,
+                            "Z": 60
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [20, -100, 20, 60, -300, 60],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_0",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.95547414,
+                        "MaxValue": 6.157645,
+                        "MinValueVec": {
+                            "X": 0.95547414,
+                            "Y": 0.95547414,
+                            "Z": 0.95547414
+                        },
+                        "MaxValueVec": {
+                            "X": 6.157645,
+                            "Y": 6.157645,
+                            "Z": 6.157645
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 0.9831443,
+                            "TimeBias": -0.024700645,
+                            "Values": [0.95547414, 0.95547414, 0.95547414, 6.157645, 6.157645, 6.157645],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_4",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.028738258,
+                        "MaxValue": 1,
+                        "MinValueVec": {
+                            "X": 1,
+                            "Y": 0.028738258,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 1,
+                            "Y": 0.99182767,
+                            "Z": 1
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 6.9771028,
+                            "TimeBias": 1.3969839e-9,
+                            "Values": [
+                                1, 0.028738258, 1, 1, 0.3540122, 1, 1, 0.59734434, 1, 1, 0.7703619, 1, 1, 0.88469183, 1,
+                                1, 0.95196146, 1, 1, 0.9837976, 1, 1, 0.99182767, 1
+                            ],
+                            "Op": 1,
+                            "EntryCount": 8,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_0",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 20,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_1",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_1.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_2",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 25,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_2.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_3",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 50,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_7",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 5,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_7.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_8",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleModuleSpawn_8.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleVelocity",
+                "name": "ParticleModuleVelocity_2",
+                "properties": {
+                    "StartVelocity": {
+                        "MinValue": -200,
+                        "MinValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -200
+                        },
+                        "MaxValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -80
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, -200, 0, 0, -80],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartVelocityRadial": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_0",
+                "properties": {
+                    "emitterName": "Burst",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_0.ParticleLODLevel_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_0.ParticleLODLevel_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_0.ParticleLODLevel_3"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_3",
+                "properties": {
+                    "emitterName": "Fall",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_3.ParticleLODLevel_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_3.ParticleLODLevel_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_3.ParticleLODLevel_4"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSystem",
+                "name": "P_PBW_W_Sparkle_Floor",
+                "properties": {
+                    "lodDistances": [0, 900, 2500],
+                    "bounds": {
+                        "Min": {
+                            "X": -250,
+                            "Y": -50,
+                            "Z": -400
+                        },
+                        "Max": {
+                            "X": 250,
+                            "Y": 50,
+                            "Z": 400
+                        },
+                        "IsValid": 1
+                    },
+                    "useFixedBounds": true,
+                    "emitters": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_Floor:ParticleSpriteEmitter_3"
+                        }
+                    ]
+                }
+            }
+        ],
+        "ramp": [
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_0",
+                "properties": {
+                    "peakActiveParticles": 23,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_0"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_1",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_53"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_0"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRotation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_0"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_8"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_2",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 26,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_2"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_3",
+                "properties": {
+                    "peakActiveParticles": 53,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_3"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_4",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_3"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLifetime_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSize_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleLocation_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleVelocity_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSizeMultiplyLife_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColor_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleColorScaleOverLife_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleCameraOffset_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleParameterDynamic_1"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_54"
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleColor",
+                "name": "ParticleModuleColor_1",
+                "properties": {
+                    "StartColor": {
+                        "MinValue": 1,
+                        "MaxValue": 3,
+                        "MinValueVec": {
+                            "X": 3,
+                            "Y": 2,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 3,
+                            "Y": 3,
+                            "Z": 2
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [3, 2, 1, 3, 3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartAlpha": {
+                        "MinValue": 0.1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.1, 1],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorOverLife",
+                "name": "ParticleModuleColorOverLife_0",
+                "properties": {
+                    "ColorOverLife": {
+                        "MinValue": 108.38385,
+                        "MaxValue": 450.0141,
+                        "MinValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "MaxValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": 0.25914195,
+                            "Values": [450.0141, 209.30348, 108.38385],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaOverLife": {
+                        "MaxValue": 0.023066323,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": -0.005407987,
+                            "Values": [0.023066323],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorScaleOverLife",
+                "name": "ParticleModuleColorScaleOverLife_0",
+                "properties": {
+                    "ColorScaleOverLife": {
+                        "MinValue": 4.4418125,
+                        "MaxValue": 25.593842,
+                        "MinValueVec": {
+                            "X": 4.605685,
+                            "Y": 4.4418125,
+                            "Z": 11.6284
+                        },
+                        "MaxValueVec": {
+                            "X": 25.593842,
+                            "Y": 18.501827,
+                            "Z": 11.6284
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 3.4736648,
+                            "TimeBias": 0.0016505183,
+                            "Values": [25.593842, 18.501827, 11.6284, 4.605685, 4.4418125, 11.6284],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaScaleOverLife": {
+                        "MaxValue": 1.7733823,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 62.461536,
+                            "TimeBias": -0.010029711,
+                            "Values": [
+                                0, 0.12955682, 0.4531961, 0.8749798, 1.2989697, 1.6292276, 1.7712241, 1.7500546,
+                                1.722884, 1.694324, 1.6644433, 1.6333106, 1.600995, 1.5675657, 1.5330914, 1.4976412,
+                                1.461284, 1.4240887, 1.3861246, 1.3474602, 1.3081647, 1.2683071, 1.2279563, 1.1871811,
+                                1.1460508, 1.104634, 1.0630002, 1.0212178, 0.97935593, 0.9374836, 0.89566994,
+                                0.85398364, 0.81249374, 0.7712692, 0.73037905, 0.68989253, 0.64987785, 0.6104045,
+                                0.5715415, 0.53335774, 0.4959219, 0.45930305, 0.42357054, 0.38879317, 0.35503945,
+                                0.32237872, 0.29088, 0.2606123, 0.23164424, 0.20404509, 0.17788363, 0.15322886,
+                                0.13014981, 0.10871529, 0.08899493, 0.07105659, 0.054969873, 0.040803943, 0.028627463,
+                                0.01850916, 0.010518394, 0.0047237216, 0.0011947908, 0
+                            ],
+                            "Op": 1,
+                            "EntryCount": 64,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_0",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 0.2,
+                        "MaxValue": 0.4,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.2, 0.4],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_3",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 1.3,
+                        "MaxValue": 2,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1.3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_0",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 540,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": -150,
+                            "Z": 350
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 540,
+                            "Z": 350
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, -150, 350, 250, 540, 350],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocation",
+                "name": "ParticleModuleLocation_3",
+                "properties": {
+                    "StartLocation": {
+                        "MinValue": -250,
+                        "MaxValue": 540,
+                        "MinValueVec": {
+                            "X": -250,
+                            "Y": -150,
+                            "Z": 350
+                        },
+                        "MaxValueVec": {
+                            "X": 250,
+                            "Y": 540,
+                            "Z": 350
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [-250, -150, 350, 250, 540, 350],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_0",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Sparkle2"
+                    },
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_0.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_3",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Glitter"
+                    },
+                    "screenAlignment": "EParticleScreenAlignment::PSA_Velocity",
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleRequired_3.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_0",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": 12,
+                        "MaxValue": 32,
+                        "MinValueVec": {
+                            "X": 12,
+                            "Y": 12,
+                            "Z": 12
+                        },
+                        "MaxValueVec": {
+                            "X": 32,
+                            "Y": 32,
+                            "Z": 32
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [12, 12, 12, 32, 32, 32],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_3",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": -100,
+                        "MaxValue": 60,
+                        "MinValueVec": {
+                            "X": 20,
+                            "Y": -100,
+                            "Z": 20
+                        },
+                        "MaxValueVec": {
+                            "X": 60,
+                            "Y": -300,
+                            "Z": 60
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [20, -100, 20, 60, -300, 60],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_0",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.95547414,
+                        "MaxValue": 6.157645,
+                        "MinValueVec": {
+                            "X": 0.95547414,
+                            "Y": 0.95547414,
+                            "Z": 0.95547414
+                        },
+                        "MaxValueVec": {
+                            "X": 6.157645,
+                            "Y": 6.157645,
+                            "Z": 6.157645
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 0.9831443,
+                            "TimeBias": -0.024700645,
+                            "Values": [0.95547414, 0.95547414, 0.95547414, 6.157645, 6.157645, 6.157645],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_4",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.028738258,
+                        "MaxValue": 1,
+                        "MinValueVec": {
+                            "X": 1,
+                            "Y": 0.028738258,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 1,
+                            "Y": 0.99182767,
+                            "Z": 1
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 6.9771028,
+                            "TimeBias": 1.3969839e-9,
+                            "Values": [
+                                1, 0.028738258, 1, 1, 0.3540122, 1, 1, 0.59734434, 1, 1, 0.7703619, 1, 1, 0.88469183, 1,
+                                1, 0.95196146, 1, 1, 0.9837976, 1, 1, 0.99182767, 1
+                            ],
+                            "Op": 1,
+                            "EntryCount": 8,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_0",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 20,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_2",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 25,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_3",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 50,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_53",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_54",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_8",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleModuleSpawn_8.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleVelocity",
+                "name": "ParticleModuleVelocity_2",
+                "properties": {
+                    "StartVelocity": {
+                        "MinValue": -200,
+                        "MinValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -200
+                        },
+                        "MaxValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -80
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, -200, 0, 0, -80],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartVelocityRadial": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "bInWorldSpace": true,
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_0",
+                "properties": {
+                    "emitterName": "Burst",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_0.ParticleLODLevel_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_0.ParticleLODLevel_1"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_0.ParticleLODLevel_3"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_3",
+                "properties": {
+                    "emitterName": "Fall",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_3.ParticleLODLevel_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_3.ParticleLODLevel_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_3.ParticleLODLevel_4"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSystem",
+                "name": "P_PBW_W_Sparkle_StairW",
+                "properties": {
+                    "lodDistances": [0, 900, 2600],
+                    "bounds": {
+                        "Min": {
+                            "X": -250,
+                            "Y": -50,
+                            "Z": -400
+                        },
+                        "Max": {
+                            "X": 250,
+                            "Y": 50,
+                            "Z": 400
+                        },
+                        "IsValid": 1
+                    },
+                    "useFixedBounds": true,
+                    "emitters": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_0"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_StairW:ParticleSpriteEmitter_3"
+                        }
+                    ]
+                }
+            }
+        ],
+        "cone": [
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_24",
+                "properties": {
+                    "peakActiveParticles": 23,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_10"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_26"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_25",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_10"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_27"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_26",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_10"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_4"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_28"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_27",
+                "properties": {
+                    "peakActiveParticles": 53,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_11"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_29"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_28",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 26,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_11"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_30"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_29",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_11"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_31"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_30",
+                "properties": {
+                    "peakActiveParticles": 53,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_12"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_32"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_31",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 26,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_12"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_33"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_32",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_12"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_12"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleVelocity_6"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColor_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorScaleOverLife_3"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_8"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_11"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_34"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_21",
+                "properties": {
+                    "peakActiveParticles": 23,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_9"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_23"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_22",
+                "properties": {
+                    "level": 1,
+                    "peakActiveParticles": 11,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_9"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_24"
+                    }
+                }
+            },
+            {
+                "type": "ParticleLODLevel",
+                "name": "ParticleLODLevel_23",
+                "properties": {
+                    "level": 2,
+                    "peakActiveParticles": 1,
+                    "required": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_9"
+                    },
+                    "modules": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLifetime_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSize_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleColorOverLife_7"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleParameterDynamic_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRotation_2"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleCameraOffset_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSizeMultiplyLife_5"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleLocationPrimitiveTriangle_10"
+                        }
+                    ],
+                    "spawn": {
+                        "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_25"
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleColor",
+                "name": "ParticleModuleColor_2",
+                "properties": {
+                    "StartColor": {
+                        "MinValue": 1,
+                        "MaxValue": 3,
+                        "MinValueVec": {
+                            "X": 3,
+                            "Y": 2,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 3,
+                            "Y": 3,
+                            "Z": 2
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [3, 2, 1, 3, 3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartAlpha": {
+                        "MinValue": 0.1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.1, 1],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColor",
+                "name": "ParticleModuleColor_3",
+                "properties": {
+                    "StartColor": {
+                        "MinValue": 1,
+                        "MaxValue": 3,
+                        "MinValueVec": {
+                            "X": 3,
+                            "Y": 2,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 3,
+                            "Y": 3,
+                            "Z": 2
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [3, 2, 1, 3, 3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartAlpha": {
+                        "MinValue": 0.1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.1, 1],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorOverLife",
+                "name": "ParticleModuleColorOverLife_7",
+                "properties": {
+                    "ColorOverLife": {
+                        "MinValue": 108.38385,
+                        "MaxValue": 450.0141,
+                        "MinValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "MaxValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": 0.25914195,
+                            "Values": [450.0141, 209.30348, 108.38385],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaOverLife": {
+                        "MaxValue": 0.023066323,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": -0.005407987,
+                            "Values": [0.023066323],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorOverLife",
+                "name": "ParticleModuleColorOverLife_8",
+                "properties": {
+                    "ColorOverLife": {
+                        "MinValue": 108.38385,
+                        "MaxValue": 450.0141,
+                        "MinValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "MaxValueVec": {
+                            "X": 450.0141,
+                            "Y": 209.30348,
+                            "Z": 108.38385
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": 0.25914195,
+                            "Values": [450.0141, 209.30348, 108.38385],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaOverLife": {
+                        "MaxValue": 0.023066323,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeBias": -0.005407987,
+                            "Values": [0.023066323],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorScaleOverLife",
+                "name": "ParticleModuleColorScaleOverLife_2",
+                "properties": {
+                    "ColorScaleOverLife": {
+                        "MinValue": 4.4418125,
+                        "MaxValue": 25.593842,
+                        "MinValueVec": {
+                            "X": 4.605685,
+                            "Y": 4.4418125,
+                            "Z": 11.6284
+                        },
+                        "MaxValueVec": {
+                            "X": 25.593842,
+                            "Y": 18.501827,
+                            "Z": 11.6284
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 3.4736648,
+                            "TimeBias": 0.0016505183,
+                            "Values": [25.593842, 18.501827, 11.6284, 4.605685, 4.4418125, 11.6284],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaScaleOverLife": {
+                        "MaxValue": 1.7733823,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 62.461536,
+                            "TimeBias": -0.010029711,
+                            "Values": [
+                                0, 0.12955682, 0.4531961, 0.8749798, 1.2989697, 1.6292276, 1.7712241, 1.7500546,
+                                1.722884, 1.694324, 1.6644433, 1.6333106, 1.600995, 1.5675657, 1.5330914, 1.4976412,
+                                1.461284, 1.4240887, 1.3861246, 1.3474602, 1.3081647, 1.2683071, 1.2279563, 1.1871811,
+                                1.1460508, 1.104634, 1.0630002, 1.0212178, 0.97935593, 0.9374836, 0.89566994,
+                                0.85398364, 0.81249374, 0.7712692, 0.73037905, 0.68989253, 0.64987785, 0.6104045,
+                                0.5715415, 0.53335774, 0.4959219, 0.45930305, 0.42357054, 0.38879317, 0.35503945,
+                                0.32237872, 0.29088, 0.2606123, 0.23164424, 0.20404509, 0.17788363, 0.15322886,
+                                0.13014981, 0.10871529, 0.08899493, 0.07105659, 0.054969873, 0.040803943, 0.028627463,
+                                0.01850916, 0.010518394, 0.0047237216, 0.0011947908, 0
+                            ],
+                            "Op": 1,
+                            "EntryCount": 64,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleColorScaleOverLife",
+                "name": "ParticleModuleColorScaleOverLife_3",
+                "properties": {
+                    "ColorScaleOverLife": {
+                        "MinValue": 4.4418125,
+                        "MaxValue": 25.593842,
+                        "MinValueVec": {
+                            "X": 4.605685,
+                            "Y": 4.4418125,
+                            "Z": 11.6284
+                        },
+                        "MaxValueVec": {
+                            "X": 25.593842,
+                            "Y": 18.501827,
+                            "Z": 11.6284
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 3.4736648,
+                            "TimeBias": 0.0016505183,
+                            "Values": [25.593842, 18.501827, 11.6284, 4.605685, 4.4418125, 11.6284],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "AlphaScaleOverLife": {
+                        "MaxValue": 1.7733823,
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 62.461536,
+                            "TimeBias": -0.010029711,
+                            "Values": [
+                                0, 0.12955682, 0.4531961, 0.8749798, 1.2989697, 1.6292276, 1.7712241, 1.7500546,
+                                1.722884, 1.694324, 1.6644433, 1.6333106, 1.600995, 1.5675657, 1.5330914, 1.4976412,
+                                1.461284, 1.4240887, 1.3861246, 1.3474602, 1.3081647, 1.2683071, 1.2279563, 1.1871811,
+                                1.1460508, 1.104634, 1.0630002, 1.0212178, 0.97935593, 0.9374836, 0.89566994,
+                                0.85398364, 0.81249374, 0.7712692, 0.73037905, 0.68989253, 0.64987785, 0.6104045,
+                                0.5715415, 0.53335774, 0.4959219, 0.45930305, 0.42357054, 0.38879317, 0.35503945,
+                                0.32237872, 0.29088, 0.2606123, 0.23164424, 0.20404509, 0.17788363, 0.15322886,
+                                0.13014981, 0.10871529, 0.08899493, 0.07105659, 0.054969873, 0.040803943, 0.028627463,
+                                0.01850916, 0.010518394, 0.0047237216, 0.0011947908, 0
+                            ],
+                            "Op": 1,
+                            "EntryCount": 64,
+                            "EntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_10",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 0.2,
+                        "MaxValue": 0.4,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.2, 0.4],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_11",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 1.3,
+                        "MaxValue": 2,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1.3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_12",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 1.3,
+                        "MaxValue": 2,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1.3, 2],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLifetime",
+                "name": "ParticleModuleLifetime_9",
+                "properties": {
+                    "Lifetime": {
+                        "MinValue": 0.2,
+                        "MaxValue": 0.4,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0.2, 0.4],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 2,
+                            "SubEntryStride": 1
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocationPrimitiveTriangle",
+                "name": "ParticleModuleLocationPrimitiveTriangle_10",
+                "properties": {
+                    "StartOffset": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, 0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "Height": {
+                        "MinValue": 400,
+                        "MaxValue": 400,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [400],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "Angle": {
+                        "MinValue": 90,
+                        "MaxValue": 90,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [90],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "Thickness": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "b3DDrawMode": true,
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleLocationPrimitiveTriangle",
+                "name": "ParticleModuleLocationPrimitiveTriangle_11",
+                "properties": {
+                    "StartOffset": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, 0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 3
+                        }
+                    },
+                    "Height": {
+                        "MinValue": 400,
+                        "MaxValue": 400,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [400],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "Angle": {
+                        "MinValue": 90,
+                        "MaxValue": 90,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [90],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "Thickness": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "b3DDrawMode": true,
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_10",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Sparkle2"
+                    },
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_10.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_11",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Glitter"
+                    },
+                    "screenAlignment": "EParticleScreenAlignment::PSA_Velocity",
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_11.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_12",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Glitter"
+                    },
+                    "screenAlignment": "EParticleScreenAlignment::PSA_Velocity",
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_12.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleRequired",
+                "name": "ParticleModuleRequired_9",
+                "properties": {
+                    "material": {
+                        "assetName": "M_Wall_Sparkle2"
+                    },
+                    "localSpace": true,
+                    "emitterLoops": 1,
+                    "spawnRate": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleRequired_9.RequiredDistributionSpawnRate"
+                        }
+                    }
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_10",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": 12,
+                        "MaxValue": 32,
+                        "MinValueVec": {
+                            "X": 12,
+                            "Y": 12,
+                            "Z": 12
+                        },
+                        "MaxValueVec": {
+                            "X": 32,
+                            "Y": 32,
+                            "Z": 32
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [12, 12, 12, 32, 32, 32],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_11",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": -100,
+                        "MaxValue": 60,
+                        "MinValueVec": {
+                            "X": 20,
+                            "Y": -100,
+                            "Z": 20
+                        },
+                        "MaxValueVec": {
+                            "X": 60,
+                            "Y": -300,
+                            "Z": 60
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [20, -100, 20, 60, -300, 60],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_12",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": -100,
+                        "MaxValue": 60,
+                        "MinValueVec": {
+                            "X": 20,
+                            "Y": -100,
+                            "Z": 20
+                        },
+                        "MaxValueVec": {
+                            "X": 60,
+                            "Y": -300,
+                            "Z": 60
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [20, -100, 20, 60, -300, 60],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSize",
+                "name": "ParticleModuleSize_9",
+                "properties": {
+                    "StartSize": {
+                        "MinValue": 12,
+                        "MaxValue": 32,
+                        "MinValueVec": {
+                            "X": 12,
+                            "Y": 12,
+                            "Z": 12
+                        },
+                        "MaxValueVec": {
+                            "X": 32,
+                            "Y": 32,
+                            "Z": 32
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [12, 12, 12, 32, 32, 32],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_5",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.95547414,
+                        "MaxValue": 6.157645,
+                        "MinValueVec": {
+                            "X": 0.95547414,
+                            "Y": 0.95547414,
+                            "Z": 0.95547414
+                        },
+                        "MaxValueVec": {
+                            "X": 6.157645,
+                            "Y": 6.157645,
+                            "Z": 6.157645
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 0.9831443,
+                            "TimeBias": -0.024700645,
+                            "Values": [0.95547414, 0.95547414, 0.95547414, 6.157645, 6.157645, 6.157645],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_6",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.95547414,
+                        "MaxValue": 6.157645,
+                        "MinValueVec": {
+                            "X": 0.95547414,
+                            "Y": 0.95547414,
+                            "Z": 0.95547414
+                        },
+                        "MaxValueVec": {
+                            "X": 6.157645,
+                            "Y": 6.157645,
+                            "Z": 6.157645
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 0.9831443,
+                            "TimeBias": -0.024700645,
+                            "Values": [0.95547414, 0.95547414, 0.95547414, 6.157645, 6.157645, 6.157645],
+                            "Op": 1,
+                            "EntryCount": 2,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_7",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.028738258,
+                        "MaxValue": 1,
+                        "MinValueVec": {
+                            "X": 1,
+                            "Y": 0.028738258,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 1,
+                            "Y": 0.99182767,
+                            "Z": 1
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 6.9771028,
+                            "TimeBias": 1.3969839e-9,
+                            "Values": [
+                                1, 0.028738258, 1, 1, 0.3540122, 1, 1, 0.59734434, 1, 1, 0.7703619, 1, 1, 0.88469183, 1,
+                                1, 0.95196146, 1, 1, 0.9837976, 1, 1, 0.99182767, 1
+                            ],
+                            "Op": 1,
+                            "EntryCount": 8,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSizeMultiplyLife",
+                "name": "ParticleModuleSizeMultiplyLife_8",
+                "properties": {
+                    "LifeMultiplier": {
+                        "MinValue": 0.028738258,
+                        "MaxValue": 1,
+                        "MinValueVec": {
+                            "X": 1,
+                            "Y": 0.028738258,
+                            "Z": 1
+                        },
+                        "MaxValueVec": {
+                            "X": 1,
+                            "Y": 0.99182767,
+                            "Z": 1
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "TimeScale": 6.9771028,
+                            "TimeBias": 1.3969839e-9,
+                            "Values": [
+                                1, 0.028738258, 1, 1, 0.3540122, 1, 1, 0.59734434, 1, 1, 0.7703619, 1, 1, 0.88469183, 1,
+                                1, 0.95196146, 1, 1, 0.9837976, 1, 1, 0.99182767, 1
+                            ],
+                            "Op": 1,
+                            "EntryCount": 8,
+                            "EntryStride": 3
+                        }
+                    },
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_23",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 20,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_24",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_24.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_25",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_25.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_26",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 20,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_27",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_27.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_28",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 0,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_28.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_29",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 50,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_30",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 25,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_30.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_31",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_31.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_32",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 50,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "MinValue": 1,
+                        "MaxValue": 1,
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [1],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "lodValidity": 1
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_33",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 25,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_33.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 2
+                }
+            },
+            {
+                "type": "ParticleModuleSpawn",
+                "name": "ParticleModuleSpawn_34",
+                "properties": {
+                    "rate": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "burstList": [
+                        {
+                            "Count": 10,
+                            "CountLow": -1,
+                            "Time": 0
+                        }
+                    ],
+                    "burstScale": {
+                        "Distribution": {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleModuleSpawn_34.BurstScaleDistribution"
+                        }
+                    },
+                    "lodValidity": 4
+                }
+            },
+            {
+                "type": "ParticleModuleVelocity",
+                "name": "ParticleModuleVelocity_5",
+                "properties": {
+                    "StartVelocity": {
+                        "MinValue": -200,
+                        "MinValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -200
+                        },
+                        "MaxValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -80
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, -200, 0, 0, -80],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartVelocityRadial": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "bInWorldSpace": true,
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleModuleVelocity",
+                "name": "ParticleModuleVelocity_6",
+                "properties": {
+                    "StartVelocity": {
+                        "MinValue": -200,
+                        "MinValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -200
+                        },
+                        "MaxValueVec": {
+                            "X": 0,
+                            "Y": 0,
+                            "Z": -80
+                        },
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0, 0, -200, 0, 0, -80],
+                            "Op": 2,
+                            "EntryCount": 1,
+                            "EntryStride": 6,
+                            "SubEntryStride": 3
+                        }
+                    },
+                    "StartVelocityRadial": {
+                        "Distribution": null,
+                        "Table": {
+                            "Values": [0],
+                            "Op": 1,
+                            "EntryCount": 1,
+                            "EntryStride": 1
+                        }
+                    },
+                    "bInWorldSpace": true,
+                    "LODValidity": 7
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_10",
+                "properties": {
+                    "emitterName": "Burst_R",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_10.ParticleLODLevel_24"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_10.ParticleLODLevel_25"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_10.ParticleLODLevel_26"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_11",
+                "properties": {
+                    "emitterName": "Fall_L",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_11.ParticleLODLevel_27"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_11.ParticleLODLevel_28"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_11.ParticleLODLevel_29"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_12",
+                "properties": {
+                    "emitterName": "Fall_R",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_12.ParticleLODLevel_30"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_12.ParticleLODLevel_31"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_12.ParticleLODLevel_32"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSpriteEmitter",
+                "name": "ParticleSpriteEmitter_9",
+                "properties": {
+                    "emitterName": "Burst_L",
+                    "lodLevels": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_9.ParticleLODLevel_21"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_9.ParticleLODLevel_22"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_9.ParticleLODLevel_23"
+                        }
+                    ],
+                    "detailModeBitmask": 14,
+                    "legacySpawning": true
+                }
+            },
+            {
+                "type": "ParticleSystem",
+                "name": "P_PBW_W_Sparkle_RoofO",
+                "properties": {
+                    "lodDistances": [0, 1000, 2900],
+                    "bounds": {
+                        "Min": {
+                            "X": -250,
+                            "Y": -50,
+                            "Z": -400
+                        },
+                        "Max": {
+                            "X": 250,
+                            "Y": 50,
+                            "Z": 400
+                        },
+                        "IsValid": 1
+                    },
+                    "useFixedBounds": true,
+                    "emitters": [
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_9"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_10"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_11"
+                        },
+                        {
+                            "assetName": "P_PBW_W_Sparkle_RoofO:ParticleSpriteEmitter_12"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "materials": {
+        "M_Wall_Sparkle2": {
+            "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+            "ShadingModel": "EMaterialShadingModel::MSM_Unlit",
+            "ShadingModels": {
+                "ShadingModelField": 1
+            },
+            "TwoSided": true,
+            "bUsedWithParticleSprites": true,
+            "bUsedWithNanite": true,
+            "PixelDepthOffsetMode": "EPixelDepthOffsetMode::PDOM_Legacy",
+            "StateId": "791D4A67-ACC79A9C-E80DAA90-9F7709C6",
+            "TextureStreamingData": [
+                {
+                    "SamplingScale": 2,
+                    "UVChannelIndex": 0,
+                    "TextureName": "T_Tornado_Tile"
+                },
+                {
+                    "SamplingScale": 1,
+                    "UVChannelIndex": 0,
+                    "TextureName": "T_Wall_Sparkle2"
+                }
+            ],
+            "ReferencedDefaultTextures": [
+                {
+                    "assetName": "T_Tornado_Tile"
+                },
+                {
+                    "assetName": "T_Wall_Sparkle2"
+                }
+            ],
+            "bIncludedInBaseGame": true
+        },
+        "M_Wall_Glitter": {
+            "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+            "ShadingModel": "EMaterialShadingModel::MSM_Unlit",
+            "ShadingModels": {
+                "ShadingModelField": 1
+            },
+            "bEnableResponsiveAA": true,
+            "TwoSided": true,
+            "bUsedWithParticleSprites": true,
+            "bUsedWithNanite": true,
+            "PixelDepthOffsetMode": "EPixelDepthOffsetMode::PDOM_Legacy",
+            "StateId": "6D572BF8-A02E4B6B-2C99798B-EF22D915",
+            "TextureStreamingData": [
+                {
+                    "SamplingScale": 1,
+                    "UVChannelIndex": 0,
+                    "TextureName": "T_Tornado_Tile"
+                },
+                {
+                    "SamplingScale": 1,
+                    "UVChannelIndex": 0,
+                    "TextureName": "T_Wall_Glitter"
+                }
+            ],
+            "ReferencedDefaultTextures": [
+                {
+                    "assetName": "T_Wall_Glitter"
+                },
+                {
+                    "assetName": "T_Tornado_Tile"
+                }
+            ],
+            "bIncludedInBaseGame": true
+        }
+    },
+    "exportLimitations": "ParticleSystem assets returned exportType None; material exports returned success but no material files in AssetsFolder. Texture exports were created. Material expression graphs are not present in the returned material property snapshots; these exports are evidence only, not runtime reproductions.",
+    "assignments": {
+        "wall": {
+            "actorProperties": "PBWA_W1_Solid.properties.json",
+            "effect": "P_PBW_W_Sparkle_Solid"
+        },
+        "floor": {
+            "actorProperties": "PBWA_W1_Floor.properties.json",
+            "effect": "P_PBW_W_Sparkle_Floor"
+        },
+        "ramp": {
+            "actorProperties": "PBWA_W1_StairW.properties.json",
+            "effect": "P_PBW_W_Sparkle_StairW"
+        },
+        "cone": {
+            "actorProperties": "PBWA_W1_RoofC.properties.json",
+            "effect": "P_PBW_W_Sparkle_RoofO"
+        }
+    },
+    "textures": {
+        "T_Wall_Sparkle2": {
+            "objectPath": "/Game/Effects/Fort_Effects/Textures/T_Wall_Sparkle2.T_Wall_Sparkle2",
+            "dimensions": [256, 256],
+            "lodGroup": "TextureGroup::TEXTUREGROUP_Effects"
+        },
+        "T_Wall_Glitter": {
+            "objectPath": "/Game/Effects/Fort_Effects/Textures/T_Wall_Glitter.T_Wall_Glitter",
+            "dimensions": [512, 1024],
+            "lodGroup": "TextureGroup::TEXTUREGROUP_Effects"
+        },
+        "T_Tornado_Tile": {
+            "objectPath": "/Game/Global/Textures/Default/Tileable_Patterns/T_Tornado_Tile.T_Tornado_Tile",
+            "dimensions": [1024, 1024],
+            "lodGroup": "TextureGroup::TEXTUREGROUP_Effects"
+        }
+    }
+}

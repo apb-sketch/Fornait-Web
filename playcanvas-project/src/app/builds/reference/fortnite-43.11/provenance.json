@@ -58,6 +58,78 @@
             },
             "matchesRecorded4310EntrySha256": true,
             "content": "complete CUE4Parse package properties"
+        },
+        {
+            "file": "build-sparkle-source.json",
+            "bytes": 188385,
+            "sha256": "669a0ef8d467af4905e256b22d46d70b42648bb32dad97ac6911439a2bae5b41",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "parameters": [
+                "Four original construction ParticleSystem assignments and their emitter/LOD/module properties.",
+                "Original particle materials are Unlit, two-sided, translucent, and marked for particle sprites. Material expression graphs are unavailable from the MCP snapshot.",
+                "Textures have been exported as local PNG derivatives; this manifest hashes those exports, not the original .uasset packages."
+            ]
+        },
+        {
+            "file": "local-fortnite-43.11/T_Wall_Sparkle2.png",
+            "bytes": 6027,
+            "sha256": "64fe316261e2b9c3d5ffdef4ed49973ee38fc331a31c3ac0321a3e970f9b960c",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/Effects/Fort_Effects/Textures/T_Wall_Sparkle2.T_Wall_Sparkle2",
+                "archivePath": "FortniteGame/Content/Effects/Fort_Effects/Textures/T_Wall_Sparkle2.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "dimensions": [256, 256],
+                "lodGroup": "TextureGroup::TEXTUREGROUP_Effects",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Source-only. Material graphs are not exposed and the particle system export produced no runtime asset."
+        },
+        {
+            "file": "local-fortnite-43.11/T_Wall_Glitter.png",
+            "bytes": 58956,
+            "sha256": "a7e8194785a3d8f35d57c8169b7cee31552376a758597cffb73b18a1e23c49f3",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/Effects/Fort_Effects/Textures/T_Wall_Glitter.T_Wall_Glitter",
+                "archivePath": "FortniteGame/Content/Effects/Fort_Effects/Textures/T_Wall_Glitter.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "dimensions": [512, 1024],
+                "lodGroup": "TextureGroup::TEXTUREGROUP_Effects",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Source-only. Material graphs are not exposed and the particle system export produced no runtime asset."
+        },
+        {
+            "file": "local-fortnite-43.11/T_Tornado_Tile.png",
+            "bytes": 234556,
+            "sha256": "23f9f818fe12267c14448c7a2953692f5cda1d1008448017c18c44f340e56f56",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/Global/Textures/Default/Tileable_Patterns/T_Tornado_Tile.T_Tornado_Tile",
+                "archivePath": "FortniteGame/Content/Global/Textures/Default/Tileable_Patterns/T_Tornado_Tile.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "dimensions": [1024, 1024],
+                "lodGroup": "TextureGroup::TEXTUREGROUP_Effects",
+                "exportTarget": "FortnitePorting AssetsFolder",
+                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+            },
+            "runtime": "Source-only. Material graphs are not exposed and the particle system export produced no runtime asset."
+        },
+        {
+            "file": ".gitignore",
+            "bytes": 24,
+            "sha256": "ccc3fcd99f3eb3700743a2cfbbe564662807045d65c3cd1dae6397a8a3f0c45f",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Keeps local FortnitePorting texture derivatives out of GitHub; the reported project permission is localhost only."
+            ]
         }
     ],
     "childManifests": []
