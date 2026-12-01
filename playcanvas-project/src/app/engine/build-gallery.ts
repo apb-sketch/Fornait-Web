@@ -209,6 +209,7 @@ function createGuide(app: AppBase, camera: Entity, isPlayerMode: () => boolean, 
         manualEditWoodPreview.ordinaryMaterialShaderOutput;
     let time = 0;
     const update = (dt: number) => {
+        guide.hidden = isPlayerMode();
         const nearGallery = camera.getPosition().x >= detailsMinCameraX;
         controls.hidden = equipmentHint.hidden = !isPlayerMode();
         const mode = equipment.current();
