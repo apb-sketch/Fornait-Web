@@ -4,13 +4,14 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 10253,
-            "sha256": "6fb9da9e95560bf61977765eed34c227dfbbde8baff9433f99f7b54874039e44",
+            "bytes": 10554,
+            "sha256": "398ccc1d0fbddd5246ba3d1cd54682a6e7fbe858b0eed2b03ad7aa0a3880b769",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
                 "MOVE_SPEED",
-                "MOUSE_SENSITIVITY",
+                "DEFAULT_MOUSE_AXIS_SENSITIVITY",
+                "DEFAULT_SETTINGS_SENSITIVITY",
                 "PLAYER_CAMERA_DISTANCE",
                 "PlayerCameraProfile",
                 "Camera profile follows selected equipment: Creative for build/unequipped state, Melee for the source generic pickaxe.",
@@ -18,14 +19,14 @@
                 "pointer lock",
                 "pitch clamps",
                 "Shared movement key bindings in mechanics/keys/defaults.ts.",
-                "Mouse sensitivity is adjustable as a percentage of the previous viewer gain in both camera modes.",
+                "DefaultInput.ini 43.11 sets MouseX and MouseY axis sensitivity to 0.07; the project default slider value 50 maps to this baseline. The mapping from browser pointer counts to Fortnite native controller turn scale and per-user sensitivity settings remains unverified.",
                 "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane.",
                 "Camera target starts at the source pawn root: 75 cm above the feet-origin local player entity, derived from the Windows 43.11 capsule and mesh transforms.",
                 "Creative and Melee view-target offsets interpolate per axis with each source profile's ViewTargetSpaceViewOffsetInterpSpeed."
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
-                "MOUSE_SENSITIVITY": 0.15
+                "DEFAULT_MOUSE_AXIS_SENSITIVITY": 0.15
             },
             "currentViewerBehavior": "Reports resolved movement to the animation controller and exposes the current sprint energy to the player HUD.",
             "cameraReferenceValues": {
