@@ -134,6 +134,76 @@
             ]
         },
         {
+            "file": "reference/local-fortnite-43.11/BurbankBigRegular-Black.ttf",
+            "bytes": 219036,
+            "sha256": "d6b11b862a1e6542e34caa7043c3eda6a0a5c4458bed126b912c74f68dfd7231",
+            "status": "source_derived_local_resource",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankBigRegular-Black.ufont",
+                "container": "pakchunk0-WindowsClient.pak",
+                "sourceEntryBytes": 219060,
+                "sourceEntrySha256": "98451f27041ed7a08faeff06a3cf6eeb8530a5d9d179257cf582b35c752dcdbd",
+                "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
+            }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/burbanksmall-black.ttf",
+            "bytes": 157676,
+            "sha256": "59cd040fc47097ff9a2bdc21834fc03b64a8e7e08e64bd03adf509b8956dd3c0",
+            "status": "source_derived_local_resource",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/burbanksmall-black.ufont",
+                "container": "pakchunk0-WindowsClient.pak",
+                "sourceEntryBytes": 157700,
+                "sourceEntrySha256": "9dca852cc0264ec4922a8130e2e6fe521d42fd75db7ffd6a847574d14f0476c2",
+                "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
+            }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/health.png",
+            "bytes": 736,
+            "sha256": "a5dad452b154e40422e440e93c8078fa5228a350dc79dfd56d30fb508d9e8051",
+            "status": "source_derived_local_resource",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "sourceEntryBytes": 4624,
+                "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
+                "conversion": "The G channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+            }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/shield.png",
+            "bytes": 799,
+            "sha256": "2e8a17724d7f4e0eaada54486a22553afe9e8be7dbcba7dcf56509f367bcc892",
+            "status": "source_derived_local_resource",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "sourceEntryBytes": 4624,
+                "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
+                "conversion": "The R channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+            }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/sprint.png",
+            "bytes": 932,
+            "sha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
+            "status": "source_derived_local_resource",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.uasset",
+                "container": "pakchunk35-WindowsClient.utoc",
+                "sourceEntryBytes": 4632,
+                "sourceEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2",
+                "conversion": "The G channel is copied to alpha as recorded in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+            }
+        },
+        {
             "file": "reference/local-fortnite-43.11/reticle_dot.png",
             "bytes": 125,
             "sha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
