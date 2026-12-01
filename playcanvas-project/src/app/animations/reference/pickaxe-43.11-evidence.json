@@ -338,8 +338,8 @@
       },
       "runtimeManifest": {
         "path": "public/animations/character.json",
-        "bytes": 24487,
-        "sha256": "4f6c9dfc1acb197953fba3f37a03f7a3bd44217a780c5df673a136250565edc8",
+        "bytes": 25759,
+        "sha256": "0dd4639ea502a9b1c66896140e3ca69c4a92bca2a714aa6ff67e238954d8b726",
         "settings": [
           "GolfClub_Swing2",
           "swing-pickaxe-2",
@@ -352,9 +352,9 @@
         "result": "Passed: primary input from hold enters Swing1; a further input at 0.496 s (inside the source 0.5333 s Swing1 DecisionWindow) enters Swing2; a further input in Swing2 alternates to Swing1; with no further input the clip returns to hold. This exercises the local graph only, not the browser, character pose, or native Fortnite branch behavior."
       },
       "assetValidation": {
-        "manifestClipsResolved": 29,
-        "runtimeGlbsResolved": 3,
-        "result": "All 29 named clips in the local animation pack resolved to a matching animation name in their referenced GLBs, including the ignored local-only Swing2 derivative."
+        "manifestClipsResolved": 31,
+        "runtimeGlbsResolved": 5,
+        "result": "All 31 named clips in the local animation pack resolved by static GLB JSON inspection to a matching animation name in one of five referenced GLBs, including ignored local-only Swing2, End1 and End2 derivatives."
       }
     }
   },
@@ -560,6 +560,10 @@
       }
     ],
     "behavior": "Both recovery clips are integrated after their matching swing. Input can still chain Swing1/Swing2 only through the documented local adaptation using source decision-window spans; native branch semantics are unverified. These recovery transitions are local afterClip transitions; no claim that source montage branches or notify semantics are reproduced.",
-    "scope": "No collision/contact, damage, current-health initialization, trail, or hit effect is implemented."
+    "scope": "No collision/contact, damage, current-health initialization, trail, or hit effect is implemented.",
+    "layerSimulation": {
+      "result": "Passed: hold→Swing1→End1→hold and hold→Swing1→Swing2→End2→hold paths.",
+      "method": "In-memory createLayerGraph simulation using parsed public/animations/character.json and source segment durations."
+    }
   }
 }
