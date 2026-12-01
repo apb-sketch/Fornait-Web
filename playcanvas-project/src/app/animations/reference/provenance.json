@@ -76,8 +76,8 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 16041,
-            "sha256": "ff5d7f8277c6ad4ffcd968d8b9721db7b48f4d11d34234453d52a386af1b0701",
+            "bytes": 17386,
+            "sha256": "be07fa018ccd4ac5d032315d77c92e681029dee35112e4c26b8bde4924ba22c6",
             "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
@@ -85,7 +85,7 @@
             },
             "parameters": [
                 "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, swing SoundLibrary notify and samples.",
-                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; the source swing sound uses the six sample variants at its SoundLibrary notify with a reduced local graph. Remaining combo sections, impact behavior, and current-health initialization are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, and a building MaxHealth row."
+                "The held Golf Club visibility follows the source HideWeapon_C duration. One original swing is wired to captured left-click; the source swing sound uses the six sample variants at its SoundLibrary notify with a reduced local graph. Remaining combo sections, impact behavior, and current-health initialization are pending. 43.11 MCP queries record the linked Golf Club weapon stat row, targeting ranges, environmental damage, a building MaxHealth row, and fresh checks confirming no current Health initializer in the queried curve table or actor CDO."
             ],
             "runtimeFiles": [
                 {

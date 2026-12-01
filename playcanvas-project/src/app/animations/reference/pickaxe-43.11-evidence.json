@@ -212,6 +212,26 @@
         "tool": "fortnite_search_files",
         "query": "PlayerBuildingWood1; AthenaPlayerBuildingWood1; BuildingInitialHealth",
         "finding": "No matching files were returned for category-name searches and BuildingInitialHealth. The category/subcategory values are serialized on the actor CDOs, but the MCP file search does not resolve them to a current-health initialization row."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Athena/Balance/DataTables/AthenaAttributesBuildingSection.AthenaAttributesBuildingSection",
+        "finding": "A fresh full property response contains 44 curve rows. The only AthenaPlayerBuildingWood1.Size9.FortHealthSet row is MaxHealth with values 150 at time 0 and 250; there is no Health row in this table response."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Building/ActorBlueprints/Player/Wood/L1/PBWA_W1_Solid.PBWA_W1_Solid_C",
+        "finding": "A fresh actor-class property response confirms AttributeInitKeys select PlayerBuildingWood1/Size9 and AthenaPlayerBuildingWood1/Size9. It exposes no serialized current Health initializer; FortHealthSet initialization remains unresolved."
+      },
+      {
+        "tool": "fortnite_search_files",
+        "queries": [
+          "AthenaAttributes under FortniteGame/Content/Athena/Balance",
+          "BuildingAttributes under FortniteGame/Content",
+          "InitialHealth under FortniteGame/Content",
+          "PlayerBuildingWood1 under FortniteGame/Content"
+        ],
+        "finding": "Only AthenaAttributesBuildingSection.uasset was found. The other three searches returned zero files; no separate current-health source was located."
       }
     ]
   }
