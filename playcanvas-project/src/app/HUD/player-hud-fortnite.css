@@ -138,10 +138,12 @@
 }
 
 .player-hud-fortnite .player-hud-energy .player-hud-imported-icon {
-    width: calc(28 * var(--hud-unit));
-    height: calc(28 * var(--hud-unit));
-    margin-left: 0;
-    background: rgb(0 0 0 / 65%);
+    width: calc(64 * var(--hud-unit));
+    height: calc(64 * var(--hud-unit));
+    margin: 0;
+    object-fit: contain;
+    transform: translateY(calc(6 * var(--hud-unit))) scale(1.5);
+    transform-origin: center;
 }
 
 .player-hud-fortnite .player-hud-slots {

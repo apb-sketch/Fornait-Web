@@ -34,13 +34,14 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 5862,
-            "sha256": "7d68c23692fda9f764f02b4948e7376db8604ab87da2509f01230e0c6f8e2cfa",
+            "bytes": 5999,
+            "sha256": "59323c300cbec311783446b8605a274bd0134b030da030a18c7897ecb9233b44",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Maps the UMG vital row order to three columns: the 24-unit icon at source IconScale 0.85, the 344-unit meter after its 2-unit left padding, then the value. The value gap is 8 source units derived from the supplied crop (10 px over a 416 px bar normalized to 344 units). The source value-slot right padding of -200 is recorded but not translated into CSS.",
                 "The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
-                "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export."
+                "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export.",
+                "The 43.11 WBP_BRGameUI_SprintMeter uses Image_SprintIcon with 64x64 brush size, RenderTransform translation (0, 6), and scale (1.5, 1.5); CSS now applies those source transform values to the local texture derivative. The engine DPI conversion remains unverified."
             ]
         },
         {
