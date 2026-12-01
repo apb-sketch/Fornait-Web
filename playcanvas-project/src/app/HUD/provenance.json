@@ -365,6 +365,10 @@
         },
         "centerReticleHudSlot": {
             "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+            "container": "pakchunk30-WindowsClient.utoc",
+            "registeredExtensionSlot": "EUIExtensionSlot::Reticle in RelevantExtensionSlots",
+            "playlistSlotDefault": "HUDPlaylistExtensionSlots has a cooked property GUID, but no default value is exposed in the CDO snapshot.",
             "wrapper": "FortHUDElementWrapper_Reticle",
             "wrapperTag": "Athena.HUD.ReticleWrapper",
             "namedSlotContent": "Overlay_Reticle",
