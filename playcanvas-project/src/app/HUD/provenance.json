@@ -31,6 +31,15 @@
             ]
         },
         {
+            "file": "reference/local-uasset-verification-43.11.json",
+            "bytes": 14853,
+            "sha256": "a6bee46a400d2d984c121866574682ed5f53be480f3d8820ba4e9bb00677986d",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Exact local SHA-256 and byte-length checks for the 19 HUD Unreal packages listed in fortnite-hud-import-43.11.json#packages. Confirms package-byte matches only, not graph decoding or runtime behavior."
+            ]
+        },
+        {
             "file": "reference/fortnite-hud-import-43.11.json",
             "bytes": 39806,
             "sha256": "945f71508bd81f27bb1d135825f26e3ecb53dea7ac9aa0fe8f70cf7cb5a65424",

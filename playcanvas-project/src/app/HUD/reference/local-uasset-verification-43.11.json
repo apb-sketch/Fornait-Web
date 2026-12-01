@@ -1,0 +1,205 @@
+{
+    "schemaVersion": 1,
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "verificationMethod": "SHA-256 and exact byte-length comparison of local Unreal package files against the source-entry records in fortnite-hud-import-43.11.json#packages.",
+    "scope": "HUD source packages listed under packages; this verifies local package bytes only, not decoded material graphs or runtime widget behavior.",
+    "packageCount": 19,
+    "verifiedMatches": 19,
+    "results": [
+        {
+            "package": "UIScene_BRGameUI_PlayerHitPointInfo",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_PlayerHitPointInfo.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_PlayerHitPointInfo.uasset",
+            "localFileBytes": 6780,
+            "sourceEntryBytes": 6780,
+            "localFileSha256": "800f130a35c9298f871f024f01b3a47b0560348ad763ed468193a2c3480b119d",
+            "sourceEntrySha256": "800f130a35c9298f871f024f01b3a47b0560348ad763ed468193a2c3480b119d",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "UIScene_BRGameUI_QuickBar",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_QuickBar.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/Scenes/UIScene_BRGameUI_QuickBar.uasset",
+            "localFileBytes": 6415,
+            "sourceEntryBytes": 6415,
+            "localFileSha256": "5d46d1f04b7b5963ad94227fdd1863c9a3de34d2b16ce70f48866c6d6e37e15e",
+            "sourceEntrySha256": "5d46d1f04b7b5963ad94227fdd1863c9a3de34d2b16ce70f48866c6d6e37e15e",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WBP_BRGameUI_LocalPlayerHitPointInfo",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo.uasset",
+            "localFileBytes": 21735,
+            "sourceEntryBytes": 21735,
+            "localFileSha256": "98045d83159ad54147423360496247aa185757c8aee0ee8b67d95bf2babb8844",
+            "sourceEntrySha256": "98045d83159ad54147423360496247aa185757c8aee0ee8b67d95bf2babb8844",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WBP_BRGameUI_PlayerVitalBar",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset",
+            "localFileBytes": 73454,
+            "sourceEntryBytes": 73454,
+            "localFileSha256": "eb854e8e96ab54b5bd02558bdb3e78947e5499048216127bd0f51b5eb3f7b3fb",
+            "sourceEntrySha256": "eb854e8e96ab54b5bd02558bdb3e78947e5499048216127bd0f51b5eb3f7b3fb",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WBP_BRGameUI_SprintMeter",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+            "localFileBytes": 74552,
+            "sourceEntryBytes": 74552,
+            "localFileSha256": "402edecfa21c3147aff56128efcc7e8b56c8cf2b85168e436be13e099849f52e",
+            "sourceEntrySha256": "402edecfa21c3147aff56128efcc7e8b56c8cf2b85168e436be13e099849f52e",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WBP_BRGameUI_QuickbarPrimary",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarPrimary.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarPrimary.uasset",
+            "localFileBytes": 59016,
+            "sourceEntryBytes": 59016,
+            "localFileSha256": "3330c24ffc0b543cd3d7bc90eda9e0cacaf150d03bd0792db00e5f1a6b0a6ab0",
+            "sourceEntrySha256": "3330c24ffc0b543cd3d7bc90eda9e0cacaf150d03bd0792db00e5f1a6b0a6ab0",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WBP_BRGameUI_QuickbarSlot_Primary",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarSlot_Primary.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/WBP_BRGameUI_QuickbarSlot_Primary.uasset",
+            "localFileBytes": 107304,
+            "sourceEntryBytes": 107304,
+            "localFileSha256": "284ecfe36564100ad15d0fd91a160e8e7c3811cddb07d32437d4c5bf73776c8a",
+            "sourceEntrySha256": "284ecfe36564100ad15d0fd91a160e8e7c3811cddb07d32437d4c5bf73776c8a",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "M_QuickBarItemCard",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset",
+            "localFileBytes": 28228,
+            "sourceEntryBytes": 28228,
+            "localFileSha256": "682abfd95687fa14588ca7df79e8e13d8d8359a3ea709f101bb0f0f6185122ce",
+            "sourceEntrySha256": "682abfd95687fa14588ca7df79e8e13d8d8359a3ea709f101bb0f0f6185122ce",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "M_UI_HealthBar_Master",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+            "localFileBytes": 28593,
+            "sourceEntryBytes": 28593,
+            "localFileSha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+            "sourceEntrySha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "MI_UI_ShieldBar",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
+            "localFileBytes": 944,
+            "sourceEntryBytes": 944,
+            "localFileSha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
+            "sourceEntrySha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "M_UI_StaminaBar",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset",
+            "localFileBytes": 22563,
+            "sourceEntryBytes": 22563,
+            "localFileSha256": "4d5ba557324f06afb48fd3527f435bbcdf2835d00ef761995106dd593a8516c6",
+            "sourceEntrySha256": "4d5ba557324f06afb48fd3527f435bbcdf2835d00ef761995106dd593a8516c6",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "M_UI_SprintIcon",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon.uasset",
+            "localFileBytes": 18100,
+            "sourceEntryBytes": 18100,
+            "localFileSha256": "a9ff9f4c0f0b5531ca1a32979dbb991aceb5533b005bac8804d4ae322bee953b",
+            "sourceEntrySha256": "a9ff9f4c0f0b5531ca1a32979dbb991aceb5533b005bac8804d4ae322bee953b",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "M_UI_PlayerVitals_Icon_Master",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_PlayerVitals_Icon_Master.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_PlayerVitals_Icon_Master.uasset",
+            "localFileBytes": 21396,
+            "sourceEntryBytes": 21396,
+            "localFileSha256": "290befb3f6b73e92015a390ce3325b68810dd18e86807878099711655ee92c42",
+            "sourceEntrySha256": "290befb3f6b73e92015a390ce3325b68810dd18e86807878099711655ee92c42",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "MI_UI_PlayerVitals_Icon_Health",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Health.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Health.uasset",
+            "localFileBytes": 700,
+            "sourceEntryBytes": 700,
+            "localFileSha256": "2e37c8433b48351cc5e0b3b353c6600360214e82466d530e64c891e271b5cd13",
+            "sourceEntrySha256": "2e37c8433b48351cc5e0b3b353c6600360214e82466d530e64c891e271b5cd13",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "MI_UI_PlayerVitals_Icon_Shields",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Shields.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Shields.uasset",
+            "localFileBytes": 17350,
+            "sourceEntryBytes": 17350,
+            "localFileSha256": "b980f9d38390c09eff81052446c8dd00d6d2fe76a70bac03fe31112a24594adf",
+            "sourceEntrySha256": "b980f9d38390c09eff81052446c8dd00d6d2fe76a70bac03fe31112a24594adf",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "Pickaxe_ID_190_GolfClub",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Cosmetics/Pickaxes/Pickaxe_ID_190_GolfClub.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Cosmetics/Pickaxes/Pickaxe_ID_190_GolfClub.uasset",
+            "localFileBytes": 1144,
+            "sourceEntryBytes": 1144,
+            "localFileSha256": "b261d02ed28d326a7da5d940fc9cd3db8c7dd3ea37ec26c57493efb5576671d1",
+            "sourceEntrySha256": "b261d02ed28d326a7da5d940fc9cd3db8c7dd3ea37ec26c57493efb5576671d1",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "WID_Harvest_Pickaxe_GolfClub",
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.uasset",
+            "localFileBytes": 6537,
+            "sourceEntryBytes": 6537,
+            "localFileSha256": "ec6d4acb75bc9ee3179235267158012fef9bf557cb0bf3edaf1e4ec1497e3cae",
+            "sourceEntrySha256": "ec6d4acb75bc9ee3179235267158012fef9bf557cb0bf3edaf1e4ec1497e3cae",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "Burbank",
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/Burbank.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/FortUILibrary/Content/Fonts/Burbank.uasset",
+            "localFileBytes": 3857,
+            "sourceEntryBytes": 3857,
+            "localFileSha256": "970f388fc3525d9fc1c13d3eca56ec9eb69184257936e5edd9d5781f8115ab4a",
+            "sourceEntrySha256": "970f388fc3525d9fc1c13d3eca56ec9eb69184257936e5edd9d5781f8115ab4a",
+            "matchesSourceEntry": true
+        },
+        {
+            "package": "BurbankSmall",
+            "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankSmall.uasset",
+            "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankSmall.uasset",
+            "localFileBytes": 3832,
+            "sourceEntryBytes": 3832,
+            "localFileSha256": "e9629e88aba689f1531a99e8075ebfcc42db0a26cc2bb299e1902aaaef20ce03",
+            "sourceEntrySha256": "e9629e88aba689f1531a99e8075ebfcc42db0a26cc2bb299e1902aaaef20ce03",
+            "matchesSourceEntry": true
+        }
+    ],
+    "limitations": [
+        "The stored source-entry values are compared exactly as recorded; this check does not authenticate any external source-dump transport beyond those records.",
+        "Matching Unreal package bytes do not prove material graph reconstruction, Slate layout behavior, native reticle paint size, or runtime DPI/visibility.",
+        "The original HUD source packages remain local under the existing source directory and are not copied into the runtime asset bundle."
+    ]
+}
