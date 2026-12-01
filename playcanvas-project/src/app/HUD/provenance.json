@@ -50,13 +50,14 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 39806,
-            "sha256": "945f71508bd81f27bb1d135825f26e3ecb53dea7ac9aa0fe8f70cf7cb5a65424",
+            "bytes": 41820,
+            "sha256": "ae6ab497a2096b3ffa4b789a5200e120ea0ded0847f33cc895d655b5133ca08c",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
                 "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
-                "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable."
+                "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable.",
+                "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed."
             ]
         },
         {

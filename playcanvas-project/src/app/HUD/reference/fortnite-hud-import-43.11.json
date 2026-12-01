@@ -610,6 +610,36 @@
         },
         "runtimeStatus": "FortnitePorting exposes the six source slots, the 0.85 scale box, selection brush sizes, timing/offset, and material instance parameters. The local quickbar still uses CSS-drawn slot fills and selection borders; the native material expression graph/render is unavailable, so visual equivalence has not been implemented or claimed."
     },
+    "healthBarMaterialMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+        "localUnrealEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+        "localPackageVerification": {
+            "bytes": 28593,
+            "sha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+            "matchesRecordedSourceEntry": true
+        },
+        "propertyView": {
+            "materialDomain": "EMaterialDomain::MD_UI",
+            "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+            "referencedDefaultTextures": [
+                null,
+                null,
+                null,
+                "/Engine/EngineResources/SlatePost0_RT"
+            ]
+        },
+        "exportAttempt": {
+            "tool": "FortnitePorting MCP fortnite_export_asset",
+            "target": "AssetsFolder",
+            "reportedSuccess": true,
+            "reportedExportType": "Material",
+            "matchingArtifactFound": false,
+            "searchScope": "The FortnitePorting Assets folder was searched recursively for M_UI_HealthBar_Master; no matching output was found."
+        },
+        "integrationBoundary": "FortnitePorting exposes the material domain and blend mode, but this property view contains no expression graph. The AssetsFolder export reported success without producing a matching material artifact. Existing browser colors and endpoints are recorded from the material instance parameters; this result does not verify equivalent shader rendering or permit claiming a complete native material reconstruction."
+    },
     "runtimeBoundary": "Local browser port. Original textures and SFNT payloads are used only on loopback in Vite development mode.",
     "browserRendering": "The vital icons use channel masks from the packed textures and named distance field parameters. Native material paths, dynamic effects, Slate postprocessing, and the custom BacchusDPICustomScalingRule are not executed in the browser.",
     "textures": {
