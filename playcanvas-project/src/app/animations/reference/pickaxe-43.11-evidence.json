@@ -1,0 +1,63 @@
+{
+  "verifiedBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "Fortnite Porting MCP property snapshots and original animation asset export",
+  "golfClubItem": {
+    "objectPath": "/BRCosmetics/Athena/Items/Weapons/WID_Harvest_Pickaxe_GolfClub.WID_Harvest_Pickaxe_GolfClub",
+    "itemType": "EFortItemType::WeaponHarvest",
+    "actorClass": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
+    "weaponMesh": "/BRCosmetics/Weapons/FORT_Melee/Pickaxe_GolfClub/Meshs/Golf_Club.Golf_Club",
+    "primaryFireAbility": "/Game/Athena/Items/Weapons/Abilities/GAB_Melee_ImpactCombo_Athena.GAB_Melee_ImpactCombo_Athena_C",
+    "primaryFireMontage": "/Game/Animation/Game/MainPlayer/Montages/Melee/PlayerMeleeCombo.PlayerMeleeCombo",
+    "trail": {
+      "asset": "/Game/Effects/Fort_Effects/Effects/Melee/P_Melee_Trail_GolfClub.P_Melee_Trail_GolfClub",
+      "firstSocket": "Melee_R_Upper",
+      "secondSocket": "Melee_R_Lower",
+      "width": 1,
+      "attachToWeapon": false
+    },
+    "sounds": {
+      "swing": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Swing_Athena_Cue.PickAxe_GolfClub_Swing_Athena_Cue",
+      "playerImpactSurfaceTypes4And5": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Impact_Player_Athena_Cue.PickAxe_GolfClub_Impact_Player_Athena_Cue",
+      "ready": "/BRCosmetics/Sounds/PickAxes/GolfClub/PickAxe_GolfClub_Ready_Athena_Cue.PickAxe_GolfClub_Ready_Athena_Cue"
+    }
+  },
+  "genericPickaxeActorDefaults": {
+    "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.B_Athena_Pickaxe_Generic_C",
+    "equipAnimation": "/Game/Animation/Game/MainPlayer/Montages/Melee/Melee_Equip.Melee_Equip",
+    "weaponAnimSet": "/Game/Animation/Game/MainPlayer/AnimAssets/Melee_AnimAsset.Melee_AnimAsset",
+    "timeToEquipSeconds": 0.331
+  },
+  "equipMontage": {
+    "sequence": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/Melee_WideGrip_Equip_CMM.Melee_WideGrip_Equip_CMM",
+    "section": "Default",
+    "sequenceLengthSeconds": 0.6666667,
+    "blendInSeconds": 0.0667,
+    "blendOutSeconds": 0.3374,
+    "notifies": [
+      { "name": "HideWeapon_C", "startSeconds": 0, "durationSeconds": 0.13441144 },
+      { "name": "Player_Equip_Melee_Cue", "timeSeconds": 0.014003432 },
+      { "name": "FortPlayReloadFX", "timeSeconds": 0.025162373 }
+    ]
+  },
+  "primaryFireMontageSections": [
+    { "section": "Swing1", "clip": "TwoHanded_Loop_Swing1_InMotion_120fps", "startSeconds": 0, "lengthSeconds": 0.5333, "next": "Swing2" },
+    { "section": "Swing2", "clip": "TwoHanded_Loop_Swing2_InMotion_120fps", "startSeconds": 0.5333, "lengthSeconds": 0.6333333, "next": "Swing1" },
+    { "section": "End1", "clip": "TwoHanded_Loop_Swing1_2Idle_InMotion_120fps", "startSeconds": 1.1666334, "lengthSeconds": 0.53333336, "next": "None" },
+    { "section": "End2", "clip": "TwoHanded_Loop_Swing2_2Idle_InMotion_120fps", "startSeconds": 1.6999667, "lengthSeconds": 0.3, "next": "None" },
+    { "section": "Bounce1", "clip": "TwoHanded_Loop_Swing1_Bounce", "startSeconds": 1.9999666, "lengthSeconds": 0.4, "next": "None" },
+    { "section": "Bounce2", "clip": "TwoHanded_Loop_Swing2_Bounce", "startSeconds": 2.3999667, "lengthSeconds": 0.46666667, "next": "None" }
+  ],
+  "runtimeChanges": {
+    "equipPropVisibility": {
+      "file": "public/animations/character.json",
+      "setting": "pickaxe.hideSeconds",
+      "valueSeconds": 0.13441144,
+      "meaning": "Time before the held Golf Club becomes visible, matching the source HideWeapon_C notify duration."
+    }
+  },
+  "blockedRuntimeWork": [
+    "The source PlayerMeleeCombo decision windows, trigger notifies, hit-selection containers, and effects are not yet bound to local input, target collision, or impact feedback.",
+    "Fortnite Porting exported one original swing sequence as a .ueanim file, but the project has no verified conversion/retarget route from that export to the installed PlayCanvas GLB rig.",
+    "Do not synthesize the swing, combo cadence, contact time, impact effects, or trails until the source montage/callsite and usable original clip data are connected."
+  ]
+}

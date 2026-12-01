@@ -359,7 +359,7 @@
         "node": "pov_weapon_r",
         "draw": "Melee_WideGrip_Equip_CMM",
         "hold": "Pose_Melee_TwoHanded_CMF",
-        "hideSeconds": 0.033333335
+        "hideSeconds": 0.13441144
     },
     "locomotion": {
         "idle": "NoWep_Stand_Idle_Loop",

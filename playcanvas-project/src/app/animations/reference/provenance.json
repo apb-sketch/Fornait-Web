@@ -75,6 +75,40 @@
             ]
         },
         {
+            "file": "pickaxe-43.11-evidence.json",
+            "bytes": 4165,
+            "sha256": "85cfbe0d2039e6793260bad5e22ed9d92ec18892166d96f30c65080f3d960935",
+            "status": "source_evidence_only_with_one_notify_timing_integrated",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "method": "Fortnite Porting MCP property snapshots and original animation asset export"
+            },
+            "parameters": [
+                "Golf Club item-to-actor-to-primary-fire ability chain, source equip montage/visibility notify, combo montage sections, trail and item-specific sounds.",
+                "The local held-weapon visibility delay now uses the verified HideWeapon_C duration. Primary-fire montage execution remains unintegrated."
+            ],
+            "runtimeFile": {
+                "path": "public/animations/character.json",
+                "bytes": 16061,
+                "sha256": "a38b2fb892adc2efcd384938d27c67c79914ebe04c96c1adeab7f74c750f3654",
+                "setting": "pickaxe.hideSeconds"
+            }
+        },
+        {
+            "file": "exports/TwoHanded_Loop_Swing1_InMotion_120fps.ueanim",
+            "bytes": 89282,
+            "sha256": "bf9d2fcdbc32da8cbdc4df0941f868e10f5e1e30efb19ec7dc08b1c4a5b22a13",
+            "status": "original_43_11_animation_export_not_converted_for_runtime",
+            "versionEvidence": {
+                "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "sourceAsset": "/Game/Animation/Game/MainPlayer/Combat/Melee/TwoHanded/WideGrip/UpperBody/TwoHanded_Loop_Swing1_InMotion_120fps.TwoHanded_Loop_Swing1_InMotion_120fps",
+                "exportMethod": "Fortnite Porting MCP AssetsFolder animation export"
+            },
+            "parameters": [
+                "First source swing sequence. Fortnite Porting emitted UE animation export format; the project does not yet have a verified conversion and rig-retarget path for it."
+            ]
+        },
+        {
             "file": "Layering_BodyParts_DA.json",
             "bytes": 44574,
             "sha256": "c43026c914c44586548d3c3cfcd713cb8ea7e154f249ed49dc0fcc3a2716abbc",
