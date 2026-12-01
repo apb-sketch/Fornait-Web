@@ -5,13 +5,20 @@ import { bindings } from '../mechanics/keys/defaults';
 
 export type EquipableItem = 'pickaxe' | 'pulse' | 'striker';
 
-export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, input: EditInput, pretests = false) {
+export function enableEquipmentMode(
+    app: AppBase,
+    isPlayerMode: () => boolean,
+    input: EditInput,
+    pretests = false,
+    setPlayerCameraProfile: (profile: 'creative' | 'melee') => void = () => {}
+) {
     let selected: 'none' | 'build' | EquipableItem = 'none';
 
     function equip(item: EquipableItem) {
         if (!isPlayerMode() || (item !== 'pickaxe' && !pretests)) return;
         input.cancel();
         selected = item;
+        setPlayerCameraProfile(item === 'pickaxe' ? 'melee' : 'creative');
     }
 
     function onKey(event: KeyboardEvent) {
@@ -41,6 +48,7 @@ export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, i
         else {
             input.cancel();
             selected = selected === 'build' ? 'none' : 'build';
+            setPlayerCameraProfile('creative');
         }
     }
 
@@ -52,6 +60,7 @@ export function enableEquipmentMode(app: AppBase, isPlayerMode: () => boolean, i
         current: () => (input.busy() ? ('edit' as const) : selected),
         enterBuildMode() {
             selected = 'build';
+            setPlayerCameraProfile('creative');
         }
     };
 }

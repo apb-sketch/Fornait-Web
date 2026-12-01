@@ -1,0 +1,64 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Default__Athena_PlayerCameraModeMelee_C",
+    "unrealClass": "Athena_PlayerCameraModeMelee_C",
+    "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+    "properties": {
+        "CameraOriginInterpSpeed": {
+            "X": 30,
+            "Y": 100000000000,
+            "Z": 60
+        },
+        "CameraSpaceViewOffset": {
+            "SamplePoints": [
+                {
+                    "PitchAngle": 0,
+                    "ViewOffset": { "X": 0, "Y": 0, "Z": 0 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 }
+                },
+                {
+                    "PitchAngle": 90,
+                    "ViewOffset": { "X": 30, "Y": 0, "Z": 100 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 }
+                },
+                {
+                    "PitchAngle": -90,
+                    "ViewOffset": { "X": 50, "Y": 0, "Z": -20 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 }
+                }
+            ]
+        },
+        "HidePawnPenetrationPercent": 0.15,
+        "ViewTargetSpaceViewOffset": {
+            "SamplePoints": [
+                {
+                    "PitchAngle": 0,
+                    "ViewOffset": { "X": 38, "Y": 42, "Z": 70 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 }
+                }
+            ]
+        },
+        "ViewTargetSpaceViewOffset_Crouch": {
+            "SamplePoints": [
+                {
+                    "PitchAngle": 0,
+                    "ViewOffset": { "X": 38, "Y": 42, "Z": 30 },
+                    "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 }
+                }
+            ]
+        },
+        "ViewTargetSpaceViewOffsetInterpSpeed": { "X": 8, "Y": 8, "Z": 8 }
+    },
+    "pickaxeBinding": {
+        "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+        "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "CameraBase3PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Athena_PlayerCameraModeMelee_C",
+        "CameraBase1PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+        "ReticleImageDimensions": [58, 54]
+    },
+    "exportScope": "FortnitePorting MCP property snapshot; original .uasset bytes and digest were not exposed."
+}

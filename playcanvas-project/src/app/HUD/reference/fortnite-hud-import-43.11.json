@@ -441,6 +441,18 @@
             "originalEntryBytes": 4632,
             "originalEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2"
         },
+        "HUD_Xhair_Dot.png": {
+            "file": "local-fortnite-43.11/HUD_Xhair_Dot.png",
+            "bytes": 2759,
+            "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+            "fortnitePortingExportPath": "Game/UI/Fort_HUD/HUD_Xhair_Dot.png",
+            "dimensions": [58, 54],
+            "pixelFormat": "PF_B8G8R8A8",
+            "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "sourceObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+            "hashScope": "The PNG digest covers the Fortnite Porting export only; the original .uasset bytes and digest were not exposed."
+        },
         "HUD_Xhair_Autofire.png": {
             "file": "local-fortnite-43.11/HUD_Xhair_Autofire.png",
             "bytes": 829,

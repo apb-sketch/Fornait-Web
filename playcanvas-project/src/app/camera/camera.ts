@@ -8,8 +8,10 @@ import type { AirMotion } from '../player/movement';
 
 import cameraSource from './reference/Athena_PlayerCameraModeBase.json';
 import creativeCameraSource from './reference/Athena_PlayerCameraModeCreative.json';
+import meleeCameraSource from './reference/Athena_PlayerCameraModeMelee.json';
 
 export type CameraMode = 'free' | 'player';
+export type PlayerCameraProfile = 'creative' | 'melee';
 
 const movementActions = ['forward', 'left', 'backward', 'right'] as const;
 
@@ -17,11 +19,12 @@ const MOVE_SPEED = 4;
 const MOUSE_SENSITIVITY = 0.15;
 const cameraDefaults = cameraSource[0].Properties!;
 const creativeCameraDefaults = creativeCameraSource[0].Properties!;
-const creativeViewTargetOffset = creativeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset;
+const meleeCameraDefaults = meleeCameraSource.properties;
+const playerViewTargetOffsets = {
+    creative: creativeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset,
+    melee: meleeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset
+};
 const PLAYER_CAMERA_DISTANCE = -cameraDefaults.CameraSpaceForwardDistance / 100;
-const PLAYER_CAMERA_FORWARD_OFFSET = creativeViewTargetOffset.X / 100;
-const PLAYER_CAMERA_SHOULDER = creativeViewTargetOffset.Y / 100;
-const PLAYER_CAMERA_TARGET_HEIGHT = creativeViewTargetOffset.Z / 100;
 
 export function enableCameraMovement(
     app: AppBase,
@@ -50,20 +53,22 @@ export function enableCameraMovement(
     let pitch = -7;
     let playerYaw = 0;
     let playerPitch = 0;
+    let playerCameraProfile: PlayerCameraProfile = 'creative';
     const cameraComponent = camera.camera!;
     const freeFov = cameraComponent.fov;
     const freeHorizontalFov = cameraComponent.horizontalFov;
 
     const placePlayerCamera = () => {
+        const viewTargetOffset = playerViewTargetOffsets[playerCameraProfile];
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
         cameraPivot.copy(player.getPosition());
-        cameraPivot.addScaled(player.forward, PLAYER_CAMERA_FORWARD_OFFSET);
-        cameraPivot.y += PLAYER_CAMERA_TARGET_HEIGHT;
+        cameraPivot.addScaled(player.forward, viewTargetOffset.X / 100);
+        cameraPivot.y += viewTargetOffset.Z / 100;
         cameraOffset
             .copy(camera.forward)
             .mulScalar(-PLAYER_CAMERA_DISTANCE)
-            .addScaled(camera.right, PLAYER_CAMERA_SHOULDER);
+            .addScaled(camera.right, viewTargetOffset.Y / 100);
 
         // Enclose the near-plane corners while sweeping the full shoulder offset.
         const { nearClip, aspectRatio, fov, horizontalFov } = cameraComponent;
@@ -92,6 +97,12 @@ export function enableCameraMovement(
             pitch = playerPitch;
             placePlayerCamera();
         }
+    };
+
+    const setPlayerCameraProfile = (profile: PlayerCameraProfile) => {
+        if (profile === playerCameraProfile) return;
+        playerCameraProfile = profile;
+        if (mode === 'player') placePlayerCamera();
     };
 
     const down = (event: KeyboardEvent) => {
@@ -197,6 +208,7 @@ export function enableCameraMovement(
     };
     return {
         setMode,
+        setPlayerCameraProfile,
         capturePointer,
         setMouseSensitivity,
         isPlayerMode: () => mode === 'player',

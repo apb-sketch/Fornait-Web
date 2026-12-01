@@ -292,6 +292,29 @@
       "scope": "The target is Free Build in Creative, so this explicit Creative camera mode snapshot is used for its target offset; no direct player-controller activation binding was returned."
     },
     {
+      "file": "Athena_PlayerCameraModeMelee.json",
+      "bytes": 0,
+      "sha256": "",
+      "status": "mcp_query_snapshot",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Default__Athena_PlayerCameraModeMelee_C",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+        "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+        "originalEntryHash": "unavailable from MCP file info"
+      },
+      "selectionEvidence": {
+        "weaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+        "weaponArchivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+        "weaponContainer": "pakchunk0-WindowsClient.utoc",
+        "CameraBase3PClass": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Athena_PlayerCameraModeMelee_C",
+        "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot"
+      },
+      "scope": "The local camera applies the verified third-person melee view-target offset when the player selects the pickaxe; the map/build profile uses the separately recorded Creative offset. Pitch curve, crouch, interpolation, penetration handling and DPI scaling remain pending."
+    },
+    {
       "file": "DefaultInput.ini",
       "bytes": 418914,
       "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4",

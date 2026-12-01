@@ -8,8 +8,7 @@
             "sha256": "8955361cfcfd5cb85235ce9a12f077e7b6ac284844f5e74da17fbc9df68b9250",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Loads exported health, shield, sprint and pickaxe icons plus Burbank font payloads only in local Vite development mode.",
-                "Does not load or render the reticle_dot export."
+                "Loads exported health, shield, sprint and pickaxe icons, the source pickaxe reticle image, plus Burbank fonts only in local Vite development mode."
             ]
         },
         {
@@ -18,7 +17,8 @@
             "sha256": "69728c88ce481c21d3c61a9f2358f88af27afc12074fab6e9e323780f8957390",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport."
+                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport.",
+                "Centers the source 58x54 pickaxe reticle at 1 CSS pixel per source unit; Fortnite DPI scaling remains unverified."
             ]
         },
         {
@@ -36,7 +36,7 @@
             "sha256": "8d6dd281e10b74eadc058ac9e6cfda7e907415465fe49e0b7ecc0a8126d41168",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and original icons for selectable quick equipment."
+                "Local Player POV HUD with separate vital meters, contextual sprint visibility, original quick equipment icons, and pickaxe reticle visibility."
             ]
         },
         {
@@ -105,6 +105,22 @@
                 "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
                 "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
                 "dimensions": [8, 8],
+                "exportTarget": "Fortnite Porting AssetsFolder",
+                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+            }
+        },
+        {
+            "file": "reference/local-fortnite-43.11/HUD_Xhair_Dot.png",
+            "bytes": 2759,
+            "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+            "status": "source_evidence_only_local_export",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "objectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+                "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+                "container": "pakchunk0-WindowsClient.utoc",
+                "dimensions": [58, 54],
+                "pixelFormat": "PF_B8G8R8A8",
                 "exportTarget": "Fortnite Porting AssetsFolder",
                 "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
             }
@@ -211,7 +227,19 @@
             }
         ],
         "textureEvidenceScope": "FortnitePorting properties and VFS paths were verified for the 43.11 loaded registry. Original .uasset byte sizes and hashes were not exposed by file info; PNG hashes refer only to exported derivatives.",
-        "reason": "Reticle_C class defaults identify HUD_Xhair_Autofire (28x10) as its default autofire image. The source does not establish that it is the active Free Build/pickaxe reticle or expose native layout, scale and effective visibility. The separate reticle_dot texture still has no verified widget binding. No reticle image is activated until those behaviors are verified."
+        "pickaxeRuntimeIntegration": {
+            "state": "implemented_pending_scale_validation",
+            "weaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+            "weaponProperty": "ReticleImage",
+            "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+            "sourceDimensions": [58, 54],
+            "hudElementTag": "HUD.Center.Reticle",
+            "localCondition": "Visible while Player POV is active and the local equipment selection is pickaxe.",
+            "localPosition": "Viewport center, derived from the source HUD.Center.Reticle tag and full-screen overlay chain.",
+            "localSize": "58x54 CSS px at 1:1 source-unit scale.",
+            "remaining": "The native reticle widget paint/layout graph and Fortnite Bacchus DPI/UI scale are not exposed; compare at the target viewport before claiming pixel-accurate integration."
+        },
+        "reason": "The generic pickaxe source explicitly assigns HUD_Xhair_Dot to ReticleImage and the HUD exposes a center-reticle overlay. The texture is shown for the local pickaxe selection at its 58x54 source dimensions. Exact Fortnite DPI scaling and native widget paint/layout remain unverified."
     },
     "vitalBarsMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",

@@ -12,9 +12,8 @@
                 "MOVE_SPEED",
                 "MOUSE_SENSITIVITY",
                 "PLAYER_CAMERA_DISTANCE",
-                "PLAYER_CAMERA_FORWARD_OFFSET",
-                "PLAYER_CAMERA_SHOULDER",
-                "PLAYER_CAMERA_TARGET_HEIGHT",
+                "PlayerCameraProfile",
+                "Camera profile follows selected equipment: Creative for build/unequipped state, Melee for the source generic pickaxe.",
                 "WASD",
                 "pointer lock",
                 "pitch clamps",
@@ -24,10 +23,7 @@
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
-                "MOUSE_SENSITIVITY": 0.15,
-                "PLAYER_CAMERA_FORWARD_OFFSET": 0.38,
-                "PLAYER_CAMERA_SHOULDER": 0.31,
-                "PLAYER_CAMERA_TARGET_HEIGHT": 0.7
+                "MOUSE_SENSITIVITY": 0.15
             },
             "currentViewerBehavior": "Reports resolved movement to the animation controller and exposes the current sprint energy to the player HUD.",
             "cameraReferenceValues": {
@@ -35,6 +31,11 @@
                 "creativeViewTargetOffsetMeters": {
                     "forward": 0.38,
                     "right": 0.31,
+                    "up": 0.7
+                },
+                "pickaxeMeleeViewTargetOffsetMeters": {
+                    "forward": 0.38,
+                    "right": 0.42,
                     "up": 0.7
                 },
                 "fovDegrees": 80,
@@ -64,7 +65,26 @@
             },
             "activeModeEvidence": "The Free Build target is Creative and the source object is its explicitly named Creative player camera mode. FortnitePorting did not expose the controller's active-mode binding; this selection is an inference from the target mode and source class."
         },
-        "scope": "The viewer now applies the Creative view-target offset relative to its player entity origin and inherits the base FOV and distance. It still does not apply the pitch-dependent CameraSpaceViewOffset curve, crouch offset, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transition. The mapping from Unreal view-target origin to the PlayCanvas entity origin remains unverified."
+        "pickaxeMeleeMode": {
+            "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Default__Athena_PlayerCameraModeMelee_C",
+            "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+            "selectedByWeaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+            "weaponProperty": "CameraBase3PClass",
+            "verifiedProperties": {
+                "ViewTargetSpaceViewOffset": { "X": 38.0, "Y": 42.0, "Z": 70.0 },
+                "ViewTargetSpaceViewOffset_Crouch": { "X": 38.0, "Y": 42.0, "Z": 30.0 },
+                "ViewTargetSpaceViewOffsetInterpSpeed": { "X": 8.0, "Y": 8.0, "Z": 8.0 },
+                "CameraOriginInterpSpeed": { "X": 30.0, "Y": 100000000000.0, "Z": 60.0 },
+                "HidePawnPenetrationPercent": 0.15
+            },
+            "reticleImage": {
+                "objectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+                "dimensions": [58, 54],
+                "pixelFormat": "PF_B8G8R8A8"
+            },
+            "scope": "The pickaxe-selected third-person shoulder offset now uses the mode explicitly assigned by its source actor. The camera pitch curve and native DPI scale are not reproduced yet."
+        },
+        "scope": "The viewer applies the base FOV/distance, the Creative offset for build/unequipped state, and the source-assigned melee offset when the pickaxe is selected. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions. The mapping from Unreal view-target origin to the PlayCanvas entity origin remains unverified."
     },
     "playerViewInput": {
         "sourceReport": {
