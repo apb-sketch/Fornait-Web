@@ -66,6 +66,18 @@
                 "CameraOriginInterpSpeed": { "X": 60.0, "Y": 9999999.0, "Z": 60.0 },
                 "HidePawnPenetrationPercent": 0.15
             },
+            "exportProbe": {
+                "tool": "FortnitePorting fortnite_export_file",
+                "sourceFile": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.uasset",
+                "target": "AssetsFolder",
+                "reported": {
+                    "success": true,
+                    "unrealClass": "BlueprintGeneratedClass",
+                    "exportType": "Mesh"
+                },
+                "matchingArtifactCountAfterExport": 0,
+                "scope": "The export result type does not match the BlueprintGeneratedClass and produced no file. It provides no camera behavior, pitch-curve interpolation, or runtime transform data."
+            },
             "activeModeEvidence": "The Free Build target is Creative and the source object is its explicitly named Creative player camera mode. FortnitePorting did not expose the controller's active-mode binding; this selection is an inference from the target mode and source class."
         },
         "pickaxeMeleeMode": {
