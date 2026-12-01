@@ -96,6 +96,23 @@
             "derivedLocalFeetToPawnRootMeters": 0.75,
             "scope": "The camera anchor is translated from local feet origin to the source capsule-root origin before applying ViewTargetSpaceViewOffset."
         },
+        "movementComponentMcpProbe": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "pawnObjectPath": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C",
+            "componentName": "CharMoveComp",
+            "componentClass": "/Script/FortniteGame.FortMovementComp_CharacterAthena",
+            "componentAppearsInPawnSnapshot": true,
+            "componentSnapshotProperties": [],
+            "directComponentPropertyQuery": {
+                "path": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C:CharMoveComp",
+                "result": "Asset could not be loaded."
+            },
+            "nativeClassQuery": {
+                "path": "/Script/FortniteGame.FortMovementComp_CharacterAthena",
+                "result": "Asset could not be loaded."
+            },
+            "scope": "The source pawn property snapshot names the movement subobject but FortnitePorting does not expose its defaults. Crouch capsule resizing and movement values therefore remain unverified."
+        },
         "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, the source-assigned melee offset when the pickaxe is selected, and per-axis ViewTargetSpaceViewOffsetInterpSpeed during profile changes. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, CameraOriginInterpSpeed, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
     },
     "playerViewInput": {
