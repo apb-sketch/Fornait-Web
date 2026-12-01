@@ -137,11 +137,12 @@ export function createSettings(
             saveSettingsPresets(presets);
         });
     }
-    let wasLocked = document.pointerLockElement === canvas;
+    const isPointerLocked = () => document.pointerLockElement === canvas || document.pointerLockElement === document.body;
+    let wasLocked = isPointerLocked();
     const open = () => {
         if (dialog.open) return;
         document.body.classList.add('settings-open');
-        if (document.pointerLockElement === canvas) {
+        if (isPointerLocked()) {
             wasLocked = false;
             document.exitPointerLock();
         }
@@ -171,7 +172,7 @@ export function createSettings(
         else open();
     };
     const pointerLockChanged = () => {
-        const locked = document.pointerLockElement === canvas;
+        const locked = isPointerLocked();
         const justUnlocked = wasLocked && !locked;
         wasLocked = locked;
         // Browsers can consume Escape themselves while the pointer is locked.

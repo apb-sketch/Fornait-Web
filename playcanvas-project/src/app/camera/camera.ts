@@ -79,6 +79,7 @@ export function enableCameraMovement(
     const cameraComponent = camera.camera!;
     const freeFov = cameraComponent.fov;
     const freeHorizontalFov = cameraComponent.horizontalFov;
+    const pointerLockTarget = document.body;
 
     const placePlayerCamera = (dt = 0) => {
         const targetOffset = playerViewTargetOffsets[playerCameraProfile];
@@ -160,12 +161,17 @@ export function enableCameraMovement(
     const up = (event: KeyboardEvent) => held.delete(event.code);
     const clear = () => held.clear();
     const capturePointer = () => {
-        if (document.body.classList.contains('settings-open') || document.pointerLockElement === canvas) return;
+        if (
+            document.body.classList.contains('settings-open') ||
+            document.pointerLockElement === pointerLockTarget ||
+            document.pointerLockElement === canvas
+        )
+            return;
         try {
-            // Use the browser's standard, accelerated pointer-lock path. The
-            // unadjustedMovement option can stall mouse delivery in embedded
-            // Chromium hosts even though the canvas has captured the pointer.
-            void canvas.requestPointerLock().catch(() => {
+            // Lock the page surface rather than the WebGL canvas. Some embedded
+            // Chromium hosts stop presenting a locked canvas while its mouse
+            // movement events continue to arrive.
+            void pointerLockTarget.requestPointerLock().catch(() => {
                 // Some embedded browsers reject pointer lock. WASD can still work.
             });
         } catch {
@@ -173,7 +179,7 @@ export function enableCameraMovement(
         }
     };
     const look = (event: MouseEvent) => {
-        if (document.pointerLockElement !== canvas) return;
+        if (document.pointerLockElement !== pointerLockTarget && document.pointerLockElement !== canvas) return;
         yaw -= event.movementX * mouseSpeedX;
         pitch = Math.max(-75, Math.min(60, pitch - event.movementY * mouseSpeedY));
         if (mode === 'player') placePlayerCamera();
@@ -225,7 +231,9 @@ export function enableCameraMovement(
         window.removeEventListener('blur', clear);
         canvas.removeEventListener('click', capturePointer);
         document.removeEventListener('mousemove', look);
-        if (document.pointerLockElement === canvas) document.exitPointerLock();
+        if (document.pointerLockElement === pointerLockTarget || document.pointerLockElement === canvas) {
+            document.exitPointerLock();
+        }
         app.off('update', move);
     });
 
