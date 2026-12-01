@@ -146,11 +146,19 @@
     transform-origin: center;
 }
 
-.player-hud-fortnite .player-hud-slots {
-    grid-template-columns: repeat(6, calc(95 * var(--hud-unit)));
-    gap: calc(3 * var(--hud-unit));
+.player-hud-fortnite[data-mode='creative'] .player-hud-slots {
+    grid-template-columns: repeat(9, calc(92 * var(--hud-unit)));
+    gap: calc(4 * var(--hud-unit));
     transform: scale(0.85);
     transform-origin: 50% 100%;
+}
+
+.player-hud-fortnite[data-mode='creative'] .player-hud-slot {
+    height: calc(92 * var(--hud-unit));
+}
+
+.player-hud-fortnite[data-mode='creative'] .player-hud-empty {
+    visibility: hidden;
 }
 
 .player-hud-fortnite .player-hud-slot {

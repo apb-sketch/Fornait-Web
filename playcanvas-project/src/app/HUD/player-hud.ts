@@ -6,7 +6,8 @@ import vitals from '../player/vitals-reference.json';
 
 import './player-hud.css';
 
-const itemSlotCount = 5;
+const creativeQuickbarSlotCount = 9;
+const pretestSlotCount = 6;
 const iconPaths = {
     energy: '<path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z"/>',
     shield: '<path d="M12 3 20 6v5c0 4.2-3 7.6-8 10-5-2.4-8-5.8-8-10V6l8-3Z"/>',
@@ -22,10 +23,10 @@ const pretestTools = [
     { item: 'striker', label: 'Percutor', action: 'strikeTool' }
 ] as const;
 const buildingTools = [
-    { item: 'wall', label: 'Pared', action: 'wall' },
-    { item: 'floor', label: 'Suelo', action: 'floor' },
-    { item: 'ramp', label: 'Rampa', action: 'ramp' },
-    { item: 'cone', label: 'Cono', action: 'cone' }
+    { item: 'wall', label: 'Pared', action: 'wall', preferredQuickbarSlot: 0 },
+    { item: 'floor', label: 'Suelo', action: 'floor', preferredQuickbarSlot: 1 },
+    { item: 'ramp', label: 'Rampa', action: 'ramp', preferredQuickbarSlot: 2 },
+    { item: 'cone', label: 'Cono', action: 'cone', preferredQuickbarSlot: 3 }
 ] as const;
 
 function icon(name: keyof typeof iconPaths | (typeof buildingTools)[number]['item']) {
@@ -42,6 +43,7 @@ export function createPlayerHud(
 ) {
     const hud = document.createElement('aside');
     hud.className = 'player-hud';
+    hud.dataset.mode = pretests ? 'pretests' : 'creative';
     hud.lang = 'es';
     hud.setAttribute('aria-label', 'Estado del jugador');
     const { health, maxHealth, shield, maxShield } = vitals.spawn;
@@ -52,6 +54,20 @@ export function createPlayerHud(
         { name: 'Vida', className: 'health', value: health, max: maxHealth }
     ] as const;
     const availableTools = pretests ? [pickaxeTool, ...pretestTools] : [pickaxeTool, ...buildingTools];
+    const quickbarTools = pretests ? availableTools : buildingTools;
+    const quickbarItems: Array<(typeof availableTools)[number] | undefined> = Array.from(
+        { length: pretests ? pretestSlotCount : creativeQuickbarSlotCount },
+        () => undefined
+    );
+    if (pretests) {
+        availableTools.forEach((tool, index) => {
+            quickbarItems[index] = tool;
+        });
+    } else {
+        buildingTools.forEach((tool) => {
+            quickbarItems[tool.preferredQuickbarSlot] = tool;
+        });
+    }
     hud.innerHTML = `
         <div class="player-hud-vitals">
             ${rows
@@ -68,20 +84,17 @@ export function createPlayerHud(
         <div class="player-hud-gear" role="group" aria-label="Equipo rápido">
             <span class="player-hud-equipped" aria-hidden="true" hidden></span>
             <div class="player-hud-slots">
-                ${availableTools
-                    .map(
-                        ({ item, label }) => `
+                ${quickbarItems
+                    .map((tool, index) => {
+                        if (!tool) return `<span class="player-hud-slot player-hud-empty" role="img" aria-label="Ranura ${index + 1} vacía"></span>`;
+                        const { item, label } = tool;
+                        return `
                     <button class="player-hud-slot" type="button" data-item="${item}" aria-label="${label}"
                         title="${label}" aria-pressed="false">
                         ${icon(item)}<kbd aria-hidden="true"></kbd>
-                    </button>`
-                    )
+                    </button>`;
+                    })
                     .join('')}
-                ${Array.from(
-                    { length: itemSlotCount - (availableTools.length - 1) },
-                    (_, index) =>
-                        `<span class="player-hud-slot player-hud-empty" role="img" aria-label="Ranura ${index + availableTools.length} vacía"></span>`
-                ).join('')}
             </div>
         </div>
     `;
@@ -89,7 +102,7 @@ export function createPlayerHud(
     const energyDisplay = energyRow.querySelector('.player-hud-number span')!;
     const energyProgress = energyRow.querySelector<HTMLProgressElement>('progress')!;
     const equipped = hud.querySelector<HTMLElement>('.player-hud-equipped')!;
-    const slots = availableTools.map(({ item, label, action }) => {
+    const slots = quickbarTools.map(({ item, label, action }) => {
         const button = hud.querySelector<HTMLButtonElement>(`[data-item="${item}"]`)!;
         const key = button.querySelector('kbd')!;
         button.addEventListener('click', () => equipment.equip(item));
@@ -109,7 +122,8 @@ export function createPlayerHud(
         if (energyProgress.value !== energy) energyProgress.value = energy;
         const selected = equipment.current();
         updateOriginalBuildIcons?.(selected);
-        const selectedLabel = slots.find(({ item }) => selected === item)?.label ?? '';
+        const selectedLabel =
+            slots.find(({ item }) => selected === item)?.label ?? (selected === 'pickaxe' ? pickaxeTool.label : '');
         if (equipped.textContent !== selectedLabel) {
             equipped.textContent = selectedLabel;
             equipped.hidden = !selectedLabel;
