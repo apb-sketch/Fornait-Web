@@ -2,7 +2,7 @@
     "spawn": {
         "health": 100,
         "maxHealth": 100,
-        "shield": 0,
+        "shield": 100,
         "maxShield": 100
     },
     "sprint": {

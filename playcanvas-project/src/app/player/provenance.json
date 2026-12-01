@@ -13,11 +13,12 @@
         },
         {
             "file": "vitals-reference.json",
-            "bytes": 750,
-            "sha256": "47bb4807adfa335d6bd4f6a906570e7075b5e94d7cb642cabbf765303bb35530",
+            "bytes": 752,
+            "sha256": "daf5bde0555d797577a08b552c71ba4b5c2e3f5f6007cee571c8088cf2aa485c",
             "status": "local_project_or_tooling",
             "parameters": [
-                "HUD starts with the Epic Creative example vitals. Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below."
+                "HUD snapshot starts at 100 health / 100 shield as visible in the user-provided HUD reference crop; the target map's starting vitals configuration is unverified.",
+                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below."
             ]
         },
         {
