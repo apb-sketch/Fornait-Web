@@ -1,0 +1,1816 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "query": {
+    "tool": "fortnite_get_asset_properties",
+    "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.WBP_BRGameUI_SprintMeter_C",
+    "maxCharacters": 200000,
+    "responseCharacterCount": 200067,
+    "completeResponsePersisted": false,
+    "responseTruncationNotice": "FortnitePorting-MCP: 124553 characters omitted. This record retains complete relevant MovieScene objects and complete transform sections present before truncation; function bodies and omitted sections are unavailable."
+  },
+  "sourcePackage": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+    "container": "pakchunk35-WindowsClient.utoc"
+  },
+  "timebase": {
+    "tickResolution": {
+      "numerator": 60000,
+      "denominator": 1
+    },
+    "source": "TickResolution fields in retrieved MovieScene2DTransformSection objects"
+  },
+  "animations": [
+    {
+      "name": "Anim_Intro_CenterScreenVersion",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.137",
+      "properties": {
+        "Possessables": [
+          {
+            "Tags": [],
+            "Guid": "12C32D58-48778526-BC293996-F0E6A9BE",
+            "Name": "Overlay_Energy",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          },
+          {
+            "Tags": [],
+            "Guid": "211931A2-4617CED2-E52826B4-802A213D",
+            "Name": "Image_Bracket",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          },
+          {
+            "Tags": [],
+            "Guid": "FB507B1F-450F3FBE-28CAB2B6-ABA4D35E",
+            "Name": "Image_Bracket_Rght",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          }
+        ],
+        "ObjectBindings": [
+          {
+            "ObjectGuid": "12C32D58-48778526-BC293996-F0E6A9BE",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieSceneFloatTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.112"
+              },
+              {
+                "ObjectName": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.65"
+              }
+            ],
+            "Decorations": []
+          },
+          {
+            "ObjectGuid": "211931A2-4617CED2-E52826B4-802A213D",
+            "Tracks": [
+              {
+                "ObjectName": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_1'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.66"
+              },
+              {
+                "ObjectName": "MovieSceneWidgetMaterialTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieSceneWidgetMaterialTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.122"
+              }
+            ],
+            "Decorations": []
+          },
+          {
+            "ObjectGuid": "FB507B1F-450F3FBE-28CAB2B6-ABA4D35E",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneWidgetMaterialTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieSceneWidgetMaterialTrack_1'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.123"
+              },
+              {
+                "ObjectName": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_2'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.67"
+              }
+            ],
+            "Decorations": []
+          }
+        ],
+        "PlaybackRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 1,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 0,
+              "Value": {
+                "Value": 36001
+              }
+            }
+          }
+        },
+        "DisplayRate": {
+          "Numerator": 20
+        },
+        "Signature": "D2536090-47B6267B-5F73FC87-BF16E37F"
+      },
+      "durationSecondsDerived": 0.6000166666666666
+    },
+    {
+      "name": "AnimFullBar",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.138",
+      "properties": {
+        "Possessables": [
+          {
+            "Tags": [],
+            "Guid": "A645D84B-456CEDFF-08061586-40D3C624",
+            "Name": "Overlay_Energy",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          }
+        ],
+        "ObjectBindings": [
+          {
+            "ObjectGuid": "A645D84B-456CEDFF-08061586-40D3C624",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimFullBar_INST.AnimFullBar.MovieSceneFloatTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.113"
+              }
+            ],
+            "Decorations": []
+          }
+        ],
+        "PlaybackRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 1,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 0,
+              "Value": {
+                "Value": 45000
+              }
+            }
+          }
+        },
+        "DisplayRate": {
+          "Numerator": 20
+        },
+        "Signature": "AD955CBC-45CF9D0E-735E6391-DCE48FC5"
+      },
+      "durationSecondsDerived": 0.75
+    },
+    {
+      "name": "AnimInfiniteStamina",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.139",
+      "properties": {
+        "Possessables": [
+          {
+            "Tags": [],
+            "Guid": "794E5BC3-4C8BBAB8-C56A11B6-AE15C38A",
+            "Name": "InfiniteStamina",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          }
+        ],
+        "ObjectBindings": [
+          {
+            "ObjectGuid": "794E5BC3-4C8BBAB8-C56A11B6-AE15C38A",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimInfiniteStamina_INST.AnimInfiniteStamina.MovieSceneFloatTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.114"
+              },
+              {
+                "ObjectName": "MovieSceneWidgetMaterialTrack'WBP_BRGameUI_SprintMeter_C:AnimInfiniteStamina_INST.AnimInfiniteStamina.MovieSceneWidgetMaterialTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.124"
+              }
+            ],
+            "Decorations": []
+          }
+        ],
+        "PlaybackRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 1,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 0,
+              "Value": {
+                "Value": 42001
+              }
+            }
+          }
+        },
+        "DisplayRate": {
+          "Numerator": 20
+        },
+        "Signature": "C40B853E-4578578C-423FE5BA-AEFD6BD8"
+      },
+      "durationSecondsDerived": 0.7000166666666666
+    },
+    {
+      "name": "AnimIntro",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.140",
+      "properties": {
+        "Possessables": [
+          {
+            "Tags": [],
+            "Guid": "0E29D6A8-4D969F9B-5C09B2A0-AA30E540",
+            "Name": "Image_StaminaBar",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          },
+          {
+            "Tags": [],
+            "Guid": "8108BF74-47397587-54651780-791330AF",
+            "Name": "Image_SprintIcon",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          },
+          {
+            "Tags": [],
+            "Guid": "CDDB4800-483FE6CD-4108549F-EB9EB1D3",
+            "Name": "Image_Bracket",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          }
+        ],
+        "ObjectBindings": [
+          {
+            "ObjectGuid": "0E29D6A8-4D969F9B-5C09B2A0-AA30E540",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieSceneFloatTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.115"
+              },
+              {
+                "ObjectName": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.68"
+              }
+            ],
+            "Decorations": []
+          },
+          {
+            "ObjectGuid": "8108BF74-47397587-54651780-791330AF",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieSceneFloatTrack_1'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.116"
+              },
+              {
+                "ObjectName": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_1'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.69"
+              }
+            ],
+            "Decorations": []
+          },
+          {
+            "ObjectGuid": "CDDB4800-483FE6CD-4108549F-EB9EB1D3",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieSceneFloatTrack_2'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.117"
+              }
+            ],
+            "Decorations": []
+          }
+        ],
+        "PlaybackRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 1,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 0,
+              "Value": {
+                "Value": 30001
+              }
+            }
+          }
+        },
+        "DisplayRate": {
+          "Numerator": 20
+        },
+        "Signature": "3B63EE54-47ED5AB7-C28FF392-DF933637"
+      },
+      "durationSecondsDerived": 0.5000166666666667
+    },
+    {
+      "name": "AnimLow",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.141",
+      "properties": {
+        "Possessables": [
+          {
+            "Tags": [],
+            "Guid": "4D858123-4A8889E0-35E0298B-F8A027CC",
+            "Name": "Overlay_Energy",
+            "ParentGuid": "00000000-00000000-00000000-00000000",
+            "SpawnableObjectBindingID": {
+              "Guid": "00000000-00000000-00000000-00000000",
+              "SequenceID": 0,
+              "ResolveParentIndex": -1
+            }
+          }
+        ],
+        "ObjectBindings": [
+          {
+            "ObjectGuid": "4D858123-4A8889E0-35E0298B-F8A027CC",
+            "Tracks": [
+              {
+                "ObjectName": "MovieSceneFloatTrack'WBP_BRGameUI_SprintMeter_C:AnimLow_INST.AnimLow.MovieSceneFloatTrack_0'",
+                "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.118"
+              }
+            ],
+            "Decorations": []
+          }
+        ],
+        "PlaybackRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 1,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 0,
+              "Value": {
+                "Value": 30000
+              }
+            }
+          }
+        },
+        "DisplayRate": {
+          "Numerator": 20
+        },
+        "Signature": "FE41861E-484CCA45-8E0DBCA1-DD9F9BBA"
+      },
+      "durationSecondsDerived": 0.5
+    }
+  ],
+  "sections": [
+    {
+      "type": "MovieScene2DTransformSection",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.65",
+      "track": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_0'",
+      "properties": {
+        "TransformMask": {
+          "Mask": 30
+        },
+        "Translation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Translation[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            },
+            {
+              "Value": 18000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 80,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0.0037023758,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.3,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Rotation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            },
+            {
+              "Value": 12000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 4,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": -0.0007189152,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 1.8259724,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.19995667,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            },
+            {
+              "Value": 12000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 2,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": -0.00014814816,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0.80504656,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.19995667,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Easing": {
+          "EaseIn": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.70"
+          },
+          "EaseOut": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.71"
+          }
+        },
+        "SectionRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            }
+          }
+        },
+        "Signature": "F3BEA329-4CF3085B-A5191389-E5909D9C"
+      }
+    },
+    {
+      "type": "MovieScene2DTransformSection",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.66",
+      "track": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_1'",
+      "properties": {
+        "TransformMask": {
+          "Mask": 1
+        },
+        "Translation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 24000
+            }
+          ],
+          "Values": [
+            {
+              "Value": -64,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0.0053333333,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 28.80014,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.3,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Translation[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Rotation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1.25,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1.5,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Easing": {
+          "EaseIn": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseInFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.72"
+          },
+          "EaseOut": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseOutFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.73"
+          }
+        },
+        "SectionRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            }
+          }
+        },
+        "Signature": "9176F6F1-49DDF355-B86B72B4-F972A6B5"
+      }
+    },
+    {
+      "type": "MovieScene2DTransformSection",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.67",
+      "track": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_2'",
+      "properties": {
+        "TransformMask": {
+          "Mask": 1
+        },
+        "Translation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 24000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 64,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": -0.0053333333,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 28.80014,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.3,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Translation[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Rotation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1.25,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1.5,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Easing": {
+          "EaseIn": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseInFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.74"
+          },
+          "EaseOut": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:Anim_Intro_CenterScreenVersion_INST.Anim_Intro_CenterScreenVersion.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseOutFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.75"
+          }
+        },
+        "SectionRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            }
+          }
+        },
+        "Signature": "2E180485-4316AF07-3A355CA0-754321D8"
+      }
+    },
+    {
+      "type": "MovieScene2DTransformSection",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.68",
+      "track": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_0'",
+      "properties": {
+        "TransformMask": {
+          "Mask": 27
+        },
+        "Translation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            },
+            {
+              "Value": 24000
+            }
+          ],
+          "Values": [
+            {
+              "Value": -128,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0.014222222,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 102.40007,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.4,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Translation[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Rotation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": -16,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Easing": {
+          "EaseIn": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.88"
+          },
+          "EaseOut": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.89"
+          }
+        },
+        "SectionRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            }
+          }
+        },
+        "Signature": "EE98824A-4EC81184-1608BD85-7B3BE57F"
+      }
+    },
+    {
+      "type": "MovieScene2DTransformSection",
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.69",
+      "track": "MovieScene2DTransformTrack'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_1'",
+      "properties": {
+        "TransformMask": {
+          "Mask": 27
+        },
+        "Translation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 30000
+            }
+          ],
+          "Values": [
+            {
+              "Value": -64,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0.004888889,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 35.200203,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": -20,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.4,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Translation[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 30000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 12,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": -0.00066666666,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 4.8015,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 6,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.4,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Rotation": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 30000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0.000055555556,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0.41761225,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 1.5,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.4,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Scale[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 6000
+            },
+            {
+              "Value": 30000
+            }
+          ],
+          "Values": [
+            {
+              "Value": 1,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0.000055555556,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0.41761225,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            },
+            {
+              "Value": 1.5,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0.4,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 3
+              },
+              "InterpMode": 2,
+              "TangentMode": 2
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": -16,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Shear[1]": {
+          "PreInfinityExtrap": "RCCE_Constant",
+          "PostInfinityExtrap": "RCCE_Constant",
+          "Times": [
+            {
+              "Value": 0
+            }
+          ],
+          "Values": [
+            {
+              "Value": 0,
+              "Tangent": {
+                "ArriveTangent": 0,
+                "LeaveTangent": 0,
+                "ArriveTangentWeight": 0,
+                "LeaveTangentWeight": 0,
+                "TangentWeightMode": 0
+              },
+              "InterpMode": 2,
+              "TangentMode": 0
+            }
+          ],
+          "DefaultValue": 0,
+          "bHasDefaultValue": false,
+          "TickResolution": {
+            "Numerator": 60000,
+            "Denominator": 1
+          },
+          "bShowCurve": false,
+          "StructFallback": null
+        },
+        "Easing": {
+          "EaseIn": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseInFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.90"
+          },
+          "EaseOut": {
+            "ObjectName": "MovieSceneBuiltInEasingFunction'WBP_BRGameUI_SprintMeter_C:AnimIntro_INST.AnimIntro.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseOutFunction'",
+            "ObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.91"
+          }
+        },
+        "SectionRange": {
+          "Value": {
+            "LowerBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            },
+            "UpperBound": {
+              "Type": 2,
+              "Value": {
+                "Value": 0
+              }
+            }
+          }
+        },
+        "Signature": "17095E34-458E4073-35DE4C97-96FC66D3"
+      }
+    }
+  ],
+  "integrationStatus": "Source-only. AnimIntro has complete recorded bar and sprint-icon transform sections, but trigger bindings in ShowSprintMeter/HideSprintMeter and other Blueprint function bodies remain unavailable; do not activate a guessed event mapping."
+}
