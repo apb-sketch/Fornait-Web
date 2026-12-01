@@ -10,7 +10,7 @@
 }
 
 .player-hud-fortnite .player-hud-vitals {
-    width: calc(344 * var(--hud-unit));
+    width: max-content;
     margin-bottom: calc(46 * var(--hud-unit));
     gap: 0;
 }
@@ -28,6 +28,14 @@
     display: none;
 }
 
+.player-hud-fortnite .player-hud-meter:not(.player-hud-energy) {
+    display: grid;
+    grid-template-columns:
+        calc(24 * var(--hud-unit))
+        calc(346 * var(--hud-unit))
+        max-content;
+}
+
 .player-hud-fortnite .player-hud-meter progress {
     position: absolute;
     top: 50%;
@@ -38,6 +46,18 @@
     background: rgb(0 0 0 / 75%);
     border-radius: 0;
     clip-path: var(--meter-clip);
+}
+
+.player-hud-fortnite .player-hud-meter:not(.player-hud-energy) progress {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    grid-column: 2;
+    align-self: center;
+    width: calc(344 * var(--hud-unit));
+    margin-left: calc(2 * var(--hud-unit));
+    transform: none;
 }
 
 .player-hud-fortnite progress::-webkit-progress-bar {
@@ -92,16 +112,24 @@
     text-shadow: 0 1px 2px rgb(0 0 0 / 74%);
 }
 
+.player-hud-fortnite .player-hud-meter:not(.player-hud-energy) .player-hud-number {
+    grid-column: 3;
+    margin: 0;
+    padding-right: 0;
+    text-align: right;
+}
+
 .player-hud-fortnite .player-hud-number small,
 .player-hud-fortnite .player-hud-energy .player-hud-number {
     display: none;
 }
 
-.player-hud-fortnite .player-hud-meter .player-hud-imported-icon {
-    width: calc(28 * var(--hud-unit));
-    height: calc(28 * var(--hud-unit));
-    margin-left: calc(4 * var(--hud-unit));
+.player-hud-fortnite .player-hud-meter:not(.player-hud-energy) .player-hud-imported-icon {
+    width: calc(24 * var(--hud-unit));
+    height: calc(24 * var(--hud-unit));
+    margin: 0;
     object-fit: contain;
+    transform: scale(0.85);
 }
 
 .player-hud-fortnite .player-hud-energy .player-hud-imported-icon {
