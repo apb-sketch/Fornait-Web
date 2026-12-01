@@ -17,6 +17,30 @@
       ]
     },
     {
+      "file": "sk-m-male-base-skeleton-discovery-43.11.json",
+      "bytes": 4149,
+      "sha256": "4b851c387365f012e47ba9661f25ad03ff08940f893ed23c2750f57888823e92",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP file search, file info, asset load, property view, and AssetsFolder export"
+      },
+      "parameters": [
+        "An exact MPR_SK_M_MALE_Base_Skeleton VFS query returned no UASSET, while a broader search found and exported the distinct SK_M_MALE_Base_Skeleton skeletal mesh from pakchunk0.",
+        "Its local UEFORMAT v10 derivative contains 105 bones. Compared with ShoneStays, 80 bones are common; 41 positions and 46 rotations differ beyond documented thresholds, so direct retarget remains blocked."
+      ],
+      "sourceFiles": [
+        {
+          "file": "reference/SK_M_MALE_Base_Skeleton.43.11.uemodel",
+          "bytes": 5771,
+          "sha256": "6f60e83c8aec9487bc9ddd425a7d3022bb2f25f287d419283b5d9db89c3e7906",
+          "sourceArchivePath": "FortniteGame/Content/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.uasset",
+          "container": "pakchunk0-WindowsClient.utoc",
+          "format": "FortnitePorting UEFORMAT UEMODEL v10"
+        }
+      ]
+    },
+    {
       "file": "jog-cycle-markers.json",
       "bytes": 767,
       "sha256": "b7de94b26c4e289dfff2fb4aec1446e13085995f3620410e043a96694d82e7a2",

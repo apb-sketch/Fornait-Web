@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "mcpResearch": {
+    "provider": "FortnitePorting MCP",
+    "registryAssetCountAtStatusQuery": 564368,
+    "searches": [
+      {
+        "tool": "fortnite_search_files",
+        "query": "MPR_SK_M_MALE_Base_Skeleton",
+        "extensions": [".uasset"],
+        "count": 0
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "Male_Base_Skeleton",
+        "extensions": [".uasset"],
+        "count": 5,
+        "relevantResult": "FortniteGame/Content/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.uasset"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "Fortnite_M_Avg_Player_Skeleton",
+        "extensions": [".uasset"],
+        "count": 3,
+        "relevantResult": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset"
+      }
+    ],
+    "asset": {
+      "archivePath": "FortniteGame/Content/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "objectPath": "/Game/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.SK_M_MALE_Base_Skeleton",
+      "unrealClass": "SkeletalMesh",
+      "exportFileResult": "success",
+      "exportTarget": "AssetsFolder",
+      "exportType": "Mesh",
+      "referencedSkeletonObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.127",
+      "originalPackageBytesAndHash": "Not exposed by the MCP file-info/export response."
+    }
+  },
+  "localExport": {
+    "file": "reference/SK_M_MALE_Base_Skeleton.43.11.uemodel",
+    "sourceExportPath": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.uemodel",
+    "format": "UEFORMAT UEMODEL v10",
+    "bytes": 5771,
+    "sha256": "6f60e83c8aec9487bc9ddd425a7d3022bb2f25f287d419283b5d9db89c3e7906",
+    "decodedBoneCount": 105,
+    "verification": "The archived workspace file was SHA-256 hashed after copying the FortnitePorting AssetsFolder derivative. The digest covers this UEMODEL export, not the original UASSET package."
+  },
+  "targetComparison": {
+    "target": {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+      "export": "FortnitePorting AssetsFolder F_MED_ShoneStays.uemodel",
+      "exportSha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+      "targetJointCount": 136
+    },
+    "method": "src/app/animations/reference/inspect-ueformat.py compared UEFORMAT v10 local bone names, parent indices, positions, quaternions, and scales; thresholds position=0.01 serialized units, rotation=0.01 degrees, scale=0.001.",
+    "sourceBoneCount": 105,
+    "targetBoneCount": 136,
+    "commonBoneCount": 80,
+    "parentMismatches": [],
+    "positionDifferingCount": 41,
+    "rotationDifferingCount": 46,
+    "scaleDifferingCount": 0,
+    "maximumPositionDelta": {
+      "bone": "upperarm_twist_01_l",
+      "serializedUnits": 7.210291985999666
+    },
+    "maximumRotationDelta": {
+      "bone": "upperarm_l",
+      "degrees": 27.108252111009957
+    }
+  },
+  "integrationStatus": "Source-only. This newly found 43.11 skeletal-mesh export does not match the ShoneStays rest transforms closely enough for direct animation use. The original MPR retarget pose data and the animation-graph retarget operation remain unavailable; no runtime retarget was activated.",
+  "unknowns": [
+    "The exact MCP VFS search for MPR_SK_M_MALE_Base_Skeleton returned no UASSET candidate; the similarly named SK_M_MALE_Base_Skeleton mesh is recorded as a separate verified result, not asserted to be the original named MPR asset.",
+    "The MCP properties view points to Fortnite_M_Avg_Player_Skeleton.127, but the package-level response is truncated at 200000 characters before the complete Skeleton data is available.",
+    "No source retarget pose object, retarget graph, target pose mapping, or animation state activation conditions have been verified."
+  ]
+}
