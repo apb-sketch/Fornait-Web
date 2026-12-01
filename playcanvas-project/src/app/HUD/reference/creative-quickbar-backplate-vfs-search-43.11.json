@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files",
+  "query": {
+    "query": "M_UI_Creative_SkewBox_QuickBarBackplate",
+    "extensions": "uasset",
+    "limit": 20
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"query\": \"M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"root\": \"\",\r\n  \"extensions\": [\r\n    \".uasset\"\r\n  ],\r\n  \"count\": 1,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"M_UI_Creative_SkewBox_QuickBarBackplate.uasset\",\r\n      \"path\": \"FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk30-WindowsClient.utoc\"\r\n    }\r\n  ]\r\n}"
+      }
+    ]
+  },
+  "findings": {
+    "correctArchivePath": "FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset",
+    "container": "pakchunk30-WindowsClient.utoc",
+    "previousCandidateArchivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset",
+    "note": "The previous candidate archive path came from a widget/material reference, but this exact-name VFS search identifies the actual file path. Preserve the earlier path as historical query context; use correctArchivePath for subsequent file/package tools.",
+    "unrealObjectPathDerivedFromVfs": "/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate"
+  },
+  "runtimeStatus": "Source candidate located in VFS; package properties and export still need inspection."
+}

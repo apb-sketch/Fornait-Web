@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_export_asset",
+  "query": {
+    "path": "/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate",
+    "target": "assets_folder"
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"success\": true,\r\n  \"name\": \"M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"path\": \"/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"exportType\": \"MaterialInstance\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+      }
+    ]
+  },
+  "interpretation": "FortnitePorting acknowledged export success as MaterialInstance to the configured AssetsFolder. This response does not itself verify that a file was created or expose its bytes/hash; inspect the returned local folder before treating the export as available.",
+  "runtimeStatus": "Export acknowledged; local output not yet inspected.",
+  "localOutputInspection": {
+    "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets",
+    "method": "recursive filename search for M_UI_Creative_SkewBox_QuickBarBackplate and SkewBox",
+    "matchingFiles": 0,
+    "conclusion": "The export endpoint acknowledged success, but no matching local file is present; the material remains unavailable as an inspectable derivative."
+  },
+  "exportFileAttempt": {
+    "tool": "FortnitePorting MCP fortnite_export_file",
+    "arguments": {
+      "path": "FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset",
+      "target": "assets_folder"
+    },
+    "mcpResponse": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"success\": true,\r\n  \"file\": \"FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset\",\r\n  \"objectName\": \"M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"objectPath\": \"/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"unrealClass\": \"MaterialInstanceConstant\",\r\n  \"exportType\": \"MaterialInstance\",\r\n  \"target\": \"AssetsFolder\",\r\n  \"assetsFolder\": \"C:\\\\Users\\\\Mrgaton\\\\AppData\\\\Local\\\\FortnitePorting\\\\Assets\"\r\n}"
+        }
+      ]
+    },
+    "localOutputInspection": "Recursive AssetsFolder scan after fortnite_export_file found zero matching M_UI_Creative_SkewBox_QuickBarBackplate or SkewBox files. The MCP success acknowledgement did not produce an inspectable local artifact."
+  }
+}

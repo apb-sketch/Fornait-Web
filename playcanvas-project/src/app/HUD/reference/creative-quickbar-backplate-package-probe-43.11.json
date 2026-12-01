@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_list_package_objects",
+  "query": {
+    "path": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset",
+    "limit": 100
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"error\": \"Failed to load package objects.\",\r\n  \"path\": \"FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset\",\r\n  \"details\": \"There is no game file with the path \\\"FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate\\\"\"\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The VFS reported no game file at the known archivePath when passed to list_package_objects. This is inconsistent with the previously recorded path candidate and requires a fresh exact-name VFS lookup; it does not prove that the asset is absent.",
+  "runtimeStatus": "No material export or integration."
+}

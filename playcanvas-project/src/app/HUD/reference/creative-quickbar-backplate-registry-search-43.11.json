@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_assets",
+  "query": {
+    "query": "M_UI_Creative_SkewBox_QuickBarBackplate",
+    "limit": 20
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"query\": \"M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n  \"type\": null,\r\n  \"count\": 0,\r\n  \"results\": []\r\n}"
+      }
+    ]
+  },
+  "interpretation": "The loaded item-definition registry returned zero results for this material name. This registry does not index all Unreal materials; the material's known archive path should be checked through the VFS/package-object tools.",
+  "purpose": "Resolve the material's object path after export_asset rejected the guessed object path.",
+  "runtimeStatus": "No material export or integration."
+}

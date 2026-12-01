@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_list_package_objects",
+  "query": {
+    "path": "FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset",
+    "limit": 100
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\r\n  \"file\": \"FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.uasset\",\r\n  \"totalObjects\": 1,\r\n  \"count\": 1,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n      \"path\": \"/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate\",\r\n      \"unrealClass\": \"MaterialInstanceConstant\",\r\n      \"exportType\": \"MaterialInstance\",\r\n      \"outer\": \"/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate\"\r\n    }\r\n  ]\r\n}"
+      }
+    ]
+  },
+  "findings": {
+    "objectPath": "/Game/Athena/HUD/LTM/Playground/Materials/M_UI_Creative_SkewBox_QuickBarBackplate.M_UI_Creative_SkewBox_QuickBarBackplate",
+    "unrealClass": "MaterialInstanceConstant",
+    "exportType": "MaterialInstance",
+    "totalObjects": 1
+  },
+  "runtimeStatus": "Original material instance located. Properties/textures/renderable output are not yet inspected."
+}
