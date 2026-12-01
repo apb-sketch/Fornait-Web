@@ -150,9 +150,52 @@
                     "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.uasset",
                     "objects": ["Default__Athena_PlayerCameraModeMelee_C", "Athena_PlayerCameraModeMelee_C"],
                     "exportTypes": ["None", "Mesh"]
+                },
+                {
+                    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.uasset",
+                    "objects": [
+                        "Default__Athena_PlayerCameraMode_Harveting_stock_1P_C",
+                        "Athena_PlayerCameraMode_Harveting_stock_1P_C",
+                        "Inherit3PAnimationUpdateFunction_0",
+                        "ThirdPersonToFirstPersonUpdateFunction_0",
+                        "Inherit3PAnimationUpdateFunction_4",
+                        "AdjustBodyUpdateFunction_0",
+                        "AdjustAimedObjectUpdateFunction_0",
+                        "IKHandsUpdateFunction_0"
+                    ],
+                    "exportTypes": ["None", "Mesh", "None", "None", "None", "None", "None", "None"]
+                },
+                {
+                    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.uasset",
+                    "objects": [
+                        "Default__Athena_PlayerCameraMode_1P_C",
+                        "Athena_PlayerCameraMode_1P_C",
+                        "ApplyAnimatedMotionUpdateFunction_1",
+                        "ApplyRecoilUpdateFunction_0",
+                        "ThirdPersonToFirstPersonUpdateFunction_0",
+                        "ApplyAnimatedMotionUpdateFunction_0",
+                        "Inherit3PAnimationUpdateFunction_0",
+                        "ApplyFreeAimUpdateFunction_0",
+                        "ApplyLookMotionUpdateFunction_0",
+                        "ApplyMovementAdjustUpdateFunction_0",
+                        "ApplyRecoilUpdateFunction_2",
+                        "AdjustBodyUpdateFunction_0",
+                        "IKHandsUpdateFunction_0"
+                    ],
+                    "exportTypes": ["None", "Mesh", "None", "None", "None", "None", "None", "None", "None", "None", "None", "None", "None"]
                 }
             ],
-            "finding": "Each package listing contains only its class default object and BlueprintGeneratedClass. No serialized function or camera behavior export was returned; the Mesh classification does not provide Blueprint logic.",
+            "firstPersonSubobjectQueries": {
+                "queriedFunctions": [
+                    "ThirdPersonToFirstPersonUpdateFunction_0",
+                    "AdjustBodyUpdateFunction_0",
+                    "AdjustAimedObjectUpdateFunction_0",
+                    "IKHandsUpdateFunction_0",
+                    "Inherit3PAnimationUpdateFunction_0"
+                ],
+                "fortniteGetAssetPropertiesResult": "Asset could not be loaded."
+            },
+            "finding": "Base/Creative/Melee package listings contain only their class default object and BlueprintGeneratedClass. The two first-person packages also list UpdateFunction child objects, including ThirdPersonToFirstPersonUpdateFunction, but direct property queries on those children fail. The Mesh classification does not provide Blueprint logic.",
             "scope": "This confirms the available package-object view does not expose the pitch-curve evaluator or native camera algorithm. It does not prove that the Fortnite package lacks runtime behavior."
         },
         "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, the source-assigned melee offset when the pickaxe is selected, and per-axis ViewTargetSpaceViewOffsetInterpSpeed during profile changes. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, CameraOriginInterpSpeed, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
