@@ -5,12 +5,13 @@
         {
             "status": "local_project_or_tooling",
             "file": "edit-grid-placement.ts",
-            "bytes": 2047,
-            "sha256": "b4dfc72b3910ce38e2cd94d2a3fac85aaa68cb269785d3f539c73ca94b719a0b",
-            "currentViewerBehavior": "Viewer alignment of source components. All grids center on the 512 cm footprint and retain source spacing. Cone slab bottoms contact the RoofC collision base. Floor slabs and ramp tiles finish flush at the Floor surface and the StairW low rim, respectively.",
+            "bytes": 2270,
+            "sha256": "95ea3fc53da4c3444618d96f6c61a4437fe910b76ccee6a16f0a84220a017c96",
+            "currentViewerBehavior": "Viewer edit overlays center on the 43.11 source mesh collision footprint. Cone slab bottoms contact the RoofC collision base. Floor slabs and ramp tiles finish flush at the Floor surface and the StairW low rim, respectively. Cell spacing and scale still come from the separate 43.10 reflection study and are not confirmed as unchanged for Windows 43.11.",
             "parameters": [
-                "Source edit-cell dimensions and scale from rampAndConeEditStudy",
-                "Windows 43.10 cooked collision from wallCollisionStudy"
+                "43.11 mesh footprint center from reference/fortnite-43.11/build-piece-bounds.json",
+                "Source edit-cell dimensions and scale from the 43.10 rampAndConeEditStudy; current 43.11 equivalence unverified",
+                "Windows 43.10 cooked collision from wallCollisionStudy for vertical tile contact"
             ]
         },
         {

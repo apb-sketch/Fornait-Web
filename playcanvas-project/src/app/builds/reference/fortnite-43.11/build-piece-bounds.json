@@ -1,0 +1,65 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "evidenceMethod": "FortnitePorting MCP fortnite_get_asset_properties on original VFS StaticMesh packages; direct BodySetup.AggGeom.ConvexElems.VertexData bounds calculated from the returned vertices.",
+    "sourceVerification": {
+        "fortnitePortingResolvedVersion": "43.11",
+        "mappingFile": "43.11.usmap",
+        "originalPackageHash": "unavailable from FortnitePorting file info; values below are live 43.11 property views"
+    },
+    "coordinateMapping": {
+        "sourceAxis": "Unreal asset-local Y",
+        "viewerAxis": "PlayCanvas local +Z",
+        "basis": "src/app/builds/edit-mode/collision-study.ts maps FortnitePorting GLB coordinates (X,Z,Y) to PlayCanvas (X,Y,Z), preserving local asset Y as viewer Z."
+    },
+    "sharedHorizontalPieceFootprint": {
+        "nominalDepthCm": 512,
+        "localOriginEdgeCm": 0,
+        "localMaxEdgeCm": 512,
+        "centerOffsetCm": 256,
+        "centerOffsetMeters": 2.56,
+        "derivation": "(localOriginEdgeCm + localMaxEdgeCm) / 2 / 100; this is the center of the source piece's local collision footprint, not a player build-grid pitch."
+    },
+    "meshes": {
+        "floor": {
+            "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.PBW_W1_Floor",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "bodySetupConvexVerticesUnionBoundsCm": {
+                "X": [-256.00006, 256.00003],
+                "Y": [-0.000026448903, 512],
+                "Z": [-8, 15.999999]
+            },
+            "nominalHorizontalFootprintDepthAxis": "Y"
+        },
+        "cone": {
+            "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.PBW_W1_RoofC",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "bodySetupConvexVerticesUnionBoundsCm": {
+                "X": [-256, 256],
+                "Y": [0, 512],
+                "Z": [-8, 200.00003]
+            },
+            "nominalHorizontalFootprintDepthAxis": "Y"
+        },
+        "ramp": {
+            "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.PBW_W1_StairW",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "bodySetupConvexVerticesUnionBoundsCm": {
+                "X": [-256.12225, 256.1223],
+                "Y": [0.0000038146973, 512],
+                "Z": [-16.000061, 399.9999]
+            },
+            "nominalHorizontalFootprintDepthAxis": "Y"
+        }
+    },
+    "runtimeUse": {
+        "consumer": "src/app/builds/edit-mode/edit-grid-placement.ts",
+        "purpose": "Align horizontal edit-grid overlays to the center of the 43.11 source mesh collision footprint.",
+        "notEstablishedByThisEvidence": [
+            "Player construction grid pitch or SnapToFortBuildingGrid behavior",
+            "Native edit-tile component extents, spacing, scale, or interaction rules"
+        ]
+    }
+}

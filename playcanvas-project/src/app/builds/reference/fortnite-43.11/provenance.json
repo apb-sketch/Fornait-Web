@@ -143,6 +143,23 @@
                 "AI query context calls SnapToFortBuildingGrid for a single location.",
                 "Does not establish the player build-placement grid pitch or algorithm."
             ]
+        },
+        {
+            "file": "build-piece-bounds.json",
+            "bytes": 3171,
+            "sha256": "f340267628fd624d975e3d54e69b09c44d85aae354d2630a339b3a3037fd9463",
+            "status": "source_evidence_only",
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "archivePaths": [
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+                "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset"
+            ],
+            "container": "pakchunk0-WindowsClient.utoc",
+            "parameters": [
+                "Live FortnitePorting 43.11 BodySetup collision bounds place the floor, cone, and ramp's asset-local Y footprint from 0 to 512 cm; the shared overlay center is 256 cm.",
+                "This asset-local footprint offset is not the player build-grid pitch or SnapToFortBuildingGrid behavior."
+            ]
         }
     ],
     "childManifests": []

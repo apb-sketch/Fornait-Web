@@ -1,12 +1,14 @@
-import { extendedBuildResearch, rampAndConeEditStudy } from '../reference/provenance.json';
+import buildPieceBounds from '../reference/fortnite-43.11/build-piece-bounds.json';
+import { rampAndConeEditStudy } from '../reference/provenance.json';
 
 import { getCollisionTriangles } from './collision-study';
 
 export type HorizontalBuild = 'floor' | 'cone' | 'ramp';
 
 const baseMesh = { floor: 'Floor', cone: 'RoofC', ramp: 'StairW' } as const;
-const [, depthCm] = extendedBuildResearch.androidPieceGrid.stepCmXyz;
-export const footprintCenterDepth = depthCm / 200;
+// 43.11 BodySetup bounds center the viewer grid on the original asset footprint.
+// This asset-local center offset is separate from the still-unverified player build-grid pitch.
+export const footprintCenterDepth = buildPieceBounds.sharedHorizontalPieceFootprint.centerOffsetMeters;
 
 export function getEditGridPlacement(kind: HorizontalBuild) {
     const layout = rampAndConeEditStudy[kind];

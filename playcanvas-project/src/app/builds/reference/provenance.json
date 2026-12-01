@@ -14838,7 +14838,7 @@
                 }
             }
         },
-        "scope": "Viewer edit studies use source GLB meshes and Android 43.10 cell spacing. The centered attachment planes are derived from the original Windows cooked collision in edit-grid-placement.ts.",
+        "scope": "Viewer edit studies use source GLB meshes and Android 43.10 cell spacing. The shared horizontal overlay center is now derived from Windows 43.11 asset-local collision bounds (builds/reference/fortnite-43.11/build-piece-bounds.json); cell spacing and vertical placement remain older evidence and are not confirmed as unchanged in Windows 43.11.",
         "floor": {
             "dimension": 2,
             "origin": [-122, 122, 16],
