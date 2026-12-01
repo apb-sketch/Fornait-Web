@@ -579,6 +579,31 @@
             "materialDomain": "EMaterialDomain::MD_UI",
             "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
             "mcpPackageObjects": 1,
+            "fortnitePortingPropertyValues": {
+                "queriedObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
+                "vectorParameters": {
+                    "FillColorStart": "0ACC3B",
+                    "FillColorEnd": "9AE123",
+                    "MarkerColor": "F7FF1A",
+                    "DamageColor": "FF1E56",
+                    "DBNOFillColorStart": "991749",
+                    "DBNOFillColorEnd": "CC1055",
+                    "DBNOMarkerColor": "FF6358",
+                    "DBNOFlashingColor": "260812"
+                },
+                "scalarParameters": {
+                    "Progress": 1.0,
+                    "BackgroundOpacity": 0.75,
+                    "MarkerWidth": 0.025,
+                    "MarkerAngle": 0.025,
+                    "FillShadowOpacity": 0.2,
+                    "FillHighlightOpacity": 0.3,
+                    "DamageProgress": 0.0,
+                    "IsDBNO": 0.0,
+                    "IsShieldDMG": 0.0
+                },
+                "runtimeMapping": "The health CSS fill endpoints already map to the source FillColorStart/FillColorEnd. Other parameters are not claimed as rendered equivalents; their effect, animation, and graph mapping remain unavailable from this property response."
+            },
             "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory. A read-only local CUE4Parse DefaultFileProvider probe also could not parse the verified 28,593-byte source as a classic loose .uasset: its first four bytes are 00000000, while that reader expected 9E2A83C1. A raw string scan found FMaterialShaderMapContent and Slate shader records, but this does not establish whether source expressions are present; parsing requires the original IoStore context."
         },
         "shieldMaterialInstance": {
