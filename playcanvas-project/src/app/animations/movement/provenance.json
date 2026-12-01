@@ -963,6 +963,30 @@
       "parameters": [
         "The exact Skeleton subobject path from the package object listing returns Asset could not be loaded from both direct object and property queries."
       ]
+    },
+    {
+      "file": "reference/SK_M_Female_Base_Skeleton.43.11.uemodel",
+      "bytes": 5737,
+      "sha256": "0d3e3b6d6b368d21fec5940af27400e4996768da8692d2bbf2298aa5c16c11e1",
+      "status": "verified_43_11_fortniteporting_uemodel_derivative",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "sourcePackageHash": "Not exposed by FortnitePorting."
+      },
+      "parameters": [
+        "Archived copy of the exact-hash-matched UEFORMAT v10 export in FortnitePorting AssetsFolder. This is a source derivative, not the original UASSET package."
+      ]
+    },
+    {
+      "file": "reference/female-base-skeleton-archive-comparison-43.11.json",
+      "bytes": 2107,
+      "sha256": "4e35cb2122a2c04985bc5665fac5b5b237383d6b3431a0157952892caf4c3557",
+      "status": "source_evidence_only_retarget_still_unverified",
+      "parameters": [
+        "Independent UEFORMAT comparison against the archived ShoneStays export: 105 source bones, 136 target bones, 80 common bones, no parent mismatches, two position differences and 43 rotation differences. The pose is not close enough to claim direct retarget equivalence."
+      ]
     }
   ],
   "childManifests": [],
