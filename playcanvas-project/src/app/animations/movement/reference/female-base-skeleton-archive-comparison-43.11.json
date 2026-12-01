@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": {
+    "archivePath": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.SK_M_Female_Base_Skeleton",
+    "sourcePackageHash": "Not exposed by FortnitePorting.",
+    "export": {
+      "format": "UEFORMAT UEMODEL v10",
+      "bytes": 5737,
+      "sha256": "0d3e3b6d6b368d21fec5940af27400e4996768da8692d2bbf2298aa5c16c11e1",
+      "sourceAssetFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uemodel",
+      "archivedProjectFile": "reference/SK_M_Female_Base_Skeleton.43.11.uemodel"
+    }
+  },
+  "comparison": {
+    "targetArchivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uasset",
+    "targetExportSha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+    "method": "src/app/animations/reference/inspect-ueformat.py --compare-skeleton --summary; thresholds position=0.01 serialized units, rotation=0.01 degrees, scale=0.001.",
+    "sourceBoneCount": 105,
+    "targetBoneCount": 136,
+    "commonBoneCount": 80,
+    "parentMismatches": [],
+    "positionDifferingCount": 2,
+    "rotationDifferingCount": 43,
+    "scaleDifferingCount": 0,
+    "maximumPositionDelta": {
+      "bone": "attach_cape",
+      "serializedUnits": 0.012685172377627793
+    },
+    "maximumRotationDelta": {
+      "bone": "upperarm_r",
+      "degrees": 20.289649797063092
+    }
+  },
+  "conclusion": "This female base skeleton has the matching parent topology and fewer position mismatches than the male base candidate, but its rest rotations still differ substantially. It is a useful original reference derivative, not proof of the retarget pose or operation used by ShoneStays.",
+  "runtimeStatus": "Source-only. No animation retarget was activated."
+}
