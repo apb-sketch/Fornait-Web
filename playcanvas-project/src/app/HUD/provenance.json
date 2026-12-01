@@ -315,6 +315,19 @@
         "textureDimensions": [8, 8],
         "centerDotFunctionFound": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
         "centerDotFunctionScope": "The cooked MaterialFunction package is present, but Fortnite Porting exposes only its package metadata; no call site or widget binding to reticle_dot was returned.",
+        "centerDotFunctionExportMcpVerification": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "archivePath": "FortniteGame/Content/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.uasset",
+            "container": "pakchunk35-WindowsClient.utoc",
+            "objectPath": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+            "packageObjects": 1,
+            "packageObjectExportType": "None",
+            "getAssetProperties": { "exposedProperties": ["StateId"], "graph": "not exposed" },
+            "exportFileAttempt": { "result": "Fortnite Porting does not have an exporter for this Unreal object type.", "unrealClass": "MaterialFunction" },
+            "exportAssetAttempt": { "success": true, "exportType": "None" },
+            "assetsFolderArtifactSearchMatches": 0,
+            "conclusion": "The available MCP tools do not produce the native expression graph or a renderable derivative for this function. Its call site and relation to the center reticle remain unverified."
+        },
         "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
         "centerReticleWidgetFinding": {
             "elementTag": "HUD.Center.Reticle",
