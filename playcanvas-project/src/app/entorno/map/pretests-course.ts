@@ -153,7 +153,7 @@ export function createPretestsCourse(app: AppBase, player: Entity, collisions: B
     box(course, 'pretests-boundary-back', [0, 0.04, courseBack], crossLine, alert);
     box(course, 'pretests-boundary-front', [0, 0.04, courseFarEnd], crossLine, alert);
     box(course, 'pretests-boundary-left', [-courseHalfWidth, 0.04, courseCenter], sideLine, alert);
-    box(course, 'pretests-boundary-right', [courseHalfWidth, 0.04, courseCenter], sideLine, alert);
+    // Keep the east edge open to the shared, source-backed build gallery.
 
     let restarting = false;
     const restart = () => {
@@ -164,7 +164,9 @@ export function createPretestsCourse(app: AppBase, player: Entity, collisions: B
     };
     const recoverOutsideCourse = () => {
         const { x, y, z } = player.getPosition();
-        if (Math.abs(x) > courseHalfWidth || z > courseBack || z < courseFarEnd || y < collisions.groundSurface - 2) {
+        const outsideCourseAlongX = Math.abs(x) > courseHalfWidth;
+        const outsideCourseAlongZ = z > courseBack || z < courseFarEnd;
+        if ((!outsideCourseAlongX && outsideCourseAlongZ) || y < collisions.groundSurface - 2) {
             restart();
         }
     };

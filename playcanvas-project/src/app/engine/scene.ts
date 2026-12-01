@@ -71,20 +71,18 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
     const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);
     createPlayerHud(app, controls, equipment, pretests);
 
-    const galleryReady = pretests
-        ? undefined
-        : createBuildGallery(
-              app,
-              camera,
-              character,
-              controls.isPlayerMode,
-              collisions,
-              input,
-              equipment,
-              loadContainer
-          ).catch((error: unknown) => {
-              console.error('Could not create the build gallery', error);
-          });
+    const galleryReady = createBuildGallery(
+        app,
+        camera,
+        character,
+        controls.isPlayerMode,
+        collisions,
+        input,
+        equipment,
+        loadContainer
+    ).catch((error: unknown) => {
+        console.error('Could not create the build gallery', error);
+    });
     const [bodyResource, danceResource, head, accessory, pack] = await Promise.all([
         loadContainer(app, 'body', bodyUrl),
         loadContainer(app, 'dance', danceUrl),
@@ -117,7 +115,7 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
         bodyResource,
         danceResource,
         equipment.current,
-          equipment.consumePrimaryFire,
+        equipment.consumePrimaryFire,
         controls.isPlayerMode,
         layers
     );
