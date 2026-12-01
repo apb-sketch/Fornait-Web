@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": {
+    "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "retargetSource": "SK_M_Female_Base_Skeleton",
+    "sourcePackageHash": "Not exposed by FortnitePorting.",
+    "export": {
+      "format": "FortnitePorting UEFORMAT UEANIM v10",
+      "bytes": 43290,
+      "sha256": "c15f7565a74826205d806544f751ca743402214645ef9d6fc47f63e6e2c36bab",
+      "externalAssetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets/Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.ueanim",
+      "archivedProjectFile": "reference/Hurdle_Mantle_LandToSprint_50Up_CMF.43.11.ueanim"
+    }
+  },
+  "animationMetadata": {
+    "durationSeconds": 1.2666667,
+    "frames": 39,
+    "trackCount": 134,
+    "referencePosePath": "",
+    "referencePoseType": 0,
+    "additiveAnimationType": 0
+  },
+  "verification": {
+    "method": "FortnitePorting MCP source audit plus local UEFORMAT inspection; local export SHA-256 and byte count match the recorded export.",
+    "targetRigComparison": "reference/female-base-skeleton-archive-comparison-43.11.json",
+    "targetRigFinding": "The source female base skeleton has matching parent topology to ShoneStays but 43 common rest-rotation differences; maximum recorded delta is 20.28965 degrees.",
+    "runtimeStatus": "Source-only. Not retargeted or activated.",
+    "blockers": [
+      "The exported UEANIM has no embedded reference pose path.",
+      "The female source rest pose does not match the ShoneStays target rig, so applying its tracks directly is not verified.",
+      "The original retarget operation and runtime activation conditions are not exposed by the available source snapshot."
+    ]
+  }
+}
