@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceObjectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton:Skeleton",
+  "query": {
+    "asset": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton:Skeleton\"\r\n}"
+        }
+      ]
+    },
+    "properties": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\r\n  \"error\": \"Asset could not be loaded.\",\r\n  \"path\": \"/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton:Skeleton\"\r\n}"
+        }
+      ]
+    }
+  },
+  "interpretation": "Exact subobject query made because the parent Skeleton property response is MCP-truncated."
+}

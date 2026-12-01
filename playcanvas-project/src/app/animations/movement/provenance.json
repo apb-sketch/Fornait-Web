@@ -936,6 +936,33 @@
         "Complete FortnitePorting MCP response(s) for original 43.11 sprint and sliding animation candidates; see recorded source build and export result.",
         "Exported .ueanim derivatives remain in the FortnitePorting local Assets folder; runtime retarget and graph selection are not verified."
       ]
+    },
+    {
+      "file": "reference/retarget-source-followup-43.11.json",
+      "bytes": 284441,
+      "sha256": "68f1a0630b37a268c3a56793d1cb9d889522fc4f4b419a029f943bb96d2c6f73",
+      "status": "source_evidence_only_mcp_truncated",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_list_package_objects"
+      },
+      "parameters": [
+        "The male average player skeleton package reports 128 objects: one Skeleton, 98 sockets, and 28 BlendProfiles. The complete package property response is truncated at the 200,000-character MCP limit and omits the Skeleton data needed to inspect retarget pose metadata.",
+        "Sprint_Default properties confirm RetargetSource=MPR_SK_M_MALE_Base_Skeleton; this is a name reference and does not provide the source retarget pose."
+      ]
+    },
+    {
+      "file": "reference/skeleton-retarget-subobject-probe-43.11.json",
+      "bytes": 971,
+      "sha256": "83bd785d7b8dba62d5b89cb69a3c963af7fba8e0c63c28d8801b5974fb623700",
+      "status": "source_evidence_only_failed_subobject_query",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset and fortnite_get_asset_properties"
+      },
+      "parameters": [
+        "The exact Skeleton subobject path from the package object listing returns Asset could not be loaded from both direct object and property queries."
+      ]
     }
   ],
   "childManifests": [],
