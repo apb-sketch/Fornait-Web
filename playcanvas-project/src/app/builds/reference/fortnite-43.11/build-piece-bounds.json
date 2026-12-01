@@ -51,12 +51,20 @@
                 "Y": [0.0000038146973, 512],
                 "Z": [-16.000061, 399.9999]
             },
-            "nominalHorizontalFootprintDepthAxis": "Y"
+            "nominalHorizontalFootprintDepthAxis": "Y",
+            "slopeFaceEndpointsUnrealCmYZ": [
+                [0, 368],
+                [512, -16]
+            ],
+            "slopeRunCm": 512,
+            "slopeRiseCm": 384,
+            "lowRimBelowAssetOriginCm": 16,
+            "slopeDerivation": "The sloped convex hull has its upper face from local (Y≈0, Z≈368) to (Y=512, Z≈-16); the Z difference is 384 cm. The low rim extends 16 cm below the asset origin."
         }
     },
     "runtimeUse": {
-        "consumer": "src/app/builds/edit-mode/edit-grid-placement.ts",
-        "purpose": "Align horizontal edit-grid overlays to the center of the 43.11 source mesh collision footprint.",
+        "consumers": ["src/app/builds/edit-mode/edit-grid-placement.ts", "src/app/builds/build-collisions.ts"],
+        "purpose": "Align horizontal edit-grid overlays to the center of the 43.11 source mesh collision footprint and derive the local Rapier autostep limit from the 43.11 StairW collision ramp profile.",
         "notEstablishedByThisEvidence": [
             "Player construction grid pitch or SnapToFortBuildingGrid behavior",
             "Native edit-tile component extents, spacing, scale, or interaction rules"

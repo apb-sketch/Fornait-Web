@@ -146,8 +146,8 @@
         },
         {
             "file": "build-piece-bounds.json",
-            "bytes": 3171,
-            "sha256": "f340267628fd624d975e3d54e69b09c44d85aae354d2630a339b3a3037fd9463",
+            "bytes": 3724,
+            "sha256": "665486f88fc5f0c8026f216356fbb6e0afd39f2705d2091757abfdb9eb770428",
             "status": "source_evidence_only",
             "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
             "archivePaths": [

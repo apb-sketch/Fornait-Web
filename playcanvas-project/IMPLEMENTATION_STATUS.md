@@ -57,6 +57,7 @@ Estados permitidos: **Pendiente**, **En implementación**, **Implementado sin ve
 - Consulta MCP adicional para POV: el CDO de `PlayerPawn_Athena_Generic_Parent` contiene `CharMoveComp` (`FortMovementComp_CharacterAthena`), pero el snapshot no serializa sus propiedades; `fortnite_get_asset_properties` sobre el subobjeto y `fortnite_get_asset` sobre la clase nativa devuelven “Asset could not be loaded”. Se registró el resultado en `src/app/camera/provenance.json`; la curva CameraSpaceViewOffset sí lista tres muestras, pero no expone algoritmo/interpolación nativa.
 - Los límites del HUD, del retículo y de la cuadrícula Windows 43.11 descritos arriba impiden afirmar coincidencia exacta o completar integración fiel todavía.
 - La cuadrícula Windows 43.11 se exige como entrada etiquetada con su build fuente en `build-placement.ts`; la escena no proporciona una cuadrícula porque la evidencia de jugador disponible no revela el paso. La colocación no registra controles ni crea estructuras con medidas de Android 43.10.
+- El autostep local de Rapier ya no calcula la rampa desde el paso de rejilla Android 43.10: usa el perfil de colisión `PBW_W1_StairW` consultado en FortnitePorting 43.11 (run 512 cm, rise 384 cm, low rim 16 cm). Es una adaptación geométrica local, no una verificación de equivalencia con CharacterMovement de Unreal; el paso de colocación del jugador sigue sin estar expuesto.
 
 ## Verificación acumulada
 

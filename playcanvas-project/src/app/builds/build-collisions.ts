@@ -6,7 +6,7 @@ import type { MapGround } from '../entorno/map/map';
 import capsuleSource from '../player/collision-reference.json';
 
 import { getCollisionHulls } from './edit-mode/collision-study';
-import { extendedBuildResearch } from './reference/provenance.json';
+import buildPieceBounds from './reference/fortnite-43.11/build-piece-bounds.json';
 
 type Vertex = readonly [number, number, number];
 export type BuildVolume = { node: Entity; name: string } | { node: Entity; vertices: readonly Vertex[] };
@@ -15,7 +15,7 @@ const capsuleHalfHeight = capsuleSource.capsuleHalfHeightCm / 100;
 const capsuleRadius = capsuleSource.capsuleRadiusCm / 100;
 const contactOffset = 0.002;
 const rotation = { x: 0, y: 0, z: 0, w: 1 };
-const [, cellDepth, levelHeight] = extendedBuildResearch.androidPieceGrid.stepCmXyz;
+const ramp = buildPieceBounds.meshes.ramp;
 
 export async function createBuildCollisions(
     app: AppBase,
@@ -39,8 +39,9 @@ export async function createBuildCollisions(
     );
     const cameraProbe = new RAPIER.Ball(1);
     const controller = world.createCharacterController(contactOffset);
-    // Clear the cooked 16 cm entry lip and the ramp rise across one capsule radius.
-    const rampStep = 0.16 + (levelHeight / cellDepth) * capsuleRadius + 2 * contactOffset;
+    // Local Rapier adaptation: clear the source low rim and slope rise across one capsule radius.
+    const rampStep =
+        ramp.lowRimBelowAssetOriginCm / 100 + (ramp.slopeRiseCm / ramp.slopeRunCm) * capsuleRadius + 2 * contactOffset;
     controller.enableAutostep(rampStep, capsuleRadius, false);
     const byPiece = new Map<Entity, RAPIER.Collider[]>();
     const byHandle = new Map<number, Entity>();
