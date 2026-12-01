@@ -559,6 +559,20 @@
                     "GlowColorA": "006363FF",
                     "GlowColorB": "003147FF"
                 }
+            },
+            "assetsFolderExportAttempt": {
+                "mcpTool": "fortnite_export_asset",
+                "objectPath": "/Game/Athena/HUD/Materials/M_UI_HUD_Inventory_Selection_Indicator_Base.M_UI_HUD_Inventory_Selection_Indicator_Base",
+                "target": "AssetsFolder",
+                "reported": {
+                    "success": true,
+                    "exportType": "MaterialInstance"
+                },
+                "verification": {
+                    "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets",
+                    "nameMatches": 0
+                },
+                "scope": "The current exporter call produced no matching file in its routed AssetsFolder, so it did not provide a browser-renderable selection material. This does not imply the original Unreal material instance is absent."
             }
         },
         "runtimeStatus": "FortnitePorting exposes the six source slots, the 0.85 scale box, selection brush sizes, timing/offset, and material instance parameters. The local quickbar still uses CSS-drawn slot fills and selection borders; the native material expression graph/render is unavailable, so visual equivalence has not been implemented or claimed."

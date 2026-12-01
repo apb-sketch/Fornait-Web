@@ -23,8 +23,8 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 36114,
-            "sha256": "ac0585ee092bad1c2e666c6d3e11dc7bcee75cabdd652a60d570ffb2d7e23835",
+            "bytes": 36975,
+            "sha256": "c3a7279a9b53cfe292dd188959d29bcf15fcdf83106e598034900f27a4b4f19d",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
