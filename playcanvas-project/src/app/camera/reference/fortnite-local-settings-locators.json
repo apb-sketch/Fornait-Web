@@ -1,5 +1,15 @@
 {
-  "method": "Read-only local file inspection, without running Fortnite. Offsets are zero-based for this saved file only. Exact field names were checked with their length-prefixed tag and serialized type.",
+  "method": "Read-only local file inspection, without running Fortnite. Offsets are zero-based for the recorded snapshot only and must be validated against its recorded size and SHA-256 before use. Exact field names were checked with their length-prefixed tag and serialized type.",
+  "currentEnvironmentCheck": {
+    "environmentRelativePath": "%LOCALAPPDATA%/FortniteGame/Saved/Config/ClientSettings.Sav",
+    "observedPresent": true,
+    "observedBytes": 647300,
+    "recordedSnapshotBytes": 602750,
+    "matchesRecordedSnapshotSize": false,
+    "offsetsApplicableToObservedFile": false,
+    "fieldNamesEncodingObserved": "ASCII",
+    "result": "stale_snapshot_offsets_rejected; current settings values were not recorded"
+  },
   "localSave": {
     "environmentRelativePath": "%LOCALAPPDATA%/FortniteGame/Saved/Config/ClientSettings.Sav",
     "bytes": 602750,

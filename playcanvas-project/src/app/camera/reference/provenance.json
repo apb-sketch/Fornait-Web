@@ -693,19 +693,21 @@
     },
     {
       "file": "fortnite-local-settings-locators.json",
-      "bytes": 4063,
-      "sha256": "7908541b0c64354e7904f211c10b6db32b48e83ff7ca5344c6660984a409cecc",
+      "bytes": 4597,
+      "sha256": "c829b51195258ba93a5dc4478b615b3f0577ce74c7fb799c1a8303abaef4ddd4",
       "status": "local_project_or_tooling",
-      "parameters": [],
+      "parameters": [
+        "Rejects the previously recorded ClientSettings.Sav offsets when the current snapshot size differs."
+      ],
       "existingIntermediateExports": [
         {
           "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-22\\trabaja-en-este-directorio-de-windows\\outputs\\fortnite-local-settings-locators.json",
           "bytes": 4063,
           "sha256": "7908541b0c64354e7904f211c10b6db32b48e83ff7ca5344c6660984a409cecc",
-          "bytesMatchLocalFile": true
+          "bytesMatchLocalFile": false
         }
       ],
-      "note": "Rutas y offsets del guardado local, específicos de su SHA-256. No contiene valores personales ni demuestra la ganancia efectiva."
+      "note": "Historical field offsets apply only to the 602750-byte snapshot. The current local snapshot is 647300 bytes, so those offsets are rejected. This reference contains no current personal setting values and does not establish effective camera gain."
     }
   ],
   "childManifests": [],
