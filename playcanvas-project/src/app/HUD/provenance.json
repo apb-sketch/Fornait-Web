@@ -336,7 +336,32 @@
                 "HUD.Visibility",
                 "Gameplay.Action.Player"
             ],
-            "packageScope": "Fortnite Porting exposes the class defaults and WidgetTree object, but no child widgets, paint/layout graph, or reticle_dot binding in the property snapshot."
+            "packageScope": "Fortnite Porting exposes the class defaults and WidgetTree object, but no child widgets, paint/layout graph, or reticle_dot binding in the property snapshot.",
+            "exportAttempts": [
+                {
+                    "date": "2026-12-01",
+                    "mcpTool": "fortnite_export_asset",
+                    "target": "assets_folder",
+                    "path": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+                    "reported": {
+                        "success": true,
+                        "exportType": "Mesh"
+                    },
+                    "verification": "No file with Reticle_C in its name or timestamp within two minutes of the export appeared in the configured Assets folder."
+                },
+                {
+                    "date": "2026-12-01",
+                    "mcpTool": "fortnite_export_file",
+                    "target": "assets_folder",
+                    "path": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+                    "reported": {
+                        "success": true,
+                        "exportType": "Mesh",
+                        "unrealClass": "WidgetBlueprintGeneratedClass"
+                    },
+                    "verification": "No file was created in the configured Assets folder after the call. The reported Mesh type does not provide widget layout or paint data."
+                }
+            ]
         },
         "centerReticleHudSlot": {
             "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
