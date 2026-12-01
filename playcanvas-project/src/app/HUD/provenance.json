@@ -87,7 +87,7 @@
             "status": "local_project_or_tooling",
             "parameters": [
                 "Loads exported health, shield, pickaxe, and original building-item active/inactive icon textures plus Burbank fonts only in local Vite development mode. Build texture-to-item assignments are recorded in reference/fortnite-build-item-icons-43.11.json.",
-                "The Creative quickbar's nine-slot layout and card material graph are not reproduced here; these are original item-definition icons bound to the existing local six-slot HUD. The verified pickaxe reticle export remains withheld because its native layout and DPI scale remain unknown."
+                "These original item-definition icons are bound to the local nine-slot Creative quickbar; they do not prove equivalence of its card material, slot layout, or transitions. The verified pickaxe reticle export remains withheld because its native layout and DPI scale remain unknown."
             ]
         },
         {
@@ -162,8 +162,8 @@
         },
         {
             "file": "player-hud.ts",
-            "bytes": 7525,
-            "sha256": "8fef090a4fca1c19448912003295619bdc75d27f94ea2e03a4b3fc1a291ed02a",
+            "bytes": 7661,
+            "sha256": "63b45446b4a799790871963195128593c7e8ffa5f6c3012ff2cba596b878324a",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown."

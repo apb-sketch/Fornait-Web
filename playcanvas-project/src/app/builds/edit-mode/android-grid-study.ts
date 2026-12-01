@@ -65,7 +65,7 @@ export function createAndroidGridStudy(
     const ray = new Ray();
     const hit = new Vec3();
     const canInteract = () =>
-        document.pointerLockElement === canvas &&
+        (document.pointerLockElement === canvas || document.pointerLockElement === document.body) &&
         !document.body.classList.contains('settings-open') &&
         camera.getPosition().x >= projectGallery.detailsMinCameraX;
 

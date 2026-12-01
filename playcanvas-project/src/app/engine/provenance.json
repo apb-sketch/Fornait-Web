@@ -20,8 +20,8 @@
         },
         {
             "file": "build-gallery.ts",
-            "bytes": 27145,
-            "sha256": "5374ce9920b0953c4351a4dd79dff4ca80d2757619ebdb85a973fd59cb1f63ba",
+            "bytes": 27299,
+            "sha256": "3e939a80b3bd0881cd1ff48bf3e71c99919e680c633650755ad04013dc685322",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Display-only presentation and placement of wood exports; same-named assets in builds/wood/fortnite-43.11 override legacy top-level models.",

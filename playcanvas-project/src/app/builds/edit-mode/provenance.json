@@ -819,13 +819,14 @@
         },
         {
             "file": "android-grid-study.ts",
-            "bytes": 5506,
-            "sha256": "f0cb49907a5d397ed879914a78a7edb3d8b08e75760b0995382370caa9a2dbc6",
+            "bytes": 5557,
+            "sha256": "153ed539b5bcca6f7ab0e9aef2528584acb0403484ba6010ce1b4dad756ad37e",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Technical PlayCanvas preview using Android 43.10 wall-local component placement, scale and the original state switching.",
                 "Instantiates the existing Windows 43.10 S_BlueprintSlab_Wall and PBW_W1_Solid gallery meshes with their exported pivots.",
                 "Uses the existing Windows texture exports and shader color stage for the cells and wood surface. Applies the verified Android MPreviewPulse alpha curve to the Windows wood material through PlayCanvas normal blending.",
+                "Input accepts pointer lock on either the WebGL canvas or document.body, matching the active camera capture target; this compatibility adjustment does not claim to resolve the POV render freeze.",
                 "Browser camera exposure, wood blending and solid-wall gallery display are viewer choices.",
                 "The browser drives the material opacity property using a monotonic clock, preserving the original two-second timing when frame rate drops."
             ]
@@ -961,8 +962,8 @@
         },
         {
             "file": "edit-input.ts",
-            "bytes": 4679,
-            "sha256": "6f22768863bab82210e12d99a521f54175750fa2782fdc08791c2159180f29f2",
+            "bytes": 4746,
+            "sha256": "d419718da0fa73400e09b064c49a297d101ffd04a3824637e8546564b3fb8571",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Nearest committed convex-hull ray intersection across editable structures",
