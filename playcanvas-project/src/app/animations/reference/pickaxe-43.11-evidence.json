@@ -66,6 +66,37 @@
   "blockedRuntimeWork": [
     "The other PlayerMeleeCombo sections, decision windows, alternating input cadence, and end/bounce clips are not connected yet.",
     "The converted clip uses a pragmatic named-joint transfer, not the full Unreal retarget operation. Verify and refine the pose against the original before claiming visual equivalence.",
-    "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback."
-  ]
+    "Hit-selection containers, contact timing, Golf Club trail, impact effects, and item-specific sounds are not yet bound to local target collision or feedback.",
+    "The FortnitePorting 43.11 property snapshot for GAB_Melee_ImpactCombo_Athena exposes pawn targeting (cone overlap from PawnForward/Camera, range 128 cm, one target) and a camera line sweep (400 cm) in its effect containers. GE_Melee_GenericDamage inherits GET_DirectPhysicalDamage and uses FortDamageFormulaExecutionCalculation with captured outgoing damage attributes; the executable native formula and Golf Club damage value are not exposed by the snapshot. Do not apply a guessed damage amount or timing."
+  ],
+  "additional43_11Queries": {
+    "method": "FortnitePorting MCP source registry and property queries, active mapping 43.11.usmap",
+    "queries": [
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Athena/Items/Weapons/Abilities/GAB_Melee_ImpactCombo_Athena.GAB_Melee_ImpactCombo_Athena_C",
+        "finding": "EffectContainers include a Pawns cone overlap with 128 cm range and MaxTargets=1, plus a camera line sweep with 400 cm range. The cooked properties do not disclose the notify/contact timing."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Abilities/Weapons/Melee/GE_Melee_GenericDamage.GE_Melee_GenericDamage_C",
+        "finding": "Inherits GET_DirectPhysicalDamage; execution class is FortDamageFormulaExecutionCalculation and captures OutgoingBaseAbilityDamageMultiplier. This snapshot does not contain the executable native calculation or a resolved Golf Club damage value."
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Game/Athena/Balance/DataTables/AthenaAttributesBuildingSection.AthenaAttributesBuildingSection",
+        "finding": "The table contains AthenaPlayerBuildingWood1.Size9.FortHealthSet.MaxHealth=150 at the recorded curve keys (time 0 and 250). PBWA_W1_Solid_C AttributeInitKeys select PlayerBuildingWood1/Size9 and AthenaPlayerBuildingWood1/Size9. This establishes a source row for that actor's MaxHealth, not its starting current health or the pickaxe damage amount."
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "AthenaGameData",
+        "finding": "Found AthenaGameData.uasset at FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.uasset in pakchunk0-WindowsClient.utoc. The 43.11 generic damage effect references a curve row named Default.Pickaxe.VehicleDamageMultiplier; no per-hit damage value was resolved from this curve lookup."
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "PlayerBuildingWood1; AthenaPlayerBuildingWood1; BuildingInitialHealth",
+        "finding": "No matching files were returned for category-name searches and BuildingInitialHealth. The category/subcategory values are serialized on the actor CDOs, but the MCP file search does not resolve them to a current-health initialization row."
+      }
+    ]
+  }
 }
