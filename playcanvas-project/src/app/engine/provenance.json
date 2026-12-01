@@ -47,6 +47,18 @@
                 "Viewer gallery direction and evidence guide",
                 "Opacity demonstration swatch"
             ]
+        },
+        {
+            "file": "render-diagnostics.ts",
+            "bytes": 3827,
+            "sha256": "4f5f8324ac16c1f4333cd14a45253de897a2f9a7fc39b317dc84dad6ee343a9c",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Opt-in diagnostic panel enabled only by the renderDiagnostics=1 query parameter.",
+                "Separately counts browser requestAnimationFrame, PlayCanvas frameupdate/framerender/postrender, pointer-lock target, page visibility, WebGL context loss/restoration, canvas dimensions and device pixel ratio.",
+                "The maximum RAF interval is measured per 500 ms display interval; this local diagnostic does not change rendering or claim Fortnite behavior."
+            ],
+            "currentViewerBehavior": "No panel or diagnostic listeners are installed during ordinary use. When opted in, the panel makes browser scheduling and PlayCanvas update/render progress observable during pointer capture."
         }
     ],
     "childManifests": [],

@@ -29,7 +29,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     let frameUpdates = 0;
     let frameRenders = 0;
     let postRenders = 0;
-    let maxRafGap = 0;
+    let maxRafGapInInterval = 0;
     let lastRafTime: number | undefined;
     let contextLost = false;
     let contextRestored = false;
@@ -51,20 +51,22 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
 
     const watchRaf = (time: number) => {
         rafCallbacks++;
-        if (lastRafTime !== undefined) maxRafGap = Math.max(maxRafGap, time - lastRafTime);
+        if (lastRafTime !== undefined) maxRafGapInInterval = Math.max(maxRafGapInInterval, time - lastRafTime);
         lastRafTime = time;
         rafHandle = requestAnimationFrame(watchRaf);
     };
 
-    const updatePanel = () => {
+    const renderPanel = (resetRafGap: boolean) => {
         const locked = document.pointerLockElement;
         const lockTarget = locked ? locked.id || locked.tagName.toLowerCase() : 'none';
         panel.textContent = [
             `RAF ${rafCallbacks} | update ${frameUpdates} | framerender ${frameRenders} | postrender ${postRenders}`,
             `lock ${lockTarget} | page ${document.visibilityState} | WebGL lost ${contextLost} restored ${contextRestored}`,
-            `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGap.toFixed(1)} ms`
+            `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGapInInterval.toFixed(1)} ms`
         ].join('\n');
+        if (resetRafGap) maxRafGapInInterval = 0;
     };
+    const updatePanel = () => renderPanel(false);
 
     app.on('frameupdate', onFrameUpdate);
     app.on('framerender', onFrameRender);
@@ -74,7 +76,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     canvas.addEventListener('webglcontextlost', onContextLost);
     canvas.addEventListener('webglcontextrestored', onContextRestored);
     rafHandle = requestAnimationFrame(watchRaf);
-    const interval = window.setInterval(updatePanel, 500);
+    const interval = window.setInterval(() => renderPanel(true), 500);
     updatePanel();
 
     app.once('destroy', () => {
