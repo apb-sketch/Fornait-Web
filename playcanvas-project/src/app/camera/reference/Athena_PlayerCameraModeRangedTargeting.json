@@ -1,0 +1,35 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeRangedTargeting.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeRangedTargeting.Default__Athena_PlayerCameraModeRangedTargeting_C",
+    "unrealClass": "Athena_PlayerCameraModeRangedTargeting_C",
+    "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",
+    "properties": {
+        "CameraSpaceForwardDistance": -160,
+        "CameraOriginInterpSpeed": { "X": 60, "Y": 9999999, "Z": 60 },
+        "ViewTargetSpaceViewOffset": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 83, "Y": 31, "Z": 70 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } }
+            ]
+        },
+        "ViewTargetSpaceViewOffset_Crouch": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 83, "Y": 31, "Z": 30 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } }
+            ]
+        },
+        "ViewTargetSpaceViewOffsetInterpSpeed": { "X": 8, "Y": 8, "Z": 8 },
+        "CameraSpaceViewOffset": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 0, "Y": 0, "Z": 0 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 } },
+                { "PitchAngle": 90, "ViewOffset": { "X": 30, "Y": 0, "Z": 115 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 } },
+                { "PitchAngle": -90, "ViewOffset": { "X": 70, "Y": 0, "Z": -70 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 6, "Z": 0 } }
+            ]
+        },
+        "HidePawnPenetrationPercent": 0.35,
+        "TransitionTime": 0.2,
+        "TransitionOutTime": 0.2
+    },
+    "childProfile": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.Athena_PlayerCameraMode_1P_C",
+    "runtimeStatus": "Inheritance evidence only. Athena_PlayerCameraMode_1P lists this class as its template, but the effective merged properties and activation flow are not established by this parent snapshot."
+}

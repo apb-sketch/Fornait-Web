@@ -376,6 +376,25 @@
       "scope": "Records shared first-person camera properties, including FOV and blend time. Native update functions and mode activation behavior are unavailable; no runtime integration is claimed."
     },
     {
+      "file": "Athena_PlayerCameraModeRangedTargeting.json",
+      "bytes": 2190,
+      "sha256": "dede6b0b922dc186b6fb09bd98cf05767c63a178ec78d913b60b3d2a7f95ab2f",
+      "status": "mcp_query_snapshot",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraModeRangedTargeting.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeRangedTargeting.Default__Athena_PlayerCameraModeRangedTargeting_C",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_get_file_info",
+        "originalEntryHash": "unavailable from MCP file info"
+      },
+      "selectionEvidence": {
+        "childProfile": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.Athena_PlayerCameraMode_1P_C",
+        "inheritanceRelation": "Athena_PlayerCameraMode_1P_C names Athena_PlayerCameraModeRangedTargeting_C as its template."
+      },
+      "scope": "Records the parent CDO defaults and inheritance link only. The effective merged child properties and runtime activation behavior are not inferred."
+    },
+    {
       "file": "DefaultInput.ini",
       "bytes": 418914,
       "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4",
