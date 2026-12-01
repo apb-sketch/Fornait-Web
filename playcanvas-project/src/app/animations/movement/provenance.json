@@ -1019,6 +1019,19 @@
       ]
     },
     {
+      "file": "reference/female-retarget-source-search-43.11.json",
+      "bytes": 1913,
+      "sha256": "646d7aeffb79b303560448883a1b58829e7cd125cae09c0d2ff641e1f5a8466f",
+      "status": "source_evidence_only_named_pose_not_found_as_asset",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_files and fortnite_search_assets"
+      },
+      "parameters": [
+        "Exact filename search returns only the archived source SkeletalMesh UASSET; asset-registry search returns zero named objects. The source `RetargetSource` is a name on an animation sequence and may identify a pose embedded in the skeleton, so these searches do not establish that the embedded pose is absent."
+      ]
+    },
+    {
       "file": "reference/hurdle-mantle-export-43.11.json",
       "bytes": 1996,
       "sha256": "4c4fc37345a01cbdb027648a7cdd5979db23932fe4058bbbd5a9b4ca29dfebdf",

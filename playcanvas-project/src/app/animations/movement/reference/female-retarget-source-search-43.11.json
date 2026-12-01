@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "mcpSource": "FortnitePorting MCP; the connected status reported Fortnite ready and 564368 registry assets.",
+  "retargetSourceName": "SK_M_Female_Base_Skeleton",
+  "queries": [
+    {
+      "tool": "fortnite_search_files",
+      "arguments": {
+        "query": "SK_M_Female_Base_Skeleton",
+        "extensions": ".uasset",
+        "limit": 100
+      },
+      "response": {
+        "query": "SK_M_Female_Base_Skeleton",
+        "root": "",
+        "extensions": [".uasset"],
+        "count": 1,
+        "results": [
+          {
+            "name": "SK_M_Female_Base_Skeleton.uasset",
+            "path": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+            "extension": ".uasset",
+            "vfs": "pakchunk0-WindowsClient.utoc"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_search_assets",
+      "arguments": {
+        "query": "SK_M_Female_Base_Skeleton",
+        "limit": 100
+      },
+      "response": {
+        "query": "SK_M_Female_Base_Skeleton",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    }
+  ],
+  "interpretation": {
+    "candidateFound": "Only the already archived SkeletalMesh UASSET is returned by the VFS filename search; the asset-registry search returns no object with this name.",
+    "existingUEMODELMetadata": "The archived source mesh metadata points to /Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton.",
+    "scopeLimit": "These two queries do not inspect the embedded RetargetSources array of the Fortnite_M_Avg_Player_Skeleton object and do not prove that the named pose is absent from the source package.",
+    "runtimeStatus": "The retarget pose and native retarget operation remain unavailable; the mantle stays source-only."
+  }
+}
