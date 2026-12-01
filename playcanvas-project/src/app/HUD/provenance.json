@@ -32,8 +32,8 @@
         },
         {
             "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 5018,
-            "sha256": "8093f9ddc3b913c9b8ad4790121f0d47c568c64b217ddebdbbc60df862dc20df",
+            "bytes": 5541,
+            "sha256": "ae925a78225d1e42e36e7e5af332120950c01a916a3d33e43b16bbdbf59f3225",
             "status": "source_evidence_only",
             "parameters": [
                 "Direct FortnitePorting 43.11 property views verify the generic pickaxe reticle assignment, 58x54 source texture, central Reticle_C widget parent, default cooldown/autofire properties, and serialized HUD visibility tags. Native paint size, UI scale, binding, and active Free Build state remain unavailable."

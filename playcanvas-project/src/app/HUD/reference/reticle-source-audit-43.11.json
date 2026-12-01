@@ -63,6 +63,15 @@
         "bHasScriptImplementedPaint": false,
         "bHasScriptImplementedTick": false,
         "serializedWidgetTreeChildren": 0,
+        "exportProbe": {
+            "tool": "FortnitePorting MCP fortnite_export_file",
+            "target": "AssetsFolder",
+            "reportedSuccess": true,
+            "reportedExportType": "Mesh",
+            "reportedUnrealClass": "WidgetBlueprintGeneratedClass",
+            "localMatchingArtifact": false,
+            "verification": "After export, the configured Assets folder contained no Reticle_C or Reticle.uasset artifact; the only similarly named file was an older unrelated reticle texture."
+        },
         "scope": "FortnitePorting property snapshots expose the central widget's default cooldown/autofire properties and HUD visibility tags. The tags identify several hide conditions, including loading, map, inventory, radial, post-game, conversation, and respawn states; they do not prove the widget is active in Free Build. The property view does not expose FortReticle paint/layout implementation or the widget-to-pickaxe ReticleImage binding. Original package bytes and digest are unavailable from MCP."
     },
     "integrationStatus": {
