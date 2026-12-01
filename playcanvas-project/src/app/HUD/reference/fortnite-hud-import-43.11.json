@@ -191,6 +191,49 @@
             }
         }
     ],
+    "sprintMeterWidgetMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.uasset",
+        "container": "pakchunk35-WindowsClient.utoc",
+        "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_SprintMeter.WBP_BRGameUI_SprintMeter_C",
+        "packageObjectCount": 146,
+        "widgets": {
+            "Image_StaminaBar": {
+                "material": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar",
+                "brushMargin": [0.5, 0.5, 0.5, 0.5],
+                "defaultVisibility": "ESlateVisibility::SelfHitTestInvisible"
+            },
+            "Image_StaminaBar_Glow": {
+                "materialInstance": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_StaminaBar_Glow",
+                "defaultVisibility": "ESlateVisibility::SelfHitTestInvisible"
+            },
+            "Image_SprintIcon": {
+                "material": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_SprintIcon",
+                "sourceTexture": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon",
+                "sourceTextureSize": [64, 64],
+                "renderTransform": {
+                    "translation": [0, 6],
+                    "scale": [1.5, 1.5]
+                },
+                "defaultVisibility": "ESlateVisibility::Collapsed"
+            }
+        },
+        "materialGraphAvailability": {
+            "M_UI_StaminaBar": {
+                "materialDomain": "EMaterialDomain::MD_UI",
+                "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+                "parameterInfoAvailable": true,
+                "expressionGraphAvailable": false,
+                "assetsFolderExport": {
+                    "reportedSuccess": true,
+                    "exportType": "Material",
+                    "renderableLocalArtifactFound": false
+                }
+            },
+            "scope": "FortnitePorting exposed material parameters and function dependencies, but not the expression graph or a local renderable export. The CSS stamina fill remains a project approximation and is not verified as equivalent to the original material."
+        },
+        "scope": "The original widget dimensions, material assignments, icon texture dimensions, transform and collapsed default visibility were inspected directly. Visibility changes and animation curves are not inferred from the widget's function names."
+    },
     "materialParameters": {
         "M_UI_HealthBar_Master": {
             "scalar": {
@@ -784,7 +827,8 @@
             "sha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
             "derivedFrom": "T_UI_SprintIcon.png",
             "channel": "G",
-            "transform": "Copy source channel to alpha"
+            "transform": "Copy source G channel to alpha, then set RGB to white",
+            "pixelVerification": "Source and derivative are 64x64; every derivative pixel is RGB (255,255,255) with alpha equal to the corresponding source G channel."
         }
     ],
     "fonts": [

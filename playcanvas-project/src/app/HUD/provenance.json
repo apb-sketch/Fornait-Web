@@ -74,15 +74,17 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 44513,
-            "sha256": "e3025656246cb7b71ed669cc43ebb5b942d1795e057ee9bcfec5eacc129d6d71",
+            "bytes": 47309,
+            "sha256": "9d4ff07480e4726bd1a8d4201e32fae78b4c6baa0b84c7a79cd77334cfc55823",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
                 "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
                 "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable.",
                 "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed.",
-                "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding."
+                "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding.",
+                "Direct 43.11 sprint-widget properties record a 208x8 stamina bar, original stamina/glow materials, a 64x64 sprint texture with UMG translation (0,6) and scale 1.5, and collapsed default visibility. The sprint material export reports success but produced no local renderable artifact or expression graph; the current CSS fill is not verified as original-equivalent.",
+                "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph."
             ]
         },
         {
