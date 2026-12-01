@@ -2489,5 +2489,5 @@
         },
         "status": "verified_shader_reference_with_platform_specific_native_evidence"
     },
-    "childManifests": []
+    "childManifests": ["wood-materials-43.11.json"]
 }

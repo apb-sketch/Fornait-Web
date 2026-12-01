@@ -1,0 +1,107 @@
+{
+    "schemaVersion": 1,
+    "folder": "src/app/builds/wood",
+    "source": {
+        "contentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "method": "FortnitePorting property queries against the active Windows asset registry",
+        "limitations": [
+            "The property query does not expose original package-entry hashes or bulk-payload hashes.",
+            "FortnitePorting reported successful PNG exports, but existing N and S outputs remained unchanged; those exports are not asserted as fresh 43.11 payloads.",
+            "This file records source metadata only and is not consumed by the runtime."
+        ]
+    },
+    "materials": {
+        "Wood_lvl1_Static": {
+            "objectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.Wood_lvl1_Static",
+            "parent": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Floor.0",
+            "scalars": {
+                "3DAnimationProgress": 10.0,
+                "debug build speed": 0.0525,
+                "SpecRoughnessMax": 0.95,
+                "SpecRoughnessMin": 0.1,
+                "RefractionDepthBias": 0.0
+            },
+            "textures": {
+                "Blueprint_Outline_Texture": "/Game/Packages/Fortress_SharedMaterials/BluePrintTexture02.0",
+                "Diffuse": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.0",
+                "NormalMap": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.0",
+                "SpecularMasks": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.0"
+            }
+        },
+        "Wood_lvl1_Floor": {
+            "objectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Floor.Wood_lvl1_Floor",
+            "parent": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall.0",
+            "scalars": {
+                "BuildAnimPhase": 11.352658,
+                "Code_FloorBeingDamaged": 0.0,
+                "Code_totalDestructionAmount": 0.0,
+                "Effect of Random Value on Rotation Amounts": 0.5,
+                "NumberOfRotations": 1.5,
+                "outwardMotion(WS)": -1200.0,
+                "Random Axis Rotation Amount": 0.25,
+                "SecondaryMotionFalloff": -1896.8654,
+                "TotalNumberOfSubObjects": 60.0,
+                "Gradient Offset Upper Position": -512.0,
+                "OpacityGradientSize": 180.0,
+                "SpecRoughnessMax": 0.95,
+                "SpecRoughnessMin": 0.25,
+                "RefractionDepthBias": 0.0
+            }
+        },
+        "Wood_lvl1_Wall": {
+            "objectPath": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Wall.Wood_lvl1_Wall",
+            "parent": "/Game/Packages/Fortnite_UniqueMaterials_1/Builder_2.0",
+            "scalars": {
+                "3DAnimationProgress": 10.0,
+                "BreakAnim": 0.0,
+                "BuildAnimPhase": 16.92864,
+                "Effect of Random Value on Rotation Amounts": 1.0,
+                "NumberOfRotations": 1.0,
+                "outwardMotion(WS)": -300.0,
+                "Random Axis Rotation Amount": 1.5,
+                "SecondaryMotionFalloff": -2651.119,
+                "TargetBreakNumber": 0.0,
+                "TotalNumberOfSubObjects": 50.0,
+                "Gradient offset Position Lower": -64.0,
+                "SpecRoughnessMax": 0.95,
+                "SpecRoughnessMin": 0.25,
+                "RefractionDepthBias": 0.0
+            }
+        }
+    },
+    "textures": {
+        "T_PBW_W1_D": {
+            "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D",
+            "importedSize": [2048, 2048],
+            "serializedSize": [2048, 2048],
+            "pixelFormat": "PF_DXT1",
+            "firstMipToSerialize": 0
+        },
+        "T_PBW_W1_N": {
+            "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N",
+            "importedSize": [2048, 2048],
+            "serializedSize": [1024, 1024],
+            "pixelFormat": "PF_BC5",
+            "firstMipToSerialize": 1,
+            "lodBias": 1,
+            "compressionSettings": "TC_Normalmap",
+            "lodGroup": "TEXTUREGROUP_WorldNormalMap",
+            "srgb": false
+        },
+        "T_PBW_W1_S": {
+            "objectPath": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_S.T_PBW_W1_S",
+            "importedSize": [2048, 2048],
+            "serializedSize": [1024, 1024],
+            "pixelFormat": "PF_DXT1",
+            "firstMipToSerialize": 1,
+            "lodBias": 1,
+            "compressionSettings": "TC_Masks",
+            "srgb": false
+        }
+    },
+    "runtimeAssets": {
+        "T_PBW_W1_D.png": "Current project PNG remains the separately verified 43.10 export; the fresh FortnitePorting 43.11 Assets-folder derivative was not substituted.",
+        "T_PBW_W1_N.png": "Current project PNG remains the separately verified 43.10 export; a fresh 43.11 payload was not established.",
+        "T_PBW_W1_S.png": "Current project PNG remains the separately verified 43.10 export; a fresh 43.11 payload was not established."
+    }
+}
