@@ -610,6 +610,51 @@
         },
         "runtimeStatus": "FortnitePorting exposes the six source slots, the 0.85 scale box, selection brush sizes, timing/offset, and material instance parameters. The local quickbar still uses CSS-drawn slot fills and selection borders; the native material expression graph/render is unavailable, so visual equivalence has not been implemented or claimed."
     },
+    "vitalBarHierarchyMcpVerification": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
+        "localPackageVerification": {
+            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.uasset",
+            "bytes": 73454,
+            "sha256": "eb854e8e96ab54b5bd02558bdb3e78947e5499048216127bd0f51b5eb3f7b3fb",
+            "matchesRecordedSourceEntry": true
+        },
+        "queriedObject": "HorizontalBox_66",
+        "sourceSizeBox": {"object": "SizeBox_Bar", "widthOverride": 344, "heightOverride": 40},
+        "horizontalSlotsInSerializedOrder": [
+            {
+                "slot": "HorizontalBoxSlot_6",
+                "content": "Overlay_0",
+                "alignment": ["EHorizontalAlignment::HAlign_Center", "EVerticalAlignment::VAlign_Center"],
+                "child": {
+                    "object": "Image_ValueIcon",
+                    "brushImageSize": [24, 24],
+                    "brushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_PlayerVitals_Icon_Health",
+                    "overlaySlot": "Overlay_0.OverlaySlot_0",
+                    "materialChainMasterDefault": {"material": "M_UI_PlayerVitals_Icon_Master", "IconScale": 0.85}
+                }
+            },
+            {
+                "slot": "HorizontalBoxSlot_1",
+                "content": "Bar+FX",
+                "sizeRule": "ESlateSizeRule::Fill",
+                "padding": {"Left": 2},
+                "child": {
+                    "object": "Image_Bar",
+                    "brushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master",
+                    "overlaySlot": "Overlay_Bar.OverlaySlot_6"
+                }
+            },
+            {
+                "slot": "HorizontalBoxSlot_2",
+                "content": "SizeBox_Value",
+                "padding": {"Top": -6, "Right": -200, "Bottom": -6},
+                "horizontalAlignment": "EHorizontalAlignment::HAlign_Left",
+                "verticalAlignment": "EVerticalAlignment::VAlign_Center"
+            }
+        ],
+        "runtimeMapping": "player-hud-fortnite.css now lays out the imported vital icon, 344-unit bar after the source 2-unit left padding, then the current-value text. The icon uses the source 24x24 brush box and 0.85 scale. The full Slate layout and the native bar material graph are still not reproduced; the value slot's negative 200-unit right padding is source data and is not translated into CSS."
+    },
     "healthBarMaterialMcpVerification": {
         "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",

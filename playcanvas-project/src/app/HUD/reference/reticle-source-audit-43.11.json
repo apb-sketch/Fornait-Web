@@ -87,6 +87,26 @@
         },
         "scope": "FortnitePorting property snapshots expose the central widget's default cooldown/autofire properties and HUD visibility tags. The tags identify several hide conditions, including loading, map, inventory, radial, post-game, conversation, and respawn states; they do not prove the widget is active in Free Build. The property view does not expose FortReticle paint/layout implementation or the widget-to-pickaxe ReticleImage binding. Original package bytes and digest are unavailable from MCP."
     },
+    "nativeParentClassProbe": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Script/FortniteUI.FortReticle",
+        "queries": [
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset",
+                "result": "Asset could not be loaded."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+                "result": "Asset could not be loaded."
+            },
+            {
+                "tool": "FortnitePorting MCP fortnite_search_assets",
+                "query": "FortReticle",
+                "resultCount": 0
+            }
+        ],
+        "scope": "The installed 43.11 FortnitePorting registry/property pipeline does not expose this native parent class. These queries do not prove that the Fortnite runtime lacks the class; they confirm that its paint/layout implementation cannot be obtained through the available MCP source surface."
+    },
     "integrationStatus": {
         "state": "blocked_with_evidence",
         "runtimeTextureIntegrated": false,
