@@ -761,7 +761,8 @@
       "exportType": "Texture",
       "target": "AssetsFolder",
       "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
-      "outputFilenameAndDigest": "Not exposed by MCP response; local disk inspection follows."
+      "outputFilenameAndDigest": "Not exposed by MCP response; local disk inspection follows.",
+      "sideEffectDependencies": "Disk inspection found five Metal texture PNG derivatives alongside the queried T_Metal_L1 texture: T_Metal_L1, T_Metal_L1_N, T_Metal_L1_Spec, T_Metal_L1_WSCP_M, and T_MetalColorPalette_D. Their sizes, local hashes, and PNG dimensions are recorded in metalTextureExportsPresentOnDisk."
     },
     "metalTextureExportsPresentOnDisk": [
       {
@@ -886,7 +887,15 @@
         ],
         "sourceIdentity": "FortnitePorting dependency export; source package hashes not exposed"
       }
-    ]
+    ],
+    "brickTextureExportProbe": {
+      "objectPath": "/Game/Packages/PBW/Brick/Textures/BrickT1_D.BrickT1_D",
+      "success": true,
+      "exportType": "Texture",
+      "target": "AssetsFolder",
+      "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
+      "diskInventory": "All PNGs under PBW/Brick/Textures were hashed and dimension-recorded in brickTextureExportsPresentOnDisk."
+    }
   },
   "ueformatConversionReference": {
     "formatDocumentation": "https://github.com/h4lfheart/UEFormat/blob/main/docs/uemodel.md",
@@ -985,7 +994,8 @@
         "T_Metal_L1_Spec",
         "T_PhaseSquare"
       ],
-      "responseTruncatedByCharacters": 182
+      "responseTruncatedByCharacters": 182,
+      "sourceAncestryNote": "The base mesh's first static material slot points here. FortnitePorting reports its parent as Brick_lvl3_Static_INST while the physical material and texture parameters are Metal; this recorded package relationship is preserved as returned."
     },
     "Brick_lvl1_Static_INST": {
       "objectPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST",
