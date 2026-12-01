@@ -3,6 +3,7 @@ export const defaultBindings = {
     select: 'Mouse0',
     reset: 'Mouse2',
     pickaxe: 'KeyF',
+    inventory: 'Tab',
     pulseTool: 'Digit1',
     strikeTool: 'Digit2',
     pulseReload: 'KeyR',
@@ -27,6 +28,7 @@ const actions = Object.keys(defaultBindings) as BindableAction[];
 
 export function supportsBinding(action: BindableAction, code: unknown): code is string {
     if (typeof code !== 'string') return false;
+    if (action === 'inventory' && code === 'Tab') return true;
     if (/^(Key[A-Z]|Digit[0-9]|Numpad[0-9]|Arrow(Up|Down|Left|Right)|Space)$/.test(code)) return true;
     if (action === 'sprint' && (code === 'ShiftLeft' || code === 'ShiftRight')) return true;
     if (action === 'reset' && (code === 'WheelDown' || code === 'WheelUp')) return true;
@@ -78,6 +80,7 @@ const labels: Record<string, string> = {
     Mouse2: 'Clic derecho',
     Mouse3: 'Ratón 4',
     Mouse4: 'Ratón 5',
+    Tab: 'Tabulador',
     WheelDown: 'Rueda ↓',
     WheelUp: 'Rueda ↑',
     Space: 'Espacio',

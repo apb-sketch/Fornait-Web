@@ -16,8 +16,7 @@ const iconPaths = {
     pulse: '<path d="M3 9h12v8H3ZM15 11h5v4h-5M7 17v3h4l1-3M5 6h7M8 11l-2 2h3l-1 2"/>',
     striker: '<path d="M3 7h12v10H3ZM15 10h6v4h-6M6 10v4m3-4v4"/>'
 };
-const pickaxeTool =
-    { item: 'pickaxe', label: 'Pico', action: 'pickaxe' } as const;
+const pickaxeTool = { item: 'pickaxe', label: 'Pico', action: 'pickaxe' } as const;
 const pretestTools = [
     { item: 'pulse', label: 'Emisor', action: 'pulseTool' },
     { item: 'striker', label: 'Percutor', action: 'strikeTool' }
@@ -86,7 +85,8 @@ export function createPlayerHud(
             <div class="player-hud-slots">
                 ${quickbarItems
                     .map((tool, index) => {
-                        if (!tool) return `<span class="player-hud-slot player-hud-empty" role="img" aria-label="Ranura ${index + 1} vacía"></span>`;
+                        if (!tool)
+                            return `<span class="player-hud-slot player-hud-empty" role="img" aria-label="Ranura ${index + 1} vacía"></span>`;
                         const { item, label } = tool;
                         return `
                     <button class="player-hud-slot" type="button" data-item="${item}" aria-label="${label}"
@@ -108,10 +108,104 @@ export function createPlayerHud(
         button.addEventListener('click', () => equipment.equip(item));
         return { item, label, action, button, key };
     });
+    const gear = hud.querySelector<HTMLElement>('.player-hud-gear')!;
+    const selectorTrigger = document.createElement('button');
+    selectorTrigger.className = 'player-hud-selector-trigger';
+    selectorTrigger.type = 'button';
+    selectorTrigger.textContent = `Equipo · ${bindingLabel(bindings.inventory)}`;
+    selectorTrigger.setAttribute('aria-haspopup', 'listbox');
+    selectorTrigger.setAttribute('aria-expanded', 'false');
+    const selector = document.createElement('div');
+    selector.id = 'player-hud-equipment-selector';
+    selector.className = 'player-hud-selector';
+    selector.setAttribute('role', 'listbox');
+    selector.setAttribute('aria-label', 'Selector de equipo');
+    selector.hidden = true;
+    const selectorButtons = availableTools.map(({ item, label }) => {
+        const button = document.createElement('button');
+        button.className = 'player-hud-selector-option';
+        button.type = 'button';
+        button.textContent = label;
+        button.dataset.selectorItem = item;
+        button.setAttribute('role', 'option');
+        button.setAttribute('aria-selected', 'false');
+        button.addEventListener('click', () => {
+            equipment.equip(item);
+            setSelectorOpen(false);
+        });
+        selector.appendChild(button);
+        return { item, button };
+    });
+    gear.append(selectorTrigger, selector);
+    gear.setAttribute('aria-controls', selector.id);
+    let selectorOpen = false;
+
+    function setSelectorOpen(open: boolean, returnFocus = true) {
+        if (open && (!controls.isPlayerMode() || document.body.classList.contains('settings-open'))) return;
+        selectorOpen = open;
+        selector.hidden = !open;
+        selectorTrigger.setAttribute('aria-expanded', String(open));
+        if (open) {
+            const selected = equipment.current();
+            (selectorButtons.find(({ item }) => item === selected) ?? selectorButtons[0])?.button.focus();
+        } else if (returnFocus) {
+            const selected = equipment.current();
+            (slots.find(({ item }) => item === selected) ?? slots[0])?.button.focus();
+        }
+    }
+
+    function toggleSelector() {
+        setSelectorOpen(!selectorOpen);
+    }
+
+    selectorTrigger.addEventListener('click', toggleSelector);
+    selector.addEventListener('keydown', (event) => {
+        if (event.code === 'Escape') {
+            event.preventDefault();
+            event.stopPropagation();
+            setSelectorOpen(false);
+            return;
+        }
+        if (!['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'Home', 'End'].includes(event.code)) return;
+        event.preventDefault();
+        const current = selectorButtons.findIndex(({ button }) => button === document.activeElement);
+        let next = current;
+        if (event.code === 'Home') next = 0;
+        else if (event.code === 'End') next = selectorButtons.length - 1;
+        else if (event.code === 'ArrowDown' || event.code === 'ArrowRight')
+            next = (current + 1 + selectorButtons.length) % selectorButtons.length;
+        else next = (current - 1 + selectorButtons.length) % selectorButtons.length;
+        selectorButtons[next]?.button.focus();
+    });
+
+    const onInventoryKeydown = (event: KeyboardEvent) => {
+        if (
+            event.code !== bindings.inventory ||
+            event.defaultPrevented ||
+            event.repeat ||
+            event.ctrlKey ||
+            event.altKey ||
+            event.metaKey ||
+            !controls.isPlayerMode() ||
+            document.body.classList.contains('settings-open')
+        )
+            return;
+        event.preventDefault();
+        event.stopPropagation();
+        toggleSelector();
+    };
+    const onOutsidePointerDown = (event: PointerEvent) => {
+        if (!selectorOpen || !(event.target instanceof Node)) return;
+        if (selector.contains(event.target) || selectorTrigger.contains(event.target)) return;
+        setSelectorOpen(false, false);
+    };
+    document.addEventListener('keydown', onInventoryKeydown);
+    document.addEventListener('pointerdown', onOutsidePointerDown);
     let updateOriginalBuildIcons: ((selected: string) => void) | undefined;
 
     function update() {
         const hidden = !controls.isPlayerMode() || document.body.classList.contains('settings-open');
+        if (hidden && selectorOpen) setSelectorOpen(false, false);
         if (hud.hidden !== hidden) hud.hidden = hidden;
         if (hidden) return;
         const energy = controls.sprintEnergy();
@@ -121,6 +215,8 @@ export function createPlayerHud(
         if (energyDisplay.textContent !== rounded) energyDisplay.textContent = rounded;
         if (energyProgress.value !== energy) energyProgress.value = energy;
         const selected = equipment.current();
+        selectorTrigger.textContent = `Equipo · ${bindingLabel(bindings.inventory)}`;
+        selectorButtons.forEach(({ item, button }) => button.setAttribute('aria-selected', String(selected === item)));
         updateOriginalBuildIcons?.(selected);
         const selectedLabel =
             slots.find(({ item }) => selected === item)?.label ?? (selected === 'pickaxe' ? pickaxeTool.label : '');
@@ -155,6 +251,8 @@ export function createPlayerHud(
     app.on('update', update);
     app.once('destroy', () => {
         app.off('update', update);
+        document.removeEventListener('keydown', onInventoryKeydown);
+        document.removeEventListener('pointerdown', onOutsidePointerDown);
         hud.remove();
     });
 }

@@ -101,10 +101,71 @@
 }
 
 .player-hud-gear {
+    position: relative;
     display: grid;
     justify-items: end;
     gap: 4px;
     min-width: 0;
+}
+
+.player-hud-selector-trigger {
+    min-height: 28px;
+    padding: 4px 8px;
+    border: 1px solid #675a79;
+    border-radius: 5px;
+    background: #30273d;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.player-hud-selector-trigger[aria-expanded='true'],
+.player-hud-selector-trigger:focus-visible {
+    border-color: #dbc3ff;
+    outline: 2px solid #dbc3ff;
+    outline-offset: 1px;
+}
+
+.player-hud-selector {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 8px);
+    z-index: 1;
+    display: grid;
+    width: min(220px, calc(100vw - 32px));
+    max-height: min(9rem, 42vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 4px;
+    border: 1px solid #675a79;
+    border-radius: 6px;
+    background: #211a2d;
+    pointer-events: auto;
+}
+
+.player-hud-selector[hidden] {
+    display: none;
+}
+
+.player-hud-selector-option {
+    min-height: 32px;
+    padding: 6px 8px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.player-hud-selector-option[aria-selected='true'],
+.player-hud-selector-option:focus-visible {
+    border-color: #c4a8f4;
+    background: #51416b;
+    outline: 2px solid #dbc3ff;
+    outline-offset: -2px;
 }
 
 .player-hud-equipped {

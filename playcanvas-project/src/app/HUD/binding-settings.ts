@@ -11,6 +11,7 @@ const groups: Record<string, Partial<Record<BindableAction, string>>> = {
         floor: 'Colocar suelo'
     },
     Equipo: {
+        inventory: 'Abrir selector de equipo',
         pickaxe: 'Sacar pico',
         pulseTool: 'Equipar emisor de prepruebas',
         strikeTool: 'Equipar percutor de prepruebas',
@@ -98,12 +99,7 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
                 render();
             });
             button.addEventListener('mousedown', (event) => {
-                if (
-                    pending !== action ||
-                    (action !== 'select' && action !== 'reset') ||
-                    event.button === 0
-                )
-                    return;
+                if (pending !== action || (action !== 'select' && action !== 'reset') || event.button === 0) return;
                 event.preventDefault();
                 assign('Mouse' + event.button);
             });
