@@ -812,11 +812,10 @@
         },
         "localCssMapping": {
             "file": "src/app/HUD/player-hud-fortnite.css",
-            "expression": "min(clamp(0.444px, 0.0925926vh, 8px), 0.145vw)",
+            "expression": "clamp(0.444px, 0.0925926vh, 8px)",
             "observedViewportPixels": [1105, 824],
             "derivedScaleFromHeight": 0.76296,
-            "widthCapAtObservedViewport": 1.60225,
-            "scope": "At the inspected desktop viewport the height-based term determines the CSS scale and yields 824/1080=0.76296, consistent with the serialized curve's approximate slope. This is not an independent measurement of BacchusDPICustomScalingRule output. The local 0.145vw width cap and scales under portrait/extreme aspect ratios are not verified against Fortnite."
+            "scope": "The CSS uses the height-based clamp, which yields 824/1080=0.76296 at the inspected desktop viewport and is consistent with the serialized curve keys' approximate slope. The curve interpolation modes and BacchusDPICustomScalingRule output are unavailable, so intermediate-scale equivalence is unverified. A previously considered local width cap is not present in the CSS and is not source-verified."
         }
     },
     "healthBarMaterialMcpVerification": {
