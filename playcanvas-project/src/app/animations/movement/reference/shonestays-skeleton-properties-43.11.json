@@ -1,0 +1,2437 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "provider": "FortnitePorting MCP fortnite_get_asset_properties",
+  "objectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.F_MED_ShoneStays_Skeleton",
+  "response": {
+    "contentCount": 1,
+    "characters": 110869,
+    "truncated": false,
+    "returnedPackageObjectCount": 4
+  },
+  "responseObjects": [
+    {
+      "Type": "AnimCurveMetaData",
+      "Name": "AnimCurveMetaData_0",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'AnimCurveMetaData'",
+      "Outer": {
+        "ObjectName": "Skeleton'F_MED_ShoneStays_Skeleton'",
+        "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.3"
+      }
+    },
+    {
+      "Type": "SkeletalMeshSocket",
+      "Name": "SkeletalMeshSocket_0",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'SkeletalMeshSocket'",
+      "Outer": {
+        "ObjectName": "Skeleton'F_MED_ShoneStays_Skeleton'",
+        "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.3"
+      },
+      "Properties": {
+        "SocketName": "Backpack_BR",
+        "BoneName": "attach_backpack",
+        "RelativeLocation": {
+          "X": -3.6199636e-18,
+          "Y": 0.4418019,
+          "Z": 0.08267673
+        },
+        "RelativeRotation": {
+          "Pitch": 1.2471351e-18,
+          "Yaw": 2.0769617e-19,
+          "Roll": 0.48754773
+        }
+      }
+    },
+    {
+      "Type": "SkeletalMeshSocket",
+      "Name": "SkeletalMeshSocket_1",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'SkeletalMeshSocket'",
+      "Outer": {
+        "ObjectName": "Skeleton'F_MED_ShoneStays_Skeleton'",
+        "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.3"
+      },
+      "Properties": {
+        "SocketName": "cape",
+        "BoneName": "attach_cape",
+        "RelativeLocation": {
+          "X": -0.7400145,
+          "Y": 3.9463072,
+          "Z": 0.10447743
+        },
+        "RelativeRotation": {
+          "Pitch": -2.9094265e-20,
+          "Yaw": 5.0023008e-20,
+          "Roll": -12.026132
+        }
+      }
+    },
+    {
+      "Type": "Skeleton",
+      "Name": "F_MED_ShoneStays_Skeleton",
+      "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'Skeleton'",
+      "Package": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton",
+      "Properties": {
+        "BoneTree": [
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          },
+          {
+            "TranslationRetargetingMode": "EBoneTranslationRetargetingMode::Animation"
+          }
+        ],
+        "Sockets": [
+          {
+            "ObjectName": "SkeletalMeshSocket'F_MED_ShoneStays_Skeleton:SkeletalMeshSocket_0'",
+            "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.1"
+          },
+          {
+            "ObjectName": "SkeletalMeshSocket'F_MED_ShoneStays_Skeleton:SkeletalMeshSocket_1'",
+            "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.2"
+          }
+        ],
+        "AssetUserData": [
+          {
+            "ObjectName": "AnimCurveMetaData'F_MED_ShoneStays_Skeleton:AnimCurveMetaData_0'",
+            "ObjectPath": "/BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_Skeleton.0"
+          }
+        ]
+      },
+      "ReferenceSkeleton": {
+        "FinalRefBoneInfo": [
+          {
+            "Name": "root",
+            "ParentIndex": -1
+          },
+          {
+            "Name": "pelvis",
+            "ParentIndex": 0
+          },
+          {
+            "Name": "spine_01",
+            "ParentIndex": 1
+          },
+          {
+            "Name": "spine_02",
+            "ParentIndex": 2
+          },
+          {
+            "Name": "spine_03",
+            "ParentIndex": 3
+          },
+          {
+            "Name": "spine_04",
+            "ParentIndex": 4
+          },
+          {
+            "Name": "spine_05",
+            "ParentIndex": 5
+          },
+          {
+            "Name": "neck_01",
+            "ParentIndex": 6
+          },
+          {
+            "Name": "neck_02",
+            "ParentIndex": 7
+          },
+          {
+            "Name": "head",
+            "ParentIndex": 8
+          },
+          {
+            "Name": "clavicle_l",
+            "ParentIndex": 6
+          },
+          {
+            "Name": "upperarm_l",
+            "ParentIndex": 10
+          },
+          {
+            "Name": "lowerarm_l",
+            "ParentIndex": 11
+          },
+          {
+            "Name": "hand_l",
+            "ParentIndex": 12
+          },
+          {
+            "Name": "thumb_01_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "thumb_02_l",
+            "ParentIndex": 14
+          },
+          {
+            "Name": "thumb_03_l",
+            "ParentIndex": 15
+          },
+          {
+            "Name": "index_metacarpal_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "index_01_l",
+            "ParentIndex": 17
+          },
+          {
+            "Name": "index_02_l",
+            "ParentIndex": 18
+          },
+          {
+            "Name": "index_03_l",
+            "ParentIndex": 19
+          },
+          {
+            "Name": "middle_metacarpal_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "middle_01_l",
+            "ParentIndex": 21
+          },
+          {
+            "Name": "middle_02_l",
+            "ParentIndex": 22
+          },
+          {
+            "Name": "middle_03_l",
+            "ParentIndex": 23
+          },
+          {
+            "Name": "ring_metacarpal_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "ring_01_l",
+            "ParentIndex": 25
+          },
+          {
+            "Name": "ring_02_l",
+            "ParentIndex": 26
+          },
+          {
+            "Name": "ring_03_l",
+            "ParentIndex": 27
+          },
+          {
+            "Name": "pinky_metacarpal_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "pinky_01_l",
+            "ParentIndex": 29
+          },
+          {
+            "Name": "pinky_02_l",
+            "ParentIndex": 30
+          },
+          {
+            "Name": "pinky_03_l",
+            "ParentIndex": 31
+          },
+          {
+            "Name": "lowerarm_twist_02_l",
+            "ParentIndex": 12
+          },
+          {
+            "Name": "lowerarm_twist_01_l",
+            "ParentIndex": 12
+          },
+          {
+            "Name": "upperarm_twist_01_l",
+            "ParentIndex": 11
+          },
+          {
+            "Name": "upperarm_twist_02_l",
+            "ParentIndex": 11
+          },
+          {
+            "Name": "clavicle_r",
+            "ParentIndex": 6
+          },
+          {
+            "Name": "upperarm_r",
+            "ParentIndex": 37
+          },
+          {
+            "Name": "lowerarm_r",
+            "ParentIndex": 38
+          },
+          {
+            "Name": "hand_r",
+            "ParentIndex": 39
+          },
+          {
+            "Name": "thumb_01_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "thumb_02_r",
+            "ParentIndex": 41
+          },
+          {
+            "Name": "thumb_03_r",
+            "ParentIndex": 42
+          },
+          {
+            "Name": "index_metacarpal_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "index_01_r",
+            "ParentIndex": 44
+          },
+          {
+            "Name": "index_02_r",
+            "ParentIndex": 45
+          },
+          {
+            "Name": "index_03_r",
+            "ParentIndex": 46
+          },
+          {
+            "Name": "middle_metacarpal_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "middle_01_r",
+            "ParentIndex": 48
+          },
+          {
+            "Name": "middle_02_r",
+            "ParentIndex": 49
+          },
+          {
+            "Name": "middle_03_r",
+            "ParentIndex": 50
+          },
+          {
+            "Name": "ring_metacarpal_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "ring_01_r",
+            "ParentIndex": 52
+          },
+          {
+            "Name": "ring_02_r",
+            "ParentIndex": 53
+          },
+          {
+            "Name": "ring_03_r",
+            "ParentIndex": 54
+          },
+          {
+            "Name": "pinky_metacarpal_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "pinky_01_r",
+            "ParentIndex": 56
+          },
+          {
+            "Name": "pinky_02_r",
+            "ParentIndex": 57
+          },
+          {
+            "Name": "pinky_03_r",
+            "ParentIndex": 58
+          },
+          {
+            "Name": "lowerarm_twist_02_r",
+            "ParentIndex": 39
+          },
+          {
+            "Name": "lowerarm_twist_01_r",
+            "ParentIndex": 39
+          },
+          {
+            "Name": "upperarm_twist_01_r",
+            "ParentIndex": 38
+          },
+          {
+            "Name": "upperarm_twist_02_r",
+            "ParentIndex": 38
+          },
+          {
+            "Name": "attach_backpack",
+            "ParentIndex": 6
+          },
+          {
+            "Name": "attach_cape",
+            "ParentIndex": 6
+          },
+          {
+            "Name": "thigh_l",
+            "ParentIndex": 1
+          },
+          {
+            "Name": "calf_l",
+            "ParentIndex": 66
+          },
+          {
+            "Name": "foot_l",
+            "ParentIndex": 67
+          },
+          {
+            "Name": "ball_l",
+            "ParentIndex": 68
+          },
+          {
+            "Name": "calf_twist_02_l",
+            "ParentIndex": 67
+          },
+          {
+            "Name": "calf_twist_01_l",
+            "ParentIndex": 67
+          },
+          {
+            "Name": "thigh_twist_01_l",
+            "ParentIndex": 66
+          },
+          {
+            "Name": "thigh_r",
+            "ParentIndex": 1
+          },
+          {
+            "Name": "calf_r",
+            "ParentIndex": 73
+          },
+          {
+            "Name": "foot_r",
+            "ParentIndex": 74
+          },
+          {
+            "Name": "ball_r",
+            "ParentIndex": 75
+          },
+          {
+            "Name": "calf_twist_02_r",
+            "ParentIndex": 74
+          },
+          {
+            "Name": "calf_twist_01_r",
+            "ParentIndex": 74
+          },
+          {
+            "Name": "thigh_twist_01_r",
+            "ParentIndex": 73
+          },
+          {
+            "Name": "deform_wrist_dn_base_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "deform_wrist_dn_l",
+            "ParentIndex": 80
+          },
+          {
+            "Name": "deform_wrist_up_base_l",
+            "ParentIndex": 13
+          },
+          {
+            "Name": "deform_wrist_up_l",
+            "ParentIndex": 82
+          },
+          {
+            "Name": "deform_elbow_in_base_l",
+            "ParentIndex": 12
+          },
+          {
+            "Name": "deform_elbow_in_l",
+            "ParentIndex": 84
+          },
+          {
+            "Name": "deform_elbow_out_base_l",
+            "ParentIndex": 12
+          },
+          {
+            "Name": "deform_elbow_out_l",
+            "ParentIndex": 86
+          },
+          {
+            "Name": "deform_upperarm_bk_base_l",
+            "ParentIndex": 35
+          },
+          {
+            "Name": "deform_upperarm_bk_l",
+            "ParentIndex": 88
+          },
+          {
+            "Name": "deform_upperarm_fr_base_l",
+            "ParentIndex": 35
+          },
+          {
+            "Name": "deform_upperarm_fr_l",
+            "ParentIndex": 90
+          },
+          {
+            "Name": "deform_upperarm_up_base_l",
+            "ParentIndex": 35
+          },
+          {
+            "Name": "deform_upperarm_up_l",
+            "ParentIndex": 92
+          },
+          {
+            "Name": "base_shoulderPad_lf",
+            "ParentIndex": 11
+          },
+          {
+            "Name": "aim_shoulderPad_lf",
+            "ParentIndex": 94
+          },
+          {
+            "Name": "deform_wrist_dn_base_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "deform_wrist_dn_r",
+            "ParentIndex": 96
+          },
+          {
+            "Name": "deform_wrist_up_base_r",
+            "ParentIndex": 40
+          },
+          {
+            "Name": "deform_wrist_up_r",
+            "ParentIndex": 98
+          },
+          {
+            "Name": "deform_elbow_in_base_r",
+            "ParentIndex": 39
+          },
+          {
+            "Name": "deform_elbow_in_r",
+            "ParentIndex": 100
+          },
+          {
+            "Name": "deform_elbow_out_base_r",
+            "ParentIndex": 39
+          },
+          {
+            "Name": "deform_elbow_out_r",
+            "ParentIndex": 102
+          },
+          {
+            "Name": "deform_upperarm_bk_base_r",
+            "ParentIndex": 62
+          },
+          {
+            "Name": "deform_upperarm_bk_r",
+            "ParentIndex": 104
+          },
+          {
+            "Name": "deform_upperarm_fr_base_r",
+            "ParentIndex": 62
+          },
+          {
+            "Name": "deform_upperarm_fr_r",
+            "ParentIndex": 106
+          },
+          {
+            "Name": "deform_upperarm_up_base_r",
+            "ParentIndex": 62
+          },
+          {
+            "Name": "deform_upperarm_up_r",
+            "ParentIndex": 108
+          },
+          {
+            "Name": "base_shoulderPad_rt",
+            "ParentIndex": 38
+          },
+          {
+            "Name": "aim_shoulderPad_rt",
+            "ParentIndex": 110
+          },
+          {
+            "Name": "deform_pec_aim_base_l",
+            "ParentIndex": 5
+          },
+          {
+            "Name": "deform_pec_aim_l",
+            "ParentIndex": 112
+          },
+          {
+            "Name": "deform_pec_base_l",
+            "ParentIndex": 113
+          },
+          {
+            "Name": "deform_pec_l",
+            "ParentIndex": 114
+          },
+          {
+            "Name": "deform_pec_aim_base_r",
+            "ParentIndex": 5
+          },
+          {
+            "Name": "deform_pec_aim_r",
+            "ParentIndex": 116
+          },
+          {
+            "Name": "deform_pec_base_r",
+            "ParentIndex": 117
+          },
+          {
+            "Name": "deform_pec_r",
+            "ParentIndex": 118
+          },
+          {
+            "Name": "deform_knee_in_base_l",
+            "ParentIndex": 67
+          },
+          {
+            "Name": "deform_knee_in_l",
+            "ParentIndex": 120
+          },
+          {
+            "Name": "deform_knee_out_base_l",
+            "ParentIndex": 67
+          },
+          {
+            "Name": "deform_knee_out_l",
+            "ParentIndex": 122
+          },
+          {
+            "Name": "deform_groin_base_l",
+            "ParentIndex": 66
+          },
+          {
+            "Name": "deform_groin_l",
+            "ParentIndex": 124
+          },
+          {
+            "Name": "deform_knee_in_base_r",
+            "ParentIndex": 74
+          },
+          {
+            "Name": "deform_knee_in_r",
+            "ParentIndex": 126
+          },
+          {
+            "Name": "deform_knee_out_base_r",
+            "ParentIndex": 74
+          },
+          {
+            "Name": "deform_knee_out_r",
+            "ParentIndex": 128
+          },
+          {
+            "Name": "deform_groin_base_r",
+            "ParentIndex": 73
+          },
+          {
+            "Name": "deform_groin_r",
+            "ParentIndex": 130
+          },
+          {
+            "Name": "deform_glute_base_l",
+            "ParentIndex": 1
+          },
+          {
+            "Name": "deform_glute_l",
+            "ParentIndex": 132
+          },
+          {
+            "Name": "deform_glute_base_r",
+            "ParentIndex": 1
+          },
+          {
+            "Name": "deform_glute_r",
+            "ParentIndex": 134
+          },
+          {
+            "Name": "offset_neckFront_cr",
+            "ParentIndex": 7
+          }
+        ],
+        "FinalRefBonePose": [
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0,
+              "W": 1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.012667133,
+              "Y": 0.70699334,
+              "Z": -0.012667133,
+              "W": -0.70699334,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1.0000001
+            },
+            "Translation": {
+              "X": 1.5692048e-14,
+              "Y": -0.53012675,
+              "Z": 98.05714
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0.03403502,
+              "W": -0.99942064,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 6.120776,
+              "Y": -0.93284243,
+              "Z": -5.4307866e-13
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0.023757447,
+              "W": -0.9997178,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 6.5996594,
+              "Y": -0.20953175,
+              "Z": -2.0369806e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0.014875794,
+              "W": -0.9998894,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 6.491413,
+              "Y": -0.12367595,
+              "Z": 2.5355024e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": -0.013157506,
+              "W": -0.99991345,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 6.95976,
+              "Y": 0.07935576,
+              "Z": -3.2923974e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": -0.0014940769,
+              "W": -0.99999887,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 6.9987035,
+              "Y": 1.5834357e-7,
+              "Z": 5.8230543e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": -0.20027661,
+              "W": -0.97973937,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 11.313825,
+              "Y": 0.15286148,
+              "Z": -2.7594092e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0.050430264,
+              "W": -0.99872756,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 4.5626783,
+              "Y": 2.629008e-13,
+              "Z": 1.28312e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0.11495596,
+              "W": -0.9933706,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 5.391383,
+              "Y": -1.4071233e-9,
+              "Z": 1.513114e-12
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.046475425,
+              "Y": -0.7289309,
+              "Z": -0.008989584,
+              "W": -0.6829487,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 5.483051,
+              "Y": -0.10528165,
+              "Z": -3.294617
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.016425945,
+              "Y": -0.32451403,
+              "Z": -0.026883747,
+              "W": -0.9453561,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 9.865794,
+              "Y": -1.2136196,
+              "Z": -0.41045108
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.0036409248,
+              "Y": 0.016109793,
+              "Z": -0.22978336,
+              "W": -0.9731017,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1.0000001
+            },
+            "Translation": {
+              "X": 26.465021,
+              "Y": -0.8345284,
+              "Z": 0.2590137
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.6784144,
+              "Y": -0.022307878,
+              "Z": 0.07347726,
+              "W": -0.7306554,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 22.73553,
+              "Y": -0.32025552,
+              "Z": -0.6105494
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.65457344,
+              "Y": -0.40419924,
+              "Z": 0.06636359,
+              "W": -0.6354152,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 1.3118051,
+              "Y": -0.3191101,
+              "Z": -2.4590118
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0037089533,
+              "Y": 0.021313932,
+              "Z": 0.29802358,
+              "W": -0.95431334,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1.0000001
+            },
+            "Translation": {
+              "X": 5.9336414,
+              "Y": -0.044836152,
+              "Z": 0.04011172
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.01181011,
+              "Y": -0.012960495,
+              "Z": 0.00655236,
+              "W": -0.99982476,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.2223105,
+              "Y": 0.36821988,
+              "Z": -0.09070054
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.015761074,
+              "Y": -0.012366101,
+              "Z": -0.01733167,
+              "W": -0.9996491,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 1.6535022,
+              "Y": 0.01827507,
+              "Z": -2.960023
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0043721083,
+              "Y": 0.04845648,
+              "Z": 0.09242068,
+              "W": -0.9945307,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 8.300816,
+              "Y": 0.035741173,
+              "Z": -0.05241715
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.002044562,
+              "Y": 0.0027356627,
+              "Z": 0.322525,
+              "W": -0.9465548,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 3.358739,
+              "Y": -0.30035684,
+              "Z": 0.045198772
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0019954618,
+              "Y": 0.006700647,
+              "Z": 0.25583223,
+              "W": -0.9666959,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.557772,
+              "Y": -0.123034336,
+              "Z": -0.025218204
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.0059790215,
+              "Y": 0.01679911,
+              "Z": -0.032855593,
+              "W": -0.999301,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 2.1856158,
+              "Y": -0.17252807,
+              "Z": -0.5983752
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0208326,
+              "Y": 0.004195436,
+              "Z": 0.085791156,
+              "W": -0.9960865,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 7.3275104,
+              "Y": -0.2447397,
+              "Z": 0.012927663
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.021796605,
+              "Y": 0.025799006,
+              "Z": 0.3512359,
+              "W": -0.93567765,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 4.012309,
+              "Y": 0.14014217,
+              "Z": 0.11751881
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.008212242,
+              "Y": 0.018803963,
+              "Z": 0.17080985,
+              "W": -0.9850903,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.6077087,
+              "Y": 0.05339195,
+              "Z": 0.13731433
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.028402815,
+              "Y": 0.07217871,
+              "Z": -0.04582204,
+              "W": -0.99593365,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 2.207365,
+              "Y": -0.36250293,
+              "Z": 1.3638226
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.048905384,
+              "Y": -0.025184678,
+              "Z": 0.18923073,
+              "W": -0.9803906,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 7.029495,
+              "Y": -0.6196877,
+              "Z": -0.14460215
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -1.536889e-16,
+              "Y": 1.1722953e-16,
+              "Z": 0.28063068,
+              "W": -0.95981586,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 3.6173937,
+              "Y": 0.46465987,
+              "Z": -0.10267119
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 4.0844305e-18,
+              "Y": 2.0916519e-16,
+              "Z": 0.11891144,
+              "W": -0.99290484,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.4152093,
+              "Y": 0.11404619,
+              "Z": 0.019885708
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.039685175,
+              "Y": 0.08135475,
+              "Z": -0.068957336,
+              "W": -0.9935046,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 1.7615942,
+              "Y": -0.97530323,
+              "Z": 3.3813949
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.06541853,
+              "Y": -0.0034964639,
+              "Z": 0.22422309,
+              "W": -0.9723334,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 7.1709385,
+              "Y": -0.48307994,
+              "Z": -0.109357454
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.0037144613,
+              "Y": 0.0011061839,
+              "Z": 0.28541487,
+              "W": -0.95839626,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.8274364,
+              "Y": 0.08925435,
+              "Z": -0.104333885
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.00019729251,
+              "Y": 0.009826864,
+              "Z": 0.14448255,
+              "W": -0.98945856,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 2.204626,
+              "Y": 0.030746952,
+              "Z": -0.0077916235
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 3.466674e-32,
+              "Y": 1.3877788e-16,
+              "Z": 2.4980018e-16,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 10.670695,
+              "Y": 1.7251102e-7,
+              "Z": 3.535945e-10
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 3.466674e-32,
+              "Y": 1.3877788e-16,
+              "Z": 2.4980018e-16,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 18.316038,
+              "Y": 1.1254447e-7,
+              "Z": -3.2757427e-8
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 7.806256e-18,
+              "Y": 1.6653345e-16,
+              "Z": -8.6736174e-19,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 7.2134967,
+              "Y": -0.11337032,
+              "Z": -5.212698e-9
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 7.806256e-18,
+              "Y": 1.6653345e-16,
+              "Z": -8.6736174e-19,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 19.799759,
+              "Y": -0.11337031,
+              "Z": 2.372245e-8
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.7289309,
+              "Y": 0.046475425,
+              "Z": -0.6829487,
+              "W": 0.008989584,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": 5.4830503,
+              "Y": -0.10528177,
+              "Z": 3.294617
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.01642595,
+              "Y": -0.32451403,
+              "Z": -0.026883733,
+              "W": -0.9453561,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -9.865794,
+              "Y": 1.2136194,
+              "Z": 0.4104525
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.0036409253,
+              "Y": 0.016109793,
+              "Z": -0.22978339,
+              "W": -0.9731016,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -26.46502,
+              "Y": 0.8345284,
+              "Z": -0.25901556
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.6784144,
+              "Y": -0.022307869,
+              "Z": 0.07347727,
+              "W": -0.7306554,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -22.735535,
+              "Y": 0.32025686,
+              "Z": 0.61055166
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.65457344,
+              "Y": -0.40419924,
+              "Z": 0.06636359,
+              "W": -0.6354152,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -1.3118012,
+              "Y": 0.3191096,
+              "Z": 2.4590127
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0037089533,
+              "Y": 0.021313932,
+              "Z": 0.29802358,
+              "W": -0.95431334,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1.0000001
+            },
+            "Translation": {
+              "X": -5.9336414,
+              "Y": 0.04483625,
+              "Z": -0.040112697
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.01181011,
+              "Y": -0.012960495,
+              "Z": 0.00655236,
+              "W": -0.99982476,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.222312,
+              "Y": -0.36821988,
+              "Z": 0.0907022
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.015761072,
+              "Y": -0.012366101,
+              "Z": -0.017331667,
+              "W": -0.9996491,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -1.6534986,
+              "Y": -0.018278595,
+              "Z": 2.9600232
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0043721083,
+              "Y": 0.04845648,
+              "Z": 0.09242068,
+              "W": -0.9945307,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -8.300815,
+              "Y": -0.035737973,
+              "Z": 0.052418586
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.002044562,
+              "Y": 0.0027356627,
+              "Z": 0.322525,
+              "W": -0.9465548,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -3.3587375,
+              "Y": 0.3003537,
+              "Z": -0.045199316
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0019954618,
+              "Y": 0.006700647,
+              "Z": 0.25583223,
+              "W": -0.9666959,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.5577755,
+              "Y": 0.12303458,
+              "Z": 0.025217723
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.005979019,
+              "Y": 0.01679911,
+              "Z": -0.032855593,
+              "W": -0.999301,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -2.1856127,
+              "Y": 0.17252867,
+              "Z": 0.598376
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.0208326,
+              "Y": 0.004195436,
+              "Z": 0.085791156,
+              "W": -0.9960865,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -7.3275075,
+              "Y": 0.24473594,
+              "Z": -0.012927058
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.021796605,
+              "Y": 0.025799006,
+              "Z": 0.3512359,
+              "W": -0.93567765,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -4.0123134,
+              "Y": -0.14014007,
+              "Z": -0.11751949
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.008212242,
+              "Y": 0.018803963,
+              "Z": 0.17080985,
+              "W": -0.9850903,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.6077058,
+              "Y": -0.053392768,
+              "Z": -0.1373151
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.028402817,
+              "Y": 0.07217871,
+              "Z": -0.04582204,
+              "W": -0.99593365,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -2.2073624,
+              "Y": 0.36249995,
+              "Z": -1.3638223
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.048905384,
+              "Y": -0.025184678,
+              "Z": 0.18923073,
+              "W": -0.9803906,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -7.0294943,
+              "Y": 0.6196921,
+              "Z": 0.14460246
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -6.1520076e-17,
+              "Y": 1.4811644e-16,
+              "Z": 0.28063068,
+              "W": -0.95981586,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -3.617394,
+              "Y": -0.4646622,
+              "Z": 0.10267093
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 5.569479e-17,
+              "Y": -1.1848572e-16,
+              "Z": 0.11891144,
+              "W": -0.99290484,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.415207,
+              "Y": -0.11404574,
+              "Z": -0.019885045
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.039685175,
+              "Y": 0.08135475,
+              "Z": -0.068957336,
+              "W": -0.9935046,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -1.7615885,
+              "Y": 0.9752994,
+              "Z": -3.3813937
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.06541853,
+              "Y": -0.0034964639,
+              "Z": 0.22422309,
+              "W": -0.9723334,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -7.170938,
+              "Y": 0.48308206,
+              "Z": 0.109357655
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": 0.0037144613,
+              "Y": 0.0011061839,
+              "Z": 0.28541487,
+              "W": -0.95839626,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.8274372,
+              "Y": -0.08925651,
+              "Z": 0.104333565
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -0.00019729251,
+              "Y": 0.009826864,
+              "Z": 0.14448255,
+              "W": -0.98945856,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -2.2046292,
+              "Y": -0.030745273,
+              "Z": 0.0077913343
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -2.6367797e-16,
+              "Y": -5.551115e-16,
+              "Z": 1.468458e-8,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -10.670695,
+              "Y": -7.923829e-7,
+              "Z": -0.0000010162206
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -2.6367797e-16,
+              "Y": -5.551115e-16,
+              "Z": 1.468458e-8,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -18.316038,
+              "Y": -5.0171153e-8,
+              "Z": 0.0000024132946
+            },
+            "Scale3D": {
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "IsRotationNormalized": true
+          },
+          {
+            "Rotation": {
+              "X": -2.1683981e-18,
+              "Y": -4.1633363e-16,
+              "Z": -1.49008015e-8,
+              "W": -1,
+              "IsNormalized": true,
+              "Size": 1,
+              "SizeSquared": 1
+            },
+            "Translation": {
+              "X": -7.2135005,
+              "Y": 0.11337015,
+   
