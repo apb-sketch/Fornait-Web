@@ -13,6 +13,7 @@ import {
 } from 'playcanvas';
 
 import { createScene } from './app/engine/scene';
+import { createRenderDiagnostics } from './app/engine/render-diagnostics';
 import './starter.css';
 
 const canvas = document.getElementById('application-canvas') as HTMLCanvasElement;
@@ -26,6 +27,7 @@ options.resourceHandlers = [TextureHandler, ContainerHandler];
 
 const app = new AppBase(canvas);
 app.init(options);
+createRenderDiagnostics(app, canvas);
 app.start();
 app.setCanvasFillMode(FILLMODE_FILL_WINDOW);
 app.setCanvasResolution(RESOLUTION_AUTO);
