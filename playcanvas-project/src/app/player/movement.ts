@@ -9,8 +9,7 @@ import vitals from './vitals-reference.json';
 const RUN_SPEED = vitals.locomotion.runSpeedCmPerSec / 100;
 const SPRINT_SPEED = vitals.locomotion.sprintSpeedCmPerSec / 100;
 const JUMP_SPEED = vitals.locomotion.jumpZVelocityCmPerSec / 100;
-// Gravity is still sourced to the historical Windows 43.10 BinaryConfig.ini record.
-const GRAVITY = 28;
+const GRAVITY = Math.abs(vitals.gravity.zCmPerSecSquared) / 100;
 const JUMP_BUFFER_SECONDS = 0.1;
 const GROUND_PROBE = 0.004;
 

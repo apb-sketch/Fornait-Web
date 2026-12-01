@@ -23,5 +23,12 @@
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
         "sourceRow": "PlayerLoadout_AthenaPlayer"
+    },
+    "gravity": {
+        "zCmPerSecSquared": -2800,
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "sourcePackage": "FortniteGame/Config/DefaultEngine.ini",
+        "sourceSection": "/Script/Engine.PhysicsSettings",
+        "sourceKey": "DefaultGravityZ"
     }
 }

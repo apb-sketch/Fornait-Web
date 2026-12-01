@@ -14,12 +14,12 @@
         },
         {
             "file": "vitals-reference.json",
-            "bytes": 842,
-            "sha256": "8b9cb795379c24b92d8fbde9271e9732eaa0fbe416640a0818eef99af9a62c50",
+            "bytes": 1136,
+            "sha256": "89e943988efeea495ac77157270fcb392d304025d0fe449527e9a8a8d568efe4",
             "status": "local_project_or_tooling",
             "parameters": [
                 "HUD snapshot starts at 100 health / 100 shield as visible in the user-provided HUD reference crop; the target map's starting vitals configuration is unverified.",
-                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below.",
+                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below. GravityZ comes from the exact 43.11 DefaultEngine.ini PhysicsSettings.DefaultGravityZ entry recorded in the map reference manifest.",
                 "TacticalSprint pause/regeneration flags are the 43.11 curve values: ShouldPauseEnergyUseOnFalling=1, ShouldStopEnergyRegenerationOnPaused=0."
             ]
         },
@@ -53,12 +53,12 @@
         },
         {
             "file": "movement.ts",
-            "bytes": 3293,
-            "sha256": "d816f5eca53d2dd142ffc941db5324ca560f83f7494f313d9d7509cca051bee4",
+            "bytes": 3253,
+            "sha256": "f9744e1424b4ed30f8637a0122ba39775a5ee44e246199a7e4ceadb5eb98fa31",
             "status": "local_project_or_tooling",
             "parameters": [
                 "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json",
-                "Gravity remains sourced to the historical Windows 43.10 BinaryConfig.ini record",
+                "Gravity magnitude derives from 43.11 FortniteGame/Config/DefaultEngine.ini [/Script/Engine.PhysicsSettings] DefaultGravityZ=-2800 cm/s² and converts to PlayCanvas meters per second squared",
                 "camera-relative WASD axes",
                 "player orientation",
                 "kinematic movement against the shared world and variant collision"
@@ -69,7 +69,7 @@
                 "JUMP_SPEED": 5.5,
                 "GRAVITY": 28
             },
-            "note": "Local viewer locomotion. The Windows source provides the capsule dimensions, jump speed and base gravity.",
+            "note": "Local viewer locomotion. Run, sprint and jump speeds come from the Windows 43.11 player attribute row; gravity comes from the Windows 43.11 engine physics settings. Capsule dimensions remain on the separately recorded 43.10 source until verified for 43.11.",
             "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact."
         },
         {
