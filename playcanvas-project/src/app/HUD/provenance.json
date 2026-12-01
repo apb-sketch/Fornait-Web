@@ -505,6 +505,29 @@
             },
             "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
         },
+        "creativePlaylistMcpVerification": {
+            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "playlist": {
+                "objectPath": "/CreativeCore/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.Playlist_Creative_Play_V2",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeCore/Content/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.uasset",
+                "container": "pakchunk13-WindowsClient.utoc",
+                "gameType": "EFortGameType::CreativeLTM",
+                "uiExtensions": [
+                    { "slot": "EUIExtensionSlot::Primary", "widgetClass": "/Game/Athena/HUD/LTM/Playground/PlaygroundHUD_Radio.PlaygroundHUD_Radio_C" },
+                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C" },
+                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C" },
+                    { "slot": "EUIExtensionSlot::BelowCompass", "widgetClass": "/Game/Athena/HUD/BP_Creative_MinigameProgressWidget.BP_Creative_MinigameProgressWidget_C" },
+                    { "slot": "EUIExtensionSlot::CrosshairRight", "widgetClass": "/Game/Athena/HUD/Creative/PowerBar/BP_Creative_PowerBar_HUD.BP_Creative_PowerBar_HUD_C" }
+                ]
+            },
+            "playlistExtensionWidget": {
+                "objectPath": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
+                "elementTag": "HUD.Bacchus.HUDPlaylistExtensionSlot",
+                "configuredExtensionSlots": ["EUIExtensionSlot::TopRightCorner"],
+                "entryWidgetClass": "CommonUserWidget"
+            },
+            "centerReticleScope": "The Creative playlist config has no EUIExtensionSlot::Reticle entry. Its CrosshairRight extension is a separate power bar, and the HUDPlaylistExtensionSlots widget covers TopRightCorner only. These findings do not rule out or identify the native Reticle_C child supplied through AthenaHUD_Bacchus at runtime."
+        },
         "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, its Reticle extension slot receives child widgets dynamically. The actual Free Build child widget, its ReticleImage binding, paint/layout size, alignment/transform, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
         "ammoIndicatorWidgetQueried": {
             "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
