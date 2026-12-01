@@ -575,6 +575,20 @@
         "FortnitePorting MCP confirms player-buildable wall, floor, ramp and cone CDOs serialize BuildingPlacementDistance vectors.",
         "Does not verify Windows snap/grid semantics or authorize runtime placement."
       ]
+    },
+    {
+      "file": "wall-edit-patterns.json",
+      "bytes": 12332,
+      "sha256": "59f601e1cdb39e5d25eec3271c09c30acadbc0ebfa4cb6e189dd89cdf8cba23b",
+      "status": "source_evidence_derived",
+      "versionEvidence": {
+        "sourceSha256": "f3164d20c535f965a3242e4933cc17729f81c93c3b3d38f9d7a45a69328c48fb",
+        "sourceFile": "wall-edit-pattern-properties-43.11.json",
+        "method": "Extracted the 47 nine-cell TileData arrays from captured Windows 43.11 property responses; no cell orientation inferred here."
+      },
+      "parameters": [
+        "TileData masks only; grid cell orientation continues to use the documented shared local mapping."
+      ]
     }
   ],
   "childManifests": []

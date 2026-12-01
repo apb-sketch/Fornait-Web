@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Archway",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "ArchwayLarge",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "ArchwayLargeSpan",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "ArchwayLargeSupport",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "ArchwayLargeSupport_Left",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "ArchwayLarge_Left",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "ArchwaySmall",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "ArchwaySupport",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Brace_TopLeft",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Brace_TopRight",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "Bridge_A",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_B",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_C",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "Bridge_D",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_F",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_G",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_I",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Bridge_J",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Broken_Left",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "DoorC",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "DoorS",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "DoorSide",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "DoorSideR",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "HalfWallDoor",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "HalfWallDoorS",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "HalfWallHalf",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "HalfWallHalf_Right",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "HalfWallS",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "L-Shaped",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "L-Shaped_Right",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Pillar",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "QuarterWallHalf",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive"
+    ]
+  },
+  {
+    "name": "QuarterWallHalf_Right",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "QuarterWallS",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofPeak",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWallLowAngle_Bottom",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWallLowAngle_Top",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWallLowAngle_TopLeft",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWall_Curved_DoorSide_TopRight",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWall_Curved_TopRight",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWall_Special_A",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWall_TopLeft",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "RoofWall_TopRight",
+    "tileData": [
+      "BTV_Inactive",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "U-Shaped",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "WindowC",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "Windows",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  },
+  {
+    "name": "WindowSide",
+    "tileData": [
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Inactive",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active",
+      "BTV_Active"
+    ]
+  }
+]

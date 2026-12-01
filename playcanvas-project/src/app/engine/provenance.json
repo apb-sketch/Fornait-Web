@@ -65,8 +65,17 @@
                 "Readback changes do not prove browser compositor presentation or visible screen updates; render counters also do not prove that frames were presented."
             ],
             "currentViewerBehavior": "No panel or diagnostic listeners are installed during ordinary use. When opted in, the panel makes browser scheduling, PlayCanvas render events, Pointer Lock, rejected pointer-lock requests and mouse input observable, and supports copying a JSON snapshot for later review. It compares downsampled drawing-buffer pixels across samples to expose whether rendered canvas content changes; it cannot certify compositor presentation or Fortnite behavior."
+        },
+        {
+            "file": "../mechanics/wall-edit/patterns.ts",
+            "bytes": 1806,
+            "sha256": "b464a0435c7b81d953d0fb41e45c14c5e2d2d5a21e60b51138bfc2001bcd350d",
+            "status": "local_project_or_tooling",
+            "parameters": [
+                "Wall edit masks sourced from captured Windows 43.11 TileData."
+            ]
         }
     ],
     "childManifests": [],
-    "note": "Existing PlayCanvas viewer retained at the userÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s request. Movement, camera position and browser mouse conversion listed here are viewer behavior and are not certified game values."
+    "note": "Existing PlayCanvas viewer retained at the userÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s request. Movement, camera position and browser mouse conversion listed here are viewer behavior and are not certified game values."
 }
