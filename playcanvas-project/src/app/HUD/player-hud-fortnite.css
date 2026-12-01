@@ -30,6 +30,7 @@
 
 .player-hud-fortnite .player-hud-meter:not(.player-hud-energy) {
     display: grid;
+    gap: 0;
     grid-template-columns:
         calc(24 * var(--hud-unit))
         calc(346 * var(--hud-unit))
@@ -114,7 +115,7 @@
 
 .player-hud-fortnite .player-hud-meter:not(.player-hud-energy) .player-hud-number {
     grid-column: 3;
-    margin: 0;
+    margin-left: calc(8 * var(--hud-unit));
     padding-right: 0;
     text-align: right;
 }

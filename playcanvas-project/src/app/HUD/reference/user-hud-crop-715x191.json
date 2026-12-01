@@ -21,6 +21,13 @@
       "health_490_90": [134, 237, 57]
     }
   },
+  "derivedLayoutEstimate": {
+    "shieldNumberGapPixels": 10,
+    "barWidthPixels": 416,
+    "sourceBarWidthUnits": 344,
+    "mappedGapUnits": 8,
+    "derivation": "round(10 * 344 / 416); the number start is visually estimated from the supplied crop, not pixel-thresholded or independently versioned."
+  },
   "limitations": [
     "The image is cropped and does not include the full viewport dimensions or crop origin within the game frame.",
     "The game build, resolution, HUD scale, DPI scale, and rendering state are not embedded or independently verified.",

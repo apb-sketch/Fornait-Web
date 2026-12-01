@@ -13,11 +13,12 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 5143,
-            "sha256": "ed690336a8fea4555a8dd52201aacc3b67a1da3627ec89590d41490a8600cdde",
+            "bytes": 5862,
+            "sha256": "7d68c23692fda9f764f02b4948e7376db8604ab87da2509f01230e0c6f8e2cfa",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Maps source UIScene anchors and the SizeBox_Bar 344x40 container to a web viewport. The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
+                "Maps the UMG vital row order to three columns: the 24-unit icon at source IconScale 0.85, the 344-unit meter after its 2-unit left padding, then the value. The value gap is 8 source units derived from the supplied crop (10 px over a 416 px bar normalized to 344 units). The source value-slot right padding of -200 is recorded but not translated into CSS.",
+                "The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
                 "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export."
             ]
         },
@@ -32,11 +33,12 @@
         },
         {
             "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 6658,
-            "sha256": "5a42ee403d647541305c885de6b7c8cb3739dbca65657fd931e24e373fb39deb",
+            "bytes": 7643,
+            "sha256": "a1d76e5f4907497f9ba776094f793c10474bb6e2fefc9dcb8c2515f83131f8a6",
             "status": "source_evidence_only",
             "parameters": [
-                "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable."
+                "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
+                "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface."
             ]
         },
         {
@@ -50,23 +52,24 @@
         },
         {
             "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 41820,
-            "sha256": "ae6ab497a2096b3ffa4b789a5200e120ea0ded0847f33cc895d655b5133ca08c",
+            "bytes": 44513,
+            "sha256": "e3025656246cb7b71ed669cc43ebb5b942d1795e057ee9bcfec5eacc129d6d71",
             "status": "source_evidence_only",
             "parameters": [
                 "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
                 "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
                 "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable.",
-                "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed."
+                "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed.",
+                "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding."
             ]
         },
         {
             "file": "reference/user-hud-crop-715x191.json",
-            "bytes": 1502,
-            "sha256": "fab21087434d7e1433366ab0981e2b43c4945dafbd981c081ea013d7a9a4c3e0",
+            "bytes": 1809,
+            "sha256": "cfcad500b8a3dca2fe5c748dfce89cd2149be91b6782451dc83750fb9dbabbfe",
             "status": "source_evidence_only",
             "parameters": [
-                "Thresholded pixel bounds and sample sRGB colors measured from the user-supplied cropped HUD image. The original game viewport and DPI scale are not present in the crop."
+                "Thresholded pixel bounds and sample sRGB colors measured from the user-supplied cropped HUD image. The number gap is a visually estimated crop-specific value normalized to the 344-unit source bar; the original game viewport, build, and DPI scale are not present in the crop."
             ]
         },
         {
