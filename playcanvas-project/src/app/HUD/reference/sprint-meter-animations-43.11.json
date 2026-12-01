@@ -1813,6 +1813,14 @@
     }
   ],
   "integrationStatus": "Source-only. AnimIntro has complete recorded bar and sprint-icon transform sections, but trigger bindings in ShowSprintMeter/HideSprintMeter and other Blueprint function bodies remain unavailable; do not activate a guessed event mapping.",
+  "functionRegistrySearch": {
+    "tool": "FortnitePorting MCP fortnite_search_assets",
+    "queries": [
+      { "query": "ShowSprintMeter", "count": 0, "results": [] },
+      { "query": "HideSprintMeter", "count": 0, "results": [] }
+    ],
+    "scope": "The loaded asset registry returned no standalone entries for these names. This search does not enumerate functions embedded in WBP_BRGameUI_SprintMeter and does not prove the Blueprint functions are absent."
+  },
   "queryAttempts": [
     {
       "tool": "fortnite_get_asset_properties",
