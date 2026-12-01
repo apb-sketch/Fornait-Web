@@ -22,6 +22,24 @@
             ]
         },
         {
+            "file": "reference/creative-emporium-browser-tabs-objects-43.11.json",
+            "bytes": 170558,
+            "sha256": "cd508a918aaa30e9ed390d731183b4cc742fdcc3ea852239528beab7ddb10d97",
+            "status": "source_evidence_only_partial_package_list",
+            "parameters": [
+                "FortnitePorting returned the first 500 of 657 package objects for WBP_Creative_Emporium_Browser_Tabs. The response is preserved; the endpoint does not expose an offset parameter for the remaining objects."
+            ]
+        },
+        {
+            "file": "reference/creative-emporium-browser-tabs-properties-truncated-43.11.json",
+            "bytes": 226379,
+            "sha256": "b58e353e393b38d30e2926acb574fd6ee3a10f09c4269c0eba7459af4347e78a",
+            "status": "source_evidence_only_truncated_response",
+            "parameters": [
+                "Preserves the raw WBP_Creative_Emporium_Browser_Tabs property response excerpt and 200,000-character truncation condition. It is not complete JSON and cannot establish the remaining widget tree or function bodies."
+            ]
+        },
+        {
             "file": "reference/creative-quickbar-source-43.11.json",
             "bytes": 8498,
             "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",

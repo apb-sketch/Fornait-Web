@@ -1,0 +1,3516 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_list_package_objects",
+  "query": {
+    "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Tabs.uasset",
+    "limit": 500
+  },
+  "response": {
+    "file": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/WBP_Creative_Emporium_Browser_Tabs.uasset",
+    "totalObjects": 657,
+    "count": 500,
+    "results": [
+      {
+        "name": "Blade_SortAndFilter",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Blade_SortAndFilter",
+        "unrealClass": "AthenaCustomizationPickerSortAndFilterBlade_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Blur_HitBlocker_Left",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Blur_HitBlocker_Left",
+        "unrealClass": "BackgroundBlur",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Blur_HitBlocker_Right",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Blur_HitBlocker_Right",
+        "unrealClass": "BackgroundBlur",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Left_Background",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Background",
+        "unrealClass": "BackgroundBlur",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Right_Background",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Right_Background",
+        "unrealClass": "BackgroundBlur",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "BackgroundBlurSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Background.BackgroundBlurSlot_0",
+        "unrealClass": "BackgroundBlurSlot",
+        "exportType": "None",
+        "outer": "Left_Background"
+      },
+      {
+        "name": "BackgroundBlurSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Right_Background.BackgroundBlurSlot_0",
+        "unrealClass": "BackgroundBlurSlot",
+        "exportType": "None",
+        "outer": "Right_Background"
+      },
+      {
+        "name": "Border",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border",
+        "unrealClass": "Border",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Border_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_0",
+        "unrealClass": "Border",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Border_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_1",
+        "unrealClass": "Border",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Border_Left",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_Left",
+        "unrealClass": "Border",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Border_Right",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_Right",
+        "unrealClass": "Border",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "BorderSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border.BorderSlot_0",
+        "unrealClass": "BorderSlot",
+        "exportType": "None",
+        "outer": "Border"
+      },
+      {
+        "name": "BorderSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_0.BorderSlot_0",
+        "unrealClass": "BorderSlot",
+        "exportType": "None",
+        "outer": "Border_0"
+      },
+      {
+        "name": "BorderSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Border_1.BorderSlot_0",
+        "unrealClass": "BorderSlot",
+        "exportType": "None",
+        "outer": "Border_1"
+      },
+      {
+        "name": "BorderSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightPanelTabs_HardwareVisibility.BorderSlot_0",
+        "unrealClass": "BorderSlot",
+        "exportType": "None",
+        "outer": "RightPanelTabs_HardwareVisibility"
+      },
+      {
+        "name": "CanvasPanel_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CanvasPanel_0",
+        "unrealClass": "CanvasPanel",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "CanvasPanelSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_0",
+        "unrealClass": "CanvasPanelSlot",
+        "exportType": "None",
+        "outer": "CanvasPanel_0"
+      },
+      {
+        "name": "CanvasPanelSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_1",
+        "unrealClass": "CanvasPanelSlot",
+        "exportType": "None",
+        "outer": "CanvasPanel_0"
+      },
+      {
+        "name": "Switcher_LeftPanel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_LeftPanel",
+        "unrealClass": "CommonAnimatedSwitcher",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightPanelTabs_HardwareVisibility",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightPanelTabs_HardwareVisibility",
+        "unrealClass": "CommonHardwareVisibilityBorder",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "DisplayMessage_Chest_Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DisplayMessage_Chest_Text",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "DisplayMessage_Empty_Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DisplayMessage_Empty_Text",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "DisplayMessage_Empty_Text_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DisplayMessage_Empty_Text_1",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Experimental_Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Experimental_Text",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "FilterModeDescrtiption_Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FilterModeDescrtiption_Text",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "FilterName_Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FilterName_Text",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "QuantityTextBlock",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.QuantityTextBlock",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "QuantityTextBlock_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.QuantityTextBlock_1",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "QuantityTextBlock_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.QuantityTextBlock_2",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "QuantityTextBlock_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.QuantityTextBlock_3",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "QuantityTextBlock_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.QuantityTextBlock_4",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_ClearTags",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_ClearTags",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_CycleTags",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_CycleTags",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_DockLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_DockLeft",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_DockRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_DockRight",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_FocusLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_FocusLeft",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Text_FocusRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Text_FocusRight",
+        "unrealClass": "CommonTextBlock",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Switcher_Categories",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_Categories",
+        "unrealClass": "CommonVisibilitySwitcher",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Switcher_ProductPage",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_ProductPage",
+        "unrealClass": "CommonVisibilitySwitcher",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Switcher_SidePanels",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_SidePanels",
+        "unrealClass": "CommonVisibilitySwitcher",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "CommonVisibilitySwitcherSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_ProductPage.CommonVisibilitySwitcherSlot_0",
+        "unrealClass": "CommonVisibilitySwitcherSlot",
+        "exportType": "None",
+        "outer": "Switcher_ProductPage"
+      },
+      {
+        "name": "CommonVisibilitySwitcherSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_ProductPage.CommonVisibilitySwitcherSlot_1",
+        "unrealClass": "CommonVisibilitySwitcherSlot",
+        "exportType": "None",
+        "outer": "Switcher_ProductPage"
+      },
+      {
+        "name": "CommonVisibilitySwitcherSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_SidePanels.CommonVisibilitySwitcherSlot_0",
+        "unrealClass": "CommonVisibilitySwitcherSlot",
+        "exportType": "None",
+        "outer": "Switcher_SidePanels"
+      },
+      {
+        "name": "CommonVisibilitySwitcherSlot_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Switcher_SidePanels.CommonVisibilitySwitcherSlot_4",
+        "unrealClass": "CommonVisibilitySwitcherSlot",
+        "exportType": "None",
+        "outer": "Switcher_SidePanels"
+      },
+      {
+        "name": "ComponentDelegateBinding_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ComponentDelegateBinding_0",
+        "unrealClass": "ComponentDelegateBinding",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Button_HitBlocker_Left",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Button_HitBlocker_Left",
+        "unrealClass": "FortTextButton_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Button_HitBlocker_Right",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Button_HitBlocker_Right",
+        "unrealClass": "FortTextButton_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "AdjustGridSlotBottomPadding",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:AdjustGridSlotBottomPadding",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Attempt Dock Panel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Attempt Dock Panel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Filters_SaerchPanel_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Filters_SaerchPanel_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_AddToChest_K2Node_ComponentBoundEvent_13_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_AddToChest_K2Node_ComponentBoundEvent_13_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_AddToQuickBar_K2Node_ComponentBoundEvent_7_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_AddToQuickBar_K2Node_ComponentBoundEvent_7_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_CreateChest_K2Node_ComponentBoundEvent_9_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_CreateChest_K2Node_ComponentBoundEvent_9_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_CreateLlama_K2Node_ComponentBoundEvent_10_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_CreateLlama_K2Node_ComponentBoundEvent_10_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_Drop_K2Node_ComponentBoundEvent_8_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_Drop_K2Node_ComponentBoundEvent_8_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_Equip_K2Node_ComponentBoundEvent_6_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_Equip_K2Node_ComponentBoundEvent_6_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_HitBlocker_Right_K2Node_ComponentBoundEvent_2_CommonButtonClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_HitBlocker_Right_K2Node_ComponentBoundEvent_2_CommonButtonClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_OpenItem_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_OpenItem_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_PlaceNow_K2Node_ComponentBoundEvent_4_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_PlaceNow_K2Node_ComponentBoundEvent_4_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_RemoveFromChest_K2Node_ComponentBoundEvent_11_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_RemoveFromChest_K2Node_ComponentBoundEvent_11_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_ResetChest_K2Node_ComponentBoundEvent_12_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_Button_ResetChest_K2Node_ComponentBoundEvent_12_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_RightSidePanel_Tabs_K2Node_ComponentBoundEvent_16_OnTabInteraction__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_RightSidePanel_Tabs_K2Node_ComponentBoundEvent_16_OnTabInteraction__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Left_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Left_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Left_K2Node_ComponentBoundEvent_17_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Left_K2Node_ComponentBoundEvent_17_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Right_K2Node_ComponentBoundEvent_18_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Right_K2Node_ComponentBoundEvent_18_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Right_K2Node_ComponentBoundEvent_19_CommonButtonBaseClicked__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BndEvt__WBP_Creative_Emporium_Browser_Tabs_SidePanelButton_Right_K2Node_ComponentBoundEvent_19_CommonButtonBaseClicked__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BP_OnActivated",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BP_OnActivated",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "BP_OnDeactivated",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:BP_OnDeactivated",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Broadcast Panel Focused State",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Broadcast Panel Focused State",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Close",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Close",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Construct",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Construct",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ConstructTabViewModel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ConstructTabViewModel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "CreativeModeEnabledChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:CreativeModeEnabledChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ExecuteUbergraph_WBP_Creative_Emporium_Browser_Tabs",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ExecuteUbergraph_WBP_Creative_Emporium_Browser_Tabs",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "FilterToItemGridNavigation",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:FilterToItemGridNavigation",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Finished_BACFEC1C4753CF6998B16DA30366E8CD",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Finished_BACFEC1C4753CF6998B16DA30366E8CD",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Force Filter View",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Force Filter View",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "GetEmptyTabFocusWidget",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:GetEmptyTabFocusWidget",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "HandleInputModeChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:HandleInputModeChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "InitFromObject",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:InitFromObject",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "InputModeChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:InputModeChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "IsLeftDocked",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:IsLeftDocked",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "IsRightDocked",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:IsRightDocked",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "IsShowingModal",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:IsShowingModal",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "IsSidePanelOpen",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:IsSidePanelOpen",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "IsUsingSidePanels",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:IsUsingSidePanels",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Leaving Filter Left Bound Custom",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Leaving Filter Left Bound Custom",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "NavigateToCategoryHeader",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:NavigateToCategoryHeader",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "On Category Header Tag Selected",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:On Category Header Tag Selected",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "On Pressed (SidePanelButton_Left)",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:On Pressed (SidePanelButton_Left)",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "On Pressed (SidePanelButton_Right)",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:On Pressed (SidePanelButton_Right)",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "On Released (SidePanelButton_Left)",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:On Released (SidePanelButton_Left)",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "On Released (SidePanelButton_Right)",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:On Released (SidePanelButton_Right)",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnAnimateSidePanel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnAnimateSidePanel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnBuiltInItemsLoaded",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnBuiltInItemsLoaded",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnChestItemCountChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnChestItemCountChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnExitSubTab",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnExitSubTab",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnInitialized",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnInitialized",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnItemsLoaded",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnItemsLoaded",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnKeybindDockVisibilityChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnKeybindDockVisibilityChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnRefreshFocusWidget",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnRefreshFocusWidget",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnSelectionChangeInTab",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnSelectionChangeInTab",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnSelectionOpened",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnSelectionOpened",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnShouldAllowCommandBar",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnShouldAllowCommandBar",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnShouldAllowModifierKeys",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnShouldAllowModifierKeys",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnShowCategoryModal",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnShowCategoryModal",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnShowGridBlocker",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnShowGridBlocker",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnSidePanelDockToggled",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnSidePanelDockToggled",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnSubPanelModeChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnSubPanelModeChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnTabChanged",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnTabChanged",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnTagFilterModeToggle",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnTagFilterModeToggle",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnUpdateCategoryLabel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnUpdateCategoryLabel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnUpdateCommandBarVisibility",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnUpdateCommandBarVisibility",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "OnUpdateTagFilterButton",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OnUpdateTagFilterButton",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Open",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Open",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Open Panel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Open Panel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "PanelShouldOpen",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:PanelShouldOpen",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "PreConstruct",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:PreConstruct",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Refresh Panel Details",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Refresh Panel Details",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs_0",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SequenceEvent__ENTRYPOINTWBP_Creative_Emporium_Browser_Tabs_1",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetMobileStyles",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetMobileStyles",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetPanelLayout",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetPanelLayout",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetSideButtonLayout",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetSideButtonLayout",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetSidePanelDocked",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetSidePanelDocked",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetSidePanelsForSubtab",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetSidePanelsForSubtab",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "SetupNav",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:SetupNav",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ShowBackgroundBlurHeader",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowBackgroundBlurHeader",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ShowFilterModeMessage__DelegateSignature",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterModeMessage__DelegateSignature",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ShowFilterModeToast",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterModeToast",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "ShowHeaderBackground",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowHeaderBackground",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Toggle Dock Panel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Toggle Dock Panel",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Center Panel Location",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Center Panel Location",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Left Focus",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Left Focus",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Panel Detail",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Panel Detail",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Right Focus",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Right Focus",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Side Button Visuals",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Side Button Visuals",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "Update Tooltip Text",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Update Tooltip Text",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "UpdateChestItemCount",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:UpdateChestItemCount",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "UpdateKeybind",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:UpdateKeybind",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "UpdateRightSideTabs",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:UpdateRightSideTabs",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "UpdateSelectedDetailsPanelOption",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:UpdateSelectedDetailsPanelOption",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "UpdateSidePanelKeybinds",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:UpdateSidePanelKeybinds",
+        "unrealClass": "Function",
+        "exportType": "None",
+        "outer": "WBP_Creative_Emporium_Browser_Tabs_C"
+      },
+      {
+        "name": "GridSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_0",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_1",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_10",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_10",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_12",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_12",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_13",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_13",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_3",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_4",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_5",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_6",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_6",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "GridSlot_7",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Grid_Center.GridSlot_7",
+        "unrealClass": "GridSlot",
+        "exportType": "None",
+        "outer": "Grid_Center"
+      },
+      {
+        "name": "Box_ChestCommands",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_ChestCommands",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Box_CommandBar",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_CommandBar",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Box_VendCommands",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_VendCommands",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "CenterButtons",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CenterButtons",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_Bottom",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Bottom",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_DockLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockLeft",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_DockRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockRight",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_FocusLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusLeft",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_FocusRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusRight",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HBox_Top",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Top",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_0",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_1",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_2",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_3",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_4",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_5",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_6",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_6",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBox_9",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_9",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "LeftButtons",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.LeftButtons",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightButtons",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightButtons",
+        "unrealClass": "HorizontalBox",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "HorizontalBoxSlot_11",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_ChestCommands.HorizontalBoxSlot_11",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_ChestCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_ChestCommands.HorizontalBoxSlot_5",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_ChestCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_7",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_ChestCommands.HorizontalBoxSlot_7",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_ChestCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_9",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_ChestCommands.HorizontalBoxSlot_9",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_ChestCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_CommandBar.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_CommandBar"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_VendCommands.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_VendCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_VendCommands.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_VendCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Box_VendCommands.HorizontalBoxSlot_4",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "Box_VendCommands"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CenterButtons.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "CenterButtons"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.CenterButtons.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "CenterButtons"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Bottom.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_Bottom"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockLeft.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_DockLeft"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockLeft.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_DockLeft"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockRight.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_DockRight"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockRight.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_DockRight"
+      },
+      {
+        "name": "HorizontalBoxSlot_8",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_DockRight.HorizontalBoxSlot_8",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_DockRight"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusLeft.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_FocusLeft"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusLeft.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_FocusLeft"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusRight.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_FocusRight"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_FocusRight.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_FocusRight"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Top.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_Top"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Top.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_Top"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HBox_Top.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HBox_Top"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_0.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_0"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_0.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_0"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_1.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_1"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_2.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_2"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_2.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_2"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_3.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_3"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_3.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_3"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_4.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_4"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_4.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_4"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_5.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_5"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_5.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_5"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_6.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_6"
+      },
+      {
+        "name": "HorizontalBoxSlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_9.HorizontalBoxSlot_0",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_9"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.HorizontalBox_9.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "HorizontalBox_9"
+      },
+      {
+        "name": "HorizontalBoxSlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.LeftButtons.HorizontalBoxSlot_1",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "LeftButtons"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.LeftButtons.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "LeftButtons"
+      },
+      {
+        "name": "HorizontalBoxSlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightButtons.HorizontalBoxSlot_2",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "RightButtons"
+      },
+      {
+        "name": "HorizontalBoxSlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightButtons.HorizontalBoxSlot_3",
+        "unrealClass": "HorizontalBoxSlot",
+        "exportType": "None",
+        "outer": "RightButtons"
+      },
+      {
+        "name": "BrowserBgColorEffects_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.BrowserBgColorEffects_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "ChestCommandsBackplate_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.ChestCommandsBackplate_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "FilterMode_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FilterMode_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Image_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Image_1",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Image_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Image_2",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Image_401",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Image_401",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Image_80",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Image_80",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Info_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Info_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Info_Image_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Info_Image_1",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Info_Image_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Info_Image_2",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Info_Image_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Info_Image_3",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "LeftSideCollapseArrow_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.LeftSideCollapseArrow_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightSideBacking_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightSideBacking_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightSideCollapseArrow_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightSideCollapseArrow_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightSideEndcapButtonsBacking_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightSideEndcapButtonsBacking_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "SidePanelLeftHitZone_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.SidePanelLeftHitZone_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "SidePanelRightHitZone_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.SidePanelRightHitZone_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "VendCommandsBackplate_Image",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.VendCommandsBackplate_Image",
+        "unrealClass": "Image",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_ButtonLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_ButtonLeft",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_ButtonRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_ButtonRight",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_ClearTags",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_ClearTags",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_CollapseLeft_ScreenEdge",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_CollapseLeft_ScreenEdge",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_CollapseRight_ScreenEdge",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_CollapseRight_ScreenEdge",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_CycleTags",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_CycleTags",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_DockLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_DockLeft",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_DockLeft_ScreenEdge",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_DockLeft_ScreenEdge",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_DockRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_DockRight",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_DockRight_ScreenEdge",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_DockRight_ScreenEdge",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_FocusLeft",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_FocusLeft",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Keybind_FocusRight",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Keybind_FocusRight",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "KeybindRightPanel_Tabs",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.KeybindRightPanel_Tabs",
+        "unrealClass": "KeybindWidget_C",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Dock_LeftPanel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "Dock_LeftPanel_INST"
+      },
+      {
+        "name": "Dock_RightPanel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "Dock_RightPanel_INST"
+      },
+      {
+        "name": "OpenPanel_Left",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_INST"
+      },
+      {
+        "name": "OpenPanel_Left_NoBackground",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground_INST"
+      },
+      {
+        "name": "OpenPanel_Left_NoFocus",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus_INST"
+      },
+      {
+        "name": "OpenPanel_Right",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_INST"
+      },
+      {
+        "name": "OpenPanel_Right_NoFocus",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus_INST"
+      },
+      {
+        "name": "ShowFilterToast",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast",
+        "unrealClass": "MovieScene",
+        "exportType": "None",
+        "outer": "ShowFilterToast_INST"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_0"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_0"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_0"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_1"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_4.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_4"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_5.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_5"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_0"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_1"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_2"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_3"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_2"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_3"
+      },
+      {
+        "name": "MovieScene2DTransformSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0",
+        "unrealClass": "MovieScene2DTransformSection",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformTrack_0"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieScene2DTransformTrack_0",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "Dock_LeftPanel"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieScene2DTransformTrack_0",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "Dock_RightPanel"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_0",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_1",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_4",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_5",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_0",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_1",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_2",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_3",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_2",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_3",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "MovieScene2DTransformTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieScene2DTransformTrack_0",
+        "unrealClass": "MovieScene2DTransformTrack",
+        "exportType": "None",
+        "outer": "ShowFilterToast"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_0.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_0.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_4.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_4.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_5.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieScene2DTransformTrack_5.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_4.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_4.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_5.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_5.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneEventTrack_2.MovieSceneEventTriggerSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneEventTrack_2.MovieSceneEventTriggerSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_4.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_4.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_5.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_5.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_0.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_0.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_2.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_2.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneEventTriggerSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_2.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_2.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_2.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieScene2DTransformTrack_3.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_2.MovieSceneByteSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_2.MovieSceneByteSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneByteSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_2.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_2.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieScene2DTransformTrack_0.MovieScene2DTransformSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieScene2DTransformSection_0"
+      },
+      {
+        "name": "EaseInFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "EaseOutFunction",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction",
+        "unrealClass": "MovieSceneBuiltInEasingFunction",
+        "exportType": "None",
+        "outer": "MovieSceneFloatSection_0"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_0.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_0"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_1.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_1"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_4.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_4"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_5.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_5"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_0.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_0"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_1"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_1.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_1"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_2.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_2"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_1.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_1"
+      },
+      {
+        "name": "MovieSceneByteSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_2.MovieSceneByteSection_0",
+        "unrealClass": "MovieSceneByteSection",
+        "exportType": "None",
+        "outer": "MovieSceneByteTrack_2"
+      },
+      {
+        "name": "MovieSceneByteTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_0",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieSceneByteTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneByteTrack_1",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieSceneByteTrack_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_4",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieSceneByteTrack_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneByteTrack_5",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieSceneByteTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_0",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieSceneByteTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneByteTrack_1",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieSceneByteTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_1",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieSceneByteTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneByteTrack_2",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieSceneByteTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_1",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "MovieSceneByteTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneByteTrack_2",
+        "unrealClass": "MovieSceneByteTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "Dock_LeftPanel_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "Dock_RightPanel_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus_INST"
+      },
+      {
+        "name": "CompiledData",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.CompiledData",
+        "unrealClass": "MovieSceneCompiledData",
+        "exportType": "None",
+        "outer": "ShowFilterToast_INST"
+      },
+      {
+        "name": "MovieSceneEventTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneEventTrack_0",
+        "unrealClass": "MovieSceneEventTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieSceneEventTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneEventTrack_2",
+        "unrealClass": "MovieSceneEventTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieSceneEventTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneEventTrack_0",
+        "unrealClass": "MovieSceneEventTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieSceneEventTriggerSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0",
+        "unrealClass": "MovieSceneEventTriggerSection",
+        "exportType": "None",
+        "outer": "MovieSceneEventTrack_0"
+      },
+      {
+        "name": "MovieSceneEventTriggerSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneEventTrack_2.MovieSceneEventTriggerSection_0",
+        "unrealClass": "MovieSceneEventTriggerSection",
+        "exportType": "None",
+        "outer": "MovieSceneEventTrack_2"
+      },
+      {
+        "name": "MovieSceneEventTriggerSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneEventTrack_0.MovieSceneEventTriggerSection_0",
+        "unrealClass": "MovieSceneEventTriggerSection",
+        "exportType": "None",
+        "outer": "MovieSceneEventTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieSceneFloatTrack_0.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_0.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_1.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_1"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_4.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_4"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_5.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_5"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_0.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_1"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_1.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_1"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_2.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_2"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_1.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_1"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_2.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_2"
+      },
+      {
+        "name": "MovieSceneFloatSection_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieSceneFloatTrack_0.MovieSceneFloatSection_0",
+        "unrealClass": "MovieSceneFloatSection",
+        "exportType": "None",
+        "outer": "MovieSceneFloatTrack_0"
+      },
+      {
+        "name": "MovieSceneFloatTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_LeftPanel_INST.Dock_LeftPanel.MovieSceneFloatTrack_0",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "Dock_LeftPanel"
+      },
+      {
+        "name": "MovieSceneFloatTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:Dock_RightPanel_INST.Dock_RightPanel.MovieSceneFloatTrack_0",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "Dock_RightPanel"
+      },
+      {
+        "name": "MovieSceneFloatTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_0",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieSceneFloatTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_INST.OpenPanel_Left.MovieSceneFloatTrack_1",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left"
+      },
+      {
+        "name": "MovieSceneFloatTrack_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_4",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieSceneFloatTrack_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoBackground_INST.OpenPanel_Left_NoBackground.MovieSceneFloatTrack_5",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoBackground"
+      },
+      {
+        "name": "MovieSceneFloatTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_0",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieSceneFloatTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Left_NoFocus_INST.OpenPanel_Left_NoFocus.MovieSceneFloatTrack_1",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Left_NoFocus"
+      },
+      {
+        "name": "MovieSceneFloatTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_1",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieSceneFloatTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_INST.OpenPanel_Right.MovieSceneFloatTrack_2",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right"
+      },
+      {
+        "name": "MovieSceneFloatTrack_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_1",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "MovieSceneFloatTrack_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:OpenPanel_Right_NoFocus_INST.OpenPanel_Right_NoFocus.MovieSceneFloatTrack_2",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "OpenPanel_Right_NoFocus"
+      },
+      {
+        "name": "MovieSceneFloatTrack_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:ShowFilterToast_INST.ShowFilterToast.MovieSceneFloatTrack_0",
+        "unrealClass": "MovieSceneFloatTrack",
+        "exportType": "None",
+        "outer": "ShowFilterToast"
+      },
+      {
+        "name": "Center_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Center_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "ChestCommands_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.ChestCommands_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Delete_This",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Delete_This",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Delete_This_Left",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Delete_This_Left",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "DockRight_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DockRight_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "FocusLeft_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusLeft_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "FocusRight_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusRight_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Left_Button_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Button_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Left_ButtonKeybind_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_ButtonKeybind_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Left_Content_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Content_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Left_Keybinds_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Keybinds_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_0",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_1",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_4",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_5",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_5",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_ChestCommands",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ChestCommands",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_ChestEmpty",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ChestEmpty",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_DownloadingFabCategories",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_DownloadingFabCategories",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_EditorDisconnected",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_EditorDisconnected",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_EmporiumPanel",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_EmporiumPanel",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_FabCategoriesNotLoaded",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_FabCategoriesNotLoaded",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_InitializingInventory",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_InitializingInventory",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_InventoryNotAllowed",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_InventoryNotAllowed",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_ItemBrowser",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ItemBrowser",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_RightFilter",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_RightFilter",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_SearchFilters",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_SearchFilters",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_Switcher",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_Switcher",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_TabEmpty",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_TabEmpty",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Overlay_VendCommands",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_VendCommands",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Right_Button_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Right_Button_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Right_Content_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Right_Content_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "Right_Keybinds_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Right_Keybinds_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "RightSideTabs_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.RightSideTabs_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "VendCommands_Overlay",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.VendCommands_Overlay",
+        "unrealClass": "Overlay",
+        "exportType": "None",
+        "outer": "WidgetTree"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Center_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Center_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.ChestCommands_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "ChestCommands_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.ChestCommands_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "ChestCommands_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Delete_This.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Delete_This"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Delete_This.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Delete_This"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Delete_This_Left.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Delete_This_Left"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DockRight_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "DockRight_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.DockRight_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "DockRight_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusLeft_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "FocusLeft_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusLeft_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "FocusLeft_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusRight_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "FocusRight_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.FocusRight_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "FocusRight_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Button_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Button_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_ButtonKeybind_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_ButtonKeybind_Overlay"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_ButtonKeybind_Overlay.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_ButtonKeybind_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Content_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Content_Overlay"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Content_Overlay.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Content_Overlay"
+      },
+      {
+        "name": "OverlaySlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Content_Overlay.OverlaySlot_3",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Content_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Keybinds_Overlay.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Keybinds_Overlay"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Left_Keybinds_Overlay.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Left_Keybinds_Overlay"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_0.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_0"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_0.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_0"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_1.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_1"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_1.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_1"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_4.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_4"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_4.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_4"
+      },
+      {
+        "name": "OverlaySlot_4",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_4.OverlaySlot_4",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_4"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_5.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_5"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_5.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_5"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ChestCommands.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_ChestCommands"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ChestEmpty.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_ChestEmpty"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_DownloadingFabCategories.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_DownloadingFabCategories"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_EditorDisconnected.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_EditorDisconnected"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_EmporiumPanel.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_EmporiumPanel"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_FabCategoriesNotLoaded.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_FabCategoriesNotLoaded"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_InitializingInventory.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_InitializingInventory"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_InventoryNotAllowed.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_InventoryNotAllowed"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ItemBrowser.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_ItemBrowser"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ItemBrowser.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_ItemBrowser"
+      },
+      {
+        "name": "OverlaySlot_3",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_ItemBrowser.OverlaySlot_3",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_ItemBrowser"
+      },
+      {
+        "name": "OverlaySlot_0",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_RightFilter.OverlaySlot_0",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_RightFilter"
+      },
+      {
+        "name": "OverlaySlot_1",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_RightFilter.OverlaySlot_1",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_RightFilter"
+      },
+      {
+        "name": "OverlaySlot_2",
+        "path": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C:WidgetTree.Overlay_RightFilter.OverlaySlot_2",
+        "unrealClass": "OverlaySlot",
+        "exportType": "None",
+        "outer": "Overlay_RightFilter"
+      }
+    ]
+  }
+}
