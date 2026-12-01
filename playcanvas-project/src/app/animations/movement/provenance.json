@@ -824,6 +824,20 @@
       "parameters": [
         "Source-property responses for the ClassicLocomotionLayer and TacticalState linked AnimBlueprints; original MCP truncation notices and complete returned excerpts are retained. The linked graphs identify Fortnite_M_Avg_Player_Skeleton and expose tactical sprint layer architecture, but do not identify the ShoneStays parent mesh or yield complete graphs."
       ]
+    },
+    {
+      "file": "fortnite-male-avg-player-animblueprint-43.11.json",
+      "bytes": 507718,
+      "sha256": "2a4610f0260ca387053c4910f54f94050d395fed85e78184ff887929497e9d15",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP",
+        "sourceRecord": "Exact VFS directory listing, package object list, property response and MCP truncation notice are persisted in the JSON file."
+      },
+      "parameters": [
+        "Source VFS and AnimBlueprint responses for the male average player, linked animation layer names, slide state machine, and referenced original knee/baseball slide assets are saved verbatim, including MCP truncation notices. The source graphs identify Fortnite_M_Avg_Player_Skeleton; this does not prove ShoneStays parent mesh identity or provide a complete executable graph."
+      ]
     }
   ],
   "childManifests": [],
