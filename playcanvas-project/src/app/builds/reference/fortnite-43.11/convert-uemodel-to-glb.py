@@ -252,19 +252,34 @@ def pack_glb(name: str, attributes: dict, materials: list[dict], output: Path, s
             b"".join(bytes(value) for value in channel["values"]), 5121, "VEC4", len(channel["values"]), 34962,
             normalized=True
         )
+    for index, channel in enumerate(colors[1:], start=1):
+        attribute_accessors[f"_COLOR_{index}"] = add_accessor(
+            b"".join(bytes(value) for value in channel["values"]), 5121, "VEC4", len(channel["values"]), 34962,
+            normalized=True
+        )
 
     gltf_materials = [
         {"name": material["name"], "extras": {"unrealMaterialPath": material["path"]}}
         for material in materials
     ]
-    index_accessor_refs = []
     primitives = []
     if materials:
-        for material_index, material in enumerate(materials):
+        section_ranges = sorted(
+            (material["firstIndex"], material["firstIndex"] + material["numFaces"] * 3, material["name"])
+            for material in materials
+        )
+        section_cursor = 0
+        for start, end, material_name in section_ranges:
+            if start != section_cursor or end < start or end > len(indices):
+                raise ValueError(f"Material sections are not a contiguous index partition at {material_name!r}")
+            section_cursor = end
+        if section_cursor != len(indices):
+            raise ValueError(f"Material sections cover {section_cursor} indices but mesh has {len(indices)}")
+        for material_index, material in sorted(
+            enumerate(materials), key=lambda entry: entry[1]["firstIndex"]
+        ):
             start = material["firstIndex"]
             end = start + material["numFaces"] * 3
-            if start < 0 or end > len(indices) or end < start:
-                raise ValueError(f"Material section {material['name']!r} has an invalid index range")
             section_indices = indices[start:end]
             if not section_indices:
                 continue
@@ -273,7 +288,6 @@ def pack_glb(name: str, attributes: dict, materials: list[dict], output: Path, s
                 5125, "SCALAR", len(section_indices), 34963,
                 limits=((min(section_indices),), (max(section_indices),))
             )
-            index_accessor_refs.append(index_accessor)
             primitives.append({
                 "attributes": attribute_accessors,
                 "indices": index_accessor,
@@ -286,16 +300,12 @@ def pack_glb(name: str, attributes: dict, materials: list[dict], output: Path, s
                     "numFaces": material["numFaces"],
                 },
             })
-        covered = sum(material["numFaces"] * 3 for material in materials)
-        if covered != len(indices):
-            raise ValueError(f"Material sections cover {covered} indices but mesh has {len(indices)}")
     else:
         index_accessor = add_accessor(
             b"".join(struct.pack("<I", value) for value in indices),
             5125, "SCALAR", len(indices), 34963,
             limits=((min(indices),), (max(indices),))
         )
-        index_accessor_refs.append(index_accessor)
         primitives.append({"attributes": attribute_accessors, "indices": index_accessor, "mode": 4})
 
     document = {
@@ -315,7 +325,8 @@ def pack_glb(name: str, attributes: dict, materials: list[dict], output: Path, s
             "sourceFile": source.name,
             "coordinateConversion": "FortnitePorting UEMODEL FVector cm (X,Y,Z) to GLB metres (X,Z,Y), calibrated against PBW_W1_Solid.",
             "sourceMaterialGraphsIncluded": False,
-            "vertexColorChannelsNotMappedToCoreGLTFSemantics": [channel["name"] for channel in colors[1:]],
+            "vertexColorChannelNames": [channel["name"] for channel in colors],
+            "lodIndex": 0,
         },
     }
     document["extras"]["sourceObjectPath"] = source_metadata_path(source)

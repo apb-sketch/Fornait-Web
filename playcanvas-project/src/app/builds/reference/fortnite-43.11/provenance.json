@@ -133,11 +133,11 @@
     },
     {
       "file": ".gitignore",
-      "bytes": 24,
-      "sha256": "ccc3fcd99f3eb3700743a2cfbbe564662807045d65c3cd1dae6397a8a3f0c45f",
+      "bytes": 38,
+      "sha256": "064bb6c5b037d3baecdb40ea62009bf0d38ba91fda4be76a6404417d79d96dc0",
       "status": "local_project_or_tooling",
       "parameters": [
-        "Keeps local FortnitePorting texture derivatives out of GitHub; the reported project permission is localhost only."
+        "Ignores local-only FortnitePorting converted assets and Python bytecode cache."
       ]
     },
     {
@@ -217,15 +217,24 @@
     },
     {
       "file": "build-material-families-source-43.11.json",
-      "bytes": 39414,
-      "sha256": "2bf49121bdd5c2ad6e88ccf5d29b50819b3755ca6982b59de7b0c12cc909dff3",
-      "status": "source_candidate_inventory_only",
+      "bytes": 52517,
+      "sha256": "f2059cc184b258c015c8abec0866da9e37f1a4d026dfa885790fdbdda4738dda",
+      "status": "source_evidence_and_local_conversion_record",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "method": "FortnitePorting MCP list_directory and search_files; paths and VFS containers only"
       },
       "parameters": [
-        "Persistent material family catalogue, original source material instance inheritance/texture assignments and static switches, exact source model material slots, external UEMODEL/PNG derivative identities and hashes, converter references, and integration limitations."
+        "43.11 Brick/Metal source families, material ancestry/parameters/textures, eight accurate local UEMODEL-to-GLB conversions with local hashes and geometry/index parity checks, and outstanding source shader/runtime gates."
+      ]
+    },
+    {
+      "file": "convert-uemodel-to-glb.py",
+      "bytes": 15738,
+      "sha256": "ec070350f5e900fbf60569fab7d90d8c2dbb4571a78f5ded4958fa31bfc92cc9",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Reproducible FortnitePorting UEFORMAT v10 static mesh to GLB conversion; transforms and original material-section metadata retained; does not synthesize source material graphs."
       ]
     }
   ],

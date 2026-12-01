@@ -315,7 +315,9 @@
     "Verify local exports against target build evidence before runtime integration.",
     "Inspect source mesh property views to identify assigned material slots and bounds before using visual exports.",
     "Inspect native/mobile material or texture dependencies if desktop material source evaluation is unavailable.",
-    "Export only the verified mesh and material source candidates into the external local asset folder, then inspect generated derivatives and exact slot names."
+    "Export only the verified mesh and material source candidates into the external local asset folder, then inspect generated derivatives and exact slot names.",
+    "Find or decode the shared Brick_lvl3_Static_INST parent material graph and its material functions before reproducing source shading.",
+    "Find the source UI/input path for the building material selector before wiring material switching into gameplay."
   ],
   "materialPropertyFindings": {
     "method": "FortnitePorting MCP fortnite_get_asset_properties",
@@ -1044,9 +1046,280 @@
     ]
   },
   "runtimeIntegrationGate": {
-    "status": "blocked_at_mesh_conversion_and_material_graph",
-    "reason": "FortnitePorting exported the target static meshes as UEFORMAT .uemodel files. The project's current inspection script reads container metadata/skeletons but not static-mesh LOD geometry. The official Blender export path is unavailable because its plugin is not running. Source parameter/texture records alone do not prove a faithful browser shader or in-game selector layout.",
-    "alreadyExportedExternalOriginalDerivedResources": true,
-    "trackedBinaryAssetsAdded": false
+    "status": "geometry_conversion_complete_material_shader_and_runtime_integration_pending",
+    "reason": "All eight 43.11-targeted FortnitePorting UEMODEL derivatives now have local GLB conversions with mesh positions/index sequences matched to their source data. The converted files are local-only and ignored by Git. Source material instances and texture parameters are now documented, but FortnitePorting only reports the Brick_lvl3_Static_INST instance and its parent, not the underlying base material graph; the browser shader and in-game material selector remain unintegrated.",
+    "trackedBinaryAssetsAdded": false,
+    "runtimeMeshesIntegrated": false,
+    "sourceMaterialSectionNamesPreserved": true
+  },
+  "axisConversionCalibration": {
+    "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Wood\\L1\\PBW_W1_Solid.uemodel",
+    "sourceObjectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.PBW_W1_Solid",
+    "formatVersion": 10,
+    "comparisonGlb": "src/app/builds/wood/PBW_W1_Solid.glb",
+    "comparisonGlbStatus": "verified_43_10_export (recorded in wood/provenance.json)",
+    "method": "Compare each source vertex with GLB position (X,Z,Y)*0.01 and each UEMODEL index with the exported GLB index sequence.",
+    "sourceAndTargetBuilds": "The calibration UEMODEL is an external local derivative whose original build is not independently versioned; the comparison GLB is 43.10. This verifies the converter mapping for the UEFORMAT exporter, not 43.11 source-package byte identity.",
+    "result": {
+      "sourceVertices": 2678,
+      "glbVertices": 2678,
+      "sourceIndices": 10683,
+      "glbIndices": 10683,
+      "maximumPositionDelta": 2.0027160640978536e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "uvChannels0Through3MatchWithoutVFlip": true,
+      "normalMaximumDeltaAgainstCrossBuildGlb": 0.0016921162605285645,
+      "normalCrossBuildEqualityClaimed": false
+    }
+  },
+  "localConvertedMeshes": [
+    {
+      "name": "PBW_M1_Solid",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_Solid.uemodel",
+      "sourceUemodelBytes": 144737,
+      "sourceUemodelSha256": "427ac1b0341c476a3cad8b34070231323c2a91e5336da7da3b57cabfcac25088",
+      "sourceObjectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Solid.PBW_M1_Solid",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 4370,
+      "glbVertexCount": 4370,
+      "sourceIndexCount": 13107,
+      "glbIndexCount": 13107,
+      "positionMaxAbsDelta": 1.1444091807533141e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Metal_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.Metal_lvl1_Static_INST",
+          "indexCount": 13107
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_M1_Solid.glb",
+      "convertedGlbBytes": 387108,
+      "convertedGlbSha256": "60e9020e62ff29f4ffd68f7165ca46e7a07dd43dbde3ef6d974656a9787f2c6d"
+    },
+    {
+      "name": "PBW_M1_Floor",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_Floor.uemodel",
+      "sourceUemodelBytes": 85871,
+      "sourceUemodelSha256": "d05e3444884d37cb28f67816c0270033b4f8b949dbd44a9eb3cb8606e44694b8",
+      "sourceObjectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_Floor.PBW_M1_Floor",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 3027,
+      "glbVertexCount": 3027,
+      "sourceIndexCount": 8217,
+      "glbIndexCount": 8217,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Metal_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.Metal_lvl1_Static_INST",
+          "indexCount": 8217
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_M1_Floor.glb",
+      "convertedGlbBytes": 265480,
+      "convertedGlbSha256": "06a961be6cd27ee0bde14208f0880d7f61bbbb68d045cefdde5f214f6ab08947"
+    },
+    {
+      "name": "PBW_M1_StairW",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_StairW.uemodel",
+      "sourceUemodelBytes": 150493,
+      "sourceUemodelSha256": "8a85f32c481d75fc4e61bb74f5be6b94dc3defd2d1127d24f1b7e26353163502",
+      "sourceObjectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_StairW.PBW_M1_StairW",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 5008,
+      "glbVertexCount": 5008,
+      "sourceIndexCount": 14052,
+      "glbIndexCount": 14052,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Metal_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.Metal_lvl1_Static_INST",
+          "indexCount": 14052
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_M1_StairW.glb",
+      "convertedGlbBytes": 439380,
+      "convertedGlbSha256": "a334afb2e195ebffaa31ada0f4d450367c98f86e04c8eedd899e7771569d608e"
+    },
+    {
+      "name": "PBW_M1_RoofC",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Metal\\L1\\PBW_M1_RoofC.uemodel",
+      "sourceUemodelBytes": 131907,
+      "sourceUemodelSha256": "a0372074f0e40ac54db447e0fbdfd2afa54d28331d506ed74b0e78e1d0ad3ff0",
+      "sourceObjectPath": "/Game/Packages/PBW/Metal/L1/PBW_M1_RoofC.PBW_M1_RoofC",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 5503,
+      "glbVertexCount": 5503,
+      "sourceIndexCount": 13509,
+      "glbIndexCount": 13509,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Metal_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Metal/Materials/Metal_lvl1_Static_INST.Metal_lvl1_Static_INST",
+          "indexCount": 13509
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_M1_RoofC.glb",
+      "convertedGlbBytes": 474824,
+      "convertedGlbSha256": "1177212b17028d609f285abf90df8b2aad1c15535c011c557cb7dd48b4ba978e"
+    },
+    {
+      "name": "PBW_B1_Solid",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_Solid.uemodel",
+      "sourceUemodelBytes": 29441,
+      "sourceUemodelSha256": "756bdcce14e7382f6360f716929191c8a93b8e3969056a4b741c3c615af7131a",
+      "sourceObjectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_Solid.PBW_B1_Solid",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 2880,
+      "glbVertexCount": 2880,
+      "sourceIndexCount": 4320,
+      "glbIndexCount": 4320,
+      "positionMaxAbsDelta": 1.1444091807533141e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Brick_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.Brick_lvl1_Static_INST",
+          "indexCount": 4320
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_B1_Solid.glb",
+      "convertedGlbBytes": 238708,
+      "convertedGlbSha256": "52da58dca155bc0441e3eb2f13c20720c18803861d0a44de4199f35c22546669"
+    },
+    {
+      "name": "PBW_B1_Floor",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_Floor.uemodel",
+      "sourceUemodelBytes": 13230,
+      "sourceUemodelSha256": "d1ac699cb0dac9501eb4e24fbf9882c9a3c7f1938e6460488e240c826fdeeb86",
+      "sourceObjectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_Floor.PBW_B1_Floor",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 1344,
+      "glbVertexCount": 1344,
+      "sourceIndexCount": 2016,
+      "glbIndexCount": 2016,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Brick_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.Brick_lvl1_Static_INST",
+          "indexCount": 2016
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_B1_Floor.glb",
+      "convertedGlbBytes": 112760,
+      "convertedGlbSha256": "158e0b5b517fb496f0a75183f3f1e675178aced74e1f3aca6780696ec2e45683"
+    },
+    {
+      "name": "PBW_B1_StairW",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_StairW.uemodel",
+      "sourceUemodelBytes": 33964,
+      "sourceUemodelSha256": "82b5b65e1a75fdee13a8922bd32bfe783db9c6af35f23861dc3915b6e6a69a1b",
+      "sourceObjectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_StairW.PBW_B1_StairW",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 3840,
+      "glbVertexCount": 3840,
+      "sourceIndexCount": 5760,
+      "glbIndexCount": 5760,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Brick_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.Brick_lvl1_Static_INST",
+          "indexCount": 5760
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_B1_StairW.glb",
+      "convertedGlbBytes": 317440,
+      "convertedGlbSha256": "30188ef552b596bd8ae65fd1babc271909c3d6be6dd2d6695a8ff00a55e8e09f"
+    },
+    {
+      "name": "PBW_B1_RoofC",
+      "sourceUemodel": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Packages\\PBW\\Brick\\L1\\PBW_B1_RoofC.uemodel",
+      "sourceUemodelBytes": 33573,
+      "sourceUemodelSha256": "2d1914410001bd8047b6cdfbdca96044820cf14f6db0eb6dd966013c822c2892",
+      "sourceObjectPath": "/Game/Packages/PBW/Brick/L1/PBW_B1_RoofC.PBW_B1_RoofC",
+      "sourceLod": "LOD0",
+      "sourceVertexCount": 2050,
+      "glbVertexCount": 2050,
+      "sourceIndexCount": 3144,
+      "glbIndexCount": 3144,
+      "positionMaxAbsDelta": 2.2888183615066282e-07,
+      "positionMismatchCountOver1e-6": 0,
+      "indexSequenceMatches": true,
+      "materialSections": [
+        {
+          "materialName": "Brick_lvl1_Static_INST",
+          "materialPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl1_Static_INST.Brick_lvl1_Static_INST",
+          "indexCount": 3144
+        }
+      ],
+      "convertedGlb": "src\\app\\builds\\reference\\fortnite-43.11\\local-fortnite-43.11\\PBW_B1_RoofC.glb",
+      "convertedGlbBytes": 170932,
+      "convertedGlbSha256": "cdda8f8e6cc9c35b6cdff40f3001d1bfd3e4e30149c6f46069c42bb8aaf50a44"
+    }
+  ],
+  "sourceMaterialParents": {
+    "Brick_lvl3_Static_INST": {
+      "objectPath": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.Brick_lvl3_Static_INST",
+      "class": "MaterialInstanceConstant",
+      "package": "FortniteGame/Content/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.uasset",
+      "parent": "/Game/Packages/PBW/Wood/Materials/Wood_lvl1_Static.0",
+      "physicalMaterial": "/Game/FortressPhysicalMaterials/Stone.0",
+      "parameters": {
+        "TotalNumberOfSubObjects": 190.0,
+        "SpecRoughnessMax": 1.0,
+        "SpecRoughnessMin": 0.3,
+        "RefractionDepthBias": 0.0,
+        "BuildAnimPhase": null
+      },
+      "textures": {
+        "Blueprint_Outline_Texture": "/Game/Packages/Fortress_SharedMaterials/BluePrintTexture04.0",
+        "Diffuse": "/Game/Packages/PBW/Brick/Textures/T_BrickL3.0",
+        "NormalMap": "/Game/Packages/PBW/Brick/Textures/T_BrickL3_N.0",
+        "SpecularMasks": "/Game/Packages/PBW/Brick/Textures/T_BrickL3_S.0"
+      },
+      "staticSwitches": {
+        "Builder Material": false,
+        "debug build motion": true,
+        "DebugRotation": false,
+        "Use 2 Materials": false,
+        "Use 3 Materials": false,
+        "Use 4 Materials": false,
+        "Use 5 Materials": false,
+        "Use 6 Materials": false,
+        "Use multiple diffuse textures": false
+      },
+      "responseComplete": true,
+      "packageObjectCount": 1,
+      "packageObjectType": "MaterialInstanceConstant",
+      "getAssetExportType": "MaterialInstance",
+      "assetsFolderExport": {
+        "success": true,
+        "target": "AssetsFolder",
+        "path": "/Game/Packages/PBW/Brick/Materials/Brick_lvl3_Static_INST.Brick_lvl3_Static_INST"
+      },
+      "unknowns": [
+        "This is a material instance, not the underlying material graph.",
+        "The direct parent is Wood_lvl1_Static. The actual base material's shader graph remains unresolved.",
+        "The FortPorting MCP response does not expose a package byte digest."
+      ]
+    }
   }
 }
