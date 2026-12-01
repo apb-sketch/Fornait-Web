@@ -24,11 +24,12 @@
         },
         {
             "file": "player-hud-fortnite.ts",
-            "bytes": 1722,
-            "sha256": "b6b39d596625c94f4697ab29af9356807ef4b087b531ed773cbca0e3949f19ec",
+            "bytes": 3527,
+            "sha256": "db35f9b04c42dec19d3a234d64bc97ae1fb67ce3bb667c8af5975e1d3477f93a",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Loads exported health, shield, and pickaxe icons plus Burbank fonts only in local Vite development mode. The verified pickaxe reticle export is not integrated because its native layout and DPI scale remain unknown."
+                "Loads exported health, shield, pickaxe, and original building-item active/inactive icon textures plus Burbank fonts only in local Vite development mode. Build texture-to-item assignments are recorded in reference/fortnite-build-item-icons-43.11.json.",
+                "The Creative quickbar's nine-slot layout and card material graph are not reproduced here; these are original item-definition icons bound to the existing local six-slot HUD. The verified pickaxe reticle export remains withheld because its native layout and DPI scale remain unknown."
             ]
         },
         {
@@ -100,11 +101,11 @@
         },
         {
             "file": "player-hud.ts",
-            "bytes": 6167,
-            "sha256": "8d6dd281e10b74eadc058ac9e6cfda7e907415465fe49e0b7ecc0a8126d41168",
+            "bytes": 6850,
+            "sha256": "e15e0a54e9a2a773dbdf25ba9a5ec033235cf8935fcc0f6b2bdf88978b669a53",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Pickaxe reticle is withheld pending original widget layout and DPI evidence."
+                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Windows 43.11 wall, floor, ramp and cone bindings select their corresponding item-definition icons; this does not assert equivalence with the native quickbar material or Creative slot layout. Pickaxe reticle is withheld pending original widget layout and DPI evidence."
             ]
         },
         {

@@ -3,7 +3,9 @@ import type { AppBase } from 'playcanvas';
 import type { EditInput } from '../builds/edit-mode/edit-input';
 import { bindings } from '../mechanics/keys/defaults';
 
-export type EquipableItem = 'pickaxe' | 'pulse' | 'striker';
+export type EquipableItem = 'pickaxe' | 'pulse' | 'striker' | 'wall' | 'floor' | 'ramp' | 'cone';
+
+const buildItems = ['wall', 'floor', 'ramp', 'cone'] as const;
 
 export function enableEquipmentMode(
     app: AppBase,
@@ -15,7 +17,12 @@ export function enableEquipmentMode(
     let selected: 'none' | 'build' | EquipableItem = 'none';
 
     function equip(item: EquipableItem) {
-        if (!isPlayerMode() || (item !== 'pickaxe' && !pretests)) return;
+        if (
+            !isPlayerMode() ||
+            ((item === 'pulse' || item === 'striker') && !pretests) ||
+            (buildItems.includes(item as (typeof buildItems)[number]) && pretests)
+        )
+            return;
         input.cancel();
         selected = item;
         setPlayerCameraProfile(item === 'pickaxe' ? 'melee' : 'creative');
@@ -23,6 +30,24 @@ export function enableEquipmentMode(
 
     function onKey(event: KeyboardEvent) {
         const { code } = event;
+        const buildItem = !pretests
+            ? buildItems.find((item) => bindings[item] === code)
+            : undefined;
+        if (buildItem) {
+            if (
+                event.defaultPrevented ||
+                event.repeat ||
+                event.ctrlKey ||
+                event.altKey ||
+                event.metaKey ||
+                !isPlayerMode() ||
+                !input.captured()
+            )
+                return;
+            selected = buildItem;
+            setPlayerCameraProfile('creative');
+            return;
+        }
         if (
             !code ||
             (code !== bindings.buildMode &&
@@ -59,7 +84,7 @@ export function enableEquipmentMode(
         equip,
         current: () => (input.busy() ? ('edit' as const) : selected),
         enterBuildMode() {
-            selected = 'build';
+            if (!buildItems.includes(selected as (typeof buildItems)[number])) selected = 'build';
             setPlayerCameraProfile('creative');
         }
     };

@@ -37,11 +37,12 @@
         },
         {
             "file": "equipment-mode.ts",
-            "bytes": 2149,
-            "sha256": "f92505a37aca6358b94de1f3bc7d1d1536e42cf742b4cb546e70a2e7c2e8753a",
+            "bytes": 3030,
+            "sha256": "4bf53d354220bf7487d9e9377db041c856447ded9ebfaeafdb9cecd156cb08b1",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Shared keyboard and HUD selection of available POV equipment. The active editor temporarily overrides the visible status."
+                "Shared keyboard and HUD selection of available POV equipment. In Windows 43.11 bindings, Z/X/C/V select the source Wall/Floor/Ramp/Cone building items; F selects the pickaxe. The active editor temporarily overrides the visible status.",
+                "Build item identities and original active/inactive icon assignments are cross-referenced in ../HUD/reference/fortnite-build-item-icons-43.11.json. This equips the local HUD state; the 43.11 player placement grid remains gated separately."
             ]
         },
         {

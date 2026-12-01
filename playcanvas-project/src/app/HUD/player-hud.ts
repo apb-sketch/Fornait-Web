@@ -15,15 +15,23 @@ const iconPaths = {
     pulse: '<path d="M3 9h12v8H3ZM15 11h5v4h-5M7 17v3h4l1-3M5 6h7M8 11l-2 2h3l-1 2"/>',
     striker: '<path d="M3 7h12v10H3ZM15 10h6v4h-6M6 10v4m3-4v4"/>'
 };
-const tools = [
-    { item: 'pickaxe', label: 'Pico', action: 'pickaxe' },
+const pickaxeTool =
+    { item: 'pickaxe', label: 'Pico', action: 'pickaxe' } as const;
+const pretestTools = [
     { item: 'pulse', label: 'Emisor', action: 'pulseTool' },
     { item: 'striker', label: 'Percutor', action: 'strikeTool' }
 ] as const;
+const buildingTools = [
+    { item: 'wall', label: 'Pared', action: 'wall' },
+    { item: 'floor', label: 'Suelo', action: 'floor' },
+    { item: 'ramp', label: 'Rampa', action: 'ramp' },
+    { item: 'cone', label: 'Cono', action: 'cone' }
+] as const;
 
-function icon(name: keyof typeof iconPaths) {
+function icon(name: keyof typeof iconPaths | (typeof buildingTools)[number]['item']) {
+    const path = name in iconPaths ? iconPaths[name as keyof typeof iconPaths] : '';
     return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name]}</svg>`;
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
 }
 
 export function createPlayerHud(
@@ -43,7 +51,7 @@ export function createPlayerHud(
         { name: 'Escudo', className: 'shield', value: shield, max: maxShield },
         { name: 'Vida', className: 'health', value: health, max: maxHealth }
     ] as const;
-    const availableTools = pretests ? tools : tools.slice(0, 1);
+    const availableTools = pretests ? [pickaxeTool, ...pretestTools] : [pickaxeTool, ...buildingTools];
     hud.innerHTML = `
         <div class="player-hud-vitals">
             ${rows
@@ -87,6 +95,7 @@ export function createPlayerHud(
         button.addEventListener('click', () => equipment.equip(item));
         return { item, label, action, button, key };
     });
+    let updateOriginalBuildIcons: ((selected: string) => void) | undefined;
 
     function update() {
         const hidden = !controls.isPlayerMode() || document.body.classList.contains('settings-open');
@@ -99,6 +108,7 @@ export function createPlayerHud(
         if (energyDisplay.textContent !== rounded) energyDisplay.textContent = rounded;
         if (energyProgress.value !== energy) energyProgress.value = energy;
         const selected = equipment.current();
+        updateOriginalBuildIcons?.(selected);
         const selectedLabel = slots.find(({ item }) => selected === item)?.label ?? '';
         if (equipped.textContent !== selectedLabel) {
             equipped.textContent = selectedLabel;
@@ -120,7 +130,10 @@ export function createPlayerHud(
     if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
         hud.classList.add('player-hud-source-loading');
         void import('./player-hud-fortnite')
-            .then(({ applyLocalFortniteHud }) => applyLocalFortniteHud(hud))
+            .then(({ applyLocalFortniteHud }) => {
+                updateOriginalBuildIcons = applyLocalFortniteHud(hud);
+                update();
+            })
             .catch((error: unknown) => console.warn('Could not load the local Fortnite HUD assets', error));
     }
     app.on('update', update);
