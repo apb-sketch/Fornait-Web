@@ -1066,6 +1066,20 @@
           "format": "FortnitePorting UEFORMAT UEMODEL v10"
         }
       ]
+    },
+    {
+      "file": "reference/retarget-pose-directed-export-probe-43.11.json",
+      "bytes": 3340,
+      "sha256": "922f41fccb44beb3c59022756cd7b477e18e29494dc385b162436d1d80e2f59a",
+      "status": "source_evidence_only_property_endpoint_truncated",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset, fortnite_get_file_info, fortnite_get_asset_properties, fortnite_export_asset, and fortnite_export_file"
+      },
+      "parameters": [
+        "Direct Skeleton object properties still resolve to the package-wide 200,000-character truncated response; MPR pose data is not present in the returned segment.",
+        "Both export acknowledgements produced no newer local artifact; the cached UEFORMAT derivative remains the same 9,384-byte file and hash already recorded. This does not prove the original UASSET lacks the pose."
+      ]
     }
   ],
   "childManifests": [],

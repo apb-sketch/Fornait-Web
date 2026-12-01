@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "purpose": "Follow up the truncated package-properties response for the named MPR retarget pose.",
+  "queries": {
+    "fortnite_get_asset": {
+      "objectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton",
+      "result": {
+        "name": "Fortnite_M_Avg_Player_Skeleton",
+        "unrealClass": "Skeleton",
+        "exportType": "Mesh"
+      }
+    },
+    "fortnite_get_file_info": {
+      "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+      "result": {
+        "type": "File",
+        "fileChildren": 0,
+        "folderChildren": 0,
+        "vfs": [
+          "pakchunk0-WindowsClient.utoc"
+        ]
+      }
+    },
+    "fortnite_export_asset": {
+      "objectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton",
+      "target": "assets_folder",
+      "result": {
+        "success": true,
+        "exportType": "Mesh",
+        "target": "AssetsFolder"
+      }
+    },
+    "fortnite_export_file": {
+      "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+      "target": "assets_folder",
+      "result": {
+        "success": true,
+        "objectName": "Fortnite_M_Avg_Player_Skeleton",
+        "unrealClass": "Skeleton",
+        "exportType": "Mesh",
+        "target": "AssetsFolder"
+      }
+    },
+    "fortnite_get_asset_properties": {
+      "objectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton",
+      "maxCharacters": 200000,
+      "resultCharacters": 200068,
+      "truncationMarker": "3904473 characters omitted",
+      "retargetPropertyTokenFound": false,
+      "mPRTextMatches": 2,
+      "mPRMatchContext": [
+        "CTRL_expressions_noseNostrilCompressL",
+        "CTRL_expressions_noseNostrilCompressR"
+      ]
+    }
+  },
+  "localExportFolderCheck": {
+    "directory": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Characters\\Player\\Male\\Male_Avg_Base",
+    "filesAfterExports": [
+      {
+        "file": "Fortnite_M_Avg_Player_Skeleton.43.11.uemodel",
+        "bytes": 9384,
+        "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+        "lastWriteTimeLocal": "2026-11-21T22:27:01+01:00"
+      }
+    ],
+    "interpretation": "Both MCP export calls acknowledged success, but no newer artifact appeared; the existing UEMODEL has the same digest as the previously archived derivative."
+  },
+  "limitations": [
+    "fortnite_get_asset_properties still returned the package-wide truncated text rather than a targeted Skeleton object record; the endpoint exposes no pagination/range argument.",
+    "No RetargetSource/MPR property was visible in the returned portion. The two literal MPR substring matches are false positives inside the words CompressL/CompressR.",
+    "The truncation and failed access path do not prove the named pose is absent from the source UASSET. Original package SHA256 remains unavailable."
+  ],
+  "runtimeStatus": "blocked_named_retarget_pose_not_exposed"
+}
