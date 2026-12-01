@@ -1,0 +1,52 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.Default__Athena_PlayerCameraMode_1P_C",
+    "unrealClass": "Athena_PlayerCameraMode_1P_C",
+    "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeRangedTargeting.Default__Athena_PlayerCameraModeRangedTargeting_C",
+    "properties": {
+        "FOV": 70,
+        "TransitionParams": { "BlendTime": 0.2 },
+        "ViewTargetSpaceViewOffset": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 0, "Y": 0, "Z": 75 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } },
+                { "PitchAngle": -90, "ViewOffset": { "X": 15, "Y": 0, "Z": 75 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } },
+                { "PitchAngle": 90, "ViewOffset": { "X": 0, "Y": 0, "Z": 70 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } }
+            ]
+        },
+        "ViewTargetSpaceViewOffset_Crouch": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 0, "Y": 0, "Z": 15 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } }
+            ]
+        },
+        "CameraSpaceViewOffset": {
+            "SamplePoints": [
+                { "PitchAngle": 0, "ViewOffset": { "X": 0, "Y": 0, "Z": 0 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } },
+                { "PitchAngle": -90, "ViewOffset": { "X": 0, "Y": 0, "Z": 20 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } },
+                { "PitchAngle": 90, "ViewOffset": { "X": 0, "Y": 0, "Z": -11 }, "LargeBodyTypeAddtnlOffset": { "X": 0, "Y": 0, "Z": 0 } }
+            ]
+        },
+        "bControlsWeaponTransform": true,
+        "AimedObjectConfig": {
+            "CameraOffset": { "X": 23, "Y": 18, "Z": -3 },
+            "bAllowOpticToOverrideCameraOffsetX": false,
+            "CameraSpaceRotationOffset": { "Pitch": 0, "Yaw": -1, "Roll": 0 },
+            "CameraBoneName": "camera_root"
+        },
+        "FirstPersonUpdateFunctions": [
+            "ApplyAnimatedMotionUpdateFunction_1",
+            "ApplyRecoilUpdateFunction_0",
+            "ThirdPersonToFirstPersonUpdateFunction_0",
+            "ApplyAnimatedMotionUpdateFunction_0",
+            "Inherit3PAnimationUpdateFunction_0",
+            "ApplyFreeAimUpdateFunction_0",
+            "ApplyLookMotionUpdateFunction_0",
+            "ApplyMovementAdjustUpdateFunction_0",
+            "ApplyRecoilUpdateFunction_2",
+            "AdjustBodyUpdateFunction_0",
+            "IKHandsUpdateFunction_0"
+        ]
+    },
+    "runtimeStatus": "Source-only. The pickaxe profile inherits these first-person defaults, including FOV 70 and a 0.2-second blend. The property snapshot does not establish when the game activates this class or expose native update-function behavior, so neither value is assigned to the local player camera."
+}

@@ -355,6 +355,25 @@
       "scope": "Records the pickaxe-linked first-person camera defaults and serialized update-function references. This source snapshot does not establish activation conditions, native update-function semantics, transitions, or pawn visibility, so it remains source-only."
     },
     {
+      "file": "Athena_PlayerCameraMode_1P.json",
+      "bytes": 3083,
+      "sha256": "670215a607862f38871db57ff85dd617ee3d758658c9a7a152b6ea0028ef2199",
+      "status": "mcp_query_snapshot",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_1P.Default__Athena_PlayerCameraMode_1P_C",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_get_file_info",
+        "originalEntryHash": "unavailable from MCP file info"
+      },
+      "selectionEvidence": {
+        "templateOf": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraMode_Harveting_stock_1P.Athena_PlayerCameraMode_Harveting_stock_1P_C",
+        "inheritanceRelation": "The pickaxe's CameraBase1PClass source object names Athena_PlayerCameraMode_1P_C as its template."
+      },
+      "scope": "Records shared first-person camera properties, including FOV and blend time. Native update functions and mode activation behavior are unavailable; no runtime integration is claimed."
+    },
+    {
       "file": "DefaultInput.ini",
       "bytes": 418914,
       "sha256": "0a5c28d0b7ea32b6c100439d820cc29cc109f77018d8a6d24f71ec69db1704a4",
