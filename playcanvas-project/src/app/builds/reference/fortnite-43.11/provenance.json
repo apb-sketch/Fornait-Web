@@ -436,8 +436,8 @@
     },
     {
       "file": "build-material-texture-exports-43.11.json",
-      "bytes": 4045,
-      "sha256": "6df1edb07e4260bdb6b94bc598807973d7b0161946a6c34827dcf86e3543289c",
+      "bytes": 5895,
+      "sha256": "09ea5a4c71bd1f033e61ae2fad158a038f4d154cc4fc6cf3eb2910d34f79a469",
       "status": "source_evidence_only",
       "versionEvidence": {"method": "FortnitePorting MCP fortnite_export_asset and fortnite_get_asset_properties; outputs preserved verbatim or with recorded export metadata", "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows"},
       "parameters": ["Fresh Windows 43.11 exports for the wood Diffuse, NormalMap, and SpecularMasks textures; local PNG derivatives differ from the previously used project textures. Original material graphs are still unavailable."]

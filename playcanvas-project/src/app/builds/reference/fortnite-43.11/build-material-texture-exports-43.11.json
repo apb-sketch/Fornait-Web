@@ -10,6 +10,37 @@
       "archivePath": "FortniteGame/Content/Packages/PBW/Wood/Textures/T_PBW_W1_D.uasset",
       "response": {"success": true, "name": "T_PBW_W1_N", "path": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_N.T_PBW_W1_N", "exportType": "Texture", "target": "AssetsFolder", "assetsFolder": "C:/Users/Mrgaton/AppData/Local/FortnitePorting/Assets"},
       "sourceProperties": {"importedSize": [2048, 2048], "serializedSize": [2048, 2048], "pixelFormat": "PF_DXT1", "firstMipToSerialize": 0, "materialParameter": "Diffuse"},
+      "propertyProbe": {
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties",
+        "request": {"path": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D.T_PBW_W1_D", "maxCharacters": 12000},
+        "returnedProperties": {
+          "type": "Texture2D",
+          "name": "T_PBW_W1_D",
+          "package": "/Game/Packages/PBW/Wood/Textures/T_PBW_W1_D",
+          "properties": {"ImportedSize": {"X": 2048, "Y": 2048}, "LightingGuid": "9EF106CC-41548F1C-E545ADB3-F269338D"},
+          "size": [2048, 2048],
+          "packedData": 1,
+          "pixelFormat": "PF_DXT1",
+          "firstMipToSerialize": 0,
+          "mips": [
+            {"size": [2048, 2048], "sizeOnDisk": 2097152, "offsetInFile": "0x0"},
+            {"size": [1024, 1024], "sizeOnDisk": 524288, "offsetInFile": "0x200000"},
+            {"size": [512, 512], "sizeOnDisk": 131072, "offsetInFile": "0x0"},
+            {"size": [256, 256], "sizeOnDisk": 32768, "offsetInFile": "0x20000"},
+            {"size": [128, 128], "sizeOnDisk": 8192, "offsetInFile": "0x28000"},
+            {"size": [64, 64], "sizeOnDisk": 2048, "offsetInFile": "0xBE"},
+            {"size": [32, 32], "sizeOnDisk": 512, "offsetInFile": "0x8CE"},
+            {"size": [16, 16], "sizeOnDisk": 128, "offsetInFile": "0xADE"},
+            {"size": [8, 8], "sizeOnDisk": 32, "offsetInFile": "0xB6E"},
+            {"size": [4, 4], "sizeOnDisk": 8, "offsetInFile": "0xB9E"},
+            {"size": [2, 2], "sizeOnDisk": 8, "offsetInFile": "0xBB6"},
+            {"size": [1, 1], "sizeOnDisk": 8, "offsetInFile": "0xBCE"}
+          ],
+          "srgbField": "not returned",
+          "exportedPngColorMetadata": {},
+          "colorSpaceConclusion": "The property response and exported PNG do not establish the source sRGB setting."
+        }
+      },
       "exportedDerivative": {"file": "textures/T_PBW_W1_D.png", "bytes": 1728947, "sha256": "81e0c9a5ade949687fb501c01798fded637c5baae3251e2067315490e35902c7", "dimensions": [2048, 2048]},
       "previousRuntimeDerivative": {"file": "../../wood/T_PBW_W1_D.png", "bytes": 202485, "sha256": "96a519bf4db1071b1bf507646a04e5fbf3889d8f733bf4ec35bec5b6fd8d5544", "dimensions": [512, 512]}
     },
@@ -33,6 +64,6 @@
     }
   ],
   "interpretation": "All three fresh exports differ from the previously used project PNGs. The 43.11 material property record explicitly assigns these objects to Diffuse, NormalMap, and SpecularMasks respectively.",
-  "integrationStatus": "Source-only. The export endpoints produced PNG derivatives, not original UASSET bytes. The parent material expression graphs and packed-channel semantics are unavailable, so these texture files are not substituted into the runtime shader.",
+  "integrationStatus": "Source-only. The export endpoints produced PNG derivatives, not original UASSET bytes. The parent material expression graphs and packed-channel semantics are unavailable, and the diffuse texture sRGB setting is not returned, so these texture files are not substituted into the runtime shader.",
   "originalPackageHashes": "Unavailable from FortnitePorting MCP; hashes above identify the exported PNG derivatives only."
 }
