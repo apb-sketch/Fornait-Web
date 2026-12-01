@@ -81,6 +81,29 @@
             ]
         },
         {
+          "file": "reference/creative-emporium-material-export-probes-43.11.json",
+          "bytes": 37671,
+          "sha256": "a9b8e5dca9ff1bdaf0bdcc555b2909896bf68755a11bef688d293950308f91dc",
+          "status": "complete_source_property_and_export_responses",
+          "versionEvidence": {
+            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+            "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
+          },
+          "parameters": [
+            "Preserves complete returned property and export responses for the Emporium background, panel backing, navigation backplate, bottom bar, and selected tile material candidates.",
+            "Each AssetsFolder export acknowledged success, but a recursive search found no matching local files; none is a renderable project artifact."
+          ]
+        },
+        {
+          "file": "reference/creative-emporium-material-export-audit-43.11.json",
+          "bytes": 3081,
+          "sha256": "3465ef51d32e04988cc48ebe99ae3aff1e0061718e2c580cfe1cde32bdfb1610",
+          "status": "source_evidence_only_material_graph_unavailable",
+          "parameters": [
+            "Summarizes the five source material candidates, exact widget list/filter measurements, absence of expression graphs and export artifacts, and the remaining browser composition and activation blockers."
+          ]
+        },
+        {
             "file": "player-hud-fortnite.ts",
             "bytes": 3527,
             "sha256": "db35f9b04c42dec19d3a234d64bc97ae1fb67ce3bb667c8af5975e1d3477f93a",
