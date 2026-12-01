@@ -78,6 +78,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     let lastRafTime: number | undefined;
     let contextLost = false;
     let contextRestored = false;
+    let pointerLockRequestError: { at: string; target: string; message: string } | undefined;
     let rafHandle = 0;
     let captureLabelTimer = 0;
 
@@ -85,6 +86,15 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     const onFrameRender = () => frameRenders++;
     const onPostRender = () => postRenders++;
     const onPointerLockChange = () => updatePanel();
+    const onPointerLockRequestError = (event: Event) => {
+        const detail = (event as CustomEvent<{ target?: string; message?: string }>).detail;
+        pointerLockRequestError = {
+            at: new Date().toISOString(),
+            target: detail?.target ?? 'unknown',
+            message: detail?.message ?? 'Pointer Lock request rejected'
+        };
+        updatePanel();
+    };
     const onMouseMove = (event: MouseEvent) => {
         mouseMoveEvents++;
         totalMouseMovementX += event.movementX;
@@ -119,7 +129,8 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
             `RAF ${rafCallbacks} | update ${frameUpdates} | framerender ${frameRenders} | postrender ${postRenders}`,
             `lock ${lockTarget} | page ${document.visibilityState} | WebGL lost ${contextLost} restored ${contextRestored}`,
             `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGapInInterval.toFixed(1)} ms`,
-            `mousemove ${mouseMoveEvents} | total delta ${totalMouseMovementX}, ${totalMouseMovementY}`
+            `mousemove ${mouseMoveEvents} | total delta ${totalMouseMovementX}, ${totalMouseMovementY}`,
+            `pointer lock request error ${pointerLockRequestError ? `${pointerLockRequestError.target}: ${pointerLockRequestError.message}` : 'none'}`
         ].join('\n');
         if (resetRafGap) maxRafGapInInterval = 0;
     };
@@ -139,6 +150,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
                 totalMovementY: totalMouseMovementY,
                 lastMouseMoveAt: lastMouseMoveAt ?? null
             },
+            pointerLockRequestError: pointerLockRequestError ?? null,
             webgl: { contextLost, contextRestored },
             canvas: {
                 width: canvas.width,
@@ -181,6 +193,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
     app.on('framerender', onFrameRender);
     app.on('postrender', onPostRender);
     document.addEventListener('pointerlockchange', onPointerLockChange);
+    window.addEventListener('game:pointerlock-request-error', onPointerLockRequestError);
     document.addEventListener('mousemove', onMouseMove);
     document.addEventListener('visibilitychange', onVisibilityChange);
     captureButton.addEventListener('click', copySnapshot);
@@ -195,6 +208,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
         app.off('framerender', onFrameRender);
         app.off('postrender', onPostRender);
         document.removeEventListener('pointerlockchange', onPointerLockChange);
+        window.removeEventListener('game:pointerlock-request-error', onPointerLockRequestError);
         document.removeEventListener('mousemove', onMouseMove);
         document.removeEventListener('visibilitychange', onVisibilityChange);
         captureButton.removeEventListener('click', copySnapshot);

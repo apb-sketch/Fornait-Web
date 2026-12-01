@@ -171,8 +171,15 @@ export function enableCameraMovement(
             // Lock the page surface rather than the WebGL canvas. Some embedded
             // Chromium hosts stop presenting a locked canvas while its mouse
             // movement events continue to arrive.
-            void pointerLockTarget.requestPointerLock().catch(() => {
-                // Some embedded browsers reject pointer lock. WASD can still work.
+            void pointerLockTarget.requestPointerLock().catch((error: unknown) => {
+                // Some embedded browsers reject pointer lock. Keep movement available and
+                // expose the rejection to the opt-in render diagnostic panel.
+                const message = error instanceof Error ? error.message : String(error);
+                window.dispatchEvent(
+                    new CustomEvent('game:pointerlock-request-error', {
+                        detail: { target: pointerLockTarget.id || pointerLockTarget.tagName.toLowerCase(), message }
+                    })
+                );
             });
         } catch {
             // Some embedded browsers reject pointer lock. WASD can still work.
