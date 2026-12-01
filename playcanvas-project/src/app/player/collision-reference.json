@@ -1,0 +1,85 @@
+{
+    "build": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "component": "CollisionCylinder",
+    "capsuleRadiusCm": 32,
+    "capsuleHalfHeightCm": 75,
+    "sourceEvidence": {
+        "sourceReference": "../camera/reference/Athena_PlayerPawnCameraAnchor.json",
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "parent": {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic_Parent.uasset",
+            "objectPath": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C",
+            "rootComponent": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C:CollisionCylinder",
+            "serialized": { "CapsuleRadius": 32, "CapsuleHalfHeight": 75 },
+            "originalPackageSha256": "unavailable from FortnitePorting MCP"
+        },
+        "genericPawn": {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic.uasset",
+            "objectPath": "/Game/Athena/PlayerPawn_Athena_Generic.Default__PlayerPawn_Athena_Generic_C",
+            "template": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.3",
+            "serialized": { "CapsuleHalfHeight": 75 },
+            "sourceProperties": "../animations/movement/fortnite-playerpawn-athena-properties-43.11.json"
+        },
+        "athenaPawn": {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena.uasset",
+            "template": "/Game/Athena/PlayerPawn_Athena_Generic.3",
+            "serializedOverrides": {}
+        }
+    },
+    "historical43_10Inheritance": [
+        {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic_Parent.uasset",
+            "owner": "Default__PlayerPawn_Athena_Generic_Parent_C",
+            "bytes": 17601,
+            "sha256": "8b086133ee778c2adb18066ae924b57f96a335966cffd35fc550a1f411e660dd",
+            "serialized": { "CapsuleRadius": 32 }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic.uasset",
+            "owner": "Default__PlayerPawn_Athena_Generic_C",
+            "template": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.3",
+            "bytes": 102438,
+            "sha256": "9c17dec487c2236e68c509ff8b39b49160b07602af834ed0b4435795fd28b623",
+            "serialized": { "CapsuleHalfHeight": 75 }
+        },
+        {
+            "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena.uasset",
+            "owner": "Default__PlayerPawn_Athena_C",
+            "template": "/Game/Athena/PlayerPawn_Athena_Generic.3",
+            "bytes": 222974,
+            "sha256": "e81c591e8210082ce1dff233cd57fee16802a1a5c39bcbffa3e7cfe674b56b79",
+            "serialized": {}
+        }
+    ],
+    "decodedReports": [
+        {
+            "folder": "windows-player-locomotion-43",
+            "file": "config-decoded.json",
+            "bytes": 10283429,
+            "sha256": "bb830d932f16df56f00dfc814295a26eed759b675cd0a247b97fde11e9f9f07d"
+        },
+        {
+            "folder": "windows-builds-meta-43",
+            "file": "config-decoded.json",
+            "bytes": 7149018,
+            "sha256": "cea17317cfa34f4be067857c83ddd59d22edb479876f1e2287cb6a04271069b4"
+        }
+    ],
+    "localSkinMeasurement": {
+        "skin": "F_MED_ShoneStays",
+        "sources": [
+            {
+                "file": "../skins/F_MED_ShoneStays/body.glb",
+                "sha256": "cd1cb9d174b142d6dfbaec1945bd2c0bfe092ea1076605b696870a82178f62ea"
+            },
+            {
+                "file": "../skins/F_MED_ShoneStays/head.glb",
+                "sha256": "79881c7e3cb2964e94b0817974958d93aa7026cb18f0b4be03814a07f243c14a"
+            }
+        ],
+        "method": "PlayCanvas inspect-glb, decoded vertices, GLB bind pose, scene scale 1",
+        "bodyLowestYMetres": -0.0004,
+        "headHighestYMetres": 1.6454
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "query": {
+    "method": "FortnitePorting MCP fortnite_get_asset",
+    "path": "/Game/Athena/PlayerPawn_Athena_Generic.Default__PlayerPawn_Athena_Generic_C:CollisionCylinder"
+  },
+  "response": {
+    "error": "Asset could not be loaded.",
+    "path": "/Game/Athena/PlayerPawn_Athena_Generic.Default__PlayerPawn_Athena_Generic_C:CollisionCylinder"
+  },
+  "integrationStatus": "The capsule subobject cannot be loaded independently. Its 43.11 radius and half-height are available through the parent pawn property records saved in ../camera/reference/Athena_PlayerPawnCameraAnchor.json and fortnite-playerpawn-athena-properties-43.11.json."
+}

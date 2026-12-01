@@ -853,6 +853,19 @@
       "parameters": [
         "PlayerPawn_Athena derives from PlayerPawn_Athena_Generic; Generic CharacterMesh0 uses Fortnite_M_Avg_Player and Fortnite_M_Avg_Player_AnimBlueprint_C. Combined with ShoneStays copy-from-attached-parent evidence this supports, but does not fully prove, the source pose chain. The full Blueprint response is MCP-truncated and the runtime retarget source pose/ControlRig graph are still unavailable."
       ]
+    },
+    {
+      "file": "fortnite-playerpawn-collision-component-probe-43.11.json",
+      "bytes": 729,
+      "sha256": "89759c2594f7c643fa1cced7fdf8d26fb45bd4cf5975da94052d5e099f1d4556",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset"
+      },
+      "parameters": [
+        "Direct load of the CollisionCylinder component subobject failed. The authoritative 43.11 capsule dimensions remain available in the saved parent pawn property records; no dimensions were inferred from the failed query."
+      ]
     }
   ],
   "childManifests": [],

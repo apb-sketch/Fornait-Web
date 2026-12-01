@@ -74,12 +74,12 @@
         },
         {
             "file": "collision-reference.json",
-            "bytes": 2474,
-            "sha256": "c00a17a759feefc27c222a98723d4ab7283b19dcc92d08e54357eee404a9cf5b",
+            "bytes": 3959,
+            "sha256": "c6edce8943fbd9f25315f16f7bd2ebd1a822477714f369f60964339d57a16d58",
             "status": "source_evidence_only",
             "parameters": [
-                "Standing capsule radius and half-height copied from the Windows 43.10 CollisionCylinder inheritance chain",
-                "Raw local export and decoded report digests",
+                "Standing CollisionCylinder is 32 cm radius by 75 cm half-height in the 43.11 PlayerPawn_Athena_Generic_Parent source properties; the 43.11 PlayerPawn_Athena_Generic and PlayerPawn_Athena inheritance chain retains the 75 cm half-height. Source snapshot: ../camera/reference/Athena_PlayerPawnCameraAnchor.json; package hash is unavailable from MCP.",
+                "The prior 43.10 package hash records are preserved under historical43_10Inheritance rather than used as 43.11 source proof.",
                 "Local GLB bind pose measurements are recorded separately from capsule geometry"
             ]
         }
