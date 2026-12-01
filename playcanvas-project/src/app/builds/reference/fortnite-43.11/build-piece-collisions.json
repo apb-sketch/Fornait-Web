@@ -1,0 +1,146 @@
+{
+    "sourceBuild": "++Fortnite+Release-43.11-CL-60803671",
+    "sourcePlatform": "WindowsClient",
+    "sourceTool": "FortnitePorting MCP; live FortnitePorting 43.11 mapping",
+    "coordinateSystem": "Unreal asset-local centimeters, vertex triplets [X,Y,Z]; unit scale and identity hull transforms as reported",
+    "scope": "BodySetup AggGeom.ConvexElems for the four level-1 wood base building meshes. Source record only; does not encode build placement rules or all Fortnite collision responses.",
+    "assets": [
+        {
+            "name": "Floor",
+            "packagePath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Floor.PBW_W1_Floor",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Floor.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "collisionTraceFlag": "ECollisionTraceFlag::CTF_UseSimpleAsComplex",
+            "collisionEnabled": "ECollisionEnabled::QueryOnly",
+            "collisionProfile": "BlockAll",
+            "hulls": [
+                {
+                    "vertices": [
+                        [256.00003, 511.99997, -8],
+                        [255.99995, -0.000026448903, -8],
+                        [256.00003, 511.99997, 15.999999],
+                        [255.99995, -0.000026448903, 15.999999],
+                        [-255.99995, 512, 15.999999],
+                        [-256.00006, 0.000041707703, 15.999999],
+                        [-255.99995, 512, -8],
+                        [-256.00006, 0.000041707703, -8]
+                    ],
+                    "indices": [
+                        0, 1, 7, 1, 5, 7, 0, 7, 6, 7, 5, 6, 5, 2, 4, 2, 6, 4, 6, 5, 4, 2, 0, 6, 5, 1, 3, 1, 2, 3, 2, 5,
+                        3, 1, 0, 2
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "RoofC",
+            "packagePath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofC.PBW_W1_RoofC",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofC.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "collisionTraceFlag": "ECollisionTraceFlag::CTF_UseSimpleAsComplex",
+            "collisionEnabled": "ECollisionEnabled::QueryOnly",
+            "collisionProfile": "BlockAll",
+            "hulls": [
+                {
+                    "vertices": [
+                        [256, 512, -8],
+                        [256, 512, 8],
+                        [255.99998, 0, -8],
+                        [255.99998, 0, 8],
+                        [4.5474735e-13, 256, 200.00003],
+                        [-8.337286e-14, 256, 184]
+                    ],
+                    "indices": [5, 0, 2, 0, 5, 4, 5, 2, 4, 2, 0, 3, 0, 4, 1, 4, 3, 1, 3, 0, 1, 4, 2, 3]
+                },
+                {
+                    "vertices": [
+                        [255.99998, 0, -8],
+                        [255.99998, 0, 8],
+                        [4.5474735e-13, 256, 200.00003],
+                        [-256, 0, -8],
+                        [-256, 0, 8],
+                        [-8.337286e-14, 256, 184]
+                    ],
+                    "indices": [3, 0, 4, 0, 2, 1, 2, 4, 1, 4, 0, 1, 2, 3, 4, 0, 3, 5, 3, 2, 5, 2, 0, 5]
+                },
+                {
+                    "vertices": [
+                        [-256, 0, -8],
+                        [-256, 0, 8],
+                        [-256, 512, -8],
+                        [-256, 512, 8],
+                        [4.5474735e-13, 256, 200.00003],
+                        [-8.337286e-14, 256, 184]
+                    ],
+                    "indices": [0, 4, 1, 4, 3, 1, 3, 0, 1, 4, 2, 3, 2, 0, 3, 4, 0, 5, 0, 2, 5, 2, 4, 5]
+                },
+                {
+                    "vertices": [
+                        [-256, 512, -8],
+                        [-256, 512, 8],
+                        [256, 512, -8],
+                        [256, 512, 8],
+                        [4.5474735e-13, 256, 200.00003],
+                        [-8.337286e-14, 256, 184]
+                    ],
+                    "indices": [2, 0, 3, 0, 4, 1, 4, 3, 1, 3, 0, 1, 4, 2, 3, 0, 2, 5, 2, 4, 5, 4, 0, 5]
+                }
+            ]
+        },
+        {
+            "name": "StairW",
+            "packagePath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairW.PBW_W1_StairW",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairW.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "collisionTraceFlag": "ECollisionTraceFlag::CTF_UseSimpleAsComplex",
+            "collisionEnabled": "ECollisionEnabled::QueryOnly",
+            "collisionProfile": "BlockAll",
+            "hulls": [
+                {
+                    "vertices": [
+                        [-256.12225, 0.0000038146973, 367.9999],
+                        [-255.87775, 512, -16.000061],
+                        [255.87775, 512, -16],
+                        [256.1223, 0.0000038146973, 368],
+                        [256.12225, 0.0000038146973, 399.9999],
+                        [-256.12225, 0.0000038146973, 399.9999],
+                        [255.87775, 512, 16.000015],
+                        [255.83714, 255.99953, 207.99998],
+                        [-255.87775, 512, 15.999954]
+                    ],
+                    "indices": [
+                        3, 0, 1, 0, 3, 5, 3, 6, 4, 6, 5, 4, 5, 3, 4, 6, 1, 8, 1, 5, 8, 5, 6, 8, 1, 0, 5, 3, 1, 2, 1, 6,
+                        2, 6, 3, 2
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Solid",
+            "packagePath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Solid.PBW_W1_Solid",
+            "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Solid.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "collisionTraceFlag": "ECollisionTraceFlag::CTF_UseSimpleAsComplex",
+            "collisionEnabled": "ECollisionEnabled::QueryOnly",
+            "collisionProfile": "BlockAll",
+            "hulls": [
+                {
+                    "vertices": [
+                        [-256, 8.000009, 0],
+                        [256, 8.000009, 0],
+                        [-256, 8.000009, 384],
+                        [256, 8.000009, 384],
+                        [-256, -7.9999914, 384],
+                        [256, -7.9999914, 384],
+                        [-256, -7.9999914, 0],
+                        [256, -7.9999914, 0]
+                    ],
+                    "indices": [
+                        0, 1, 7, 4, 0, 6, 0, 7, 6, 7, 4, 6, 1, 0, 2, 0, 4, 2, 4, 7, 5, 7, 1, 5, 1, 2, 3, 2, 5, 3, 5, 1,
+                        3, 2, 4, 5
+                    ]
+                }
+            ]
+        }
+    ]
+}

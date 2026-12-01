@@ -1,10 +1,19 @@
 import type { AppBase, Material } from 'playcanvas';
 import { Entity, Mesh, MeshInstance, PRIMITIVE_LINES } from 'playcanvas';
 
+import { assets as basePieceCollisionAssets } from '../reference/fortnite-43.11/build-piece-collisions.json';
 import { wallCollisionStudy } from '../reference/provenance.json';
 
 type Hull = { vertices: number[][]; indices: number[] };
-const hulls: Readonly<Record<string, Hull[]>> = wallCollisionStudy.hulls;
+const basePieceNames = ['Floor', 'RoofC', 'StairW', 'Solid'] as const;
+const source43_11Hulls = Object.fromEntries(basePieceCollisionAssets.map(({ name, hulls }) => [name, hulls])) as Record<
+    (typeof basePieceNames)[number],
+    Hull[]
+>;
+const hulls: Readonly<Record<string, Hull[]>> = {
+    ...wallCollisionStudy.hulls,
+    ...Object.fromEntries(basePieceNames.map((name) => [name, source43_11Hulls[name]]))
+};
 export const collisionStudyNames = Object.keys(hulls);
 
 export function getCollisionHulls(name: string): readonly Hull[] | undefined {
