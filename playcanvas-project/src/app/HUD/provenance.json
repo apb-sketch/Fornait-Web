@@ -13,11 +13,11 @@
         },
         {
             "file": "player-hud-fortnite.css",
-            "bytes": 5157,
-            "sha256": "f24dadbb3a2fbe89458447c6c6218bb427cd8ebf21e5d4035a88371fbb4bc47b",
+            "bytes": 5143,
+            "sha256": "ed690336a8fea4555a8dd52201aacc3b67a1da3627ec89590d41490a8600cdde",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Adapts the desktop BattleRoyaleGameUI anchors, scale, slots and vital bars to a web viewport. Applies the source UIScene 16:9 maximum-aspect-ratio inset on ultra-wide viewports and applies bar edge cuts measured from the user crop.",
+                "Adapts the desktop BattleRoyaleGameUI anchors and vital bars to a web viewport. Uses the height/1080 DPI curve from source DefaultEngine.ini and the source UIScene 16:9 maximum-aspect-ratio inset; applies bar edge cuts measured from the user crop.",
                 "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export."
             ]
         },
