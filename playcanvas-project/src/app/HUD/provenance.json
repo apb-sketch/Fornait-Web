@@ -526,6 +526,18 @@
                 "configuredExtensionSlots": ["EUIExtensionSlot::TopRightCorner"],
                 "entryWidgetClass": "CommonUserWidget"
             },
+            "athenaHudReticleLayout": {
+                "objectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.Default__AthenaHUD_Bacchus_C",
+                "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+                "wrapper": "FortHUDElementWrapper_Reticle",
+                "overlayChain": [
+                    { "parent": "Overlay_65", "slot": "OverlaySlot_0", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" },
+                    { "parent": "CameraMode_Reticle", "slot": "OverlaySlot_0", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" },
+                    { "parent": "Overlay_Reticle", "slot": "OverlaySlot_1", "horizontalAlignment": "HAlign_Fill", "verticalAlignment": "VAlign_Fill" }
+                ],
+                "namedSlotContent": "Overlay_Reticle -> OverlayReticleContent",
+                "finding": "The wrapper is assigned to fill-aligned overlay slots and its reticle content path is a nested Overlay. This establishes the container alignment, not the native child widget's texture paint size, visibility, or DPI scale."
+            },
             "reticleSlotContainer": {
                 "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
                 "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
