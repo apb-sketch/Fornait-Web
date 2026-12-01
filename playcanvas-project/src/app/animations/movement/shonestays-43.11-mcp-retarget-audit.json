@@ -92,6 +92,119 @@
         },
         "integrationGate": "Do not directly apply Sprint_Default tracks to the ShoneStays skeleton. Although the current 43.11 mesh export and project GLB have identical joint names and parent hierarchy, the source animation uses the 283-bone male base skeleton; its reference-pose path is empty, only 39 of 43 dynamic tracks have target bones, and common rest transforms differ. An original retarget pose or verified retarget mapping is still required."
     },
+    "femaleSourcePose": {
+        "sourcePackage": {
+            "archivePath": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "objectPath": "/Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.SK_M_Female_Base_Skeleton",
+            "unrealClass": "SkeletalMesh"
+        },
+        "fortnitePortingExport": {
+            "file": "Game/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uemodel",
+            "format": "UEFORMAT UEMODEL v10",
+            "bytes": 5737,
+            "sha256": "0d3e3b6d6b368d21fec5940af27400e4996768da8692d2bbf2298aa5c16c11e1",
+            "boneCount": 105,
+            "skeletonPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton"
+        },
+        "targetPoseComparison": {
+            "targetExport": "BRCosmetics/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays.uemodel",
+            "targetExportSha256": "987533245b1fa6da66a1fb51ad53e8169fab3edc171878dfeb95d3ffb2e9c1b8",
+            "sourceBoneCount": 105,
+            "targetBoneCount": 136,
+            "commonBoneCount": 80,
+            "parentMismatches": [],
+            "positionDifferingCountAt0_01": 2,
+            "rotationDifferingCountAt0_01Degrees": 43,
+            "scaleDifferingCountAt0_001": 0,
+            "maximumPositionDelta": { "bone": "attach_cape", "serializedUnits": 0.012685172377627793 },
+            "maximumRotationDelta": { "bone": "upperarm_l", "degrees": 20.289649797063092 },
+            "translationRetargetingModes": {
+                "value": "Animation",
+                "boneTreeEntries": 137,
+                "uniqueValues": ["EBoneTranslationRetargetingMode::Animation"],
+                "source": "FortnitePorting raw Skeleton property view for F_MED_ShoneStays_Skeleton"
+            },
+            "result": "Source pose and target hierarchy overlap, but rest rotations differ; the original retarget operation and pose are not recoverable from these records alone."
+        }
+    },
+    "originalClipCandidates": [
+        {
+            "state": "jog",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Jog/NoWeapon/Jog_N_NoWep_CMF_Core.uasset",
+            "container": "pakchunk10-WindowsClient.utoc",
+            "retargetSource": "SK_Female_Commando_Cine",
+            "durationSeconds": 0.6,
+            "frames": 18,
+            "trackCount": 116,
+            "fortnitePortingExport": {
+                "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Female/Jog/NoWeapon/Jog_N_NoWep_CMF_Core.ueanim",
+                "bytes": 13188,
+                "sha256": "bf5eadfcc92ac1a19328bb15aac950a41ab5c6c754b15002d0aaba52808d2d8a"
+            },
+            "integrationStatus": "source_exported_external_retarget_source_skeleton_unavailable"
+        },
+        {
+            "state": "tactical_sprint_shotgun",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Shotgun_Tactical_CMF.uasset",
+            "container": "pakchunk35-WindowsClient.utoc",
+            "retargetSource": "SK_Female_Commando_Cine",
+            "durationSeconds": 0.4666667,
+            "frames": 15,
+            "trackCount": 126,
+            "fortnitePortingExport": {
+                "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Shotgun_Tactical_CMF.ueanim",
+                "bytes": 17022,
+                "sha256": "7d4f7ca8548da40fd733a46c3c20e2385627cb6ad555889a238ff4e3162ca2b1"
+            },
+            "integrationStatus": "weapon_specific_original_clip_retarget_source_skeleton_unavailable"
+        },
+        {
+            "state": "jump_start",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "durationSeconds": 2.0666666,
+            "frames": 63,
+            "trackCount": 126,
+            "fortnitePortingExport": {
+                "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Jump/Layered/NoWep_Jump_Start_Forward_Lfoot.ueanim",
+                "bytes": 74512,
+                "sha256": "5e1662b728a81e0adc16acf13fda58044cb002989fd96037ae2c1f36e5307525"
+            },
+            "integrationStatus": "source_exported_external_retarget_source_pose_not_verified_for_target"
+        },
+        {
+            "state": "slide_initiate",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.uasset",
+            "container": "pakchunk35-WindowsClient.utoc",
+            "retargetSource": "MPR_SK_M_MALE_Base_Skeleton",
+            "durationSeconds": 1.0,
+            "frames": 31,
+            "trackCount": 126,
+            "fortnitePortingExport": {
+                "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/Sliding/KneeSliding/KneeSlideInitiate.ueanim",
+                "bytes": 27799,
+                "sha256": "f8bcbad92eb5af22595945a1993b813421bd18e93bdcb1106ca54d6488bffc15"
+            },
+            "integrationStatus": "source_exported_external_retarget_source_pose_not_verified_for_target"
+        },
+        {
+            "state": "hurdle_mantle_land_to_sprint",
+            "archivePath": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.uasset",
+            "container": "pakchunk0-WindowsClient.utoc",
+            "retargetSource": "SK_M_Female_Base_Skeleton",
+            "durationSeconds": 1.2666667,
+            "frames": 39,
+            "trackCount": 134,
+            "fortnitePortingExport": {
+                "file": "Game/Animation/Game/MainPlayer/Locomotion/Medium/Male/TacticalSprint/Hurdle_Mantle_LandToSprint_50Up_CMF.ueanim",
+                "bytes": 43290,
+                "sha256": "c15f7565a74826205d806544f751ca743402214645ef9d6fc47f63e6e2c36bab"
+            },
+            "integrationStatus": "source_exported_external_retarget_source_pose_available_but_pose_mismatch_remains"
+        }
+    ],
     "characterAnimBlueprintAvailability": {
         "archivePath": "FortniteGame/Plugins/GameFeatures/BRCosmetics/Content/Characters/Player/Female/Medium/Bodies/F_MED_ShoneStays/Meshes/F_MED_ShoneStays_AnimBP.uasset",
         "container": "pakchunk1035-WindowsClient.utoc",

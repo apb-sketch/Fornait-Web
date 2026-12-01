@@ -417,6 +417,13 @@
                     ]
                 }
             ]
+        },
+        {
+            "file": "inspect-ueformat.py",
+            "bytes": 9113,
+            "sha256": "9752b004e66914fe90b5060a4b6784bd7a94d62726989909501d68fd836e8852",
+            "status": "local_project_or_tooling",
+            "parameters": ["Offline reader for FortnitePorting UEFORMAT v10 UEMODEL and UEANIM exports; reports source tracks, curves and reproducible skeleton rest-pose comparisons. Requires Python zstandard."]
         }
     ],
     "childManifests": [],
