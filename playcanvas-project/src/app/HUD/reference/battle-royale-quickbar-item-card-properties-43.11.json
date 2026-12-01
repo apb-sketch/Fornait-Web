@@ -1,0 +1,2095 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_list_package_objects, fortnite_export_asset, and fortnite_get_asset_properties",
+  "sourcePackage": {
+    "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset",
+    "container": "pakchunk35-WindowsClient.utoc",
+    "objectPath": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_QuickBarItemCard.M_QuickBarItemCard",
+    "unrealClass": "Material",
+    "exportType": "Material",
+    "localSourceVerification": {
+      "bytes": 28228,
+      "sha256": "682abfd95687fa14588ca7df79e8e13d8d8359a3ea709f101bb0f0f6185122ce",
+      "matchesSourceEntry": true
+    }
+  },
+  "searchFilesResult": {
+    "query": "M_QuickBarItemCard.uasset",
+    "count": 1,
+    "path": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/QuickBar/Assets/M_QuickBarItemCard.uasset",
+    "container": "pakchunk35-WindowsClient.utoc"
+  },
+  "packageObjectsResult": {
+    "totalObjects": 1,
+    "results": [
+      {
+        "name": "M_QuickBarItemCard",
+        "path": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_QuickBarItemCard.M_QuickBarItemCard",
+        "unrealClass": "Material",
+        "exportType": "Material",
+        "outer": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_QuickBarItemCard"
+      }
+    ]
+  },
+  "exportResult": {
+    "success": true,
+    "name": "M_QuickBarItemCard",
+    "path": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_QuickBarItemCard.M_QuickBarItemCard",
+    "exportType": "Material",
+    "target": "AssetsFolder",
+    "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"
+  },
+  "localOutputInspection": {
+    "searchedAssetsFolderRecursively": true,
+    "matchingFilenameFound": false,
+    "inspectableDerivativeAvailable": false
+  },
+  "propertiesResult": [
+    {
+      "Type": "Material",
+      "Name": "M_QuickBarItemCard",
+      "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'Material'",
+      "Package": "/BattleRoyaleGameUI/HUD/QuickBar/Assets/M_QuickBarItemCard",
+      "Properties": {
+        "MaterialDomain": "EMaterialDomain::MD_UI",
+        "BlendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+        "bAutomaticallySetUsageInEditor": false,
+        "bCanMaskedBeAssumedOpaque": true,
+        "StateId": "A2578A86-48222A1A-A739539D-86B27371",
+        "ReferencedDefaultTextures": [
+          {
+            "ObjectName": "Texture2D'T-Icon-Pickaxes-DefaultMarkIIIPickaxe-L'",
+            "ObjectPath": "/Game/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-DefaultMarkIIIPickaxe-L.0"
+          },
+          null,
+          null,
+          {
+            "ObjectName": "TextureRenderTarget2D'SlatePost0_RT'",
+            "ObjectPath": "/Engine/EngineResources/SlatePost0_RT.0"
+          }
+        ],
+        "bIncludedInBaseGame": true
+      },
+      "LoadedMaterialResources": [],
+      "CachedExpressionData": {
+        "RuntimeEntries": {
+          "ParameterInfoSet": [
+            {
+              "Name": "IsSelected",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "CooldownProgress",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IsEmpty",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IsIconLoaded",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "AnimCoolDownComplete",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IsAmmoEmpty",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IsHarvestingTool",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "DigiTiling",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "TimeOffset",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "FXIntensity",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "LinesOpacity",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "TileLayer2_Opacity",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "TileLayer1_Opacity",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "isRoundedMask",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IconYOffset",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "IsIconMasked",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            }
+          ]
+        },
+        "RuntimeEntries[1]": {
+          "ParameterInfoSet": [
+            {
+              "Name": "Rarity 1",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "Rarity 2",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "Rarity 3",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "Rarity 4",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "SelectedTileConfig",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "DefaultTileConfig",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "Source",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            }
+          ]
+        },
+        "RuntimeEntries[2]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[3]": {
+          "ParameterInfoSet": [
+            {
+              "Name": "Icon",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "SlatePost1",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "SlatePost0",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            }
+          ]
+        },
+        "RuntimeEntries[4]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[5]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[6]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[7]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[8]": {
+          "ParameterInfoSet": []
+        },
+        "RuntimeEntries[9]": {
+          "ParameterInfoSet": [
+            {
+              "Name": "White",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            },
+            {
+              "Name": "Red",
+              "Association": "EMaterialParameterAssociation::GlobalParameter",
+              "Index": -1
+            }
+          ]
+        },
+        "RuntimeEntries[10]": {
+          "ParameterInfoSet": []
+        },
+        "ScalarPrimitiveDataIndexValues": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "VectorPrimitiveDataIndexValues": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "ScalarValues": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          36,
+          0,
+          3,
+          0.5,
+          0.125,
+          0.5,
+          0,
+          0,
+          0
+        ],
+        "StaticSwitchValues": [],
+        "DynamicSwitchValues": [],
+        "VectorValues": [
+          {
+            "R": 0.3564,
+            "G": 0.991102,
+            "B": 0,
+            "A": 1,
+            "Hex": "A1FE00"
+          },
+          {
+            "R": 0.119538,
+            "G": 0.520996,
+            "B": 0,
+            "A": 1,
+            "Hex": "61BF00"
+          },
+          {
+            "R": 0,
+            "G": 0.215861,
+            "B": 0.001518,
+            "A": 1,
+            "Hex": "008005"
+          },
+          {
+            "R": 0.000607,
+            "G": 0.078187,
+            "B": 0.000911,
+            "A": 1,
+            "Hex": "024F03"
+          },
+          {
+            "R": 0.9,
+            "G": 0.8,
+            "B": 0.825,
+            "A": 1,
+            "Hex": "F4E8EB"
+          },
+          {
+            "R": 0.9,
+            "G": 0.75,
+            "B": 0.75,
+            "A": 0,
+            "Hex": "F4E1E1"
+          },
+          {
+            "R": 0.212,
+            "G": 0.212,
+            "B": 0.212,
+            "A": 1,
+            "Hex": "7F7F7F"
+          }
+        ],
+        "DoubleVectorValues": [],
+        "TextureValues": [
+          {
+            "AssetPathName": "/Game/UI/Foundation/Textures/Icons/Weapons/Items/T-Icon-Pickaxes-DefaultMarkIIIPickaxe-L.T-Icon-Pickaxes-DefaultMarkIIIPickaxe-L",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Engine/EngineResources/SlatePost1_RT.SlatePost1_RT",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Engine/EngineResources/SlatePost0_RT.SlatePost0_RT",
+            "SubPathString": ""
+          }
+        ],
+        "TextureCollectionValues": [],
+        "ParameterCollectionValues": [
+          {
+            "AssetPathName": "/BattleRoyaleGameUI/Shared/MPC_BRGameUI.MPC_BRGameUI",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/BattleRoyaleGameUI/Shared/MPC_BRGameUI.MPC_BRGameUI",
+            "SubPathString": ""
+          }
+        ],
+        "FontValues": [],
+        "FontPageValues": [],
+        "RuntimeVirtualTextureValues": [],
+        "SparseVolumeTextureValues": [],
+        "ToonProfileValues": [],
+        "ReferencedTextureCollections": [],
+        "ReferencedExternalCodeExpressionClasses": [
+          {
+            "ObjectName": "Class'MaterialExpressionScreenPosition'",
+            "ObjectPath": "/Script/Engine"
+          }
+        ],
+        "FunctionInfos": [
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "41860D01-4F030C1D-CF5C5697-31EFC7C2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_UVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_UVScaling.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "22DADBDB-40F87C73-5DFD43AD-510A7E06",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+            }
+          },
+          {
+            "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+            "Function": {
+              "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter.0"
+            }
+          },
+          {
+            "StateId": "B29BECA3-4F68103A-EC4A19AC-494C9205",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "E32CDCF3-49353AD9-71E81792-A4F6899C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Skew'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Skew.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+            "Function": {
+              "ObjectName": "MaterialFunction'HueShift'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+            }
+          },
+          {
+            "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+            "Function": {
+              "ObjectName": "MaterialFunction'SCurve'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+            }
+          },
+          {
+            "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+            "Function": {
+              "ObjectName": "MaterialFunction'HueShift'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+            }
+          },
+          {
+            "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+            "Function": {
+              "ObjectName": "MaterialFunction'SCurve'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+            }
+          },
+          {
+            "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+            "Function": {
+              "ObjectName": "MaterialFunction'HueShift'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+            }
+          },
+          {
+            "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+            "Function": {
+              "ObjectName": "MaterialFunction'SCurve'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+            }
+          },
+          {
+            "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+            "Function": {
+              "ObjectName": "MaterialFunction'HueShift'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift.0"
+            }
+          },
+          {
+            "StateId": "F4C09FFE-46396457-E5373C9C-81E9B7B0",
+            "Function": {
+              "ObjectName": "MaterialFunction'SCurve'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve.0"
+            }
+          },
+          {
+            "StateId": "58A5B2D1-4BE90C1A-DB3B06B4-7761191D",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "41D676D8-46FE83DC-371D4F85-DC183301",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_PostProcessBuffer_ColorCorrector'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_PostProcessBuffer_ColorCorrector.0"
+            }
+          },
+          {
+            "StateId": "D06BBF42-4563146F-F50E1BA1-A2663154",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat3'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "311B9A91-4603FB96-981449B7-E933EEC8",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "E96E7AF1-438194FA-72887AB8-EC515672",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetSlatePost1'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetSlatePost1.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "D06BBF42-4563146F-F50E1BA1-A2663154",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat3'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "AFCEA072-4B5B3D42-11E58199-87E6783F",
+            "Function": {
+              "ObjectName": "MaterialFunction'sRGBToLinear'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear.0"
+            }
+          },
+          {
+            "StateId": "311B9A91-4603FB96-981449B7-E933EEC8",
+            "Function": {
+              "ObjectName": "MaterialFunction'MakeFloat4'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+            }
+          },
+          {
+            "StateId": "078A7407-4081F76D-31EC51AF-4D2F424D",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetSlatePost0'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetSlatePost0.0"
+            }
+          },
+          {
+            "StateId": "5FAFA98C-463C1DEF-35E844BA-75D7019D",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AdaptiveColors'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_AdaptiveColors.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "E32CDCF3-49353AD9-71E81792-A4F6899C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Skew'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Skew.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "41860D01-4F030C1D-CF5C5697-31EFC7C2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_UVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_UVScaling.0"
+            }
+          },
+          {
+            "StateId": "3BE7C340-4B29297C-C7131FA3-1E902526",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ScreenSpaceUVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_ScreenSpaceUVScaling.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+            "Function": {
+              "ObjectName": "MaterialFunction'LinearGradient'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient.0"
+            }
+          },
+          {
+            "StateId": "E36855D3-4F101683-B3F0D590-4E53AD6F",
+            "Function": {
+              "ObjectName": "MaterialFunction'3ColorBlend'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/3ColorBlend.0"
+            }
+          },
+          {
+            "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+            "Function": {
+              "ObjectName": "MaterialFunction'LinearGradient'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient.0"
+            }
+          },
+          {
+            "StateId": "E36855D3-4F101683-B3F0D590-4E53AD6F",
+            "Function": {
+              "ObjectName": "MaterialFunction'3ColorBlend'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/3ColorBlend.0"
+            }
+          },
+          {
+            "StateId": "59444864-4EC2E098-30A8039D-35A6C7AA",
+            "Function": {
+              "ObjectName": "MaterialFunction'DebugTimeSine'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugTimeSine.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "B29BECA3-4F68103A-EC4A19AC-494C9205",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+            }
+          },
+          {
+            "StateId": "FCA02F89-414BD2E2-07ABA79B-B4C2218A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_IsolateQuads'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_IsolateQuads.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "77CAE344-497EE6E8-BCA6EA8D-44EEC8E5",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Box.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "ACAE1859-4531EC82-F13BDA9D-CFF42FF2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ShapeOutline'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_ShapeOutline.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "43141215-4D726AEB-77C2339E-FE35F0F2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/MF_UI_Box.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "41860D01-4F030C1D-CF5C5697-31EFC7C2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_UVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_UVScaling.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "D3C772C3-43968D51-9CCD4EBE-81D8F805",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Pattern'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Pattern.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "59444864-4EC2E098-30A8039D-35A6C7AA",
+            "Function": {
+              "ObjectName": "MaterialFunction'DebugTimeSine'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugTimeSine.0"
+            }
+          },
+          {
+            "StateId": "22DADBDB-40F87C73-5DFD43AD-510A7E06",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+            }
+          },
+          {
+            "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+            "Function": {
+              "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AFBC616B-465DEA08-0F15CCB4-CFF44DFB",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ParticleGrid'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_ParticleGrid.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "B29BECA3-4F68103A-EC4A19AC-494C9205",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+            }
+          },
+          {
+            "StateId": "FCA02F89-414BD2E2-07ABA79B-B4C2218A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_IsolateQuads'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_IsolateQuads.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "77CAE344-497EE6E8-BCA6EA8D-44EEC8E5",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Box.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "ACAE1859-4531EC82-F13BDA9D-CFF42FF2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ShapeOutline'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_ShapeOutline.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "43141215-4D726AEB-77C2339E-FE35F0F2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/MF_UI_Box.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "B29BECA3-4F68103A-EC4A19AC-494C9205",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+            }
+          },
+          {
+            "StateId": "FCA02F89-414BD2E2-07ABA79B-B4C2218A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_IsolateQuads'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_IsolateQuads.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "77CAE344-497EE6E8-BCA6EA8D-44EEC8E5",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Box.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "ACAE1859-4531EC82-F13BDA9D-CFF42FF2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ShapeOutline'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_ShapeOutline.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "47AC5EDD-4B7B5226-8392B38F-2578F81C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BooleanOperations'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_BooleanOperations.0"
+            }
+          },
+          {
+            "StateId": "0D0F328D-42CD4FB1-6C4A8BB5-496F2F67",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_SDFGlowOrAA'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_SDFGlowOrAA.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "43141215-4D726AEB-77C2339E-FE35F0F2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/MF_UI_Box.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "41860D01-4F030C1D-CF5C5697-31EFC7C2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_UVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_UVScaling.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "D3C772C3-43968D51-9CCD4EBE-81D8F805",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Pattern'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Pattern.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'CustomRotator'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator.0"
+            }
+          },
+          {
+            "StateId": "59444864-4EC2E098-30A8039D-35A6C7AA",
+            "Function": {
+              "ObjectName": "MaterialFunction'DebugTimeSine'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugTimeSine.0"
+            }
+          },
+          {
+            "StateId": "22DADBDB-40F87C73-5DFD43AD-510A7E06",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.0"
+            }
+          },
+          {
+            "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+            "Function": {
+              "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "AFBC616B-465DEA08-0F15CCB4-CFF44DFB",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ParticleGrid'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_ParticleGrid.0"
+            }
+          },
+          {
+            "StateId": "AE2B904B-4BF90E7E-2B582DBA-BBE59000",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_Random'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_Random.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "41860D01-4F030C1D-CF5C5697-31EFC7C2",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_UVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_UVScaling.0"
+            }
+          },
+          {
+            "StateId": "3BE7C340-4B29297C-C7131FA3-1E902526",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_ScreenSpaceUVScaling'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_ScreenSpaceUVScaling.0"
+            }
+          },
+          {
+            "StateId": "12940A15-4A4E0F05-FABF199A-7EB2FE7F",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_BR_StormTechPattern'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/FX/MF_UI_BR_StormTechPattern.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "E6823B76-41EE8FF9-DD6CFBBC-430E5756",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_LowEnd_ValueSwitcher'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MF_UI_LowEnd_ValueSwitcher.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "7C9020B6-4DDC2D30-24E47586-DDC250ED",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_EaseCurves'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_EaseCurves.0"
+            }
+          },
+          {
+            "StateId": "B29BECA3-4F68103A-EC4A19AC-494C9205",
+            "Function": {
+              "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+            }
+          },
+          {
+            "StateId": "FCA02F89-414BD2E2-07ABA79B-B4C2218A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_IsolateQuads'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_IsolateQuads.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "87D101B8-483CD250-90859894-6021268A",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_GetAspectRatio'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_GetAspectRatio.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "77CAE344-497EE6E8-BCA6EA8D-44EEC8E5",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Box'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Box.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          },
+          {
+            "StateId": "3B051300-406394E9-4ED3E69C-5606D9C5",
+            "Function": {
+              "ObjectName": "MaterialFunction'GetUserInterfaceUV'",
+              "ObjectPath": "/Engine/Functions/UserInterface/GetUserInterfaceUV.0"
+            }
+          },
+          {
+            "StateId": "86AD7B82-442AF9A5-C487EC91-0240EE3C",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_9SliceUVs'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Basics/MF_UI_9SliceUVs.0"
+            }
+          },
+          {
+            "StateId": "784FFCB3-43F11A7E-21464CB7-B8EADE56",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_SDF_Circle'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/SDFs/MF_SDF_Circle.0"
+            }
+          },
+          {
+            "StateId": "F1A8C6A9-4D37E691-BD787485-98A34AB8",
+            "Function": {
+              "ObjectName": "MaterialFunction'RemapValueRange'",
+              "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.0"
+            }
+          },
+          {
+            "StateId": "AD494870-4AA2DE79-D28D4795-0FE42857",
+            "Function": {
+              "ObjectName": "MaterialFunction'MF_UI_AntiAliasing'",
+              "ObjectPath": "/FortUILibrary/MaterialFunctions/Shapes/Modifiers/MF_UI_AntiAliasing.0"
+            }
+          }
+        ],
+        "FunctionInfosStateCRC": 1917600283,
+        "ParameterCollectionInfos": [
+          {
+            "StateId": "54572142-49F1C509-AD3ED3A0-4B94B86E",
+            "ParameterCollection": {
+              "ObjectName": "MaterialParameterCollection'MPC_BRGameUI'",
+              "ObjectPath": "/BattleRoyaleGameUI/Shared/MPC_BRGameUI.0"
+            }
+          }
+        ],
+        "NamedGrassTypes": [],
+        "MaterialCacheTags": [],
+        "MaterialLayers": {
+          "Layers": [],
+          "Blends": []
+        },
+        "DynamicParameterNames": [],
+        "QualityLevelsUsed": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "MaterialCacheUVCoordinatesUsedMask": 0,
+        "bHasMaterialLayers": false,
+        "bHasRuntimeVirtualTextureOutput": false,
+        "bHasFirstPersonOutput": false,
+        "bUsesTemporalResponsiveness": false,
+        "bUsesMotionVectorWorldOffset": false,
+        "bSamplesMaterialCache": false,
+        "bHasMaterialCacheOutput": false,
+        "bMaterialCacheHasNonUVDerivedExpression": false,
+        "bHasSceneColor": false,
+        "bHasPerInstanceCustomData": false,
+        "bHasPerInstanceRandom": false,
+        "bHasVertexInterpolator": false,
+        "bHasCustomizedUVs": false,
+        "bHasMeshPaintTexture": false,
+        "bHasWorldPosition": false,
+        "PropertyConnectedMask": 3
+      }
+    }
+  ],
+  "integrationStatus": "The original material identity, parameter names/default values, references and function dependencies are recorded. The export acknowledgement produced no matching local derivative; the shader graph/render output and the effective quickbar widget application remain unavailable. Do not substitute CSS/Canvas styling as the original material."
+}

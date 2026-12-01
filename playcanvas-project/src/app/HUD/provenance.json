@@ -14,6 +14,25 @@
             ]
         },
         {
+            "file": "reference/creative-quickbar-card-export-probe-43.11.json",
+            "bytes": 674,
+            "sha256": "0aa305bf265e09edff93b4b136a159bcfa3ce826c9865d6d530f28333239a9ee",
+            "status": "source_evidence_only",
+            "parameters": [
+                "FortnitePorting export_asset for the 43.11 M_UI_QuickBarItemCard_WithVariant object returned Asset could not be loaded. The complete response is persisted; no material derivative was integrated."
+            ]
+        },
+        {
+            "file": "reference/battle-royale-quickbar-item-card-properties-43.11.json",
+            "bytes": 81574,
+            "sha256": "678edcc5c5690785d7b6c3dea9d0513ef9605276804462be107aff08c1ba8802",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Saved the full FortnitePorting 43.11 material property response for the locally source-hash-matched Battle Royale M_QuickBarItemCard, including UI domain, parameters, defaults, referenced textures, material-function dependencies and package identity.",
+                "FortnitePorting returned an export success acknowledgement, but recursive AssetsFolder inspection found no matching material derivative; the shader graph and rendered output cannot be reproduced from these properties alone."
+            ]
+        },
+        {
             "file": "reference/creative-emporium-source-43.11.json",
             "bytes": 9562,
             "sha256": "be594508925218c6d86fa1866168c7535cd995939a31a376da5f18817c9d40d2",
