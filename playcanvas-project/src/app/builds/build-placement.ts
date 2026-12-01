@@ -23,12 +23,14 @@ export function enableBuildPlacement(
     createEditor: (kind: BuildKind, root: Entity) => void,
     enterBuildMode: () => void
 ) {
+    const canvas = app.graphicsDevice.canvas;
     const structures = new Entity('player-builds');
     app.root.addChild(structures);
     const occupied = new Set<string>();
     const direction = new Vec3();
     const focus = new Vec3();
     const playerPosition = new Vec3();
+    let selectedKind: BuildKind | undefined;
 
     function place(kind: BuildKind) {
         direction.copy(camera.forward);
@@ -93,9 +95,27 @@ export function enableBuildPlacement(
             return;
         event.preventDefault();
         enterBuildMode();
-        place(kind);
+        selectedKind = kind;
+    }
+
+    function onPlace(event: MouseEvent) {
+        if (
+            event.button !== 0 ||
+            !selectedKind ||
+            event.defaultPrevented ||
+            !input.captured() ||
+            !isPlayerMode() ||
+            input.busy()
+        )
+            return;
+        event.preventDefault();
+        place(selectedKind);
     }
 
     window.addEventListener('keydown', onKey);
-    app.once('destroy', () => window.removeEventListener('keydown', onKey));
+    canvas.addEventListener('mousedown', onPlace);
+    app.once('destroy', () => {
+        window.removeEventListener('keydown', onKey);
+        canvas.removeEventListener('mousedown', onPlace);
+    });
 }

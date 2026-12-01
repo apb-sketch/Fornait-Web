@@ -93,17 +93,22 @@ export function addBindingSettings(dialog: HTMLDialogElement, refreshHints: () =
                     action === 'select'
                         ? 'Pulsa una tecla o usa un botón del ratón sobre este control. Vuelve a hacer clic para asignar el izquierdo.'
                         : action === 'reset'
-                          ? 'Pulsa una tecla o gira la rueda.'
+                          ? 'Pulsa una tecla, un botón del ratón o gira la rueda.'
                           : 'Pulsa una tecla.';
                 render();
             });
             button.addEventListener('mousedown', (event) => {
-                if (pending !== action || action !== 'select' || event.button === 0) return;
+                if (
+                    pending !== action ||
+                    (action !== 'select' && action !== 'reset') ||
+                    event.button === 0
+                )
+                    return;
                 event.preventDefault();
                 assign('Mouse' + event.button);
             });
             button.addEventListener('contextmenu', (event) => {
-                if (action === 'select') event.preventDefault();
+                if (action === 'select' || action === 'reset') event.preventDefault();
             });
             row.append(name, button);
             group.appendChild(row);

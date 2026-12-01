@@ -1,16 +1,16 @@
 export const defaultBindings = {
-    edit: 'KeyE',
+    edit: 'KeyG',
     select: 'Mouse0',
-    reset: 'WheelDown',
+    reset: 'Mouse2',
     pickaxe: 'KeyF',
     pulseTool: 'Digit1',
     strikeTool: 'Digit2',
     pulseReload: 'KeyR',
     buildMode: 'KeyQ',
     wall: 'KeyZ',
-    ramp: 'KeyX',
-    cone: 'KeyC',
-    floor: 'KeyV',
+    floor: 'KeyX',
+    ramp: 'KeyC',
+    cone: 'KeyV',
     forward: 'KeyW',
     left: 'KeyA',
     backward: 'KeyS',
@@ -30,7 +30,7 @@ export function supportsBinding(action: BindableAction, code: unknown): code is 
     if (/^(Key[A-Z]|Digit[0-9]|Numpad[0-9]|Arrow(Up|Down|Left|Right)|Space)$/.test(code)) return true;
     if (action === 'sprint' && (code === 'ShiftLeft' || code === 'ShiftRight')) return true;
     if (action === 'reset' && (code === 'WheelDown' || code === 'WheelUp')) return true;
-    return action === 'select' && /^Mouse[0-4]$/.test(code);
+    return (action === 'select' || action === 'reset') && /^Mouse[0-4]$/.test(code);
 }
 
 export function resolveBindings(value: unknown): Bindings {

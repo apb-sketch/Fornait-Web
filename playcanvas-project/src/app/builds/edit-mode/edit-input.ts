@@ -30,7 +30,7 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
     let selecting = false;
 
     function reset() {
-        if (!active) return begin();
+        if (!active) return false;
         active.reset();
         return true;
     }
@@ -72,6 +72,13 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
     }
 
     function onDown(event: MouseEvent) {
+        if (bindings.reset === 'Mouse' + event.button) {
+            if (active && captured() && !event.defaultPrevented) {
+                event.preventDefault();
+                reset();
+            }
+            return;
+        }
         if (bindings.select === 'Mouse' + event.button) startSelection(event);
     }
 
@@ -84,7 +91,11 @@ export function createEditInput(app: AppBase, camera: Entity, collisions: BuildC
     }
 
     function onContextMenu(event: MouseEvent) {
-        if (captured() && bindings.select === 'Mouse2') event.preventDefault();
+        if (
+            captured() &&
+            ((bindings.select === 'Mouse2' && selecting) || (bindings.reset === 'Mouse2' && active))
+        )
+            event.preventDefault();
     }
 
     function cancel() {
