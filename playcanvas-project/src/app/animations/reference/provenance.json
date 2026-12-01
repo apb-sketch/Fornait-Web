@@ -76,8 +76,8 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 24515,
-            "sha256": "ad69a12ce34f337cdfc92f31f0e94fd73ab296f39784825df58c420d1bc53763",
+            "bytes": 26144,
+            "sha256": "be0dc45c457e814f2be8274bd72b48014780b3f613a31c15f3d3f118ae14a1f5",
             "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",

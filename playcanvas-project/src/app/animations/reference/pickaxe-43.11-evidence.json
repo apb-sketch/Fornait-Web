@@ -305,9 +305,12 @@
         "toolBytes": 7540,
         "toolSha256": "d8b13c05874b8aa6ede9627dca6a905bb58da1ef49f0806ea1e622ed03fb0971",
         "skeleton": {
-          "path": "src/app/animations/movement/reference/SK_M_MALE_Base_Skeleton.43.11.uemodel",
-          "bytes": 5771,
-          "sha256": "6f60e83c8aec9487bc9ddd425a7d3022bb2f25f287d419283b5d9db89c3e7906"
+          "path": "src/app/animations/reference/local-fortnite-43.11/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uemodel",
+          "bytes": 9384,
+          "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+          "boneCount": 283,
+          "sourceArchivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+          "relationship": "Matches the Skeleton object declared by the 43.11 Swing2 AnimSequence property response."
         },
         "targetRig": {
           "path": "src/app/skins/F_MED_ShoneStays/body.glb",
@@ -318,14 +321,20 @@
         "frames": 77,
         "exportedFrameRate": 121.57894897460938,
         "sequenceDurationSeconds": 0.6333333249663207,
-        "method": "Named-joint mapping with source-local rotation deltas onto the ShoneStays bind pose; not full Unreal retargeting."
+        "method": "Named-joint mapping with source-local rotation deltas onto the ShoneStays bind pose; not full Unreal retargeting.",
+        "skeletonCrosscheck": {
+          "sourceSwing1OutputUsingExactSkeletonSha256": "22394bf140aa9cd8a1da4563c3186ad35bc38fa58bd34883c1b6767e53b01f19",
+          "currentSwing1RuntimeSha256": "22394bf140aa9cd8a1da4563c3186ad35bc38fa58bd34883c1b6767e53b01f19",
+          "result": "Byte-identical conversion; exact 43.11 Skeleton export reproduces existing Swing1 GLB output."
+        }
       },
       "runtimeClip": {
         "path": "public/animations/melee-swing2-43.11.glb",
         "bytes": 235140,
-        "sha256": "e9eb26c6441e03fc98dc90ea74681e50292837bf50de599ea59da268c6d29e0b",
+        "sha256": "c4e78b363e81fe00261e45d73591270496b94e7ae884f1ae1155e8ddd980e16a",
         "clip": "GolfClub_Swing2",
-        "storage": "local-only, ignored by Git; regenerate from the recorded FortnitePorting source export for a fresh local checkout"
+        "storage": "local-only, ignored by Git; regenerate from the recorded FortnitePorting source export for a fresh local checkout",
+        "convertedUsingExactSequenceSkeleton": true
       },
       "runtimeManifest": {
         "path": "public/animations/character.json",
@@ -337,7 +346,16 @@
           "pickaxe.attacks includes both source swing clips"
         ]
       },
-      "effectScope": "No world hit, damage, contact, trail, or impact effect is claimed or implemented by this animation addition."
+      "effectScope": "No world hit, damage, contact, trail, or impact effect is claimed or implemented by this animation addition.",
+      "layerSimulation": {
+        "method": "In-memory createLayerGraph simulation using the configured clip durations and validated public/animations/character.json pack.",
+        "result": "Passed: primary input from hold enters Swing1; a further input at 0.496 s (inside the source 0.5333 s Swing1 DecisionWindow) enters Swing2; a further input in Swing2 alternates to Swing1; with no further input the clip returns to hold. This exercises the local graph only, not the browser, character pose, or native Fortnite branch behavior."
+      },
+      "assetValidation": {
+        "manifestClipsResolved": 29,
+        "runtimeGlbsResolved": 3,
+        "result": "All 29 named clips in the local animation pack resolved to a matching animation name in their referenced GLBs, including the ignored local-only Swing2 derivative."
+      }
     }
   },
   "blockedRuntimeWork": [

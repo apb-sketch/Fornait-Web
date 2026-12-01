@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "character-animation.ts",
-            "bytes": 6303,
-            "sha256": "2871541c852f14c27020ba5289a170003bcf69896bbc2558b8f6c706453b4e3b",
+            "bytes": 6372,
+            "sha256": "56f2bf6c551f1fcd7b59569d93d06d790864d867df6b26a24a9ad3907e8f165b",
             "status": "local_project_or_tooling",
             "parameters": [
                 "transition durations",
