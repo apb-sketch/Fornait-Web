@@ -137,6 +137,42 @@
         "extension": ".uasset",
         "count": 0,
         "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "BuildingWallActorClassData",
+        "path": "FortniteGame/Content",
+        "extension": ".uasset",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Script/FortniteGame.BuildingWallActorClassData",
+        "result": "Asset could not be loaded.",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_get_asset_properties",
+        "objectPath": "/Script/FortniteGame.BuildingWall",
+        "result": "Asset could not be loaded.",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_assets",
+        "query": "FortBuildPreview",
+        "count": 0,
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "tool": "fortnite_search_files",
+        "query": "Placement",
+        "path": "FortniteGame/Content/Building",
+        "extension": ".uasset",
+        "count": 1,
+        "returned": "PlayerSpawnPlacementActor.uasset",
+        "interpretation": "No player building placement asset surfaced in this path-scoped query.",
+        "checkedAt": "2026-12-02"
       }
     ]
   },
@@ -247,6 +283,6 @@
   "recheck": {
     "checkedAt": "2026-12-02",
     "activeMapping": "43.11 Windows",
-    "result": "No player placement callsite, grid transform, offset semantics, or native implementation was exposed by the added asset and file searches. The player placement gate remains closed; independent editing of existing pieces remains available."
+    "result": "Follow-up queries found no source for the native player placement class/grid: BuildingWallActorClassData and BuildingWall reflected type loads failed, FortBuildPreview returned zero assets, and the scoped Building/Placement file search returned only PlayerSpawnPlacementActor. The placement gate remains closed; independent existing-piece editing continues."
   }
 }

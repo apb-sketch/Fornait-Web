@@ -102,12 +102,13 @@
     },
     {
       "file": "IMPLEMENTATION_STATUS.md",
-      "bytes": 56836,
-      "sha256": "64b867e946795684378ae951bd95769abeed7a4e51c16b90e8697ca16a99b227",
+      "bytes": 68005,
+      "sha256": "d79134c7def5ade25058a5c1d7cd9c4b0c0a300bf7de5ba59b741b3b6fc9b239",
       "status": "local_project_or_tooling",
       "parameters": [
         "Tracks all 13 implementation phases from the user plan with explicit allowed status labels.",
-        "Records current blockers for Windows 43.11 grid, construction VFX materials, central reticle integration, and POV presentation under Pointer Lock. Also documents the opt-in render diagnostic snapshot and the scope limits of browser-only event counters."
+        "Records current blockers for Windows 43.11 grid, construction VFX materials, central reticle integration, and POV presentation under Pointer Lock. Also documents the opt-in render diagnostic snapshot and the scope limits of browser-only event counters.",
+        "Tracks all 13 implementation phases; the latest Free Build quickbar source mapping, local keyboard adaptation and source placement search recheck are recorded."
       ]
     }
   ],
