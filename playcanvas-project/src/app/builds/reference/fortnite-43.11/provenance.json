@@ -383,8 +383,8 @@
     },
     {
       "file": "build-mesh-exports-variants-43.11.json",
-      "bytes": 5653,
-      "sha256": "ef022e9fbcf60a1a02a47e2c129f3ddfb4fff6d8e7a06295c481da99df160c8d",
+      "bytes": 5582,
+      "sha256": "924979e85c442e6e9fec8505547061249135c0ad74edec72d66b5a90f15d2be6",
       "status": "source_evidence_only",
       "versionEvidence": {
         "method": "FortnitePorting MCP fortnite_list_directory and fortnite_export_asset; complete relevant responses persisted in this file",
@@ -393,6 +393,46 @@
       "parameters": [
         "Windows 43.11 original StaticMesh exports and converted GLBs for ArchwayLarge, Door, StairF, RoofS, and BalconyD, including intermediate and output hashes. Original package hashes remain unavailable; material graphs are not included."
       ]
+    },
+    {
+      "file": "meshes/PBW_W1_ArchwayLarge.glb",
+      "bytes": 113424,
+      "sha256": "e4f485049f8b1e2dea9c1affc87c51cedebfebe6a426fb7e6bd6b682d45921fb",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.PBW_W1_ArchwayLarge", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_ArchwayLarge.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
+      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+    },
+    {
+      "file": "meshes/PBW_W1_Door.glb",
+      "bytes": 92376,
+      "sha256": "0f1178c30f3e37c5abf88ccf9ab6b90be48e440f7d86162724ff5991f0303ef2",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_Door.PBW_W1_Door", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_Door.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
+      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+    },
+    {
+      "file": "meshes/PBW_W1_StairF.glb",
+      "bytes": 194104,
+      "sha256": "d6e43aa67201fb8c963575e4f37f4a75476de9af40bfcbc12a12858cbc6b647f",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_StairF.PBW_W1_StairF", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_StairF.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
+      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+    },
+    {
+      "file": "meshes/PBW_W1_RoofS.glb",
+      "bytes": 125108,
+      "sha256": "b471b2c68e13f19a5f702e799f17b3d33a7e6fe080c9e5399e088ffac1837954",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_RoofS.PBW_W1_RoofS", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_RoofS.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
+      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
+    },
+    {
+      "file": "meshes/PBW_W1_BalconyD.glb",
+      "bytes": 150448,
+      "sha256": "569e25113750c2450eb93c1df2823df95907a7421127bbb1f69d6aa6acbe6704",
+      "status": "source_evidence_and_local_conversion_record",
+      "source": {"targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows", "objectPath": "/Game/Packages/PBW/Wood/L1/PBW_W1_BalconyD.PBW_W1_BalconyD", "archivePath": "FortniteGame/Content/Packages/PBW/Wood/L1/PBW_W1_BalconyD.uasset", "originalPackageSha256": "unavailable from FortnitePorting MCP"},
+      "parameters": ["Source-only converted mesh. Runtime integration awaits verified original material rendering and behavior."]
     }
   ],
   "childManifests": []
