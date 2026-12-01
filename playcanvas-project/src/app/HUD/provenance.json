@@ -12,6 +12,16 @@
             ]
         },
         {
+            "file": "reference/creative-emporium-game-feature-43.11.json",
+            "bytes": 5368,
+            "sha256": "98c4987a1b5134e0ba04f41c17ef3b5ac1d4d7123ad82c3d7c9f32800aa7de9a",
+            "status": "source_evidence_only",
+            "parameters": [
+                "Direct Windows 43.11 GameFeatureData package queries confirm the Creative Emporium tabs widget is registered in both InventoryScreenTab and FullScreenMapTab slots for CreativeRoot/Athena.Creative. Package paths and complete relevant extension/action properties are persisted.",
+                "This does not expose tab-open input, top-level panel placement, build-mode material-picker behavior, or material graph rendering."
+            ]
+        },
+        {
             "file": "reference/creative-quickbar-source-43.11.json",
             "bytes": 8498,
             "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",
@@ -48,7 +58,8 @@
             "status": "source_evidence_only",
             "parameters": [
                 "FortnitePorting 43.11 source properties for the Creative Emporium browser, filter panel, item tile view, entry widget, and original material package candidates. Includes serialized grid/list/filter values and the export endpoint check.",
-                "MCP VFS results identify pakchunk13 paths but do not expose source package bytes or hashes; material export acknowledged success but produced no matching file in its routed Assets folder. Full browser placement, native category data, material graphs, and input behavior remain unknown; no runtime reproduction is claimed."
+                "MCP VFS results identify pakchunk13 paths but do not expose source package bytes or hashes; material export acknowledged success but produced no matching file in its routed Assets folder. Full browser placement, native category data, material graphs, and input behavior remain unknown; no runtime reproduction is claimed.",
+                "The adjacent creative-emporium-game-feature-43.11.json records that GameFeatureData registers the Tabs widget in InventoryScreenTab and FullScreenMapTab; it does not identify a build-mode material picker."
             ]
         },
         {

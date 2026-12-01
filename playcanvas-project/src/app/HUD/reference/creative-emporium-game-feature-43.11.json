@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP",
+  "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset",
+  "container": "pakchunk13-WindowsClient.utoc",
+  "queries": [
+    {
+      "tool": "fortnite_get_file_info",
+      "arguments": {"path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset"},
+      "response": {"name": "GameFeatureData.uasset", "path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset", "type": "File", "fileChildren": 0, "folderChildren": 0, "vfs": ["pakchunk13-WindowsClient.utoc"]}
+    },
+    {
+      "tool": "fortnite_list_package_objects",
+      "arguments": {"path": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset", "limit": 250},
+      "response": {
+        "file": "FortniteGame/Plugins/GameFeatures/Creative/CreativeEmporium/Content/GameFeatureData.uasset",
+        "totalObjects": 3,
+        "count": 3,
+        "results": [
+          {"name": "FortGameFeatureAction_AddToPlaylists_0", "path": "/CreativeEmporium/GameFeatureData.GameFeatureData:FortGameFeatureAction_AddToPlaylists_0", "unrealClass": "FortGameFeatureAction_AddToPlaylists", "exportType": "None", "outer": "GameFeatureData"},
+          {"name": "FortGameFeatureAction_AddToRootGFP_0", "path": "/CreativeEmporium/GameFeatureData.GameFeatureData:FortGameFeatureAction_AddToRootGFP_0", "unrealClass": "FortGameFeatureAction_AddToRootGFP", "exportType": "None", "outer": "GameFeatureData"},
+          {"name": "GameFeatureData", "path": "/CreativeEmporium/GameFeatureData.GameFeatureData", "unrealClass": "FortGameFeatureData", "exportType": "None", "outer": "/CreativeEmporium/GameFeatureData"}
+        ]
+      }
+    },
+    {
+      "tool": "fortnite_get_asset_properties",
+      "arguments": {"path": "/CreativeEmporium/GameFeatureData.GameFeatureData", "maxCharacters": 12000},
+      "response": [
+        {
+          "Type": "FortGameFeatureAction_AddToPlaylists",
+          "Name": "FortGameFeatureAction_AddToPlaylists_0",
+          "Class": "UScriptClass'FortGameFeatureAction_AddToPlaylists'",
+          "Properties": {
+            "Playlists": {"Entries": [{"VersionRange": {"InclusiveMin": {"VersionName": "26.30"}, "ExclusiveMax": {"VersionName": "Future"}}, "PlaylistQuery": {"TokenStreamVersion": 0, "TagDictionary": [{"TagName": "Athena.Creative"}], "QueryTokenStream": [0, 1, 5, 1, 1, 1, 0], "UserDescription": "", "AutoDescription": " ALL(  ANY( Athena.Creative ) )"}, "bMigratedFromOldData": true}]},
+            "PlaylistQuery": {"TagDictionary": [{"TagName": "Athena.Creative"}], "QueryTokenStream": [0, 1, 5, 1, 1, 1, 0], "AutoDescription": " ALL(  ANY( Athena.Creative ) )"}
+          }
+        },
+        {
+          "Type": "FortGameFeatureAction_AddToRootGFP",
+          "Name": "FortGameFeatureAction_AddToRootGFP_0",
+          "Class": "UScriptClass'FortGameFeatureAction_AddToRootGFP'",
+          "Properties": {"RootGFPsToAddTo": ["CreativeRoot"]}
+        },
+        {
+          "Type": "FortGameFeatureData",
+          "Name": "GameFeatureData",
+          "Class": "UScriptClass'FortGameFeatureData'",
+          "Package": "/CreativeEmporium/GameFeatureData",
+          "Properties": {
+            "UIExtensions": [
+              {"Slot": "EUIExtensionSlot::InventoryScreenTab", "WidgetClass": {"AssetPathName": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C", "SubPathString": ""}, "RequiredCVar": "", "bUseRequiredCVar": false, "RequiredCondition": "EUIExtensionCondition::None"},
+              {"Slot": "EUIExtensionSlot::FullScreenMapTab", "WidgetClass": {"AssetPathName": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C", "SubPathString": ""}, "RequiredCVar": "", "bUseRequiredCVar": false, "RequiredCondition": "EUIExtensionCondition::None"}
+            ],
+            "Actions": [
+              {"ObjectName": "FortGameFeatureAction_AddToPlaylists'GameFeatureData:FortGameFeatureAction_AddToPlaylists_0'", "ObjectPath": "/CreativeEmporium/GameFeatureData.0"},
+              {"ObjectName": "FortGameFeatureAction_AddToRootGFP'GameFeatureData:FortGameFeatureAction_AddToRootGFP_0'", "ObjectPath": "/CreativeEmporium/GameFeatureData.1"}
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "widgetClass": "/CreativeEmporium/WBP_Creative_Emporium_Browser_Tabs.WBP_Creative_Emporium_Browser_Tabs_C",
+    "registeredSlots": ["EUIExtensionSlot::InventoryScreenTab", "EUIExtensionSlot::FullScreenMapTab"],
+    "gameFeatureRoot": "CreativeRoot",
+    "playlistCondition": "Athena.Creative"
+  },
+  "limits": [
+    "This confirms the original Creative Emporium tabs widget is registered in the inventory-screen and full-screen-map extension slots for the Creative playlist.",
+    "The response does not expose the top-level screen's placement, tab-open input, widget graph behavior, or material rendering. It does not establish a build-mode material-picker interaction."
+  ],
+  "integrationStatus": "Source evidence only. Do not treat the two UI extension slots as proof of the inventory browser's build-mode opening behavior or recreate the missing screen with guessed placement."
+}
