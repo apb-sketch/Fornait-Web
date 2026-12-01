@@ -63,7 +63,7 @@
         { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_03.wav", "bytes": 144044, "sha256": "c9dd938fd64f73c35cbb3c4cadcd3ef6107f064b61e0bd0d0b58c64a3d3f26c8", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_03" },
         { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_04.wav", "bytes": 144044, "sha256": "69e3fe1b1a2c16591fa2532440a1bd630c318edd187663a119d584f034261c50", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_04" },
         { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_05.wav", "bytes": 144044, "sha256": "e77ee9d3ec2141d75cd42e871308e03cc84163471215f211b76a25a3f541da67", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_05" },
-        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav", "bytes": 137744, "sha256": "de89d687140fcfdef137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_06" }
+        { "file": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav", "bytes": 137744, "sha256": "de89d687140fcfde137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602", "sourceObject": "Athena_Pickaxe_GolfClub_Swing_06" }
       ]
     },
     "runtimeAdaptation": "At the source SoundLibrary notify time after captured primary fire, the runtime chooses one of the six samples uniformly and applies volume 0.3. It omits the SoundCue's other quality-level children, paired attenuation branches and distance processing. The sample bytes are original exports; this local playback graph is an explicitly reduced adaptation."

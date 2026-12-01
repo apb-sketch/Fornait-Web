@@ -4,16 +4,16 @@
     "entries": [
         {
             "file": "character-animation.ts",
-            "bytes": 5132,
-            "sha256": "865d1cd91fa47cc9060abb0d4e10655e8c5b09d065f357c1b25083e4262bd2d9",
+            "bytes": 6091,
+            "sha256": "b8d8fdeeae0b1169456c7a741a1abd6c41f5ee9f865cf55bce29c3c83236514d",
             "status": "local_project_or_tooling",
             "parameters": ["transition durations", "P binding", "one-shot dance", "locomotion interruption"],
             "currentViewerBehavior": "Assigns the installed pack's idle and directional jogs to the PlayCanvas base layer in Player POV, where the jump, landing and equipment layers compose on top. Outside Player POV and on fallback it uses the embedded base clips. The dance returns to the active camera mode's base state."
         },
         {
             "file": "pickaxe-swing-audio.ts",
-            "bytes": 1128,
-            "sha256": "8d845a864bc4fcb365662cd5194f9168c2671b4c3f4b35050664b9194e67d9c8",
+            "bytes": 1156,
+            "sha256": "42a7159a5f1cf88afb1a443ac5e93a21d2820b18acfe1f1ab56635c225aea0d7",
             "status": "local_source_asset_integration",
             "parameters": [
                 "Plays one of six original Golf Club swing samples at the source montage SoundLibrary notify time, using equal random weights from the source six-entry SoundNodeRandom child pool."

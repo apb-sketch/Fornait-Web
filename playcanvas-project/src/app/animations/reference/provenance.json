@@ -76,8 +76,8 @@
         },
         {
             "file": "pickaxe-43.11-evidence.json",
-            "bytes": 16042,
-            "sha256": "71dd1afd4886e624a3830b8317937e5b05f0a3897fc16c5db070a4e7a3538c42",
+            "bytes": 16041,
+            "sha256": "ff5d7f8277c6ad4ffcd968d8b9721db7b48f4d11d34234453d52a386af1b0701",
             "status": "source_evidence_with_equip_notify_and_one_shot_attack_integrated",
             "versionEvidence": {
                 "verifiedContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
@@ -102,8 +102,8 @@
                 },
                 {
                     "path": "src/app/animations/pickaxe-swing-audio.ts",
-                    "bytes": 1128,
-                    "sha256": "8d845a864bc4fcb365662cd5194f9168c2671b4c3f4b35050664b9194e67d9c8",
+                    "bytes": 1156,
+                    "sha256": "42a7159a5f1cf88afb1a443ac5e93a21d2820b18acfe1f1ab56635c225aea0d7",
                     "settings": ["SoundLibrary notify time 0.099297196", "uniform six sample pool", "volume multiplier 0.3"]
                 },
                 {
@@ -139,7 +139,7 @@
                 {
                     "path": "public/audio/pickaxe/Athena_Pickaxe_GolfClub_Swing_06.wav",
                     "bytes": 137744,
-                    "sha256": "de89d687140fcfdef137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602",
+                    "sha256": "de89d687140fcfde137548a0251f3cf7a39ab784b57fad4ed8cd3e6ea1bc6602",
                     "sourceWave": "/BRCosmetics/Sounds/PickAxes/GolfClub/Athena_Pickaxe_GolfClub_Swing_06"
                 }
             ]
