@@ -56,6 +56,13 @@
                 "CameraSpaceForwardDistance": -280.0
             }
         },
+        "playcanvasFovAxisVerification": {
+            "dependencyVersion": "playcanvas@2.24.1",
+            "apiSource": "node_modules/playcanvas/build/playcanvas.d.ts and node_modules/playcanvas/build/playcanvas.js",
+            "cameraRuntimeCode": "src/app/camera/camera.ts setMode()",
+            "verifiedBehavior": "Player mode sets CameraComponent.horizontalFov=true before assigning the source FOV 80; PlayCanvas documents fov as horizontal when that flag is true and builds the perspective matrix from the horizontal half-angle. Free-camera mode restores its captured vertical FOV and axis flag.",
+            "scope": "The source FOV axis and PlayCanvas projection axis agree. This static API/code check does not verify the rendered view against an in-game screenshot at a particular viewport."
+        },
         "creativeMode": {
             "objectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Default__Athena_PlayerCameraModeCreative_C",
             "templateObjectPath": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeBase.Default__Athena_PlayerCameraModeBase_C",

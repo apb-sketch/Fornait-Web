@@ -66,7 +66,7 @@ export async function createScene(app: AppBase, canvas: HTMLCanvasElement, prete
     const controls = enableCameraMovement(app, camera, character, canvas, collisions, (x, z, air, speed) => {
         animation?.setLocomotion(x, z, air, speed);
     });
-    if (pretests) controls.setMode('player');
+    controls.setMode('player');
     const equipment = enableEquipmentMode(app, controls.isPlayerMode, input, pretests, controls.setPlayerCameraProfile);
     const settings = createSettings(app, canvas, controls, () => animation?.playDance(), restartPretest);
     createPlayerHud(app, controls, equipment, pretests);
