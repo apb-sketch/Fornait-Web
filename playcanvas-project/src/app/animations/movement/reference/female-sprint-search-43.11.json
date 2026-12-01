@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_search_files",
+  "query": {
+    "query": "Sprint",
+    "path": "FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint",
+    "extensions": ".uasset",
+    "limit": 100
+  },
+  "responseText": "{\r\n  \"query\": \"Sprint\",\r\n  \"root\": \"FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint\",\r\n  \"extensions\": [\r\n    \".uasset\"\r\n  ],\r\n  \"count\": 4,\r\n  \"results\": [\r\n    {\r\n      \"name\": \"Sprint_ARForwardGrip_CMF.uasset\",\r\n      \"path\": \"FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_ARForwardGrip_CMF.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk30-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"Sprint_Core_RedDot_CMF.uasset\",\r\n      \"path\": \"FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Core_RedDot_CMF.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk30-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"Sprint_Melee_DualWield_CMF.uasset\",\r\n      \"path\": \"FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Melee_DualWield_CMF.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk32-WindowsClient.utoc\"\r\n    },\r\n    {\r\n      \"name\": \"Sprint_Shotgun_Tactical_CMF.uasset\",\r\n      \"path\": \"FortniteGame/Content/Animation/Game/MainPlayer/Locomotion/Medium/Female/Sprint/Sprint_Shotgun_Tactical_CMF.uasset\",\r\n      \"extension\": \".uasset\",\r\n      \"vfs\": \"pakchunk35-WindowsClient.utoc\"\r\n    }\r\n  ]\r\n}"
+}
