@@ -220,6 +220,13 @@
         },
         "materialGraphAvailability": {
             "M_UI_StaminaBar": {
+                "originalPackage": {
+                    "localEntry": "local-fortnite-43.11/source/Unreal/FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_StaminaBar.uasset",
+                    "bytes": 22563,
+                    "sha256": "4d5ba557324f06afb48fd3527f435bbcdf2835d00ef761995106dd593a8516c6",
+                    "matchesSourceEntry": true,
+                    "verificationRecord": "local-uasset-verification-43.11.json#results[M_UI_StaminaBar]"
+                },
                 "materialDomain": "EMaterialDomain::MD_UI",
                 "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
                 "parameterInfoAvailable": true,
@@ -230,7 +237,7 @@
                     "renderableLocalArtifactFound": false
                 }
             },
-            "scope": "FortnitePorting exposed material parameters and function dependencies, but not the expression graph or a local renderable export. The CSS stamina fill remains a project approximation and is not verified as equivalent to the original material."
+            "scope": "The original .uasset package is present locally and its byte length and SHA-256 match the recorded 43.11 source entry. FortnitePorting exposes its material parameters and function dependencies, but not the expression graph or a local renderable export. The CSS stamina fill remains a project approximation and is not verified as equivalent to the original material."
         },
         "scope": "The original widget dimensions, material assignments, icon texture dimensions, transform and collapsed default visibility were inspected directly. Visibility changes and animation curves are not inferred from the widget's function names."
     },
