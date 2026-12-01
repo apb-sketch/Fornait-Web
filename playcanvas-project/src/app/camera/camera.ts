@@ -17,7 +17,10 @@ export type PlayerCameraProfile = 'creative' | 'melee';
 const movementActions = ['forward', 'left', 'backward', 'right'] as const;
 
 const MOVE_SPEED = 4;
-const MOUSE_SENSITIVITY = 0.15;
+// Fortnite 43.11 DefaultInput.ini sets MouseX and MouseY sensitivity to 0.07.
+// The local 50% default maps to that source input-axis baseline.
+const DEFAULT_MOUSE_AXIS_SENSITIVITY = 0.07;
+const DEFAULT_SETTINGS_SENSITIVITY = 50;
 const cameraDefaults = cameraSource[0].Properties!;
 const creativeCameraDefaults = creativeCameraSource[0].Properties!;
 const meleeCameraDefaults = meleeCameraSource.properties;
@@ -65,8 +68,8 @@ export function enableCameraMovement(
         setMovement(x, z, air === 'grounded' && previousAir !== 'grounded' ? 'landed' : air, speed);
         previousAir = air;
     }
-    let mouseSpeedX = MOUSE_SENSITIVITY;
-    let mouseSpeedY = MOUSE_SENSITIVITY;
+    let mouseSpeedX = DEFAULT_MOUSE_AXIS_SENSITIVITY;
+    let mouseSpeedY = DEFAULT_MOUSE_AXIS_SENSITIVITY;
     let mode: CameraMode = 'free';
     let yaw = 0;
     let pitch = -7;
@@ -230,8 +233,8 @@ export function enableCameraMovement(
     });
 
     const setMouseSensitivity = (horizontal: number, vertical: number) => {
-        mouseSpeedX = (MOUSE_SENSITIVITY * horizontal) / 100;
-        mouseSpeedY = (MOUSE_SENSITIVITY * vertical) / 100;
+        mouseSpeedX = (DEFAULT_MOUSE_AXIS_SENSITIVITY * horizontal) / DEFAULT_SETTINGS_SENSITIVITY;
+        mouseSpeedY = (DEFAULT_MOUSE_AXIS_SENSITIVITY * vertical) / DEFAULT_SETTINGS_SENSITIVITY;
     };
     return {
         setMode,
