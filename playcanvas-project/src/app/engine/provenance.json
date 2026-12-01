@@ -34,7 +34,7 @@
                 "The local gallery/evidence guide is hidden in Player POV and remains available in free-camera mode.",
                 "Player build-placement grid is not supplied until Windows 43.11 player-placement dimensions are verified from original source evidence."
             ],
-            "currentViewerBehavior": "Editable gallery examples and Player POV placements reuse the same wood, edit assets, and editor factories. Display-only samples retain their source collision wires. The local guide does not overlay Player POV."
+            "currentViewerBehavior": "Editable gallery examples use original wood, edit assets, and editor factories. Display-only samples retain their source collision wires. Player build-placement runtime is gated off because the Windows 43.11 player grid is not verified. The local guide does not overlay Player POV."
         },
         {
             "file": "build-gallery.css",
