@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": {
+    "queryMethod": "FortnitePorting MCP fortnite_get_asset then fortnite_export_asset target=assets_folder",
+    "objectPath": "/Game/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.Fortnite_M_Avg_Player_Skeleton",
+    "unrealClass": "Skeleton",
+    "exportType": "Mesh",
+    "archivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+    "exportResponse": {
+      "success": true,
+      "target": "AssetsFolder",
+      "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets"
+    },
+    "originalPackageSha256": "Not exposed by FortnitePorting."
+  },
+  "localUEFORMATExport": {
+    "file": "Fortnite_M_Avg_Player_Skeleton.43.11.uemodel",
+    "bytes": 9384,
+    "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+    "formatVersion": 10,
+    "compression": "ZSTD",
+    "serializedBoneCount": 283,
+    "sourceAssetFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\Characters\\Player\\Male\\Male_Avg_Base\\Fortnite_M_Avg_Player_Skeleton.uemodel"
+  },
+  "comparisons": [
+    {
+      "targetFile": "SK_M_MALE_Base_Skeleton.43.11.uemodel",
+      "targetArchivePath": "FortniteGame/Content/Characters/Player/Male/Medium/Base/SK_M_MALE_Base_Skeleton.uasset",
+      "method": "inspect-ueformat.py --compare-skeleton --summary; thresholds position=0.01 serialized units, rotation=0.01 degrees, scale=0.001",
+      "result": {
+        "sourceBoneCount": 283,
+        "targetBoneCount": 105,
+        "commonBoneCount": 105,
+        "thresholds": {
+          "position": 0.01,
+          "rotationDegrees": 0.01,
+          "scale": 0.001
+        },
+        "positionDifferingCount": 0,
+        "rotationDifferingCount": 41,
+        "scaleDifferingCount": 0,
+        "parentMismatches": [],
+        "maximumPositionDelta": {
+          "bone": "thigh_twist_01_r",
+          "delta": 1.0658466292090316e-14
+        },
+        "maximumRotationDelta": {
+          "bone": "upperarm_r",
+          "delta": 0.04171011831056914
+        },
+        "maximumScaleDelta": {
+          "bone": "attach_emote_02",
+          "delta": 0.0
+        }
+      }
+    },
+    {
+      "targetFile": "SK_M_Female_Base_Skeleton.43.11.uemodel",
+      "targetArchivePath": "FortniteGame/Content/Characters/Player/Female/Medium/Base/SK_M_Female_Base_Skeleton.uasset",
+      "method": "inspect-ueformat.py --compare-skeleton --summary; thresholds position=0.01 serialized units, rotation=0.01 degrees, scale=0.001",
+      "result": {
+        "sourceBoneCount": 283,
+        "targetBoneCount": 105,
+        "commonBoneCount": 105,
+        "thresholds": {
+          "position": 0.01,
+          "rotationDegrees": 0.01,
+          "scale": 0.001
+        },
+        "positionDifferingCount": 43,
+        "rotationDifferingCount": 51,
+        "scaleDifferingCount": 0,
+        "parentMismatches": [],
+        "maximumPositionDelta": {
+          "bone": "ik_hand_l",
+          "delta": 17.982774304777593
+        },
+        "maximumRotationDelta": {
+          "bone": "ik_hand_l",
+          "delta": 29.567482329611007
+        },
+        "maximumScaleDelta": {
+          "bone": "ball_l",
+          "delta": 0.0
+        }
+      }
+    }
+  ],
+  "findings": [
+    "The 43.11 Fortnite_M_Avg_Player_Skeleton export contains a 283-bone static reference skeleton. Against the distinct SK_M_MALE_Base_Skeleton export, all 105 common bones have matching parent relationships and positions within the recorded threshold; 41 rotations differ, with maximum delta 0.0417101183 degrees at upperarm_r.",
+    "Against SK_M_Female_Base_Skeleton, all 105 bones are common with no parent mismatches, but 43 positions and 51 rotations differ beyond thresholds; maximum position delta is 17.9827743 serialized units at ik_hand_l.",
+    "This is a serialized reference skeleton, not the named MPR_SK_M_MALE_Base_Skeleton retarget pose. The UEFORMAT export has no named-retarget-pose payload, and the MCP subobject probe for the source Skeleton failed to load; the export therefore does not establish the MPR pose or a faithful ShoneStays retarget."
+  ],
+  "runtimeStatus": "source_evidence_only_retarget_pose_unverified"
+}

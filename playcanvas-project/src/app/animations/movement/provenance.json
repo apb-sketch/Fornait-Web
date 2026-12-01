@@ -1043,6 +1043,29 @@
       "parameters": [
         "Records the original source path, container, RetargetSource, external export identity, matching archived derivative hash, clip metadata, rig comparison, and exact reasons runtime integration remains blocked."
       ]
+    },
+    {
+      "file": "reference/fortnite-m-avg-player-skeleton-archive-43.11.json",
+      "bytes": 4398,
+      "sha256": "04bbbe62eb9e76a24f1e6ffa406fdfebe74076878dd43afd2419eb7e9ccc0c95",
+      "status": "source_evidence_only_named_retarget_pose_unverified",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset and fortnite_export_asset; local UEFORMAT v10 inspection"
+      },
+      "parameters": [
+        "Archives the 283-bone Fortnite_M_Avg_Player_Skeleton derivative and records comparisons against the male and female base skeleton exports.",
+        "The derivative does not contain MPR_SK_M_MALE_Base_Skeleton pose data; no animation retarget is activated."
+      ],
+      "sourceFiles": [
+        {
+          "file": "reference/Fortnite_M_Avg_Player_Skeleton.43.11.uemodel",
+          "bytes": 9384,
+          "sha256": "1f70cb064cb22405c5d52cc3fc309831dc88285786ea90f18cec5bcf4fb1719b",
+          "sourceArchivePath": "FortniteGame/Content/Characters/Player/Male/Male_Avg_Base/Fortnite_M_Avg_Player_Skeleton.uasset",
+          "format": "FortnitePorting UEFORMAT UEMODEL v10"
+        }
+      ]
     }
   ],
   "childManifests": [],
