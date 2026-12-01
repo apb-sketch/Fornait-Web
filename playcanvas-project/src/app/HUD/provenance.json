@@ -163,6 +163,12 @@
         "centerReticleWidgetFinding": {
             "elementTag": "HUD.Center.Reticle",
             "hiddenVisibility": "ESlateVisibility::Hidden",
+            "sourcePackage": {
+                "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+                "container": "pakchunk30-WindowsClient.utoc",
+                "widgetTreeObjectPath": "/Game/UI/InGame/HUD/Reticle.3",
+                "packageObjectAudit": "FortnitePorting returned the WidgetTree object reference; the separately listed WidgetTree package object has no child properties in the snapshot."
+            },
             "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
             "defaultAutoFireReticleImageSize": [28, 10],
             "defaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
@@ -182,7 +188,7 @@
                 "HUD.Visibility",
                 "Gameplay.Action.Player"
             ],
-            "packageScope": "Fortnite Porting returns the class defaults and an empty WidgetTree export for this widget. It does not expose the native widget's paint/layout graph or a reticle_dot binding."
+            "packageScope": "Fortnite Porting exposes the class defaults and WidgetTree object, but no child widgets, paint/layout graph, or reticle_dot binding in the property snapshot."
         },
         "centerReticleHudSlot": {
             "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
