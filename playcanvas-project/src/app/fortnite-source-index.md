@@ -20,6 +20,8 @@ Usa este índice antes de consultar FortnitePorting. La evidencia está organiza
 
 - [Propiedades de skeleton 43.11](animations/movement/skeleton-properties-43.11.json) guarda completas las respuestas MCP del Skeleton de ShoneStays y del SkeletalMesh femenino base. No se expone el campo RetargetSources ni una pose fuente utilizable; los clips permanecen documentados como recursos, sin integración por retarget inferido.
 
+- [Búsqueda registry de skeletons retarget 43.11](animations/movement/retarget-source-registry-search-43.11.json): SK_Female_Commando_Cine y MPR_SK_M_MALE_Base_Skeleton devolvieron cero resultados con límite 100. El resultado delimita esas consultas y no demuestra ausencia global.
+
 ## Registro de consultas y uso del MCP
 
 - Cada respuesta MCP pertinente se conserva en JSON junto al concepto propietario y se registra su tamaño/SHA-256 local en el `provenance.json` cercano. El hash identifica ese JSON local, no los bytes del `.uasset` salvo que el registro lo diga expresamente.

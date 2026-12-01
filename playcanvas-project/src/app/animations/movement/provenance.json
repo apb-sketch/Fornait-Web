@@ -766,6 +766,21 @@
         "ShoneStays Skeleton package properties include BoneTree, Sockets, AssetUserData; no RetargetSources field is exposed.",
         "Female base SkeletalMesh package properties do not expose a retarget source pose in this query."
       ]
+    },
+    {
+      "file": "retarget-source-registry-search-43.11.json",
+      "bytes": 910,
+      "sha256": "8dd13da2cb14d1c3ae5cf3f38a353a902003c31edde3a85fe69f3f010fc5bc4a",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_search_assets",
+        "sourceRecord": "Complete FortnitePorting registry responses are persisted in the JSON file."
+      },
+      "parameters": [
+        "Registry searches for SK_Female_Commando_Cine and MPR_SK_M_MALE_Base_Skeleton returned zero results with limit 100.",
+        "A zero-result query bounds these exact registry lookups only; source absence is not established."
+      ]
     }
   ],
   "childManifests": [],

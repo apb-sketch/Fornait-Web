@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "source": "FortnitePorting MCP fortnite_search_assets",
+  "queries": [
+    {
+      "query": "SK_Female_Commando_Cine",
+      "type": null,
+      "limit": 100,
+      "response": {
+        "query": "SK_Female_Commando_Cine",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    },
+    {
+      "query": "MPR_SK_M_MALE_Base_Skeleton",
+      "type": null,
+      "limit": 100,
+      "response": {
+        "query": "MPR_SK_M_MALE_Base_Skeleton",
+        "type": null,
+        "count": 0,
+        "results": []
+      }
+    }
+  ],
+  "finding": "Both registry searches returned count 0. Together with the previously persisted VFS searches this records these specific lookup results; it does not prove that the skeletons are absent from all packages or source data. Retarget integration remains blocked."
+}
