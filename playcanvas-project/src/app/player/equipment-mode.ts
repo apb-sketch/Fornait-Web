@@ -6,6 +6,7 @@ import { bindings } from '../mechanics/keys/defaults';
 export type EquipableItem = 'pickaxe' | 'pulse' | 'striker' | 'wall' | 'floor' | 'ramp' | 'cone';
 
 const buildItems = ['wall', 'floor', 'ramp', 'cone'] as const;
+const creativeQuickbarBuildKeys = ['Digit1', 'Digit2', 'Digit3', 'Digit4'] as const;
 
 export function enableEquipmentMode(
     app: AppBase,
@@ -31,9 +32,10 @@ export function enableEquipmentMode(
 
     function onKey(event: KeyboardEvent) {
         const { code } = event;
-        const buildItem = !pretests
-            ? buildItems.find((item) => bindings[item] === code)
-            : undefined;
+        const configuredBuildItem = !pretests ? buildItems.find((item) => bindings[item] === code) : undefined;
+        const quickbarSlot = creativeQuickbarBuildKeys.indexOf(code as (typeof creativeQuickbarBuildKeys)[number]);
+        const quickbarBuildItem = !pretests && quickbarSlot >= 0 ? buildItems[quickbarSlot] : undefined;
+        const buildItem = configuredBuildItem ?? quickbarBuildItem;
         if (buildItem) {
             if (
                 event.defaultPrevented ||
@@ -47,6 +49,7 @@ export function enableEquipmentMode(
                 return;
             selected = buildItem;
             setPlayerCameraProfile('creative');
+            event.preventDefault();
             return;
         }
         if (

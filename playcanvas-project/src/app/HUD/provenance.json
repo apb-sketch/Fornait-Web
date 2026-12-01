@@ -1,1310 +1,1481 @@
 {
-    "schemaVersion": 1,
-    "folder": "src/app/HUD",
-    "entries": [
-        {
-            "file": "reference/creative-content-browser-discovery-43.11.json",
-            "bytes": 74914,
-            "sha256": "139385d7583642a7ba35b9982571a9ecaee60bbacb687ff1fd1518b79296b52b",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Persisted FortnitePorting 43.11 content-browser discovery: original WBP package names, object lists, CreativeEmporium directory inventory, filter/category tables, and unavailable graph/function details. Kept as source evidence; UI behavior is not guessed from widget names."
-            ]
-        },
-        {
-            "file": "reference/creative-emporium-game-feature-43.11.json",
-            "bytes": 5368,
-            "sha256": "98c4987a1b5134e0ba04f41c17ef3b5ac1d4d7123ad82c3d7c9f32800aa7de9a",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Direct Windows 43.11 GameFeatureData package queries confirm the Creative Emporium tabs widget is registered in both InventoryScreenTab and FullScreenMapTab slots for CreativeRoot/Athena.Creative. Package paths and complete relevant extension/action properties are persisted.",
-                "This does not expose tab-open input, top-level panel placement, build-mode material-picker behavior, or material graph rendering."
-            ]
-        },
-        {
-            "file": "reference/creative-emporium-browser-tabs-objects-43.11.json",
-            "bytes": 170558,
-            "sha256": "cd508a918aaa30e9ed390d731183b4cc742fdcc3ea852239528beab7ddb10d97",
-            "status": "source_evidence_only_partial_package_list",
-            "parameters": [
-                "FortnitePorting returned the first 500 of 657 package objects for WBP_Creative_Emporium_Browser_Tabs. The response is preserved; the endpoint does not expose an offset parameter for the remaining objects."
-            ]
-        },
-        {
-            "file": "reference/creative-emporium-browser-tabs-properties-truncated-43.11.json",
-            "bytes": 226379,
-            "sha256": "b58e353e393b38d30e2926acb574fd6ee3a10f09c4269c0eba7459af4347e78a",
-            "status": "source_evidence_only_truncated_response",
-            "parameters": [
-                "Preserves the raw WBP_Creative_Emporium_Browser_Tabs property response excerpt and 200,000-character truncation condition. It is not complete JSON and cannot establish the remaining widget tree or function bodies."
-            ]
-        },
-        {
-            "file": "reference/creative-quickbar-source-43.11.json",
-            "bytes": 8498,
-            "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",
-            "status": "source_evidence_only",
-            "parameters": [
-                "FortnitePorting MCP inspection of the original Fortnite 43.11 CreativeQuickbarHUD and CreativeQuickbarPrimary widget exports, including nine quickbar slots, slot classes and indices, container hierarchy, Hold to replace prompt, and original backplate material references.",
-                "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code. The local quickbar now uses the verified nine-slot count, four preferred build-item indices, and source slot spacing; native material rendering, selected-slot graph, and full visibility transitions are still not reproduced.",
-                "The latest direct property snapshot records primary and HUD function names, exact serialized slot parent/alignment/padding records, HUD element tags, and the SetQuickbarSizes/SetupBarVisibility names. Function bodies, effective slot dimensions and visibility transitions remain unavailable."
-            ]
-        },
-        {
-            "file": "reference/creative-build-material-selector-discovery-43.11.json",
-            "bytes": 25806,
-            "sha256": "a51a2167aa7d79698bfe2b985b6bf68697fca3cad2ca33e88686098bb3674218",
-            "status": "source_evidence_only_selector_path_unresolved",
-            "parameters": [
-                "Targeted 43.11 asset-registry and VFS searches for MaterialPicker and BuildingMaterial returned zero results; direct Creative HUD folder inventories are persisted.",
-                "AthenaQuickBarEditorWidget confirms an inventory Grid_EquipSlots and quickbar navigation/content handlers but does not expose function bodies or establish ownership of the build-mode material selector. No approximate selector is integrated."
-            ]
-        },
-        {
-            "file": "reference/creative-quickbar-card-export-probe-43.11.json",
-            "bytes": 674,
-            "sha256": "0aa305bf265e09edff93b4b136a159bcfa3ce826c9865d6d530f28333239a9ee",
-            "status": "source_evidence_only",
-            "parameters": [
-                "FortnitePorting export_asset for the 43.11 M_UI_QuickBarItemCard_WithVariant object returned Asset could not be loaded. The complete response is persisted; no material derivative was integrated."
-            ]
-        },
-        {
-            "file": "reference/battle-royale-quickbar-item-card-properties-43.11.json",
-            "bytes": 81574,
-            "sha256": "678edcc5c5690785d7b6c3dea9d0513ef9605276804462be107aff08c1ba8802",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Saved the full FortnitePorting 43.11 material property response for the locally source-hash-matched Battle Royale M_QuickBarItemCard, including UI domain, parameters, defaults, referenced textures, material-function dependencies and package identity.",
-                "FortnitePorting returned an export success acknowledgement, but recursive AssetsFolder inspection found no matching material derivative; the shader graph and rendered output cannot be reproduced from these properties alone."
-            ]
-        },
-        {
-            "file": "reference/creative-emporium-source-43.11.json",
-            "bytes": 9562,
-            "sha256": "be594508925218c6d86fa1866168c7535cd995939a31a376da5f18817c9d40d2",
-            "status": "source_evidence_only",
-            "parameters": [
-                "FortnitePorting 43.11 source properties for the Creative Emporium browser, filter panel, item tile view, entry widget, and original material package candidates. Includes serialized grid/list/filter values and the export endpoint check.",
-                "MCP VFS results identify pakchunk13 paths but do not expose source package bytes or hashes; material export acknowledged success but produced no matching file in its routed Assets folder. Full browser placement, native category data, material graphs, and input behavior remain unknown; no runtime reproduction is claimed.",
-                "The adjacent creative-emporium-game-feature-43.11.json records that GameFeatureData registers the Tabs widget in InventoryScreenTab and FullScreenMapTab; it does not identify a build-mode material picker."
-            ]
-        },
-        {
-          "file": "reference/creative-emporium-material-export-probes-43.11.json",
-          "bytes": 37671,
-          "sha256": "a9b8e5dca9ff1bdaf0bdcc555b2909896bf68755a11bef688d293950308f91dc",
-          "status": "complete_source_property_and_export_responses",
-          "versionEvidence": {
-            "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-            "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
-          },
-          "parameters": [
-            "Preserves complete returned property and export responses for the Emporium background, panel backing, navigation backplate, bottom bar, and selected tile material candidates.",
-            "Each AssetsFolder export acknowledged success, but a recursive search found no matching local files; none is a renderable project artifact."
-          ]
-        },
-        {
-          "file": "reference/creative-emporium-material-export-audit-43.11.json",
-          "bytes": 3081,
-          "sha256": "3465ef51d32e04988cc48ebe99ae3aff1e0061718e2c580cfe1cde32bdfb1610",
-          "status": "source_evidence_only_material_graph_unavailable",
-          "parameters": [
-            "Summarizes the five source material candidates, exact widget list/filter measurements, absence of expression graphs and export artifacts, and the remaining browser composition and activation blockers."
-          ]
-        },
-        {
-            "file": "player-hud-fortnite.ts",
-            "bytes": 3527,
-            "sha256": "db35f9b04c42dec19d3a234d64bc97ae1fb67ce3bb667c8af5975e1d3477f93a",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Loads exported health, shield, pickaxe, and original building-item active/inactive icon textures plus Burbank fonts only in local Vite development mode. Build texture-to-item assignments are recorded in reference/fortnite-build-item-icons-43.11.json.",
-                "These original item-definition icons are bound to the local nine-slot Creative quickbar; they do not prove equivalence of its card material, slot layout, or transitions. The verified pickaxe reticle export remains withheld because its native layout and DPI scale remain unknown."
-            ]
-        },
-        {
-            "file": "player-hud-fortnite.css",
-            "bytes": 6216,
-            "sha256": "239ec177b80a0aaeac59a84231fd4b354ccaff0daeaddcdaaa88d2d0894d0969",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Maps the UMG vital row order to three columns: the 24-unit icon at source IconScale 0.85, the 344-unit meter after its 2-unit left padding, then the value. The value gap is 8 source units derived from the supplied crop (10 px over a 416 px bar normalized to 344 units). The source value-slot right padding of -200 is recorded but not translated into CSS.",
-                "The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
-                "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export.",
-                "The 43.11 WBP_BRGameUI_SprintMeter uses Image_SprintIcon with 64x64 brush size, RenderTransform translation (0, 6), and scale (1.5, 1.5); CSS now applies those source transform values to the local texture derivative. The engine DPI conversion remains unverified.",
-                "Creative quickbar now renders nine 92-unit source slots with 4-unit spacing and binds Wall, Floor, Stair_W, and Roof_S to PreferredQuickbarSlot indices 0–3. CSS scale and card/backplate remain local approximations because the native material graph was not exported."
-            ]
-        },
-        {
-            "file": "reference/reticle-ammo-widget-audit-43.10.json",
-            "bytes": 2568,
-            "sha256": "e71dfa7aff177e4b08e7a907deee222140fc983772dcbdec40b1cfe5e8fe0afd",
-            "status": "source_evidence_only",
-            "parameters": [
-                "FortnitePorting property-view excerpt for the 43.10 AthenaEquippedItemReticleWidget; it identifies an AmmoIndicator widget but does not establish central reticle behavior or target 43.11 placement."
-            ]
-        },
-        {
-            "file": "reference/reticle-source-audit-43.11.json",
-            "bytes": 18676,
-            "sha256": "5ae65c6bf7b589644c3365d119a5994c68cdff125331cf2ab771a9c90929c4fd",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
-                "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface.",
-                "The 43.11 AthenaHUD_Bacchus package lists 75 objects, registers the Reticle UI extension slot, and serializes the full-fill Overlay_65 → CameraMode_Reticle → FortHUDElementWrapper_Reticle → Overlay_Reticle → OverlayReticleContent chain. The dedicated ExtensionSlot_Reticle widget maps the Reticle slot to an empty Overlay and declares an AddChild helper plus UserWidget lifecycle events. Its graph body is unavailable; the Free Build child and native texture paint placement remain unknown. HUDPlaylistExtensionSlots configures only TopRightCorner.",
-                "The file candidate MF_Athena_Reticle_CenterDot exists in pakchunk35, but its package contains one MaterialFunction object and FortnitePorting exposes StateId only; no graph or verified dependency to Reticle_C/the pickaxe ReticleImage is available."
-            ]
-        },
-        {
-            "file": "reference/local-uasset-verification-43.11.json",
-            "bytes": 15736,
-            "sha256": "3e81b265544d9d47aa27a6cb72c207cf975a679ad34bb5b80a9fa4a62378c527",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Exact local SHA-256 and byte-length checks for the 19 HUD Unreal packages listed in fortnite-hud-import-43.11.json#packages. Confirms package-byte matches only, not graph decoding or runtime behavior."
-            ]
-        },
-        {
-            "file": "reference/fortnite-hud-import-43.11.json",
-            "bytes": 55236,
-            "sha256": "01b2d593362ce41936c9541f0425b97726670274359f948155dc1fb7a0eb0447",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
-                "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
-                "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable.",
-                "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed.",
-                "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding.",
-                "Direct 43.11 sprint-widget properties record a 208x8 stamina bar, original stamina/glow materials, a 64x64 sprint texture with UMG translation (0,6) and scale 1.5, and collapsed default visibility. The original M_UI_StaminaBar.uasset is local and its 22,563 bytes and SHA-256 match the recorded 43.11 source entry; FortnitePorting exposes no expression graph or local renderable material export, so the current CSS fill is not verified as original-equivalent.",
-                "A direct 43.11 MCP query of MI_UI_StaminaBar_Glow exposes its serialized Progress and glow parameter overrides, IsGlow=true, unlit translucent blend override, parent material, and pakchunk35 path. These are instance defaults, not live dynamic-material values. The package is discoverable in FortnitePorting but is not present locally; AssetsFolder export reported success without a matching artifact.",
-                "Direct queries of MF_SDF_Circle, MF_UI_AntiAliasing, and MF_UI_BooleanOperations expose descriptions and StateIds only. Export of MF_SDF_Circle reported success with exportType None, and no matching local graph artifact exists; these results do not supply the stamina material's shader graph.",
-                "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph.",
-                "The latest direct M_UI_StaminaBar property snapshot records CachedExpressionData parameter-name sets, scalar/vector default arrays, SlatePost render-target references and MPC_BRGameUI. These serialized values do not expose the material graph or runtime widget binding; SprintMeter function and animation names are documented without inferring their behavior."
-            ]
-        },
-        {
-            "file": "reference/user-hud-crop-715x191.json",
-            "bytes": 1809,
-            "sha256": "cfcad500b8a3dca2fe5c748dfce89cd2149be91b6782451dc83750fb9dbabbfe",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Thresholded pixel bounds and sample sRGB colors measured from the user-supplied cropped HUD image. The number gap is a visually estimated crop-specific value normalized to the 344-unit source bar; the original game viewport, build, and DPI scale are not present in the crop."
-            ]
-        },
-        {
-            "file": "player-hud.ts",
-            "bytes": 12206,
-            "sha256": "ad66626463241fea96f2e73bca88aa22938e94e6701ffa58702f541c7d08fa45",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown."
-            ]
-        },
-        {
-            "file": "player-hud.css",
-            "bytes": 5219,
-            "sha256": "edcd1b736c0a2e0603622a0ff5a42ae060b5b0c089053613dae3b68220ff99c8",
-            "status": "local_project_or_tooling",
-            "parameters": ["Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."]
-        },
-        {
-            "file": "reference/fortnite-hud-43.11.json",
-            "bytes": 48018,
-            "sha256": "6a3c1c2dfed5d7d6131ef7a080da00bdc4e60851c69e6a9e8edfbbc814b8c707",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Cooked widget, inventory and tactical sprint data with hashes. Epic Creative starting vitals documented independently."
-            ]
-        },
-        {
-            "file": "binding-settings.ts",
-            "bytes": 6246,
-            "sha256": "676485b8560f0bb907dc9fc8657a172234dc2df147ec4e183b437a187b2f8730",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Escape menu binding groups, input capture, conflict handling and reset for the editable profile."
-            ]
-        },
-        {
-            "file": "fps.ts",
-            "bytes": 939,
-            "sha256": "7d81a1a16699032f05ee32ad88f33da6e184fdca17ccefd9110268254e3064ad",
-            "status": "local_project_or_tooling",
-            "parameters": ["refresh interval", "frame count"]
-        },
-        {
-            "file": "settings-presets.ts",
-            "bytes": 2458,
-            "sha256": "8208f080cd056c42a74f268351b893b949b3ba6350931346d9c51ed6e83532da",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Preserves the imported PlayCanvas default sensitivity of 50 percent and the current project default key map. Migrates browser-local sensitivity and controls to Ajustes de Samuelita."
-            ]
-        },
-        {
-            "file": "settings.ts",
-            "bytes": 8820,
-            "sha256": "adb958f7eaecf5c157ffdca28b2c69a7037053db3aaaf740a3dea1f8ed547673",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Esc",
-                "Free camera",
-                "Player POV",
-                "Baile",
-                "Caderas fiesteras",
-                "Escape menu selects the two browser-local presets and applies their sensitivity and key bindings to the viewer.",
-                "Restart action is available in the QA course only.",
-                "Native dialog cancellation on Escape uses the same close path as the Continue button, removing settings-open so the scene blur and hidden player HUD are restored.",
-                "Pointer recapture uses the standard non-awaited capture callback so the browser request remains within the trusted user gesture."
-            ]
-        },
-        {
-            "file": "reference/local-fortnite-43.11/BurbankBigRegular-Black.ttf",
-            "bytes": 219036,
-            "sha256": "d6b11b862a1e6542e34caa7043c3eda6a0a5c4458bed126b912c74f68dfd7231",
-            "status": "source_derived_local_resource",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankBigRegular-Black.ufont",
-                "container": "pakchunk0-WindowsClient.pak",
-                "sourceEntryBytes": 219060,
-                "sourceEntrySha256": "98451f27041ed7a08faeff06a3cf6eeb8530a5d9d179257cf582b35c752dcdbd",
-                "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/burbanksmall-black.ttf",
-            "bytes": 157676,
-            "sha256": "59cd040fc47097ff9a2bdc21834fc03b64a8e7e08e64bd03adf509b8956dd3c0",
-            "status": "source_derived_local_resource",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/burbanksmall-black.ufont",
-                "container": "pakchunk0-WindowsClient.pak",
-                "sourceEntryBytes": 157700,
-                "sourceEntrySha256": "9dca852cc0264ec4922a8130e2e6fe521d42fd75db7ffd6a847574d14f0476c2",
-                "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/health.png",
-            "bytes": 736,
-            "sha256": "a5dad452b154e40422e440e93c8078fa5228a350dc79dfd56d30fb508d9e8051",
-            "status": "source_derived_local_resource",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "sourceEntryBytes": 4624,
-                "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
-                "conversion": "The G channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/shield.png",
-            "bytes": 799,
-            "sha256": "2e8a17724d7f4e0eaada54486a22553afe9e8be7dbcba7dcf56509f367bcc892",
-            "status": "source_derived_local_resource",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "sourceEntryBytes": 4624,
-                "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
-                "conversion": "The R channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/sprint.png",
-            "bytes": 932,
-            "sha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
-            "status": "source_derived_local_resource",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.uasset",
-                "container": "pakchunk35-WindowsClient.utoc",
-                "sourceEntryBytes": 4632,
-                "sourceEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2",
-                "conversion": "The G channel is copied to alpha as recorded in reference/fortnite-hud-import-43.11.json#iconDerivatives."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/reticle_dot.png",
-            "bytes": 125,
-            "sha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
-                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
-                "dimensions": [8, 8],
-                "exportTarget": "Fortnite Porting AssetsFolder",
-                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
-            },
-            "exportDerivativeCrossCheck": {
-                "fortnitePortingAssetsFolderPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\UI\\Fort_HUD\\HUD_Xhair_Dot.png",
-                "bytes": 2759,
-                "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
-                "matchesProjectDerivativeBytes": true,
-                "pngHeaderDimensions": [58, 54],
-                "scope": "The project PNG is byte-identical to the current FortnitePorting AssetsFolder export and its PNG header reports 58x54. This hashes the converted PNG derivative, not the original Unreal package or the in-game painted size."
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/HUD_Xhair_Dot.png",
-            "bytes": 2759,
-            "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
-                "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
-                "container": "pakchunk0-WindowsClient.utoc",
-                "dimensions": [58, 54],
-                "pixelFormat": "PF_B8G8R8A8",
-                "exportTarget": "Fortnite Porting AssetsFolder",
-                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
-            }
-        },
-        {
-            "file": "reference/local-fortnite-43.11/HUD_Xhair_Autofire.png",
-            "bytes": 829,
-            "sha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
-                "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
-                "container": "pakchunk0-WindowsClient.utoc",
-                "dimensions": [28, 10],
-                "exportTarget": "Fortnite Porting AssetsFolder",
-                "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Reticle_C references this as its default autofire image, but Free Build equipped-item applicability, effective size and visibility were not verified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_128.png",
-            "bytes": 16267,
-            "sha256": "9d2163cc3e6c0809c112e577e626ff812ceca0047ac76d1bdf08f380ad932bd0",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.T_BuildMode_Prefab_Wall_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_Inactive_128.png",
-            "bytes": 15042,
-            "sha256": "9891ec1c09aec43feffe40bb76dfd988ac99bb0be522a7566186e1eb94031fb3",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.T_BuildMode_Prefab_Wall_Inactive_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_128.png",
-            "bytes": 19616,
-            "sha256": "5f948e090210e1a45311381bd5dca6c6cea359b7c345aa86f7bb024d238b0092",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.T_BuildMode_Prefab_Floor_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_Inactive_128.png",
-            "bytes": 19414,
-            "sha256": "fe12a977f9b3d867d9f265698c42b5aa40b2862cf3b061b11cded5409ee5a686",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.T_BuildMode_Prefab_Floor_Inactive_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_128.png",
-            "bytes": 21384,
-            "sha256": "73628f2351ec87dac00cf2204a516871d9273a588e066efecb564a593dc3d813",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.T_BuildMode_Prefab_Stair_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_Inactive_128.png",
-            "bytes": 20293,
-            "sha256": "11b4ba744356457d83dc2ca94cffec71f146212d42c350bc48cfc738e39ecd3f",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.T_BuildMode_Prefab_Stair_Inactive_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_128.png",
-            "bytes": 16950,
-            "sha256": "b7ac869ad1d4c0b72f2926456e81a8cfa67f254241c5ad7e023f2694ae993487",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.T_BuildMode_Prefab_Ceiling_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_Inactive_128.png",
-            "bytes": 17866,
-            "sha256": "044cc7c497a766dd485c66de2227d866b5b34b4799205ee86ed5ce929817e29e",
-            "status": "source_evidence_only_local_export",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.T_BuildMode_Prefab_Ceiling_Inactive_128",
-                "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "dimensions": [128, 128],
-                "pixelFormat": "PF_DXT5",
-                "exportTarget": "FortnitePorting AssetsFolder",
-                "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
-            },
-            "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
-        },
-        {
-            "file": "reference/fortnite-build-item-icons-43.11.json",
-            "bytes": 12688,
-            "sha256": "719f21244e1b3b78b9aadb586587657ac1374749aedb09cb646bd7e348f238f0",
-            "status": "source_evidence_only",
-            "parameters": [
-                "FortBuildingItemDefinition Icon/InactiveIcon mappings for Wall, Floor, Ramp, and Cone in Windows 43.11 CL-60803671.",
-                "Verified PreferredQuickbarSlot indices: Wall 0, Floor 1, Ramp 2, Cone 3.",
-                "Texture dimensions and PF_DXT5 are source properties; hashes cover local FortnitePorting PNG derivatives only."
-            ]
-        }
-,
-      {
-          "file": "reference/creative-quickbar-backplate-export-probe-43.11.json",
-          "bytes": 1185,
-          "sha256": "ce15fb1ecfcf761a29458683ae2f814c8ac83f3b1ab93556635d9d7b9bd23896",
-          "status": "source_evidence_only",
-          "parameters": [
-            "FortnitePorting export_asset for the recorded Creative Quickbar backplate candidate failed with Asset could not be loaded. The complete response is persisted; no export was integrated."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-registry-search-43.11.json",
-          "bytes": 885,
-          "sha256": "dca973e305cf35d2e10841795e353650314cc12c5bdcfafa0cb6dacebcd6fc6d",
-          "status": "source_evidence_only",
-          "parameters": [
-            "fortnite_search_assets returned zero results for the known Creative Quickbar backplate material name; the loaded asset registry does not index this material."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-package-probe-43.11.json",
-          "bytes": 1179,
-          "sha256": "f6cc1c5938cbe547b62069329b1d8dfa54c494f1c095dc9619a4646bf6f4a02a",
-          "status": "source_evidence_only",
-          "parameters": [
-            "list_package_objects reported no VFS file at the recorded Quickbar backplate archive path; an exact-name VFS search is needed to resolve this path mismatch."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-vfs-search-43.11.json",
-          "bytes": 1780,
-          "sha256": "361dcd03fa2daa240a645f8b767af188280552564cf863a813a80ba9b0e8a453",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Exact-name VFS lookup resolved the Creative Quickbar backplate to FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/... in pakchunk30; this supersedes the earlier candidate archive path for subsequent package queries."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-package-objects-43.11.json",
-          "bytes": 1450,
-          "sha256": "16763952105c2206612d0c4ac46c23d9f1922be561aded36c2ee933d78006fdd",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Correct VFS package contains one MaterialInstanceConstant object at the resolved /Game/Athena/... path."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-properties-43.11.json",
-          "bytes": 7884,
-          "sha256": "4138b3bfbd33d5b63168cdb29d674710e776416575e343aedc5beae323f17340",
-          "status": "source_evidence_only",
-          "parameters": [
-            "43.11 Quickbar backplate instance defaults and parent recorded from the corrected /Game/Athena material path; graph and rendered output remain unavailable."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-backplate-export-43.11.json",
-          "bytes": 2875,
-          "sha256": "354651bd1a45d638709c8d6e75481559bfa42649cd790d5dd9833b354ae4a934",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Both corrected-path material export APIs acknowledged success but recursive AssetsFolder scans found no matching local file; source material remains unavailable as an inspectable runtime resource."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-skewbox-parent-properties-43.11.json",
-          "bytes": 22823,
-          "sha256": "aa086ce7c2b5260385647cb2adc9904e6f2fd4183abb67989ce018be343f4b2c",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Correct Windows 43.11 VFS parent package path and raw property/export responses are saved. The parent is MD_UI/translucent; cached parameters and function dependencies are present, but no material-expression list or graph connections are exposed. Both export APIs report success without a matching AssetsFolder artifact."
-          ]
-        }
-        ,
-        {
-          "file": "reference/creative-quickbar-skewbox-parent-audit-43.11.json",
-          "bytes": 1035,
-          "sha256": "839763aa70a472e720fe02c6e29ab6f45013e5965e5d68190f330af46f411701",
-          "status": "source_evidence_only_failed_object_suffix_probe",
-          "parameters": [
-            "Records that the first properties, object, and export queries failed when the parent object path was copied with a .0 suffix from the instance reference. The corrected package path was queried and is preserved separately."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-skewbox-parent-vfs-43.11.json",
-          "bytes": 2843,
-          "sha256": "d4993a18fb842cffb8f1f6455ca96ce79d403f4284d913702b515b80eb57c183",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Saves the direct 43.11 VFS search, package file info, container identity, and one-object package listing for the exact M_UI_SkewBox material package."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-export-target-status-43.11.json",
-          "bytes": 826,
-          "sha256": "f47f4ee9939e0be1bd3cc318887de9014b45343cc8f99080a06b5221de8f88fb",
-          "status": "source_evidence_only_tool_status",
-          "parameters": [
-            "FortnitePorting was ready with Fortnite 43.11 loaded; AssetsFolder was available, while Blender and Unreal export plugins were disconnected. This is a tool-state snapshot, not material evidence."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-skewbox-parent-resolution-43.11.json",
-          "bytes": 2182,
-          "sha256": "fcf836eef2131704d6f05bc0b217e4c2b436673c0b69165fc296f5d169de0ce9",
-          "status": "source_evidence_only_material_graph_unavailable",
-          "parameters": [
-            "Summarizes the corrected parent query, VFS package/container, instance relationship, exact graph/export limitations, empty local artifact scan, and the evidence required before integration."
-          ]
-        }
-,
-      {
-          "file": "reference/creative-quickbar-slot-package-objects-43.11.json",
-          "bytes": 3953,
-          "sha256": "77e6880e389cbab39c82c1ac94945d7d5dc83da95aa77c01078eac73b39cf414",
-          "status": "source_evidence_only",
-          "parameters": [
-            "CreativeQuickbarSlot package inventory contains the original slot WidgetBlueprintGeneratedClass, WidgetTree, and refresh/touch/active-state function names; no function bodies or layout are exposed by object listing."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-slot-properties-43.11.json",
-          "bytes": 17497,
-          "sha256": "aa062d7cfb1157f089e9abbb1327e7d91361f9012329d28a53c6c8ce7c491646",
-          "status": "source_evidence_only",
-          "parameters": [
-            "CreativeQuickbarSlot CDO confirms Creative bar type, visible default, base class, named slot and inherited property names; actual card sizes/style values and child layout are not exposed."
-          ]
-        },
-        {
-          "file": "reference/athena-quickbar-slot-properties-43.11.json",
-          "bytes": 16082,
-          "sha256": "5450d1c213fbbfe3e7451192cee7d27f17c70bf7491738fcf1c2c5e6c9ff755b",
-          "status": "source_evidence_only",
-          "parameters": [
-            "AthenaQuickBarSlot links the Creative slot to AthenaQuickbarSlotBase, inherits a style-class extension, and confirms HUD selection input; style values/layout remain upstream."
-          ]
-        },
-        {
-          "file": "reference/athena-quickbar-slot-base-properties-43.11.json",
-          "bytes": 205957,
-          "sha256": "a5b258a868265578d7ff9eec936895f38c583fc1cad84ecfb1b5d4df6ee9052c",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Full 43.11 AthenaQuickbarSlotBase properties saved at 50k and 200k limits; larger response permits exact local extraction of brushes, native cell values and animation tracks inherited by Creative slots."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-slot-layout-43.11.json",
-          "bytes": 5932,
-          "sha256": "78027fbe56fac6bbcb86b5940e153bc7992b0ec1fa6d15ea05faeb8d78077365",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Locally extracted exact 43.11 inherited Creative quickbar selection offset/timing, brushes/material paths, keybind padding, auxiliary size boxes and animation tracks; full response is retained separately."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-slot-indicator-empty-export-43.11.json",
-          "bytes": 1394,
-          "sha256": "a0349d15e84f8debcb40860bf33db95122e6a41eaedefad4667e8271b1556b5c",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Original empty selection indicator export acknowledged by MCP, but recursive AssetsFolder inspection found no matching output file."
-          ]
-        },
-        {
-          "file": "reference/creative-quickbar-slot-indicator-base-export-43.11.json",
-          "bytes": 1388,
-          "sha256": "f46816297a4277dfc5b26587c85ff88b24cb9cb83513c92dae104601ffd8652d",
-          "status": "source_evidence_only",
-          "parameters": [
-            "Original selected indicator export acknowledged by MCP, but recursive AssetsFolder inspection found no matching output file."
-          ]
-        }
-    ,
-        {
-            "file": "reference/sprint-icon-material-audit-43.11.json",
-            "bytes": 3534,
-            "sha256": "7d339d5ceed2024c767d432b987ffc3c9d55a7105d4152414969e0f8e11b692b",
-            "status": "source_evidence_only",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
-            },
-            "parameters": [
-                "The 43.11 sprint widget uses M_UI_SprintIcon with T_UI_SprintIcon, a 64x64 source brush, render scale 1.5, translation (0,6), and collapsed default visibility.",
-                "FortnitePorting confirms the material is MD_UI with TranslucentGreyTransmittance blend, but exposes no expression graph; AssetsFolder reports Material export success without a renderable artifact.",
-                "The existing white G-channel derivative is pixel-verified locally, but its output is not claimed equivalent to the missing source material graph."
-            ]
-        },
-        {
-            "file": "reference/m-ui-sprint-icon-properties-43.11.json",
-            "bytes": 18989,
-            "sha256": "f2d16a5409b7b37d968aaa897009420a8a2f77ec9d45721b104b1c5c6fb64a0c",
-            "status": "complete_source_property_response",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_get_asset_properties"
-            },
-            "parameters": [
-                "Preserves the full property JSON response for M_UI_SprintIcon, including material domain, blend mode, StateId, default texture references, and base-game inclusion.",
-                "The response exposes no material expression graph or channel-to-output mapping."
-            ]
-        },
-        {
-            "file": "reference/sprint-icon-material-function-probes-43.11.json",
-            "bytes": 2362,
-            "sha256": "a8f5c758494d67a9d867d0cfe3717bf30d851d70e65bebc26990befc7884b54f",
-            "status": "source_evidence_only_function_graph_unavailable",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_get_asset_properties"
-            },
-            "parameters": [
-                "Three MaterialFunction dependencies referenced by M_UI_SprintIcon were queried. The MCP property views return only object identity and StateId, with no function graph or outputs; the exact icon material remains unavailable for faithful runtime correction."
-            ]
-        },
-        {
-            "file": "reference/sprint-meter-animations-43.11.json",
-            "bytes": 56957,
-            "sha256": "0ad4e5b7454035cc58eef593ccd547ca58e3e047550c89f607f0c4597c9b4f74",
-            "status": "source_evidence_only",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_get_asset_properties; complete relevant MovieScene descriptors and transform sections retained; overall package response was truncated."
-            },
-            "parameters": [
-                "Raw 43.11 sprint-meter WidgetAnimation descriptors and complete returned transform keyframe sections for AnimIntro and Anim_Intro_CenterScreenVersion, including the 60,000 tick/s timebase.",
-                "The response omitted 124,553 characters; unavailable animation sections and Blueprint show/hide event bindings remain unknown. No runtime trigger was inferred."
-            ]
-        },
-        {
-            "file": "reference/hud-responsive-scale-comparison-43.11.json",
-            "bytes": 3154,
-            "sha256": "0b2231c82529fe893f65164426529cf69ffa347e1d0e999d5787bc3be6a368f0",
-            "status": "source_evidence_and_local_formula_comparison",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "DefaultEngine.ini under the archived 43.11 reference tree; CSS formula read from the local HUD stylesheet"
-            },
-            "parameters": [
-                "Records exact serialized UIScaleCurve key values, extrapolation modes, CSS clamp formula and arithmetic deltas at each source key height.",
-                "The native DPI rule and intermediate interpolation are unavailable; no CSS runtime change is authorized by this comparison."
-            ]
-        },
-        {
-            "file": "reference/creative-emporium-child-widgets-43.11.json",
-            "bytes": 63088,
-            "sha256": "3fe1a4c4d1dd455094321d9db63287b42ae185ad25cc7aa027e8e26a62982538",
-            "status": "source_evidence_only_complete_child_package_properties",
-            "versionEvidence": {
-                "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "source": "FortnitePorting MCP fortnite_get_asset_properties"
-            },
-            "parameters": [
-                "Persisted complete, parseable 43.11 property snapshots for the Creative Emporium item entry and search bar child packages, plus selected list-view layout/navigation objects. This documents known child properties; it does not fill the truncated parent widget layout, expose Blueprint bodies/material graphs, identify the build material selector, or authorize runtime assembly."
-            ]
-        }
+  "schemaVersion": 1,
+  "folder": "src/app/HUD",
+  "entries": [
+    {
+      "file": "reference/creative-content-browser-discovery-43.11.json",
+      "bytes": 74914,
+      "sha256": "139385d7583642a7ba35b9982571a9ecaee60bbacb687ff1fd1518b79296b52b",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Persisted FortnitePorting 43.11 content-browser discovery: original WBP package names, object lists, CreativeEmporium directory inventory, filter/category tables, and unavailable graph/function details. Kept as source evidence; UI behavior is not guessed from widget names."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-game-feature-43.11.json",
+      "bytes": 5368,
+      "sha256": "98c4987a1b5134e0ba04f41c17ef3b5ac1d4d7123ad82c3d7c9f32800aa7de9a",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Direct Windows 43.11 GameFeatureData package queries confirm the Creative Emporium tabs widget is registered in both InventoryScreenTab and FullScreenMapTab slots for CreativeRoot/Athena.Creative. Package paths and complete relevant extension/action properties are persisted.",
+        "This does not expose tab-open input, top-level panel placement, build-mode material-picker behavior, or material graph rendering."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-browser-tabs-objects-43.11.json",
+      "bytes": 170558,
+      "sha256": "cd508a918aaa30e9ed390d731183b4cc742fdcc3ea852239528beab7ddb10d97",
+      "status": "source_evidence_only_partial_package_list",
+      "parameters": [
+        "FortnitePorting returned the first 500 of 657 package objects for WBP_Creative_Emporium_Browser_Tabs. The response is preserved; the endpoint does not expose an offset parameter for the remaining objects."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-browser-tabs-properties-truncated-43.11.json",
+      "bytes": 226379,
+      "sha256": "b58e353e393b38d30e2926acb574fd6ee3a10f09c4269c0eba7459af4347e78a",
+      "status": "source_evidence_only_truncated_response",
+      "parameters": [
+        "Preserves the raw WBP_Creative_Emporium_Browser_Tabs property response excerpt and 200,000-character truncation condition. It is not complete JSON and cannot establish the remaining widget tree or function bodies."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-source-43.11.json",
+      "bytes": 8498,
+      "sha256": "388b0a7aab45d0902b7b1bd04c6fd2e6f00fe61d3562878b2f96c26e85962f35",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting MCP inspection of the original Fortnite 43.11 CreativeQuickbarHUD and CreativeQuickbarPrimary widget exports, including nine quickbar slots, slot classes and indices, container hierarchy, Hold to replace prompt, and original backplate material references.",
+        "The query found no ScrollBox in the primary quickbar widget export list and did not identify a material-type selector. This is not evidence that those behaviors are absent from other widgets or native game code. The local quickbar now uses the verified nine-slot count, four preferred build-item indices, and source slot spacing; native material rendering, selected-slot graph, and full visibility transitions are still not reproduced.",
+        "The latest direct property snapshot records primary and HUD function names, exact serialized slot parent/alignment/padding records, HUD element tags, and the SetQuickbarSizes/SetupBarVisibility names. Function bodies, effective slot dimensions and visibility transitions remain unavailable."
+      ]
+    },
+    {
+      "file": "reference/creative-build-material-selector-discovery-43.11.json",
+      "bytes": 25806,
+      "sha256": "a51a2167aa7d79698bfe2b985b6bf68697fca3cad2ca33e88686098bb3674218",
+      "status": "source_evidence_only_selector_path_unresolved",
+      "parameters": [
+        "Targeted 43.11 asset-registry and VFS searches for MaterialPicker and BuildingMaterial returned zero results; direct Creative HUD folder inventories are persisted.",
+        "AthenaQuickBarEditorWidget confirms an inventory Grid_EquipSlots and quickbar navigation/content handlers but does not expose function bodies or establish ownership of the build-mode material selector. No approximate selector is integrated."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-card-export-probe-43.11.json",
+      "bytes": 674,
+      "sha256": "0aa305bf265e09edff93b4b136a159bcfa3ce826c9865d6d530f28333239a9ee",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting export_asset for the 43.11 M_UI_QuickBarItemCard_WithVariant object returned Asset could not be loaded. The complete response is persisted; no material derivative was integrated."
+      ]
+    },
+    {
+      "file": "reference/battle-royale-quickbar-item-card-properties-43.11.json",
+      "bytes": 81574,
+      "sha256": "678edcc5c5690785d7b6c3dea9d0513ef9605276804462be107aff08c1ba8802",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Saved the full FortnitePorting 43.11 material property response for the locally source-hash-matched Battle Royale M_QuickBarItemCard, including UI domain, parameters, defaults, referenced textures, material-function dependencies and package identity.",
+        "FortnitePorting returned an export success acknowledgement, but recursive AssetsFolder inspection found no matching material derivative; the shader graph and rendered output cannot be reproduced from these properties alone."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-source-43.11.json",
+      "bytes": 9562,
+      "sha256": "be594508925218c6d86fa1866168c7535cd995939a31a376da5f18817c9d40d2",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting 43.11 source properties for the Creative Emporium browser, filter panel, item tile view, entry widget, and original material package candidates. Includes serialized grid/list/filter values and the export endpoint check.",
+        "MCP VFS results identify pakchunk13 paths but do not expose source package bytes or hashes; material export acknowledged success but produced no matching file in its routed Assets folder. Full browser placement, native category data, material graphs, and input behavior remain unknown; no runtime reproduction is claimed.",
+        "The adjacent creative-emporium-game-feature-43.11.json records that GameFeatureData registers the Tabs widget in InventoryScreenTab and FullScreenMapTab; it does not identify a build-mode material picker."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-material-export-probes-43.11.json",
+      "bytes": 37671,
+      "sha256": "a9b8e5dca9ff1bdaf0bdcc555b2909896bf68755a11bef688d293950308f91dc",
+      "status": "complete_source_property_and_export_responses",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
+      },
+      "parameters": [
+        "Preserves complete returned property and export responses for the Emporium background, panel backing, navigation backplate, bottom bar, and selected tile material candidates.",
+        "Each AssetsFolder export acknowledged success, but a recursive search found no matching local files; none is a renderable project artifact."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-material-export-audit-43.11.json",
+      "bytes": 3081,
+      "sha256": "3465ef51d32e04988cc48ebe99ae3aff1e0061718e2c580cfe1cde32bdfb1610",
+      "status": "source_evidence_only_material_graph_unavailable",
+      "parameters": [
+        "Summarizes the five source material candidates, exact widget list/filter measurements, absence of expression graphs and export artifacts, and the remaining browser composition and activation blockers."
+      ]
+    },
+    {
+      "file": "player-hud-fortnite.ts",
+      "bytes": 3527,
+      "sha256": "db35f9b04c42dec19d3a234d64bc97ae1fb67ce3bb667c8af5975e1d3477f93a",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Loads exported health, shield, pickaxe, and original building-item active/inactive icon textures plus Burbank fonts only in local Vite development mode. Build texture-to-item assignments are recorded in reference/fortnite-build-item-icons-43.11.json.",
+        "These original item-definition icons are bound to the local nine-slot Creative quickbar; they do not prove equivalence of its card material, slot layout, or transitions. The verified pickaxe reticle export remains withheld because its native layout and DPI scale remain unknown."
+      ]
+    },
+    {
+      "file": "player-hud-fortnite.css",
+      "bytes": 6216,
+      "sha256": "239ec177b80a0aaeac59a84231fd4b354ccaff0daeaddcdaaa88d2d0894d0969",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Maps the UMG vital row order to three columns: the 24-unit icon at source IconScale 0.85, the 344-unit meter after its 2-unit left padding, then the value. The value gap is 8 source units derived from the supplied crop (10 px over a 416 px bar normalized to 344 units). The source value-slot right padding of -200 is recorded but not translated into CSS.",
+        "The CSS height scale is a local height/1080 mapping consistent with serialized DPI key values, not verified BacchusDPICustomScalingRule output. Shield fill height and bar edge cuts derive from the user crop; effective source Image_Bar bounds remain unknown.",
+        "No reticle rendering rule; Fortnite widget layout and DPI scaling are not exposed by the available source export.",
+        "The 43.11 WBP_BRGameUI_SprintMeter uses Image_SprintIcon with 64x64 brush size, RenderTransform translation (0, 6), and scale (1.5, 1.5); CSS now applies those source transform values to the local texture derivative. The engine DPI conversion remains unverified.",
+        "Creative quickbar now renders nine 92-unit source slots with 4-unit spacing and binds Wall, Floor, Stair_W, and Roof_S to PreferredQuickbarSlot indices 0–3. CSS scale and card/backplate remain local approximations because the native material graph was not exported."
+      ]
+    },
+    {
+      "file": "reference/reticle-ammo-widget-audit-43.10.json",
+      "bytes": 2568,
+      "sha256": "e71dfa7aff177e4b08e7a907deee222140fc983772dcbdec40b1cfe5e8fe0afd",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting property-view excerpt for the 43.10 AthenaEquippedItemReticleWidget; it identifies an AmmoIndicator widget but does not establish central reticle behavior or target 43.11 placement."
+      ]
+    },
+    {
+      "file": "reference/reticle-source-audit-43.11.json",
+      "bytes": 18676,
+      "sha256": "5ae65c6bf7b589644c3365d119a5994c68cdff125331cf2ab771a9c90929c4fd",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Direct FortnitePorting 43.11 property views verify the GolfClub item-to-generic-pickaxe class chain and its HUD_Xhair_Dot ReticleImage assignment, plus the 58x54 texture, central Reticle_C widget parent, default cooldown/autofire properties, and HUD visibility tags. Native paint size, UI scale, widget binding, and active Free Build state remain unavailable.",
+        "A direct lookup of /Script/FortniteUI.FortReticle failed through both asset and property queries; asset-registry search returned zero results. This confirms the native parent implementation is unavailable through the current FortnitePorting MCP surface.",
+        "The 43.11 AthenaHUD_Bacchus package lists 75 objects, registers the Reticle UI extension slot, and serializes the full-fill Overlay_65 → CameraMode_Reticle → FortHUDElementWrapper_Reticle → Overlay_Reticle → OverlayReticleContent chain. The dedicated ExtensionSlot_Reticle widget maps the Reticle slot to an empty Overlay and declares an AddChild helper plus UserWidget lifecycle events. Its graph body is unavailable; the Free Build child and native texture paint placement remain unknown. HUDPlaylistExtensionSlots configures only TopRightCorner.",
+        "The file candidate MF_Athena_Reticle_CenterDot exists in pakchunk35, but its package contains one MaterialFunction object and FortnitePorting exposes StateId only; no graph or verified dependency to Reticle_C/the pickaxe ReticleImage is available."
+      ]
+    },
+    {
+      "file": "reference/local-uasset-verification-43.11.json",
+      "bytes": 15736,
+      "sha256": "3e81b265544d9d47aa27a6cb72c207cf975a679ad34bb5b80a9fa4a62378c527",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Exact local SHA-256 and byte-length checks for the 19 HUD Unreal packages listed in fortnite-hud-import-43.11.json#packages. Confirms package-byte matches only, not graph decoding or runtime behavior."
+      ]
+    },
+    {
+      "file": "reference/fortnite-hud-import-43.11.json",
+      "bytes": 55236,
+      "sha256": "01b2d593362ce41936c9541f0425b97726670274359f948155dc1fb7a0eb0447",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Original 43.11 widget and material entries, brush settings, fonts, texture export hashes and browser conversion.",
+        "The 43.11 vitals typography/material chain and six-slot quickbar layout, selected-cell brushes, timing and material instance parameters are recorded in the source import. Native font/selection material graphs remain unavailable; corresponding CSS effects are visual approximations without claimed Slate-to-browser equivalence.",
+        "Quickbar UMG inspection: Image_TileImage uses M_UI_QuickBarItemCard_WithVariant in Overlay_TileContents.OverlaySlot_7; direct PNG substitution remains blocked because the native material binding and effective image scale are unavailable.",
+        "Direct FortnitePorting verification of M_UI_HealthBar_Master confirms its UI domain and TranslucentGreyTransmittance blend mode, but no expression graph or matching AssetsFolder material artifact was exposed.",
+        "The 43.11 vital meter's serialized horizontal slots order Image_ValueIcon, Bar+FX, then SizeBox_Value; the icon brush is 24x24 with a 0.85 master material scale, and the meter slot carries 2 units of left padding.",
+        "Direct 43.11 sprint-widget properties record a 208x8 stamina bar, original stamina/glow materials, a 64x64 sprint texture with UMG translation (0,6) and scale 1.5, and collapsed default visibility. The original M_UI_StaminaBar.uasset is local and its 22,563 bytes and SHA-256 match the recorded 43.11 source entry; FortnitePorting exposes no expression graph or local renderable material export, so the current CSS fill is not verified as original-equivalent.",
+        "A direct 43.11 MCP query of MI_UI_StaminaBar_Glow exposes its serialized Progress and glow parameter overrides, IsGlow=true, unlit translucent blend override, parent material, and pakchunk35 path. These are instance defaults, not live dynamic-material values. The package is discoverable in FortnitePorting but is not present locally; AssetsFolder export reported success without a matching artifact.",
+        "Direct queries of MF_SDF_Circle, MF_UI_AntiAliasing, and MF_UI_BooleanOperations expose descriptions and StateIds only. Export of MF_SDF_Circle reported success with exportType None, and no matching local graph artifact exists; these results do not supply the stamina material's shader graph.",
+        "Verified the local white sprint-icon derivative pixel-by-pixel: alpha equals the original 64x64 source texture's G channel, with RGB fixed at white. This verifies the derivative transform, not the original material graph.",
+        "The latest direct M_UI_StaminaBar property snapshot records CachedExpressionData parameter-name sets, scalar/vector default arrays, SlatePost render-target references and MPC_BRGameUI. These serialized values do not expose the material graph or runtime widget binding; SprintMeter function and animation names are documented without inferring their behavior."
+      ]
+    },
+    {
+      "file": "reference/user-hud-crop-715x191.json",
+      "bytes": 1809,
+      "sha256": "cfcad500b8a3dca2fe5c748dfce89cd2149be91b6782451dc83750fb9dbabbfe",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Thresholded pixel bounds and sample sRGB colors measured from the user-supplied cropped HUD image. The number gap is a visually estimated crop-specific value normalized to the 344-unit source bar; the original game viewport, build, and DPI scale are not present in the crop."
+      ]
+    },
+    {
+      "file": "player-hud.ts",
+      "bytes": 12670,
+      "sha256": "ab2f4bc56fee3f710aba43b56d59d7a6d2cd80fe233b5930ab99a94a10feda0b",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown.",
+        "Displays the verified Creative quickbar slot number beside each configurable local build hotkey; selecting a displayed slot changes the active build item in the local equipment state."
+      ]
+    },
+    {
+      "file": "player-hud.css",
+      "bytes": 5219,
+      "sha256": "edcd1b736c0a2e0603622a0ff5a42ae060b5b0c089053613dae3b68220ff99c8",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Responsive HUD with separate meters and an icon-first quickbar in the viewer palette."
+      ]
+    },
+    {
+      "file": "reference/fortnite-hud-43.11.json",
+      "bytes": 48018,
+      "sha256": "6a3c1c2dfed5d7d6131ef7a080da00bdc4e60851c69e6a9e8edfbbc814b8c707",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Cooked widget, inventory and tactical sprint data with hashes. Epic Creative starting vitals documented independently."
+      ]
+    },
+    {
+      "file": "binding-settings.ts",
+      "bytes": 6246,
+      "sha256": "676485b8560f0bb907dc9fc8657a172234dc2df147ec4e183b437a187b2f8730",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Escape menu binding groups, input capture, conflict handling and reset for the editable profile."
+      ]
+    },
+    {
+      "file": "fps.ts",
+      "bytes": 939,
+      "sha256": "7d81a1a16699032f05ee32ad88f33da6e184fdca17ccefd9110268254e3064ad",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "refresh interval",
+        "frame count"
+      ]
+    },
+    {
+      "file": "settings-presets.ts",
+      "bytes": 2458,
+      "sha256": "8208f080cd056c42a74f268351b893b949b3ba6350931346d9c51ed6e83532da",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Preserves the imported PlayCanvas default sensitivity of 50 percent and the current project default key map. Migrates browser-local sensitivity and controls to Ajustes de Samuelita."
+      ]
+    },
+    {
+      "file": "settings.ts",
+      "bytes": 8820,
+      "sha256": "adb958f7eaecf5c157ffdca28b2c69a7037053db3aaaf740a3dea1f8ed547673",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Esc",
+        "Free camera",
+        "Player POV",
+        "Baile",
+        "Caderas fiesteras",
+        "Escape menu selects the two browser-local presets and applies their sensitivity and key bindings to the viewer.",
+        "Restart action is available in the QA course only.",
+        "Native dialog cancellation on Escape uses the same close path as the Continue button, removing settings-open so the scene blur and hidden player HUD are restored.",
+        "Pointer recapture uses the standard non-awaited capture callback so the browser request remains within the trusted user gesture."
+      ]
+    },
+    {
+      "file": "reference/local-fortnite-43.11/BurbankBigRegular-Black.ttf",
+      "bytes": 219036,
+      "sha256": "d6b11b862a1e6542e34caa7043c3eda6a0a5c4458bed126b912c74f68dfd7231",
+      "status": "source_derived_local_resource",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/BurbankBigRegular-Black.ufont",
+        "container": "pakchunk0-WindowsClient.pak",
+        "sourceEntryBytes": 219060,
+        "sourceEntrySha256": "98451f27041ed7a08faeff06a3cf6eeb8530a5d9d179257cf582b35c752dcdbd",
+        "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/burbanksmall-black.ttf",
+      "bytes": 157676,
+      "sha256": "59cd040fc47097ff9a2bdc21834fc03b64a8e7e08e64bd03adf509b8956dd3c0",
+      "status": "source_derived_local_resource",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Plugins/FortUILibrary/Content/Fonts/burbanksmall-black.ufont",
+        "container": "pakchunk0-WindowsClient.pak",
+        "sourceEntryBytes": 157700,
+        "sourceEntrySha256": "9dca852cc0264ec4922a8130e2e6fe521d42fd75db7ffd6a847574d14f0476c2",
+        "conversion": "Font payload extracted at byte offset 4; exact local payload bytes and digest are also recorded in reference/fortnite-hud-import-43.11.json#fonts."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/health.png",
+      "bytes": 736,
+      "sha256": "a5dad452b154e40422e440e93c8078fa5228a350dc79dfd56d30fb508d9e8051",
+      "status": "source_derived_local_resource",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "sourceEntryBytes": 4624,
+        "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
+        "conversion": "The G channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/shield.png",
+      "bytes": 799,
+      "sha256": "2e8a17724d7f4e0eaada54486a22553afe9e8be7dbcba7dcf56509f367bcc892",
+      "status": "source_derived_local_resource",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Athena/HUD/Materials/T_UI_HitPoint_Type_Icon.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "sourceEntryBytes": 4624,
+        "sourceEntrySha256": "a1f4baadb421ae24207eb97803b81e6e09b0f26ebdca7e775a54a259a4892474",
+        "conversion": "The R channel is extracted to alpha with the recorded transform in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/sprint.png",
+      "bytes": 932,
+      "sha256": "78441827b7e582eaf5822d0da5212a39b0cd9d46ddc5d3cad691613eff206be4",
+      "status": "source_derived_local_resource",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/T_UI_SprintIcon.uasset",
+        "container": "pakchunk35-WindowsClient.utoc",
+        "sourceEntryBytes": 4632,
+        "sourceEntrySha256": "ff0cfa97181972f9069b1623010b06002ff9fd30a7ecf0e9f23729f8173d31a2",
+        "conversion": "The G channel is copied to alpha as recorded in reference/fortnite-hud-import-43.11.json#iconDerivatives."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/reticle_dot.png",
+      "bytes": 125,
+      "sha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+        "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
+        "dimensions": [
+          8,
+          8
+        ],
+        "exportTarget": "Fortnite Porting AssetsFolder",
+        "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+      },
+      "exportDerivativeCrossCheck": {
+        "fortnitePortingAssetsFolderPath": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets\\Game\\UI\\Fort_HUD\\HUD_Xhair_Dot.png",
+        "bytes": 2759,
+        "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+        "matchesProjectDerivativeBytes": true,
+        "pngHeaderDimensions": [
+          58,
+          54
+        ],
+        "scope": "The project PNG is byte-identical to the current FortnitePorting AssetsFolder export and its PNG header reports 58x54. This hashes the converted PNG derivative, not the original Unreal package or the in-game painted size."
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/HUD_Xhair_Dot.png",
+      "bytes": 2759,
+      "sha256": "93a7e4ecd049558b8b410c7cbfd41081cc81393f4d520a59c08c161930d7ef62",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+        "archivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "dimensions": [
+          58,
+          54
+        ],
+        "pixelFormat": "PF_B8G8R8A8",
+        "exportTarget": "Fortnite Porting AssetsFolder",
+        "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+      }
+    },
+    {
+      "file": "reference/local-fortnite-43.11/HUD_Xhair_Autofire.png",
+      "bytes": 829,
+      "sha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+        "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "dimensions": [
+          28,
+          10
+        ],
+        "exportTarget": "Fortnite Porting AssetsFolder",
+        "originalEntryHash": "unavailable from MCP export; only the converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Reticle_C references this as its default autofire image, but Free Build equipped-item applicability, effective size and visibility were not verified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_128.png",
+      "bytes": 16267,
+      "sha256": "9d2163cc3e6c0809c112e577e626ff812ceca0047ac76d1bdf08f380ad932bd0",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.T_BuildMode_Prefab_Wall_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Wall_Inactive_128.png",
+      "bytes": 15042,
+      "sha256": "9891ec1c09aec43feffe40bb76dfd988ac99bb0be522a7566186e1eb94031fb3",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.T_BuildMode_Prefab_Wall_Inactive_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Wall_Inactive_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_128.png",
+      "bytes": 19616,
+      "sha256": "5f948e090210e1a45311381bd5dca6c6cea359b7c345aa86f7bb024d238b0092",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.T_BuildMode_Prefab_Floor_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Floor_Inactive_128.png",
+      "bytes": 19414,
+      "sha256": "fe12a977f9b3d867d9f265698c42b5aa40b2862cf3b061b11cded5409ee5a686",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.T_BuildMode_Prefab_Floor_Inactive_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Floor_Inactive_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_128.png",
+      "bytes": 21384,
+      "sha256": "73628f2351ec87dac00cf2204a516871d9273a588e066efecb564a593dc3d813",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.T_BuildMode_Prefab_Stair_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Stair_Inactive_128.png",
+      "bytes": 20293,
+      "sha256": "11b4ba744356457d83dc2ca94cffec71f146212d42c350bc48cfc738e39ecd3f",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.T_BuildMode_Prefab_Stair_Inactive_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Stair_Inactive_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_128.png",
+      "bytes": 16950,
+      "sha256": "b7ac869ad1d4c0b72f2926456e81a8cfa67f254241c5ad7e023f2694ae993487",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.T_BuildMode_Prefab_Ceiling_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/local-fortnite-43.11/T_BuildMode_Prefab_Ceiling_Inactive_128.png",
+      "bytes": 17866,
+      "sha256": "044cc7c497a766dd485c66de2227d866b5b34b4799205ee86ed5ce929817e29e",
+      "status": "source_evidence_only_local_export",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "objectPath": "/Game/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.T_BuildMode_Prefab_Ceiling_Inactive_128",
+        "archivePath": "FortniteGame/Content/UI/Foundation/Textures/Icons/HUD/T_BuildMode_Prefab_Ceiling_Inactive_128.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "dimensions": [
+          128,
+          128
+        ],
+        "pixelFormat": "PF_DXT5",
+        "exportTarget": "FortnitePorting AssetsFolder",
+        "originalEntryHash": "unavailable from FortnitePorting file info; only converted PNG bytes are hashed"
+      },
+      "runtime": "Not integrated. Original icon assignment is verified on FortBuildingItemDefinition; widget dimensions, layout, DPI scaling, and all runtime state transitions remain unverified."
+    },
+    {
+      "file": "reference/fortnite-build-item-icons-43.11.json",
+      "bytes": 12688,
+      "sha256": "719f21244e1b3b78b9aadb586587657ac1374749aedb09cb646bd7e348f238f0",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortBuildingItemDefinition Icon/InactiveIcon mappings for Wall, Floor, Ramp, and Cone in Windows 43.11 CL-60803671.",
+        "Verified PreferredQuickbarSlot indices: Wall 0, Floor 1, Ramp 2, Cone 3.",
+        "Texture dimensions and PF_DXT5 are source properties; hashes cover local FortnitePorting PNG derivatives only."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-export-probe-43.11.json",
+      "bytes": 1185,
+      "sha256": "ce15fb1ecfcf761a29458683ae2f814c8ac83f3b1ab93556635d9d7b9bd23896",
+      "status": "source_evidence_only",
+      "parameters": [
+        "FortnitePorting export_asset for the recorded Creative Quickbar backplate candidate failed with Asset could not be loaded. The complete response is persisted; no export was integrated."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-registry-search-43.11.json",
+      "bytes": 885,
+      "sha256": "dca973e305cf35d2e10841795e353650314cc12c5bdcfafa0cb6dacebcd6fc6d",
+      "status": "source_evidence_only",
+      "parameters": [
+        "fortnite_search_assets returned zero results for the known Creative Quickbar backplate material name; the loaded asset registry does not index this material."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-package-probe-43.11.json",
+      "bytes": 1179,
+      "sha256": "f6cc1c5938cbe547b62069329b1d8dfa54c494f1c095dc9619a4646bf6f4a02a",
+      "status": "source_evidence_only",
+      "parameters": [
+        "list_package_objects reported no VFS file at the recorded Quickbar backplate archive path; an exact-name VFS search is needed to resolve this path mismatch."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-vfs-search-43.11.json",
+      "bytes": 1780,
+      "sha256": "361dcd03fa2daa240a645f8b767af188280552564cf863a813a80ba9b0e8a453",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Exact-name VFS lookup resolved the Creative Quickbar backplate to FortniteGame/Content/Athena/HUD/LTM/Playground/Materials/... in pakchunk30; this supersedes the earlier candidate archive path for subsequent package queries."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-package-objects-43.11.json",
+      "bytes": 1450,
+      "sha256": "16763952105c2206612d0c4ac46c23d9f1922be561aded36c2ee933d78006fdd",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Correct VFS package contains one MaterialInstanceConstant object at the resolved /Game/Athena/... path."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-properties-43.11.json",
+      "bytes": 7884,
+      "sha256": "4138b3bfbd33d5b63168cdb29d674710e776416575e343aedc5beae323f17340",
+      "status": "source_evidence_only",
+      "parameters": [
+        "43.11 Quickbar backplate instance defaults and parent recorded from the corrected /Game/Athena material path; graph and rendered output remain unavailable."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-backplate-export-43.11.json",
+      "bytes": 2875,
+      "sha256": "354651bd1a45d638709c8d6e75481559bfa42649cd790d5dd9833b354ae4a934",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Both corrected-path material export APIs acknowledged success but recursive AssetsFolder scans found no matching local file; source material remains unavailable as an inspectable runtime resource."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-skewbox-parent-properties-43.11.json",
+      "bytes": 22823,
+      "sha256": "aa086ce7c2b5260385647cb2adc9904e6f2fd4183abb67989ce018be343f4b2c",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Correct Windows 43.11 VFS parent package path and raw property/export responses are saved. The parent is MD_UI/translucent; cached parameters and function dependencies are present, but no material-expression list or graph connections are exposed. Both export APIs report success without a matching AssetsFolder artifact."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-skewbox-parent-audit-43.11.json",
+      "bytes": 1035,
+      "sha256": "839763aa70a472e720fe02c6e29ab6f45013e5965e5d68190f330af46f411701",
+      "status": "source_evidence_only_failed_object_suffix_probe",
+      "parameters": [
+        "Records that the first properties, object, and export queries failed when the parent object path was copied with a .0 suffix from the instance reference. The corrected package path was queried and is preserved separately."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-skewbox-parent-vfs-43.11.json",
+      "bytes": 2843,
+      "sha256": "d4993a18fb842cffb8f1f6455ca96ce79d403f4284d913702b515b80eb57c183",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Saves the direct 43.11 VFS search, package file info, container identity, and one-object package listing for the exact M_UI_SkewBox material package."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-export-target-status-43.11.json",
+      "bytes": 826,
+      "sha256": "f47f4ee9939e0be1bd3cc318887de9014b45343cc8f99080a06b5221de8f88fb",
+      "status": "source_evidence_only_tool_status",
+      "parameters": [
+        "FortnitePorting was ready with Fortnite 43.11 loaded; AssetsFolder was available, while Blender and Unreal export plugins were disconnected. This is a tool-state snapshot, not material evidence."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-skewbox-parent-resolution-43.11.json",
+      "bytes": 2182,
+      "sha256": "fcf836eef2131704d6f05bc0b217e4c2b436673c0b69165fc296f5d169de0ce9",
+      "status": "source_evidence_only_material_graph_unavailable",
+      "parameters": [
+        "Summarizes the corrected parent query, VFS package/container, instance relationship, exact graph/export limitations, empty local artifact scan, and the evidence required before integration."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-slot-package-objects-43.11.json",
+      "bytes": 3953,
+      "sha256": "77e6880e389cbab39c82c1ac94945d7d5dc83da95aa77c01078eac73b39cf414",
+      "status": "source_evidence_only",
+      "parameters": [
+        "CreativeQuickbarSlot package inventory contains the original slot WidgetBlueprintGeneratedClass, WidgetTree, and refresh/touch/active-state function names; no function bodies or layout are exposed by object listing."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-slot-properties-43.11.json",
+      "bytes": 17497,
+      "sha256": "aa062d7cfb1157f089e9abbb1327e7d91361f9012329d28a53c6c8ce7c491646",
+      "status": "source_evidence_only",
+      "parameters": [
+        "CreativeQuickbarSlot CDO confirms Creative bar type, visible default, base class, named slot and inherited property names; actual card sizes/style values and child layout are not exposed."
+      ]
+    },
+    {
+      "file": "reference/athena-quickbar-slot-properties-43.11.json",
+      "bytes": 16082,
+      "sha256": "5450d1c213fbbfe3e7451192cee7d27f17c70bf7491738fcf1c2c5e6c9ff755b",
+      "status": "source_evidence_only",
+      "parameters": [
+        "AthenaQuickBarSlot links the Creative slot to AthenaQuickbarSlotBase, inherits a style-class extension, and confirms HUD selection input; style values/layout remain upstream."
+      ]
+    },
+    {
+      "file": "reference/athena-quickbar-slot-base-properties-43.11.json",
+      "bytes": 205957,
+      "sha256": "a5b258a868265578d7ff9eec936895f38c583fc1cad84ecfb1b5d4df6ee9052c",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Full 43.11 AthenaQuickbarSlotBase properties saved at 50k and 200k limits; larger response permits exact local extraction of brushes, native cell values and animation tracks inherited by Creative slots."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-slot-layout-43.11.json",
+      "bytes": 5932,
+      "sha256": "78027fbe56fac6bbcb86b5940e153bc7992b0ec1fa6d15ea05faeb8d78077365",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Locally extracted exact 43.11 inherited Creative quickbar selection offset/timing, brushes/material paths, keybind padding, auxiliary size boxes and animation tracks; full response is retained separately."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-slot-indicator-empty-export-43.11.json",
+      "bytes": 1394,
+      "sha256": "a0349d15e84f8debcb40860bf33db95122e6a41eaedefad4667e8271b1556b5c",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Original empty selection indicator export acknowledged by MCP, but recursive AssetsFolder inspection found no matching output file."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-slot-indicator-base-export-43.11.json",
+      "bytes": 1388,
+      "sha256": "f46816297a4277dfc5b26587c85ff88b24cb9cb83513c92dae104601ffd8652d",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Original selected indicator export acknowledged by MCP, but recursive AssetsFolder inspection found no matching output file."
+      ]
+    },
+    {
+      "file": "reference/sprint-icon-material-audit-43.11.json",
+      "bytes": 3534,
+      "sha256": "7d339d5ceed2024c767d432b987ffc3c9d55a7105d4152414969e0f8e11b692b",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_export_asset"
+      },
+      "parameters": [
+        "The 43.11 sprint widget uses M_UI_SprintIcon with T_UI_SprintIcon, a 64x64 source brush, render scale 1.5, translation (0,6), and collapsed default visibility.",
+        "FortnitePorting confirms the material is MD_UI with TranslucentGreyTransmittance blend, but exposes no expression graph; AssetsFolder reports Material export success without a renderable artifact.",
+        "The existing white G-channel derivative is pixel-verified locally, but its output is not claimed equivalent to the missing source material graph."
+      ]
+    },
+    {
+      "file": "reference/m-ui-sprint-icon-properties-43.11.json",
+      "bytes": 18989,
+      "sha256": "f2d16a5409b7b37d968aaa897009420a8a2f77ec9d45721b104b1c5c6fb64a0c",
+      "status": "complete_source_property_response",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties"
+      },
+      "parameters": [
+        "Preserves the full property JSON response for M_UI_SprintIcon, including material domain, blend mode, StateId, default texture references, and base-game inclusion.",
+        "The response exposes no material expression graph or channel-to-output mapping."
+      ]
+    },
+    {
+      "file": "reference/sprint-icon-material-function-probes-43.11.json",
+      "bytes": 2362,
+      "sha256": "a8f5c758494d67a9d867d0cfe3717bf30d851d70e65bebc26990befc7884b54f",
+      "status": "source_evidence_only_function_graph_unavailable",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties"
+      },
+      "parameters": [
+        "Three MaterialFunction dependencies referenced by M_UI_SprintIcon were queried. The MCP property views return only object identity and StateId, with no function graph or outputs; the exact icon material remains unavailable for faithful runtime correction."
+      ]
+    },
+    {
+      "file": "reference/sprint-meter-animations-43.11.json",
+      "bytes": 56957,
+      "sha256": "0ad4e5b7454035cc58eef593ccd547ca58e3e047550c89f607f0c4597c9b4f74",
+      "status": "source_evidence_only",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties; complete relevant MovieScene descriptors and transform sections retained; overall package response was truncated."
+      },
+      "parameters": [
+        "Raw 43.11 sprint-meter WidgetAnimation descriptors and complete returned transform keyframe sections for AnimIntro and Anim_Intro_CenterScreenVersion, including the 60,000 tick/s timebase.",
+        "The response omitted 124,553 characters; unavailable animation sections and Blueprint show/hide event bindings remain unknown. No runtime trigger was inferred."
+      ]
+    },
+    {
+      "file": "reference/hud-responsive-scale-comparison-43.11.json",
+      "bytes": 3154,
+      "sha256": "0b2231c82529fe893f65164426529cf69ffa347e1d0e999d5787bc3be6a368f0",
+      "status": "source_evidence_and_local_formula_comparison",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "DefaultEngine.ini under the archived 43.11 reference tree; CSS formula read from the local HUD stylesheet"
+      },
+      "parameters": [
+        "Records exact serialized UIScaleCurve key values, extrapolation modes, CSS clamp formula and arithmetic deltas at each source key height.",
+        "The native DPI rule and intermediate interpolation are unavailable; no CSS runtime change is authorized by this comparison."
+      ]
+    },
+    {
+      "file": "reference/creative-emporium-child-widgets-43.11.json",
+      "bytes": 63088,
+      "sha256": "3fe1a4c4d1dd455094321d9db63287b42ae185ad25cc7aa027e8e26a62982538",
+      "status": "source_evidence_only_complete_child_package_properties",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "source": "FortnitePorting MCP fortnite_get_asset_properties"
+      },
+      "parameters": [
+        "Persisted complete, parseable 43.11 property snapshots for the Creative Emporium item entry and search bar child packages, plus selected list-view layout/navigation objects. This documents known child properties; it does not fill the truncated parent widget layout, expose Blueprint bodies/material graphs, identify the build material selector, or authorize runtime assembly."
+      ]
+    },
+    {
+      "file": "reference/creative-quickbar-inputs-43.11.json",
+      "bytes": 5068,
+      "sha256": "b2950ceb2e249b3d308e2f6313e5f04bf58183a4a98240f0b557dd85d0750c45",
+      "status": "verified_43_11_source_mapping_with_local_slot_adaptation",
+      "versionEvidence": {
+        "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "method": "FortnitePorting MCP context/action property snapshots; full responses saved under .codex/source-evidence/",
+        "archivePath": "FortniteGame/Content/Input/EnhancedInput/Creative/CreativeMoveToolEquipped/IMC_CreativeQuickbar.uasset"
+      },
+      "parameters": [
+        "Verified Creative quickbar default keyboard mappings for IA_CreativeQuickbarKey1–8; source keys One–Eight. Slots 1–4 action property snapshots identify Creative Slot 1–4.",
+        "Maps source zero-based PreferredQuickbarSlot indices 0–3 to the four local build items as a documented local adaptation.",
+        "The source context activation callsite and native action consumer graph are unavailable; no native equivalence is claimed."
+      ]
+    }
+  ],
+  "childManifests": [],
+  "reticleRuntimeStatus": {
+    "state": "blocked_with_evidence",
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "textureObjectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+    "textureDimensions": [
+      8,
+      8
     ],
-    "childManifests": [],
-    "reticleRuntimeStatus": {
-        "state": "blocked_with_evidence",
-        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "textureObjectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
-        "textureDimensions": [8, 8],
-        "centerDotFunctionFound": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
-        "centerDotFunctionScope": "The cooked MaterialFunction package is present, but Fortnite Porting exposes only its package metadata; no call site or widget binding to reticle_dot was returned.",
-        "centerDotFunctionExportMcpVerification": {
-            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-            "archivePath": "FortniteGame/Content/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.uasset",
-            "container": "pakchunk35-WindowsClient.utoc",
-            "objectPath": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
-            "packageObjects": 1,
-            "packageObjectExportType": "None",
-            "getAssetProperties": { "exposedProperties": ["StateId"], "graph": "not exposed" },
-            "exportFileAttempt": {
-                "result": "Fortnite Porting does not have an exporter for this Unreal object type.",
-                "unrealClass": "MaterialFunction"
-            },
-            "exportAssetAttempt": { "success": true, "exportType": "None" },
-            "assetsFolderArtifactSearchMatches": 0,
-            "conclusion": "The available MCP tools do not produce the native expression graph or a renderable derivative for this function. Its call site and relation to the center reticle remain unverified."
-        },
-        "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
-        "alternateReticlePathAudit": {
-            "vfsSearches": [
-                { "query": "Reticle", "extensions": "uasset", "limit": 250 },
-                { "query": "FortReticle", "extensions": "uasset", "resultCount": 0 },
-                { "query": "Crosshair", "extensions": "uasset", "limit": 100 },
-                { "query": "HUD_Xhair_Dot", "extensions": "uasset", "resultCount": 3 },
-                { "query": "reticle_dot", "extensions": "uasset", "resultCount": 7 }
-            ],
-            "nativeClassQuery": {
-                "class": "/Script/FortniteUI.FortReticle",
-                "fortnite_get_asset": "Asset could not be loaded.",
-                "fortnite_get_asset_properties": "Asset could not be loaded.",
-                "fortnite_search_assets": { "count": 0 }
-            },
-            "alternateWidgetsInspected": [
-                {
-                    "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
-                    "packageObjects": 39,
-                    "reticleRelatedObjects": ["Image_AmmoMeter", "CommonBorder_AmmoCounter"],
-                    "scope": "The serialized widgets are an ammo/weapon status display; no central reticle image or paint geometry is exposed."
-                },
-                {
-                    "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/AthenaEquippedItemReticleWidget_Slot.uasset",
-                    "packageObjects": 3,
-                    "scope": "The WidgetTree has no serialized child objects."
-                },
-                {
-                    "archivePath": "FortniteGame/Content/UI/InGame/HUD/WBP_ReticleStatusWidget_Centered.uasset",
-                    "packageObjects": [
-                        "Default__WBP_ReticleStatusWidget_Centered_C",
-                        "WBP_ReticleStatusWidget_Centered_C",
-                        "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
-                        "WidgetTree"
-                    ],
-                    "scope": "The WidgetTree has no serialized child objects; it does not expose a reticle image transform."
-                }
-            ],
-            "conclusion": "These alternate UI assets do not expose the central reticle's native paint/layout behavior. They do not rule out the Reticle_C widget's native FortReticle implementation, which remains unavailable through the MCP."
-        },
-        "centerReticleWidgetFinding": {
-            "elementTag": "HUD.Center.Reticle",
-            "nativeParent": "/Script/FortniteUI.FortReticle",
-            "hiddenVisibility": "ESlateVisibility::Hidden",
-            "sourcePackage": {
-                "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
-                "container": "pakchunk30-WindowsClient.utoc",
-                "widgetTreeObjectPath": "/Game/UI/InGame/HUD/Reticle.3",
-                "packageObjectAudit": "FortnitePorting returned the WidgetTree object reference; the separately listed WidgetTree package object has no child properties in the snapshot.",
-                "objectEnumeration": {
-                    "method": "fortnite_list_package_objects on the original VFS file",
-                    "totalObjects": 4,
-                    "objects": [
-                        { "name": "Default__Reticle_C", "unrealClass": "Reticle_C", "exportType": "None" },
-                        { "name": "Reticle_C", "unrealClass": "WidgetBlueprintGeneratedClass", "exportType": "Mesh" },
-                        {
-                            "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
-                            "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
-                            "exportType": "None"
-                        },
-                        { "name": "WidgetTree", "unrealClass": "WidgetTree", "exportType": "None" }
-                    ],
-                    "scope": "The four-object listing confirms that FortnitePorting recognizes the class and WidgetTree reference but provides no WidgetTree properties, root widget, or child layout. The misleading Mesh export type is not a widget export."
-                }
-            },
-            "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
-            "defaultAutoFireReticleImageSize": [28, 10],
-            "defaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
-            "hudElementTags": [
-                "HUD.Athena.HideOnBus",
-                "HUD.Athena.Hide.WithRCPawn",
-                "HUD.Athena.Hide.WithMap",
-                "HUD.Athena.Hide.WithInventory",
-                "Athena.Creative.HideForLoading",
-                "HUD.Hide.WhileLoading",
-                "HUD.Athena.HideforRadial",
-                "Athena",
-                "HUD.Athena.HideForPostGame",
-                "HUD.Athena.HideForConversation",
-                "HUD.Athena.HideForBetweenRounds",
-                "HUD.Athena.HideForRespawn",
-                "HUD.Visibility",
-                "Gameplay.Action.Player"
-            ],
-            "packageScope": "Fortnite Porting exposes the class defaults and WidgetTree object, but no child widgets, paint/layout graph, or reticle_dot binding in the property snapshot.",
-            "exportAttempts": [
-                {
-                    "date": "2026-12-01",
-                    "mcpTool": "fortnite_export_asset",
-                    "target": "assets_folder",
-                    "path": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
-                    "reported": {
-                        "success": true,
-                        "exportType": "Mesh"
-                    },
-                    "verification": "No file with Reticle_C in its name or timestamp within two minutes of the export appeared in the configured Assets folder."
-                },
-                {
-                    "date": "2026-12-01",
-                    "mcpTool": "fortnite_export_file",
-                    "target": "assets_folder",
-                    "path": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
-                    "reported": {
-                        "success": true,
-                        "exportType": "Mesh",
-                        "unrealClass": "WidgetBlueprintGeneratedClass"
-                    },
-                    "verification": "No file was created in the configured Assets folder after the call. The reported Mesh type does not provide widget layout or paint data."
-                }
-            ]
-        },
-        "centerReticleHudSlot": {
-            "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
-            "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
-            "container": "pakchunk30-WindowsClient.utoc",
-            "registeredExtensionSlot": "EUIExtensionSlot::Reticle in RelevantExtensionSlots",
-            "relevantExtensionSlotsAtCdo": [
-                "EUIExtensionSlot::Primary",
-                "EUIExtensionSlot::TopRightCorner",
-                "EUIExtensionSlot::GameInfoBox",
-                "EUIExtensionSlot::UnderSquadInfo",
-                "EUIExtensionSlot::UpperCenter",
-                "EUIExtensionSlot::CrosshairRight",
-                "EUIExtensionSlot::PrioritizedContextualSlot",
-                "EUIExtensionSlot::BelowRespawnWidget",
-                "EUIExtensionSlot::BelowCompass",
-                "EUIExtensionSlot::UnderTeammateStatus",
-                "EUIExtensionSlot::ControllerBindingCallout",
-                "EUIExtensionSlot::AboveStormMessageSlot",
-                "EUIExtensionSlot::CustomMinigameCallouts",
-                "EUIExtensionSlot::UnderLocalPlayerInfo",
-                "EUIExtensionSlot::Reticle"
-            ],
-            "playlistSlotDefault": "HUDPlaylistExtensionSlots has a cooked property GUID, but no default value is exposed in the CDO snapshot.",
-            "wrapper": "FortHUDElementWrapper_Reticle",
-            "wrapperTag": "Athena.HUD.ReticleWrapper",
-            "namedSlotContent": "Overlay_Reticle",
-            "parentOverlay": "CameraMode_Reticle",
-            "overlayChain": ["Overlay_65", "CameraMode_Reticle", "Overlay_Reticle", "OverlayReticleContent"],
-            "slotAlignment": "Fill at each queried overlay slot",
-            "scope": "The main HUD source confirms the reticle extension is layered into the screen overlay. It does not reveal the child reticle's own size, centered paint geometry, widget binding, or visibility state for Free Build."
-        },
-        "crosshairRightExtensionSlotSource": {
-            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-            "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.ExtensionSlot_CrosshairSlot_C",
-            "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.uasset",
-            "container": "pakchunk30-WindowsClient.utoc",
-            "defaultExtensionSlot": "EUIExtensionSlot::CrosshairRight",
-            "widgetTreeRoot": "VerticalBox Content",
-            "alsoRegisteredInAthenaHudRelevantExtensionSlots": true,
-            "relationToCenterReticle": "This is a distinct playlist extension slot from EUIExtensionSlot::Reticle. No source binding from this CrosshairRight container to the pickaxe ReticleImage or center reticle was exposed.",
-            "evidenceScope": "FortnitePorting property snapshots and VFS path; source package identity is recorded, but original uasset bytes and hash were not exposed."
-        },
-        "reticleExtensionSlotSource": {
-            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-            "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
-            "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
-            "container": "pakchunk30-WindowsClient.utoc",
-            "nativeParent": "/Script/FortniteUI.FortReticleExtensionContainer",
-            "defaultExtensionSlot": "EUIExtensionSlot::Reticle",
-            "widgetTreeRoot": "Overlay Content",
-            "dynamicWidgetFunctions": [
-                "OnReticleExtensionWidgetCreated(UserWidget)",
-                "OnReticleExtensionWidgetRemoved(UserWidget)",
-                "AddChild(Widget)"
-            ],
-            "sourceFinding": "The HUD's Reticle extension slot is a dynamic container; no child widget or image size is assigned in this package's defaults. The package function signatures show widget creation/removal hooks and overlay insertion but expose no runtime binding, alignment override, or transform.",
-            "evidenceScope": "FortnitePorting get_asset_properties, list_package_objects, and get_file_info; source package identity is recorded, but original uasset bytes and hash were not exposed."
-        },
-        "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
-        "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
-        "verifiedTextureCandidates": [
-            {
-                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
-                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
-                "vfs": "pakchunk0-WindowsClient.utoc",
-                "size": [8, 8],
-                "pixelFormat": "PF_DXT5",
-                "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581"
-            },
-            {
-                "objectPath": "/Game/Athena/HUD/reticles/reticle_dot_new.reticle_dot_new",
-                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot_new.uasset",
-                "vfs": "pakchunk0-WindowsClient.utoc",
-                "size": [8, 8],
-                "pixelFormat": "PF_DXT5",
-                "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
-                "comparison": "The Fortnite Porting PNG export is byte-identical to the reticle_dot PNG export; the Unreal source assets have distinct LightingGuid values."
-            },
-            {
-                "objectPath": "/Game/Athena/HUD/reticles/reticle_perfect_aim_dot.reticle_perfect_aim_dot",
-                "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_perfect_aim_dot.uasset",
-                "vfs": "pakchunk0-WindowsClient.utoc",
-                "size": [10, 10],
-                "pixelFormat": "PF_B8G8R8A8",
-                "convertedPngBytes": 412,
-                "convertedPngSha256": "69618313b133b5d0d48fd368cb0fb9455a98993430a4e375779b662119dff77b",
-                "comparison": "This is a distinct source texture; no queried widget or Free Build state binding identifies it as the general center reticle."
-            },
-            {
-                "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
-                "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
-                "vfs": "pakchunk0-WindowsClient.utoc",
-                "size": [28, 10],
-                "pixelFormat": "PF_B8G8R8A8",
-                "convertedPngBytes": 829,
-                "convertedPngSha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
-                "comparison": "The Reticle_C class default explicitly references this texture as DefaultAutoFireReticleImage. This does not establish it as the general Free Build or pickaxe reticle."
-            }
+    "centerDotFunctionFound": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+    "centerDotFunctionScope": "The cooked MaterialFunction package is present, but Fortnite Porting exposes only its package metadata; no call site or widget binding to reticle_dot was returned.",
+    "centerDotFunctionExportMcpVerification": {
+      "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "archivePath": "FortniteGame/Content/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.uasset",
+      "container": "pakchunk35-WindowsClient.utoc",
+      "objectPath": "/Game/Athena/HUD/reticles/MaterialFunctions/MF_Athena_Reticle_CenterDot.MF_Athena_Reticle_CenterDot",
+      "packageObjects": 1,
+      "packageObjectExportType": "None",
+      "getAssetProperties": {
+        "exposedProperties": [
+          "StateId"
         ],
-        "textureEvidenceScope": "FortnitePorting properties and VFS paths were verified for the 43.11 loaded registry. Original .uasset byte sizes and hashes were not exposed by file info; PNG hashes refer only to exported derivatives.",
-        "pickaxeRuntimeIntegration": {
-            "state": "blocked_with_evidence",
-            "weaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
-            "weaponProperty": "ReticleImage",
-            "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
-            "sourceDimensions": [58, 54],
-            "hudElementTag": "HUD.Center.Reticle",
-            "reticleClassSource": {
-                "objectPath": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
-                "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
-                "nativeParent": "/Script/FortniteUI.FortReticle",
-                "widgetTreeChildren": 0,
-                "sourceMeaning": "The cooked WidgetBlueprintGeneratedClass has an empty serialized WidgetTree and inherits paint/layout behavior from the native FortReticle class. The MCP does not expose that native implementation."
-            },
-            "verifiedWeaponTextureAssignment": {
-                "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
-                "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
-                "container": "pakchunk0-WindowsClient.utoc",
-                "property": "ReticleImage",
-                "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
-                "textureArchivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
-                "textureSize": [58, 54],
-                "texturePixelFormat": "PF_B8G8R8A8",
-                "scope": "This verifies the generic pickaxe default texture assignment. It does not expose the native widget's paint size, positioning transform, UI scale, or visibility activation."
-            },
-            "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
-            "sourcePackageAudit": {
-                "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
-                "container": "pakchunk0-WindowsClient.utoc",
-                "packageObjectCount": 53,
-                "reticleProperties": {
-                    "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
-                    "AutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
-                    "MuzzleBlockedReticleImage": "/Game/Athena/HUD/reticles/blockedshot_reticle.blockedshot_reticle"
-                },
-                "widgetClassPropertyFound": false,
-                "reticleNamedBlueprintFunctionFound": false,
-                "scope": "fortnite_list_package_objects returned no Reticle-named functions or widget-class assignment. This package does not expose the ReticleImage consumer; its relationship must be traced in the Fortnite UI container/base class or another package."
-            },
-            "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
-        },
-        "creativePlaylistMcpVerification": {
-            "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-            "playlist": {
-                "objectPath": "/CreativeCore/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.Playlist_Creative_Play_V2",
-                "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeCore/Content/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.uasset",
-                "container": "pakchunk13-WindowsClient.utoc",
-                "gameType": "EFortGameType::CreativeLTM",
-                "uiExtensions": [
-                    {
-                        "slot": "EUIExtensionSlot::Primary",
-                        "widgetClass": "/Game/Athena/HUD/LTM/Playground/PlaygroundHUD_Radio.PlaygroundHUD_Radio_C"
-                    },
-                    {
-                        "slot": "EUIExtensionSlot::BelowCompass",
-                        "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
-                    },
-                    {
-                        "slot": "EUIExtensionSlot::BelowCompass",
-                        "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
-                    },
-                    {
-                        "slot": "EUIExtensionSlot::BelowCompass",
-                        "widgetClass": "/Game/Athena/HUD/BP_Creative_MinigameProgressWidget.BP_Creative_MinigameProgressWidget_C"
-                    },
-                    {
-                        "slot": "EUIExtensionSlot::CrosshairRight",
-                        "widgetClass": "/Game/Athena/HUD/Creative/PowerBar/BP_Creative_PowerBar_HUD.BP_Creative_PowerBar_HUD_C"
-                    }
-                ]
-            },
-            "playlistExtensionWidget": {
-                "objectPath": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
-                "elementTag": "HUD.Bacchus.HUDPlaylistExtensionSlot",
-                "configuredExtensionSlots": ["EUIExtensionSlot::TopRightCorner"],
-                "entryWidgetClass": "CommonUserWidget"
-            },
-            "athenaHudReticleLayout": {
-                "objectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.Default__AthenaHUD_Bacchus_C",
-                "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
-                "wrapper": "FortHUDElementWrapper_Reticle",
-                "overlayChain": [
-                    {
-                        "parent": "Overlay_65",
-                        "slot": "OverlaySlot_0",
-                        "horizontalAlignment": "HAlign_Fill",
-                        "verticalAlignment": "VAlign_Fill"
-                    },
-                    {
-                        "parent": "CameraMode_Reticle",
-                        "slot": "OverlaySlot_0",
-                        "horizontalAlignment": "HAlign_Fill",
-                        "verticalAlignment": "VAlign_Fill"
-                    },
-                    {
-                        "parent": "Overlay_Reticle",
-                        "slot": "OverlaySlot_1",
-                        "horizontalAlignment": "HAlign_Fill",
-                        "verticalAlignment": "VAlign_Fill"
-                    }
-                ],
-                "namedSlotContent": "Overlay_Reticle -> OverlayReticleContent",
-                "finding": "The wrapper is assigned to fill-aligned overlay slots and its reticle content path is a nested Overlay. This establishes the container alignment, not the native child widget's texture paint size, visibility, or DPI scale."
-            },
-            "reticleSlotContainer": {
-                "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
-                "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
-                "parentClass": "/Script/FortniteUI.FortReticleExtensionContainer",
-                "slot": "EUIExtensionSlot::Reticle",
-                "widgetTreeRoot": "Overlay:Content",
-                "runtimeHooks": ["OnReticleExtensionWidgetCreated", "OnReticleExtensionWidgetRemoved", "AddChild"],
-                "layoutEvidence": "The cooked package exposes an empty Overlay and dynamic child insertion, but no child size, alignment, transform, or DPI-scale values in the CDO/property view."
-            },
-            "centerReticleScope": "The Creative playlist config has no EUIExtensionSlot::Reticle entry. Its CrosshairRight extension is a separate power bar, and the HUDPlaylistExtensionSlots widget covers TopRightCorner only. These findings do not rule out or identify the native Reticle_C child supplied through AthenaHUD_Bacchus at runtime."
-        },
-        "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, its Reticle extension slot receives child widgets dynamically. The actual Free Build child widget, its ReticleImage binding, paint/layout size, alignment/transform, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
-        "ammoIndicatorWidgetQueried": {
-            "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
-            "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
-            "elementTag": "HUD.Athena.AmmoIndicator",
-            "classDefaults": {
-                "iconsSize": [128, 128],
-                "defaultTranslation": [25, 25],
-                "alwaysShow": true,
-                "hiddenHudTags": [
-                    "HUD.Visibility.FreeFalling",
-                    "HUD.Visibility.IsGliding",
-                    "Athena.Creative.HUDController.HideReticle"
-                ]
-            },
-            "imageAmmoMeter": {
-                "brushImageSize": [64, 64],
-                "materialObjectPath": "/Game/Athena/HUD/Materials/M_UI_RadialProgress_Ammo.M_UI_RadialProgress_Ammo",
-                "visibility": "ESlateVisibility::Collapsed",
-                "renderTransformScale": [-1, -1]
-            },
-            "scope": "These values belong to the equipped-item ammo indicator and its collapsed radial ammo meter. The Icons Size value does not establish the center pickaxe/build reticle dimensions or paint geometry."
-        }
+        "graph": "not exposed"
+      },
+      "exportFileAttempt": {
+        "result": "Fortnite Porting does not have an exporter for this Unreal object type.",
+        "unrealClass": "MaterialFunction"
+      },
+      "exportAssetAttempt": {
+        "success": true,
+        "exportType": "None"
+      },
+      "assetsFolderArtifactSearchMatches": 0,
+      "conclusion": "The available MCP tools do not produce the native expression graph or a renderable derivative for this function. Its call site and relation to the center reticle remain unverified."
     },
-    "vitalBarsMcpVerification": {
-        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo",
-        "barContainer": {
-            "width": 344,
-            "height": 40,
-            "source": "SizeBox_Bar WidthOverride/HeightOverride from Fortnite Windows 43.11 widget snapshot"
+    "centerReticleWidgetQueried": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+    "alternateReticlePathAudit": {
+      "vfsSearches": [
+        {
+          "query": "Reticle",
+          "extensions": "uasset",
+          "limit": 250
         },
-        "barHeights": {
-            "shield": 16,
-            "health": 40,
-            "scope": "These are local CSS design-unit values, not confirmed Image_Bar source dimensions. The shield value is mapped from the cropped user image; the health value reuses the 40-unit source SizeBox_Bar container height. Effective Slate/brush bounds are unavailable."
+        {
+          "query": "FortReticle",
+          "extensions": "uasset",
+          "resultCount": 0
         },
-        "healthRowTopPadding": 4,
-        "widgetTreeObjectAudit": [
+        {
+          "query": "Crosshair",
+          "extensions": "uasset",
+          "limit": 100
+        },
+        {
+          "query": "HUD_Xhair_Dot",
+          "extensions": "uasset",
+          "resultCount": 3
+        },
+        {
+          "query": "reticle_dot",
+          "extensions": "uasset",
+          "resultCount": 7
+        }
+      ],
+      "nativeClassQuery": {
+        "class": "/Script/FortniteUI.FortReticle",
+        "fortnite_get_asset": "Asset could not be loaded.",
+        "fortnite_get_asset_properties": "Asset could not be loaded.",
+        "fortnite_search_assets": {
+          "count": 0
+        }
+      },
+      "alternateWidgetsInspected": [
+        {
+          "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+          "packageObjects": 39,
+          "reticleRelatedObjects": [
+            "Image_AmmoMeter",
+            "CommonBorder_AmmoCounter"
+          ],
+          "scope": "The serialized widgets are an ammo/weapon status display; no central reticle image or paint geometry is exposed."
+        },
+        {
+          "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/AthenaEquippedItemReticleWidget_Slot.uasset",
+          "packageObjects": 3,
+          "scope": "The WidgetTree has no serialized child objects."
+        },
+        {
+          "archivePath": "FortniteGame/Content/UI/InGame/HUD/WBP_ReticleStatusWidget_Centered.uasset",
+          "packageObjects": [
+            "Default__WBP_ReticleStatusWidget_Centered_C",
+            "WBP_ReticleStatusWidget_Centered_C",
+            "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+            "WidgetTree"
+          ],
+          "scope": "The WidgetTree has no serialized child objects; it does not expose a reticle image transform."
+        }
+      ],
+      "conclusion": "These alternate UI assets do not expose the central reticle's native paint/layout behavior. They do not rule out the Reticle_C widget's native FortReticle implementation, which remains unavailable through the MCP."
+    },
+    "centerReticleWidgetFinding": {
+      "elementTag": "HUD.Center.Reticle",
+      "nativeParent": "/Script/FortniteUI.FortReticle",
+      "hiddenVisibility": "ESlateVisibility::Hidden",
+      "sourcePackage": {
+        "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+        "container": "pakchunk30-WindowsClient.utoc",
+        "widgetTreeObjectPath": "/Game/UI/InGame/HUD/Reticle.3",
+        "packageObjectAudit": "FortnitePorting returned the WidgetTree object reference; the separately listed WidgetTree package object has no child properties in the snapshot.",
+        "objectEnumeration": {
+          "method": "fortnite_list_package_objects on the original VFS file",
+          "totalObjects": 4,
+          "objects": [
             {
-                "object": "Image_Bar",
-                "class": "Image",
-                "path": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C:WidgetTree.Image_Bar",
-                "verifiedBrushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
-                "verifiedOverlaySlot": "Overlay_Bar.OverlaySlot_6"
+              "name": "Default__Reticle_C",
+              "unrealClass": "Reticle_C",
+              "exportType": "None"
             },
             {
-                "object": "SizeBox_Bar",
-                "class": "SizeBox",
-                "packageObjectListed": true,
-                "layoutPropertiesAvailable": false,
-                "reason": "Fortnite Porting lists the child object but get_asset_properties cannot load individual WidgetTree subobject paths; the parent property snapshot omits this child's dimensions."
+              "name": "Reticle_C",
+              "unrealClass": "WidgetBlueprintGeneratedClass",
+              "exportType": "Mesh"
+            },
+            {
+              "name": "WidgetBlueprintGeneratedClassExtension_StyleClass_0",
+              "unrealClass": "WidgetBlueprintGeneratedClassExtension_StyleClass",
+              "exportType": "None"
+            },
+            {
+              "name": "WidgetTree",
+              "unrealClass": "WidgetTree",
+              "exportType": "None"
             }
+          ],
+          "scope": "The four-object listing confirms that FortnitePorting recognizes the class and WidgetTree reference but provides no WidgetTree properties, root widget, or child layout. The misleading Mesh export type is not a widget export."
+        }
+      },
+      "defaultAutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire",
+      "defaultAutoFireReticleImageSize": [
+        28,
+        10
+      ],
+      "defaultAutoFireReticleOnTargetImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire_On_Target_Arrow",
+      "hudElementTags": [
+        "HUD.Athena.HideOnBus",
+        "HUD.Athena.Hide.WithRCPawn",
+        "HUD.Athena.Hide.WithMap",
+        "HUD.Athena.Hide.WithInventory",
+        "Athena.Creative.HideForLoading",
+        "HUD.Hide.WhileLoading",
+        "HUD.Athena.HideforRadial",
+        "Athena",
+        "HUD.Athena.HideForPostGame",
+        "HUD.Athena.HideForConversation",
+        "HUD.Athena.HideForBetweenRounds",
+        "HUD.Athena.HideForRespawn",
+        "HUD.Visibility",
+        "Gameplay.Action.Player"
+      ],
+      "packageScope": "Fortnite Porting exposes the class defaults and WidgetTree object, but no child widgets, paint/layout graph, or reticle_dot binding in the property snapshot.",
+      "exportAttempts": [
+        {
+          "date": "2026-12-01",
+          "mcpTool": "fortnite_export_asset",
+          "target": "assets_folder",
+          "path": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+          "reported": {
+            "success": true,
+            "exportType": "Mesh"
+          },
+          "verification": "No file with Reticle_C in its name or timestamp within two minutes of the export appeared in the configured Assets folder."
+        },
+        {
+          "date": "2026-12-01",
+          "mcpTool": "fortnite_export_file",
+          "target": "assets_folder",
+          "path": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+          "reported": {
+            "success": true,
+            "exportType": "Mesh",
+            "unrealClass": "WidgetBlueprintGeneratedClass"
+          },
+          "verification": "No file was created in the configured Assets folder after the call. The reported Mesh type does not provide widget layout or paint data."
+        }
+      ]
+    },
+    "centerReticleHudSlot": {
+      "hudObjectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.AthenaHUD_Bacchus_C",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "registeredExtensionSlot": "EUIExtensionSlot::Reticle in RelevantExtensionSlots",
+      "relevantExtensionSlotsAtCdo": [
+        "EUIExtensionSlot::Primary",
+        "EUIExtensionSlot::TopRightCorner",
+        "EUIExtensionSlot::GameInfoBox",
+        "EUIExtensionSlot::UnderSquadInfo",
+        "EUIExtensionSlot::UpperCenter",
+        "EUIExtensionSlot::CrosshairRight",
+        "EUIExtensionSlot::PrioritizedContextualSlot",
+        "EUIExtensionSlot::BelowRespawnWidget",
+        "EUIExtensionSlot::BelowCompass",
+        "EUIExtensionSlot::UnderTeammateStatus",
+        "EUIExtensionSlot::ControllerBindingCallout",
+        "EUIExtensionSlot::AboveStormMessageSlot",
+        "EUIExtensionSlot::CustomMinigameCallouts",
+        "EUIExtensionSlot::UnderLocalPlayerInfo",
+        "EUIExtensionSlot::Reticle"
+      ],
+      "playlistSlotDefault": "HUDPlaylistExtensionSlots has a cooked property GUID, but no default value is exposed in the CDO snapshot.",
+      "wrapper": "FortHUDElementWrapper_Reticle",
+      "wrapperTag": "Athena.HUD.ReticleWrapper",
+      "namedSlotContent": "Overlay_Reticle",
+      "parentOverlay": "CameraMode_Reticle",
+      "overlayChain": [
+        "Overlay_65",
+        "CameraMode_Reticle",
+        "Overlay_Reticle",
+        "OverlayReticleContent"
+      ],
+      "slotAlignment": "Fill at each queried overlay slot",
+      "scope": "The main HUD source confirms the reticle extension is layered into the screen overlay. It does not reveal the child reticle's own size, centered paint geometry, widget binding, or visibility state for Free Build."
+    },
+    "crosshairRightExtensionSlotSource": {
+      "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.ExtensionSlot_CrosshairSlot_C",
+      "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_CrosshairSlot.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "defaultExtensionSlot": "EUIExtensionSlot::CrosshairRight",
+      "widgetTreeRoot": "VerticalBox Content",
+      "alsoRegisteredInAthenaHudRelevantExtensionSlots": true,
+      "relationToCenterReticle": "This is a distinct playlist extension slot from EUIExtensionSlot::Reticle. No source binding from this CrosshairRight container to the pickaxe ReticleImage or center reticle was exposed.",
+      "evidenceScope": "FortnitePorting property snapshots and VFS path; source package identity is recorded, but original uasset bytes and hash were not exposed."
+    },
+    "reticleExtensionSlotSource": {
+      "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
+      "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
+      "container": "pakchunk30-WindowsClient.utoc",
+      "nativeParent": "/Script/FortniteUI.FortReticleExtensionContainer",
+      "defaultExtensionSlot": "EUIExtensionSlot::Reticle",
+      "widgetTreeRoot": "Overlay Content",
+      "dynamicWidgetFunctions": [
+        "OnReticleExtensionWidgetCreated(UserWidget)",
+        "OnReticleExtensionWidgetRemoved(UserWidget)",
+        "AddChild(Widget)"
+      ],
+      "sourceFinding": "The HUD's Reticle extension slot is a dynamic container; no child widget or image size is assigned in this package's defaults. The package function signatures show widget creation/removal hooks and overlay insertion but expose no runtime binding, alignment override, or transform.",
+      "evidenceScope": "FortnitePorting get_asset_properties, list_package_objects, and get_file_info; source package identity is recorded, but original uasset bytes and hash were not exposed."
+    },
+    "widgetQueried": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+    "widgetFinding": "Image_AmmoMeter is a collapsed 64x64 image using M_UI_RadialProgress_Ammo. No reference from that widget to reticle_dot or its aiming placement was found.",
+    "verifiedTextureCandidates": [
+      {
+        "objectPath": "/Game/Athena/HUD/reticles/reticle_dot.reticle_dot",
+        "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot.uasset",
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "size": [
+          8,
+          8
         ],
-        "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
-        "scope": "The local CSS applies the source SizeBox_Bar container size and health padding, the user-crop-derived shield fill height, and full-bar edge cuts measured from that crop. The crop's build, viewport, and DPI are unverified, and the original Image_Bar brush bounds are unavailable; these values are not asserted as a universal Fortnite layout.",
-        "stateDiscrepancy": "The original local baseline came from Epic's Creative sample at health 100/shield 0. Runtime snapshot is set to health 100/shield 100 to match the user-provided visual reference crop; its Fortnite build, map settings, and initial-spawn applicability remain unverified. This is not claimed as the universal Creative starting configuration.",
-        "runtimeSnapshotVerification": {
-            "date": "2026-12-01",
-            "mode": "Player POV",
-            "viewportPixels": [1105, 824],
-            "observedValues": { "health": 100, "shield": 100 },
-            "check": "DOM progress values and visible numbers both read 100; the shield and health fills render full. This verifies the configured local snapshot only, not Fortnite map spawn settings."
-        }
+        "pixelFormat": "PF_DXT5",
+        "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581"
+      },
+      {
+        "objectPath": "/Game/Athena/HUD/reticles/reticle_dot_new.reticle_dot_new",
+        "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_dot_new.uasset",
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "size": [
+          8,
+          8
+        ],
+        "pixelFormat": "PF_DXT5",
+        "convertedPngSha256": "aaf73f14af7b147151d7ae639ee6926546f3c8b545bf527920fc7859e1333581",
+        "comparison": "The Fortnite Porting PNG export is byte-identical to the reticle_dot PNG export; the Unreal source assets have distinct LightingGuid values."
+      },
+      {
+        "objectPath": "/Game/Athena/HUD/reticles/reticle_perfect_aim_dot.reticle_perfect_aim_dot",
+        "archivePath": "FortniteGame/Content/Athena/HUD/reticles/reticle_perfect_aim_dot.uasset",
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "size": [
+          10,
+          10
+        ],
+        "pixelFormat": "PF_B8G8R8A8",
+        "convertedPngBytes": 412,
+        "convertedPngSha256": "69618313b133b5d0d48fd368cb0fb9455a98993430a4e375779b662119dff77b",
+        "comparison": "This is a distinct source texture; no queried widget or Free Build state binding identifies it as the general center reticle."
+      },
+      {
+        "objectPath": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+        "archivePath": "FortniteGame/Content/UI/HUD/reticles/HUD_Xhair_Autofire.uasset",
+        "vfs": "pakchunk0-WindowsClient.utoc",
+        "size": [
+          28,
+          10
+        ],
+        "pixelFormat": "PF_B8G8R8A8",
+        "convertedPngBytes": 829,
+        "convertedPngSha256": "b3e305aa5086999ae11ec916f33709a66d9e0a56bcdcca7d7c807278867bee7a",
+        "comparison": "The Reticle_C class default explicitly references this texture as DefaultAutoFireReticleImage. This does not establish it as the general Free Build or pickaxe reticle."
+      }
+    ],
+    "textureEvidenceScope": "FortnitePorting properties and VFS paths were verified for the 43.11 loaded registry. Original .uasset byte sizes and hashes were not exposed by file info; PNG hashes refer only to exported derivatives.",
+    "pickaxeRuntimeIntegration": {
+      "state": "blocked_with_evidence",
+      "weaponObjectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+      "weaponProperty": "ReticleImage",
+      "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+      "sourceDimensions": [
+        58,
+        54
+      ],
+      "hudElementTag": "HUD.Center.Reticle",
+      "reticleClassSource": {
+        "objectPath": "/Game/UI/InGame/HUD/Reticle.Reticle_C",
+        "archivePath": "FortniteGame/Content/UI/InGame/HUD/Reticle.uasset",
+        "nativeParent": "/Script/FortniteUI.FortReticle",
+        "widgetTreeChildren": 0,
+        "sourceMeaning": "The cooked WidgetBlueprintGeneratedClass has an empty serialized WidgetTree and inherits paint/layout behavior from the native FortReticle class. The MCP does not expose that native implementation."
+      },
+      "verifiedWeaponTextureAssignment": {
+        "objectPath": "/Game/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.Default__B_Athena_Pickaxe_Generic_C",
+        "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "property": "ReticleImage",
+        "textureObjectPath": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+        "textureArchivePath": "FortniteGame/Content/UI/Fort_HUD/HUD_Xhair_Dot.uasset",
+        "textureSize": [
+          58,
+          54
+        ],
+        "texturePixelFormat": "PF_B8G8R8A8",
+        "scope": "This verifies the generic pickaxe default texture assignment. It does not expose the native widget's paint size, positioning transform, UI scale, or visibility activation."
+      },
+      "knownUsage": "The local generic pickaxe data source assigns this texture through its ReticleImage property.",
+      "sourcePackageAudit": {
+        "archivePath": "FortniteGame/Content/Weapons/FORT_Melee/Blueprints/B_Athena_Pickaxe_Generic.uasset",
+        "container": "pakchunk0-WindowsClient.utoc",
+        "packageObjectCount": 53,
+        "reticleProperties": {
+          "ReticleImage": "/Game/UI/Fort_HUD/HUD_Xhair_Dot.HUD_Xhair_Dot",
+          "AutoFireReticleImage": "/Game/UI/HUD/Reticles/HUD_Xhair_Autofire.HUD_Xhair_Autofire",
+          "MuzzleBlockedReticleImage": "/Game/Athena/HUD/reticles/blockedshot_reticle.blockedshot_reticle"
+        },
+        "widgetClassPropertyFound": false,
+        "reticleNamedBlueprintFunctionFound": false,
+        "scope": "fortnite_list_package_objects returned no Reticle-named functions or widget-class assignment. This package does not expose the ReticleImage consumer; its relationship must be traced in the Fortnite UI container/base class or another package."
+      },
+      "remaining": "The native reticle widget paint/layout graph, widget-to-property binding, visibility state, and Fortnite Bacchus DPI/UI scale are not exposed. The texture remains source-only and is not rendered by the local runtime."
     },
-    "dpiScaleSourceVerification": {
-        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "sourceConfig": {
-            "path": "src/app/entorno/map/reference/fortnite-43.11/FortniteGame/Config/DefaultEngine.ini",
-            "archivePath": "FortniteGame/Config/DefaultEngine.ini",
-            "sha256": "e86a9a9ebc2243d614ef6f7bb08bc7ad6f616029fb27385bc2a1a3ce7eeb37f1",
-            "bytes": 929151
-        },
-        "userInterfaceSettings": {
-            "ApplicationScale": 1,
-            "UIScaleRule": "EUIScaleRule::Custom",
-            "CustomScalingRuleClass": "/Script/FortniteUI.BacchusDPICustomScalingRule",
-            "UIScaleCurveKeys": [
-                [480, 0.444],
-                [720, 0.666],
-                [1080, 1],
-                [8640, 8]
-            ],
-            "preInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
-            "postInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
-            "keyRelation": "Serialized points are consistent to three decimal places with a height / 1080 slope. The curve's key interpolation modes are not present in the INI serialization, so intermediate outputs are not established."
-        },
-        "nativeRuleInspection": {
-            "searchAssets": { "query": "BacchusDPICustomScalingRule", "resultCount": 0 },
-            "getAssetProperties": {
-                "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
-                "error": "Asset could not be loaded."
-            },
-            "getAsset": {
-                "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
-                "error": "Asset could not be loaded."
-            },
-            "scope": "The custom rule is named in the exact 43.11 config but is native and unavailable from the Fortnite Porting asset registry/property tools."
-        },
-        "localCssMapping": {
-            "file": "src/app/HUD/player-hud-fortnite.css",
-            "expression": "clamp(0.444px, 0.0925926vh, 8px)",
-            "observedViewportPixels": [1105, 824],
-            "derivedScaleFromHeight": 0.76296,
-            "scope": "The CSS uses the height-based clamp, which yields 824/1080=0.76296 at the inspected desktop viewport and is consistent with the serialized curve keys' approximate slope. The curve interpolation modes and BacchusDPICustomScalingRule output are unavailable, so intermediate-scale equivalence is unverified. A previously considered local width cap is not present in the CSS and is not source-verified."
-        }
+    "creativePlaylistMcpVerification": {
+      "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+      "playlist": {
+        "objectPath": "/CreativeCore/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.Playlist_Creative_Play_V2",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/Creative/CreativeCore/Content/Playlists/Creative_PlayOnlyPlaylists/Playlist_Creative_Play_V2.uasset",
+        "container": "pakchunk13-WindowsClient.utoc",
+        "gameType": "EFortGameType::CreativeLTM",
+        "uiExtensions": [
+          {
+            "slot": "EUIExtensionSlot::Primary",
+            "widgetClass": "/Game/Athena/HUD/LTM/Playground/PlaygroundHUD_Radio.PlaygroundHUD_Radio_C"
+          },
+          {
+            "slot": "EUIExtensionSlot::BelowCompass",
+            "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
+          },
+          {
+            "slot": "EUIExtensionSlot::BelowCompass",
+            "widgetClass": "/FortniteCoreUI/InGame/Creative/HudWidgets/CreativePersistenceMessages.CreativePersistenceMessages_C"
+          },
+          {
+            "slot": "EUIExtensionSlot::BelowCompass",
+            "widgetClass": "/Game/Athena/HUD/BP_Creative_MinigameProgressWidget.BP_Creative_MinigameProgressWidget_C"
+          },
+          {
+            "slot": "EUIExtensionSlot::CrosshairRight",
+            "widgetClass": "/Game/Athena/HUD/Creative/PowerBar/BP_Creative_PowerBar_HUD.BP_Creative_PowerBar_HUD_C"
+          }
+        ]
+      },
+      "playlistExtensionWidget": {
+        "objectPath": "/FortniteCoreUI/Athena/HUD/Bacchus/CustomizableHUD/HUDPlaylistExtensionSlots.HUDPlaylistExtensionSlots_C",
+        "elementTag": "HUD.Bacchus.HUDPlaylistExtensionSlot",
+        "configuredExtensionSlots": [
+          "EUIExtensionSlot::TopRightCorner"
+        ],
+        "entryWidgetClass": "CommonUserWidget"
+      },
+      "athenaHudReticleLayout": {
+        "objectPath": "/FortniteCoreUI/HUD/AthenaHUD_Bacchus.Default__AthenaHUD_Bacchus_C",
+        "archivePath": "FortniteGame/Plugins/GameFeatures/FortniteCoreUI/Content/HUD/AthenaHUD_Bacchus.uasset",
+        "wrapper": "FortHUDElementWrapper_Reticle",
+        "overlayChain": [
+          {
+            "parent": "Overlay_65",
+            "slot": "OverlaySlot_0",
+            "horizontalAlignment": "HAlign_Fill",
+            "verticalAlignment": "VAlign_Fill"
+          },
+          {
+            "parent": "CameraMode_Reticle",
+            "slot": "OverlaySlot_0",
+            "horizontalAlignment": "HAlign_Fill",
+            "verticalAlignment": "VAlign_Fill"
+          },
+          {
+            "parent": "Overlay_Reticle",
+            "slot": "OverlaySlot_1",
+            "horizontalAlignment": "HAlign_Fill",
+            "verticalAlignment": "VAlign_Fill"
+          }
+        ],
+        "namedSlotContent": "Overlay_Reticle -> OverlayReticleContent",
+        "finding": "The wrapper is assigned to fill-aligned overlay slots and its reticle content path is a nested Overlay. This establishes the container alignment, not the native child widget's texture paint size, visibility, or DPI scale."
+      },
+      "reticleSlotContainer": {
+        "objectPath": "/Game/UI/ExtensionWidgets/ExtensionSlot_Reticle.ExtensionSlot_Reticle_C",
+        "archivePath": "FortniteGame/Content/UI/ExtensionWidgets/ExtensionSlot_Reticle.uasset",
+        "parentClass": "/Script/FortniteUI.FortReticleExtensionContainer",
+        "slot": "EUIExtensionSlot::Reticle",
+        "widgetTreeRoot": "Overlay:Content",
+        "runtimeHooks": [
+          "OnReticleExtensionWidgetCreated",
+          "OnReticleExtensionWidgetRemoved",
+          "AddChild"
+        ],
+        "layoutEvidence": "The cooked package exposes an empty Overlay and dynamic child insertion, but no child size, alignment, transform, or DPI-scale values in the CDO/property view."
+      },
+      "centerReticleScope": "The Creative playlist config has no EUIExtensionSlot::Reticle entry. Its CrosshairRight extension is a separate power bar, and the HUDPlaylistExtensionSlots widget covers TopRightCorner only. These findings do not rule out or identify the native Reticle_C child supplied through AthenaHUD_Bacchus at runtime."
     },
-    "healthBarMaterialMcpVerification": {
-        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
-        "barImage": {
-            "name": "Image_Bar",
-            "brushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master"
-        },
-        "masterMaterial": {
-            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
-            "originalEntryBytes": 28593,
-            "originalEntrySha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
-            "localSourceSha256Verified": true,
-            "materialDomain": "EMaterialDomain::MD_UI",
-            "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
-            "mcpPackageObjects": 1,
-            "fortnitePortingPropertyValues": {
-                "queriedObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
-                "vectorParameters": {
-                    "FillColorStart": "0ACC3B",
-                    "FillColorEnd": "9AE123",
-                    "MarkerColor": "F7FF1A",
-                    "DamageColor": "FF1E56",
-                    "DBNOFillColorStart": "991749",
-                    "DBNOFillColorEnd": "CC1055",
-                    "DBNOMarkerColor": "FF6358",
-                    "DBNOFlashingColor": "260812"
-                },
-                "scalarParameters": {
-                    "Progress": 1.0,
-                    "BackgroundOpacity": 0.75,
-                    "MarkerWidth": 0.025,
-                    "MarkerAngle": 0.025,
-                    "FillShadowOpacity": 0.2,
-                    "FillHighlightOpacity": 0.3,
-                    "DamageProgress": 0.0,
-                    "IsDBNO": 0.0,
-                    "IsShieldDMG": 0.0
-                },
-                "runtimeMapping": "The health CSS fill endpoints already map to the source FillColorStart/FillColorEnd. Other parameters are not claimed as rendered equivalents; their effect, animation, and graph mapping remain unavailable from this property response."
-            },
-            "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory. A read-only local CUE4Parse DefaultFileProvider probe also could not parse the verified 28,593-byte source as a classic loose .uasset: its first four bytes are 00000000, while that reader expected 9E2A83C1. A raw string scan found FMaterialShaderMapContent and Slate shader records, but this does not establish whether source expressions are present; parsing requires the original IoStore context."
-        },
-        "shieldMaterialInstance": {
-            "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.MI_UI_ShieldBar",
-            "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
-            "originalEntryBytes": 944,
-            "originalEntrySha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
-            "localSourceSha256Verified": true,
-            "verifiedParameters": {
-                "FillColorStart": "009FFA",
-                "FillColorEnd": "05BCF3",
-                "MarkerColor": "CFFFE9",
-                "IsShieldDMG": 1,
-                "MarkerWidth": 0.01625,
-                "MarkerAngle": 0.015
-            }
-        },
-        "runtimeStatus": "The browser implementation uses CSS progress fills with source color endpoints and screenshot-measured edge cuts. It still lacks the original material graph, marker, shading, damage glow, and Slate output; material fidelity remains incomplete until its graph or a verified 43.11 render is available."
+    "reason": "Although the generic pickaxe source assigns HUD_Xhair_Dot to ReticleImage and AthenaHUD_Bacchus fills the screen overlay chain, its Reticle extension slot receives child widgets dynamically. The actual Free Build child widget, its ReticleImage binding, paint/layout size, alignment/transform, visibility state, and Fortnite Bacchus DPI/UI scale remain unknown. The separately queried 128x128 Icons Size belongs to HUD.Athena.AmmoIndicator, not the center reticle. Per AGENTS.md no-evidence-no-integration gate, the source texture remains documented but is withheld from runtime.",
+    "ammoIndicatorWidgetQueried": {
+      "objectPath": "/Game/Athena/HUD/AthenaEquippedItemReticleWidget.AthenaEquippedItemReticleWidget_C",
+      "archivePath": "FortniteGame/Content/Athena/HUD/AthenaEquippedItemReticleWidget.uasset",
+      "elementTag": "HUD.Athena.AmmoIndicator",
+      "classDefaults": {
+        "iconsSize": [
+          128,
+          128
+        ],
+        "defaultTranslation": [
+          25,
+          25
+        ],
+        "alwaysShow": true,
+        "hiddenHudTags": [
+          "HUD.Visibility.FreeFalling",
+          "HUD.Visibility.IsGliding",
+          "Athena.Creative.HUDController.HideReticle"
+        ]
+      },
+      "imageAmmoMeter": {
+        "brushImageSize": [
+          64,
+          64
+        ],
+        "materialObjectPath": "/Game/Athena/HUD/Materials/M_UI_RadialProgress_Ammo.M_UI_RadialProgress_Ammo",
+        "visibility": "ESlateVisibility::Collapsed",
+        "renderTransformScale": [
+          -1,
+          -1
+        ]
+      },
+      "scope": "These values belong to the equipped-item ammo indicator and its collapsed radial ammo meter. The Icons Size value does not establish the center pickaxe/build reticle dimensions or paint geometry."
+    }
+  },
+  "vitalBarsMcpVerification": {
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_LocalPlayerHitPointInfo",
+    "barContainer": {
+      "width": 344,
+      "height": 40,
+      "source": "SizeBox_Bar WidthOverride/HeightOverride from Fortnite Windows 43.11 widget snapshot"
     },
-    "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
+    "barHeights": {
+      "shield": 16,
+      "health": 40,
+      "scope": "These are local CSS design-unit values, not confirmed Image_Bar source dimensions. The shield value is mapped from the cropped user image; the health value reuses the 40-unit source SizeBox_Bar container height. Effective Slate/brush bounds are unavailable."
+    },
+    "healthRowTopPadding": 4,
+    "widgetTreeObjectAudit": [
+      {
+        "object": "Image_Bar",
+        "class": "Image",
+        "path": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C:WidgetTree.Image_Bar",
+        "verifiedBrushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
+        "verifiedOverlaySlot": "Overlay_Bar.OverlaySlot_6"
+      },
+      {
+        "object": "SizeBox_Bar",
+        "class": "SizeBox",
+        "packageObjectListed": true,
+        "layoutPropertiesAvailable": false,
+        "reason": "Fortnite Porting lists the child object but get_asset_properties cannot load individual WidgetTree subobject paths; the parent property snapshot omits this child's dimensions."
+      }
+    ],
+    "verticalLayoutScope": "The widget tree also contains a 22-unit SizeBox around a collapsed status widget and an extra health overlay. Its effective Slate spacing is not verified in the local browser port.",
+    "scope": "The local CSS applies the source SizeBox_Bar container size and health padding, the user-crop-derived shield fill height, and full-bar edge cuts measured from that crop. The crop's build, viewport, and DPI are unverified, and the original Image_Bar brush bounds are unavailable; these values are not asserted as a universal Fortnite layout.",
+    "stateDiscrepancy": "The original local baseline came from Epic's Creative sample at health 100/shield 0. Runtime snapshot is set to health 100/shield 100 to match the user-provided visual reference crop; its Fortnite build, map settings, and initial-spawn applicability remain unverified. This is not claimed as the universal Creative starting configuration.",
+    "runtimeSnapshotVerification": {
+      "date": "2026-12-01",
+      "mode": "Player POV",
+      "viewportPixels": [
+        1105,
+        824
+      ],
+      "observedValues": {
+        "health": 100,
+        "shield": 100
+      },
+      "check": "DOM progress values and visible numbers both read 100; the shield and health fills render full. This verifies the configured local snapshot only, not Fortnite map spawn settings."
+    }
+  },
+  "dpiScaleSourceVerification": {
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "sourceConfig": {
+      "path": "src/app/entorno/map/reference/fortnite-43.11/FortniteGame/Config/DefaultEngine.ini",
+      "archivePath": "FortniteGame/Config/DefaultEngine.ini",
+      "sha256": "e86a9a9ebc2243d614ef6f7bb08bc7ad6f616029fb27385bc2a1a3ce7eeb37f1",
+      "bytes": 929151
+    },
+    "userInterfaceSettings": {
+      "ApplicationScale": 1,
+      "UIScaleRule": "EUIScaleRule::Custom",
+      "CustomScalingRuleClass": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+      "UIScaleCurveKeys": [
+        [
+          480,
+          0.444
+        ],
+        [
+          720,
+          0.666
+        ],
+        [
+          1080,
+          1
+        ],
+        [
+          8640,
+          8
+        ]
+      ],
+      "preInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
+      "postInfinityExtrapolation": "ERichCurveExtrapolation::RCCE_Constant",
+      "keyRelation": "Serialized points are consistent to three decimal places with a height / 1080 slope. The curve's key interpolation modes are not present in the INI serialization, so intermediate outputs are not established."
+    },
+    "nativeRuleInspection": {
+      "searchAssets": {
+        "query": "BacchusDPICustomScalingRule",
+        "resultCount": 0
+      },
+      "getAssetProperties": {
+        "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+        "error": "Asset could not be loaded."
+      },
+      "getAsset": {
+        "path": "/Script/FortniteUI.BacchusDPICustomScalingRule",
+        "error": "Asset could not be loaded."
+      },
+      "scope": "The custom rule is named in the exact 43.11 config but is native and unavailable from the Fortnite Porting asset registry/property tools."
+    },
+    "localCssMapping": {
+      "file": "src/app/HUD/player-hud-fortnite.css",
+      "expression": "clamp(0.444px, 0.0925926vh, 8px)",
+      "observedViewportPixels": [
+        1105,
+        824
+      ],
+      "derivedScaleFromHeight": 0.76296,
+      "scope": "The CSS uses the height-based clamp, which yields 824/1080=0.76296 at the inspected desktop viewport and is consistent with the serialized curve keys' approximate slope. The curve interpolation modes and BacchusDPICustomScalingRule output are unavailable, so intermediate-scale equivalence is unverified. A previously considered local width cap is not present in the CSS and is not source-verified."
+    }
+  },
+  "healthBarMaterialMcpVerification": {
+    "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "widgetPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/WBP_BRGameUI_PlayerVitalBar.WBP_BRGameUI_PlayerVitalBar_C",
+    "barImage": {
+      "name": "Image_Bar",
+      "brushResource": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master"
+    },
+    "masterMaterial": {
+      "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.uasset",
+      "originalEntryBytes": 28593,
+      "originalEntrySha256": "d5a8c8227dedae626b1070adffeaa5d02ecd50457afee96b6d5c2c2d8b131334",
+      "localSourceSha256Verified": true,
+      "materialDomain": "EMaterialDomain::MD_UI",
+      "blendMode": "EBlendMode::BLEND_TranslucentGreyTransmittance",
+      "mcpPackageObjects": 1,
+      "fortnitePortingPropertyValues": {
+        "queriedObjectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/M_UI_HealthBar_Master.M_UI_HealthBar_Master",
+        "vectorParameters": {
+          "FillColorStart": "0ACC3B",
+          "FillColorEnd": "9AE123",
+          "MarkerColor": "F7FF1A",
+          "DamageColor": "FF1E56",
+          "DBNOFillColorStart": "991749",
+          "DBNOFillColorEnd": "CC1055",
+          "DBNOMarkerColor": "FF6358",
+          "DBNOFlashingColor": "260812"
+        },
+        "scalarParameters": {
+          "Progress": 1.0,
+          "BackgroundOpacity": 0.75,
+          "MarkerWidth": 0.025,
+          "MarkerAngle": 0.025,
+          "FillShadowOpacity": 0.2,
+          "FillHighlightOpacity": 0.3,
+          "DamageProgress": 0.0,
+          "IsDBNO": 0.0,
+          "IsShieldDMG": 0.0
+        },
+        "runtimeMapping": "The health CSS fill endpoints already map to the source FillColorStart/FillColorEnd. Other parameters are not claimed as rendered equivalents; their effect, animation, and graph mapping remain unavailable from this property response."
+      },
+      "graphAvailability": "fortnite_get_asset_properties exposed material domain/blend metadata and no expression graph, parameter connections, or output nodes; assets-folder export reported success but produced no material file in its routed output directory. A read-only local CUE4Parse DefaultFileProvider probe also could not parse the verified 28,593-byte source as a classic loose .uasset: its first four bytes are 00000000, while that reader expected 9E2A83C1. A raw string scan found FMaterialShaderMapContent and Slate shader records, but this does not establish whether source expressions are present; parsing requires the original IoStore context."
+    },
+    "shieldMaterialInstance": {
+      "objectPath": "/BattleRoyaleGameUI/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.MI_UI_ShieldBar",
+      "archivePath": "FortniteGame/Plugins/GameFeatures/BattleRoyale/BattleRoyaleGameUI/Content/HUD/PlayerHitPointInfo/Assets/MI_UI_ShieldBar.uasset",
+      "originalEntryBytes": 944,
+      "originalEntrySha256": "bc5a9284b2bbaecf8432866ed6170873d4f57b3b020ad68da763c5c81f8c9852",
+      "localSourceSha256Verified": true,
+      "verifiedParameters": {
+        "FillColorStart": "009FFA",
+        "FillColorEnd": "05BCF3",
+        "MarkerColor": "CFFFE9",
+        "IsShieldDMG": 1,
+        "MarkerWidth": 0.01625,
+        "MarkerAngle": 0.015
+      }
+    },
+    "runtimeStatus": "The browser implementation uses CSS progress fills with source color endpoints and screenshot-measured edge cuts. It still lacks the original material graph, marker, shading, damage glow, and Slate output; material fidelity remains incomplete until its graph or a verified 43.11 render is available."
+  },
+  "note": "Existing viewer settings menu and FPS counter retained at the user’s request."
 }

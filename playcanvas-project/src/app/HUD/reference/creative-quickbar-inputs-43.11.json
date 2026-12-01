@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_search_files, fortnite_get_file_info, and fortnite_get_asset_properties; full property response preserved at .codex/source-evidence/IMC_CreativeQuickbar-properties-43.11.json",
+  "mappingContext": {
+    "objectPath": "/Game/Input/EnhancedInput/Creative/CreativeMoveToolEquipped/IMC_CreativeQuickbar.IMC_CreativeQuickbar",
+    "archivePath": "FortniteGame/Content/Input/EnhancedInput/Creative/CreativeMoveToolEquipped/IMC_CreativeQuickbar.uasset",
+    "container": "pakchunk0-WindowsClient.utoc",
+    "originalPackageBytes": "not returned by FortnitePorting file info",
+    "originalPackageSha256": "not returned by FortnitePorting file info",
+    "contextName": "FNEEnhancedInputCreativeQuickbarMappingContext",
+    "displayName": "Creative",
+    "mappingContextTag": "Input.Context.Enhanced.Creative.Quickbar",
+    "mappingProfileOverrides": null
+  },
+  "defaultKeyMappings": [
+    {
+      "action": "IA_CreativeQuickbarKey1",
+      "displayName": "Creative Slot 1",
+      "key": "One",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey2",
+      "displayName": "Creative Slot 2",
+      "key": "Two",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey3",
+      "displayName": "Creative Slot 3",
+      "key": "Three",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey4",
+      "displayName": "Creative Slot 4",
+      "key": "Four",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey5",
+      "key": "Five",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey6",
+      "key": "Six",
+      "triggers": [],
+      "modifiers": []
+    },
+    {
+      "action": "IA_CreativeQuickbarKey7",
+      "key": "Seven",
+      "chordTriggerReferences": [
+        "IMC_CreativeQuickbar.8"
+      ]
+    },
+    {
+      "action": "IA_CreativeQuickbarKey8",
+      "key": "Eight",
+      "chordTriggerReferences": [
+        "IMC_CreativeQuickbar.1"
+      ]
+    }
+  ],
+  "slotAssociation": {
+    "sourcePreferredQuickbarSlots": {
+      "wall": 0,
+      "floor": 1,
+      "ramp": 2,
+      "cone": 3
+    },
+    "sourceWidget": "CreativeQuickbarPrimary has QuickbarSlot1 followed by slots 2–9; PreferredQuickbarSlot values are zero-based.",
+    "localMapping": "Digit1–Digit4 select the corresponding local build items by zero-based PreferredQuickbarSlot. Existing user-configurable Z/X/C/V bindings remain available and take priority if they conflict.",
+    "classification": "Documented local adaptation connecting the source Creative Slot 1–4 mappings to the four source-indexed building items."
+  },
+  "localRuntime": {
+    "files": [
+      "src/app/player/equipment-mode.ts",
+      "src/app/HUD/player-hud.ts"
+    ],
+    "behavior": "In the main Player POV mode, top-row Digit1–Digit4 select Wall, Floor, Ramp, and Cone and update the equipped quickbar state and selected source icon. The HUD shows the numeric quickbar key alongside the existing configurable key. Pretests mode does not use this mapping.",
+    "sourceActivation": "The serialized context tag is recorded, but the package graph/callsite that activates this mapping context in Fortnite is not exposed. The local mapping reproduces the serialized key-to-slot association only; it does not claim native activation or action-dispatch equivalence."
+  },
+  "unknowns": [
+    "FortnitePorting does not expose the graph body that consumes CreativeQuickbarKey actions or proves exactly when IMC_CreativeQuickbar is active.",
+    "Creative Quickbar material rendering, native selection transitions, and effective responsive DPI remain separate open items."
+  ],
+  "inputActionPropertySnapshots": [
+    {
+      "action": "IA_CreativeQuickbarKey1",
+      "localFullResponse": ".codex/source-evidence/IA_CreativeQuickbarKey1-properties-43.11.json",
+      "bytes": 3247,
+      "sha256": "4a293a651936cb40c726ffee56990ee0f349fe3fc9afe5d0043c83cbde18d5d9"
+    },
+    {
+      "action": "IA_CreativeQuickbarKey2",
+      "localFullResponse": ".codex/source-evidence/IA_CreativeQuickbarKey2-properties-43.11.json",
+      "bytes": 3037,
+      "sha256": "eaa1ecb216498a96b94317cf9aa4c38c8925e12aa9c9aedb442e6f726853a9c7"
+    },
+    {
+      "action": "IA_CreativeQuickbarKey3",
+      "localFullResponse": ".codex/source-evidence/IA_CreativeQuickbarKey3-properties-43.11.json",
+      "bytes": 3037,
+      "sha256": "248a3f26ba0bac5f2001139aa63f54a43ab3902d75f3c215f09eedddf1076eb4"
+    },
+    {
+      "action": "IA_CreativeQuickbarKey4",
+      "localFullResponse": ".codex/source-evidence/IA_CreativeQuickbarKey4-properties-43.11.json",
+      "bytes": 3037,
+      "sha256": "ba5ea4c4849426ec012ea7cebb6335ff4fe8112368c7af31492bb0b57d65fb7d"
+    }
+  ]
+}

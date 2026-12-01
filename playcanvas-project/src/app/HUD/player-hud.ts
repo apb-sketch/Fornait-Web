@@ -106,7 +106,8 @@ export function createPlayerHud(
         const button = hud.querySelector<HTMLButtonElement>(`[data-item="${item}"]`)!;
         const key = button.querySelector('kbd')!;
         button.addEventListener('click', () => equipment.equip(item));
-        return { item, label, action, button, key };
+        const preferredQuickbarSlot = buildingTools.find((tool) => tool.item === item)?.preferredQuickbarSlot;
+        return { item, label, action, button, key, preferredQuickbarSlot };
     });
     const gear = hud.querySelector<HTMLElement>('.player-hud-gear')!;
     const selectorTrigger = document.createElement('button');
@@ -224,13 +225,16 @@ export function createPlayerHud(
             equipped.textContent = selectedLabel;
             equipped.hidden = !selectedLabel;
         }
-        for (const { item, label, action, button, key } of slots) {
+        for (const { item, label, action, button, key, preferredQuickbarSlot } of slots) {
             const pressed = String(selected === item);
             if (button.getAttribute('aria-pressed') !== pressed) button.setAttribute('aria-pressed', pressed);
             const binding = bindings[action] ? bindingLabel(bindings[action]) : '';
-            if (key.textContent !== binding) {
-                key.textContent = binding;
-                button.setAttribute('aria-label', binding ? `${label} · ${binding}` : label);
+            const quickbarKey = !pretests && preferredQuickbarSlot !== undefined ? String(preferredQuickbarSlot + 1) : '';
+            const keyLabel = [quickbarKey, binding].filter(Boolean).join(' · ');
+            const accessibleLabel = [label, quickbarKey ? `ranura ${quickbarKey}` : '', binding].filter(Boolean).join(' · ');
+            if (key.textContent !== keyLabel) {
+                key.textContent = keyLabel;
+                button.setAttribute('aria-label', accessibleLabel);
             }
         }
     }

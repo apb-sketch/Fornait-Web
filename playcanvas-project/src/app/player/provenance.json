@@ -1,144 +1,145 @@
 {
-    "schemaVersion": 1,
-    "folder": "src/app/player",
-    "entries": [
-        {
-            "file": "sprint-energy.ts",
-            "bytes": 2140,
-            "sha256": "94472dde838b6d2105d100dce29ee1b0e9b10bbeae281d54a34bcec09d940e99",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Local energy depletion, recharge, jump cost and airborne sprint grace using Battle Royale Build curves.",
-                "Falling energy-use pause and paused regeneration behavior are driven by the 43.11 ShouldPauseEnergyUseOnFalling=true and ShouldStopEnergyRegenerationOnPaused=false curves recorded in ../HUD/reference/fortnite-hud-43.11.json."
-            ]
-        },
-        {
-            "file": "vitals-reference.json",
-            "bytes": 1274,
-            "sha256": "db78f6cbaeadbcaf181fef362987f4435b1a41aadbb8fc5c6830b0843bb35d16",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "HUD snapshot starts at 100 health / 100 shield as visible in the user-provided HUD reference crop; the target map's starting vitals configuration is unverified.",
-                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row in ch5-character-attributes-43.11.json; SpeedWalk and SpeedBackwardsMultiplier are preserved there. GravityZ comes from the exact 43.11 DefaultEngine.ini PhysicsSettings.DefaultGravityZ entry recorded in the map reference manifest.",
-                "TacticalSprint pause/regeneration flags are the 43.11 curve values: ShouldPauseEnergyUseOnFalling=1, ShouldStopEnergyRegenerationOnPaused=0."
-            ]
-        },
-        {
-            "file": "pretest-striker.ts",
-            "bytes": 4461,
-            "sha256": "4cf7101af77d5cfa22ec73da4bd91c42839221b0f8dd1f737aaceb88a6f283a1",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Original test fixture model, piston stroke, contact and feedback"
-            ]
-        },
-        {
-            "file": "pretest-pulse-tool.ts",
-            "bytes": 5532,
-            "sha256": "62b6b5ffc0e3e85e142df23b24081027adc5189e678b720c85c1c3f8bb8844a5",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Original pretests prop geometry, materials, hand placement and visibility"
-            ]
-        },
-        {
-            "file": "equipment-mode.ts",
-            "bytes": 3030,
-            "sha256": "4bf53d354220bf7487d9e9377db041c856447ded9ebfaeafdb9cecd156cb08b1",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Shared keyboard and HUD selection of available POV equipment. In Windows 43.11 bindings, Z/X/C/V select the source Wall/Floor/Ramp/Cone building items; F selects the pickaxe. The active editor temporarily overrides the visible status.",
-                "Build item identities and original active/inactive icon assignments are cross-referenced in ../HUD/reference/fortnite-build-item-icons-43.11.json. This equips the local HUD state; the 43.11 player placement grid remains gated separately."
-            ]
-        },
-        {
-            "file": "movement.ts",
-            "bytes": 3391,
-            "sha256": "aef552a27f441a1e56163789ec0a8fc536d5697e6600b25ecf67039875d6b894",
-            "status": "local_project_or_tooling",
-            "parameters": [
-                "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json; the source row also records SpeedBackwardsMultiplier=0.8.",
-                "Gravity magnitude derives from 43.11 FortniteGame/Config/DefaultEngine.ini [/Script/Engine.PhysicsSettings] DefaultGravityZ=-2800 cm/s² and converts to PlayCanvas meters per second squared",
-                "camera-relative WASD axes",
-                "Applies the 43.11 backwards speed multiplier when the local input has a backward component; native diagonal weighting remains unverified.",
-                "player orientation",
-                "kinematic movement against the shared world and variant collision"
-            ],
-            "literalConstants": {
-                "RUN_SPEED": 3.5,
-                "SPRINT_SPEED": 5.5,
-                "JUMP_SPEED": 5.5,
-                "GRAVITY": 28
-            },
-            "note": "Local viewer locomotion. Run, sprint and jump speeds come from the Windows 43.11 player attribute row; gravity comes from the Windows 43.11 engine physics settings. Standing capsule dimensions now use the 43.11 PlayerPawn_Athena_Generic_Parent source; crouch capsule resizing remains unverified.",
-            "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact. Applies the 43.11 0.8 backwards speed multiplier for input with a backward component."
-        },
-        {
-            "file": "ch5-character-attributes-43.11.json",
-            "bytes": 25093,
-            "sha256": "d25c1447ab0efa935681bc9b4525a66126c2966ed06411cc76ee7a0b54d5cd33",
-            "status": "source_evidence_only",
-            "source": {
-                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-                "archivePath": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
-                "objectPath": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.Ch5CharacterAttributes",
-                "originalPackageSha256": "unavailable from FortnitePorting MCP"
-            },
-            "parameters": [
-                "Full 43.11 FortnitePorting DataTable property response and package-object result are saved in this file. PlayerLoadout_AthenaPlayer includes speed, acceleration, friction, jump and stamina attributes.",
-                "The explicit SpeedBackwardsMultiplier=0.8 is integrated for movement input with a backward component. Native FortMovementComp_CharacterAthena execution and diagonal weighting remain unexposed."
-            ]
-        },
-        {
-            "file": "collision-reference.json",
-            "bytes": 3959,
-            "sha256": "c6edce8943fbd9f25315f16f7bd2ebd1a822477714f369f60964339d57a16d58",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Standing CollisionCylinder is 32 cm radius by 75 cm half-height in the 43.11 PlayerPawn_Athena_Generic_Parent source properties; the 43.11 PlayerPawn_Athena_Generic and PlayerPawn_Athena inheritance chain retains the 75 cm half-height. Source snapshot: ../camera/reference/Athena_PlayerPawnCameraAnchor.json; package hash is unavailable from MCP.",
-                "The prior 43.10 package hash records are preserved under historical43_10Inheritance rather than used as 43.11 source proof.",
-                "Local GLB bind pose measurements are recorded separately from capsule geometry"
-            ]
-        },
-        {
-            "file": "fortplayerpawnstats-query-43.11.json",
-            "bytes": 605,
-            "sha256": "2b61b79b2992c06333df19f1844208b9956dcaa88bf38bd922b4b3b7a9ad4659",
-            "status": "source_evidence_only",
-            "parameters": [
-                "Negative FortnitePorting MCP lookup: native /Script/FortniteGame.FortPlayerPawnStats failed to load; the returned error is preserved without inferring native behavior."
-            ]
-        }
-    ],
-    "childManifests": [],
-    "jumpEvidence": {
-        "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
-        "sourceReport": {
-            "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
-            "bytes": 50128,
-            "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
-        },
-        "sourceDataTable": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
-        "sourceDataRow": "PlayerLoadout_AthenaPlayer",
-        "sourceGravityConfig": "FortniteGame/Config/BinaryConfig.ini",
-        "sourceGravitySection": "/Script/Engine.PhysicsSettings",
-        "jumpZVelocityCmPerSecond": 550,
-        "gravityZCmPerSecondSquared": -2800
+  "schemaVersion": 1,
+  "folder": "src/app/player",
+  "entries": [
+    {
+      "file": "sprint-energy.ts",
+      "bytes": 2140,
+      "sha256": "94472dde838b6d2105d100dce29ee1b0e9b10bbeae281d54a34bcec09d940e99",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Local energy depletion, recharge, jump cost and airborne sprint grace using Battle Royale Build curves.",
+        "Falling energy-use pause and paused regeneration behavior are driven by the 43.11 ShouldPauseEnergyUseOnFalling=true and ShouldStopEnergyRegenerationOnPaused=false curves recorded in ../HUD/reference/fortnite-hud-43.11.json."
+      ]
     },
-    "movementAttributesEvidence": {
-        "verifiedBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "sourceVersionEvidence": [
-            "Epic launcher manifest AppVersionString",
-            "Fortnite Porting MCP log: Resolved Fortnite Version: 43.11"
-        ],
-        "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
-        "sourceRow": "PlayerLoadout_AthenaPlayer",
-        "sourceDataTableProperties": {
-            "SpeedRun": 350,
-            "SpeedSprint": 550,
-            "JumpZVelocity": 550
-        },
-        "readMethod": "Fortnite Porting MCP get_asset_properties",
-        "rawPackageSha256": "unavailable; MCP returned serialized properties, not original package bytes"
+    {
+      "file": "vitals-reference.json",
+      "bytes": 1274,
+      "sha256": "db78f6cbaeadbcaf181fef362987f4435b1a41aadbb8fc5c6830b0843bb35d16",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "HUD snapshot starts at 100 health / 100 shield as visible in the user-provided HUD reference crop; the target map's starting vitals configuration is unverified.",
+        "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row in ch5-character-attributes-43.11.json; SpeedWalk and SpeedBackwardsMultiplier are preserved there. GravityZ comes from the exact 43.11 DefaultEngine.ini PhysicsSettings.DefaultGravityZ entry recorded in the map reference manifest.",
+        "TacticalSprint pause/regeneration flags are the 43.11 curve values: ShouldPauseEnergyUseOnFalling=1, ShouldStopEnergyRegenerationOnPaused=0."
+      ]
+    },
+    {
+      "file": "pretest-striker.ts",
+      "bytes": 4461,
+      "sha256": "4cf7101af77d5cfa22ec73da4bd91c42839221b0f8dd1f737aaceb88a6f283a1",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Original test fixture model, piston stroke, contact and feedback"
+      ]
+    },
+    {
+      "file": "pretest-pulse-tool.ts",
+      "bytes": 5532,
+      "sha256": "62b6b5ffc0e3e85e142df23b24081027adc5189e678b720c85c1c3f8bb8844a5",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Original pretests prop geometry, materials, hand placement and visibility"
+      ]
+    },
+    {
+      "file": "equipment-mode.ts",
+      "bytes": 4223,
+      "sha256": "213dbc3d127b44290466d6bf78a7817979ee6c881a7393115eabbbbc71d558b9",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Shared keyboard and HUD selection of available POV equipment. In Windows 43.11 bindings, Z/X/C/V select the source Wall/Floor/Ramp/Cone building items; F selects the pickaxe. The active editor temporarily overrides the visible status.",
+        "Build item identities and original active/inactive icon assignments are cross-referenced in ../HUD/reference/fortnite-build-item-icons-43.11.json. This equips the local HUD state; the 43.11 player placement grid remains gated separately.",
+        "In main Player POV, Creative quickbar keys Digit1–Digit4 select the source-indexed Wall/Floor/Ramp/Cone slots 0–3. Existing configurable Z/X/C/V bindings remain; they take priority on a conflict. The numeric aliases are a local mapping of the serialized Creative Slot 1–4 defaults, and the source mapping-context activation graph is unavailable."
+      ]
+    },
+    {
+      "file": "movement.ts",
+      "bytes": 3391,
+      "sha256": "aef552a27f441a1e56163789ec0a8fc536d5697e6600b25ecf67039875d6b894",
+      "status": "local_project_or_tooling",
+      "parameters": [
+        "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json; the source row also records SpeedBackwardsMultiplier=0.8.",
+        "Gravity magnitude derives from 43.11 FortniteGame/Config/DefaultEngine.ini [/Script/Engine.PhysicsSettings] DefaultGravityZ=-2800 cm/s² and converts to PlayCanvas meters per second squared",
+        "camera-relative WASD axes",
+        "Applies the 43.11 backwards speed multiplier when the local input has a backward component; native diagonal weighting remains unverified.",
+        "player orientation",
+        "kinematic movement against the shared world and variant collision"
+      ],
+      "literalConstants": {
+        "RUN_SPEED": 3.5,
+        "SPRINT_SPEED": 5.5,
+        "JUMP_SPEED": 5.5,
+        "GRAVITY": 28
+      },
+      "note": "Local viewer locomotion. Run, sprint and jump speeds come from the Windows 43.11 player attribute row; gravity comes from the Windows 43.11 engine physics settings. Standing capsule dimensions now use the 43.11 PlayerPawn_Athena_Generic_Parent source; crouch capsule resizing remains unverified.",
+      "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact. Applies the 43.11 0.8 backwards speed multiplier for input with a backward component."
+    },
+    {
+      "file": "ch5-character-attributes-43.11.json",
+      "bytes": 25093,
+      "sha256": "d25c1447ab0efa935681bc9b4525a66126c2966ed06411cc76ee7a0b54d5cd33",
+      "status": "source_evidence_only",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "archivePath": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+        "objectPath": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.Ch5CharacterAttributes",
+        "originalPackageSha256": "unavailable from FortnitePorting MCP"
+      },
+      "parameters": [
+        "Full 43.11 FortnitePorting DataTable property response and package-object result are saved in this file. PlayerLoadout_AthenaPlayer includes speed, acceleration, friction, jump and stamina attributes.",
+        "The explicit SpeedBackwardsMultiplier=0.8 is integrated for movement input with a backward component. Native FortMovementComp_CharacterAthena execution and diagonal weighting remain unexposed."
+      ]
+    },
+    {
+      "file": "collision-reference.json",
+      "bytes": 3959,
+      "sha256": "c6edce8943fbd9f25315f16f7bd2ebd1a822477714f369f60964339d57a16d58",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Standing CollisionCylinder is 32 cm radius by 75 cm half-height in the 43.11 PlayerPawn_Athena_Generic_Parent source properties; the 43.11 PlayerPawn_Athena_Generic and PlayerPawn_Athena inheritance chain retains the 75 cm half-height. Source snapshot: ../camera/reference/Athena_PlayerPawnCameraAnchor.json; package hash is unavailable from MCP.",
+        "The prior 43.10 package hash records are preserved under historical43_10Inheritance rather than used as 43.11 source proof.",
+        "Local GLB bind pose measurements are recorded separately from capsule geometry"
+      ]
+    },
+    {
+      "file": "fortplayerpawnstats-query-43.11.json",
+      "bytes": 605,
+      "sha256": "2b61b79b2992c06333df19f1844208b9956dcaa88bf38bd922b4b3b7a9ad4659",
+      "status": "source_evidence_only",
+      "parameters": [
+        "Negative FortnitePorting MCP lookup: native /Script/FortniteGame.FortPlayerPawnStats failed to load; the returned error is preserved without inferring native behavior."
+      ]
     }
+  ],
+  "childManifests": [],
+  "jumpEvidence": {
+    "verifiedBuild": "++Fortnite+Release-43.10-CL-60118918-Windows",
+    "sourceReport": {
+      "path": "C:/Users/Administrator/Documents/Codex/2026-11-23/buen/outputs/Fortnite-43.10-jump-facing-pickaxe-evidence.json",
+      "bytes": 50128,
+      "sha256": "599ef40737a8c1764d342af2458a42aab25edbe00c87e960761db9a083fd918b"
+    },
+    "sourceDataTable": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+    "sourceDataRow": "PlayerLoadout_AthenaPlayer",
+    "sourceGravityConfig": "FortniteGame/Config/BinaryConfig.ini",
+    "sourceGravitySection": "/Script/Engine.PhysicsSettings",
+    "jumpZVelocityCmPerSecond": 550,
+    "gravityZCmPerSecondSquared": -2800
+  },
+  "movementAttributesEvidence": {
+    "verifiedBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+    "sourceVersionEvidence": [
+      "Epic launcher manifest AppVersionString",
+      "Fortnite Porting MCP log: Resolved Fortnite Version: 43.11"
+    ],
+    "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+    "sourceRow": "PlayerLoadout_AthenaPlayer",
+    "sourceDataTableProperties": {
+      "SpeedRun": 350,
+      "SpeedSprint": 550,
+      "JumpZVelocity": 550
+    },
+    "readMethod": "Fortnite Porting MCP get_asset_properties",
+    "rawPackageSha256": "unavailable; MCP returned serialized properties, not original package bytes"
+  }
 }
