@@ -14,12 +14,12 @@
         },
         {
             "file": "vitals-reference.json",
-            "bytes": 1136,
-            "sha256": "89e943988efeea495ac77157270fcb392d304025d0fe449527e9a8a8d568efe4",
+            "bytes": 1274,
+            "sha256": "db78f6cbaeadbcaf181fef362987f4435b1a41aadbb8fc5c6830b0843bb35d16",
             "status": "local_project_or_tooling",
             "parameters": [
                 "HUD snapshot starts at 100 health / 100 shield as visible in the user-provided HUD reference crop; the target map's starting vitals configuration is unverified.",
-                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row documented below. GravityZ comes from the exact 43.11 DefaultEngine.ini PhysicsSettings.DefaultGravityZ entry recorded in the map reference manifest.",
+                "Sprint values come from the cooked Windows 43.11 Build curves recorded in ../HUD/reference/fortnite-hud-43.11.json. Locomotion values come from the live 43.11 Athena player attribute row in ch5-character-attributes-43.11.json; SpeedWalk and SpeedBackwardsMultiplier are preserved there. GravityZ comes from the exact 43.11 DefaultEngine.ini PhysicsSettings.DefaultGravityZ entry recorded in the map reference manifest.",
                 "TacticalSprint pause/regeneration flags are the 43.11 curve values: ShouldPauseEnergyUseOnFalling=1, ShouldStopEnergyRegenerationOnPaused=0."
             ]
         },
@@ -53,13 +53,14 @@
         },
         {
             "file": "movement.ts",
-            "bytes": 3253,
-            "sha256": "f9744e1424b4ed30f8637a0122ba39775a5ee44e246199a7e4ceadb5eb98fa31",
+            "bytes": 3391,
+            "sha256": "aef552a27f441a1e56163789ec0a8fc536d5697e6600b25ecf67039875d6b894",
             "status": "local_project_or_tooling",
             "parameters": [
-                "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json",
+                "Run speed, sprint speed and jump Z velocity converted from the 43.11 Athena player attribute row in vitals-reference.json; the source row also records SpeedBackwardsMultiplier=0.8.",
                 "Gravity magnitude derives from 43.11 FortniteGame/Config/DefaultEngine.ini [/Script/Engine.PhysicsSettings] DefaultGravityZ=-2800 cm/s² and converts to PlayCanvas meters per second squared",
                 "camera-relative WASD axes",
+                "Applies the 43.11 backwards speed multiplier when the local input has a backward component; native diagonal weighting remains unverified.",
                 "player orientation",
                 "kinematic movement against the shared world and variant collision"
             ],
@@ -69,8 +70,24 @@
                 "JUMP_SPEED": 5.5,
                 "GRAVITY": 28
             },
-            "note": "Local viewer locomotion. Run, sprint and jump speeds come from the Windows 43.11 player attribute row; gravity comes from the Windows 43.11 engine physics settings. Capsule dimensions remain on the separately recorded 43.10 source until verified for 43.11.",
-            "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact."
+            "note": "Local viewer locomotion. Run, sprint and jump speeds come from the Windows 43.11 player attribute row; gravity comes from the Windows 43.11 engine physics settings. Standing capsule dimensions now use the 43.11 PlayerPawn_Athena_Generic_Parent source; crouch capsule resizing remains unverified.",
+            "currentViewerBehavior": "Uses the recorded speeds for local player movement. Holding the sprint binding with forward input selects the faster rate while tactical sprint energy permits it. Buffers jump input for up to 0.1 seconds and disregards floor contacts during upward motion. Splits collision sweeps at the jump apex so a frame that spans both ascent and descent can detect ceiling contact. Applies the 43.11 0.8 backwards speed multiplier for input with a backward component."
+        },
+        {
+            "file": "ch5-character-attributes-43.11.json",
+            "bytes": 25093,
+            "sha256": "d25c1447ab0efa935681bc9b4525a66126c2966ed06411cc76ee7a0b54d5cd33",
+            "status": "source_evidence_only",
+            "source": {
+                "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+                "archivePath": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+                "objectPath": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.Ch5CharacterAttributes",
+                "originalPackageSha256": "unavailable from FortnitePorting MCP"
+            },
+            "parameters": [
+                "Full 43.11 FortnitePorting DataTable property response and package-object result are saved in this file. PlayerLoadout_AthenaPlayer includes speed, acceleration, friction, jump and stamina attributes.",
+                "The explicit SpeedBackwardsMultiplier=0.8 is integrated for movement input with a backward component. Native FortMovementComp_CharacterAthena execution and diagonal weighting remain unexposed."
+            ]
         },
         {
             "file": "collision-reference.json",

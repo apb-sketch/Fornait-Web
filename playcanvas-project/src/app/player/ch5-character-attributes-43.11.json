@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "sourceMethod": "FortnitePorting MCP fortnite_list_package_objects and fortnite_get_asset_properties",
+  "sourcePackage": {
+    "archivePath": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+    "objectPath": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.Ch5CharacterAttributes",
+    "objectClass": "DataTable",
+    "rowStruct": "/Script/FortniteGame.FortPlayerPawnStats"
+  },
+  "queryParameters": {
+    "listPackageObjectsLimit": 100,
+    "getAssetPropertiesMaxCharacters": 200000
+  },
+  "packageObjectsResult": {
+    "file": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
+    "totalObjects": 1,
+    "count": 1,
+    "results": [
+      {
+        "name": "Ch5CharacterAttributes",
+        "path": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.Ch5CharacterAttributes",
+        "unrealClass": "DataTable",
+        "exportType": "None",
+        "outer": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes"
+      }
+    ]
+  },
+  "propertiesResult": [
+    {
+      "Type": "DataTable",
+      "Name": "Ch5CharacterAttributes",
+      "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Class": "UScriptClass'DataTable'",
+      "Package": "/Game/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes",
+      "Properties": {
+        "RowStruct": {
+          "ObjectName": "Class'FortPlayerPawnStats'",
+          "ObjectPath": "/Script/FortniteGame"
+        }
+      },
+      "Rows": {
+        "PlayerLoadout_Generic": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.75,
+          "SpeedShootingMultiplier": 0.75,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 10,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_PvP": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 8,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_Soldier": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_AthenaPlayer": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "None",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 350,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 225,
+          "SpeedCrouchedSprint": 250,
+          "SpeedBackwardsMultiplier": 0.8,
+          "SpeedReloadingMultiplier": 0.74545,
+          "SpeedShootingMultiplier": 0.74545,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 150,
+          "GroundFriction": 6.5,
+          "BrakingDecelerationWalking": 850,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2.2,
+          "MaxAcceleration": 700,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 550,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "Default.Movement.FallDamage.Player"
+            },
+            "RegistryType": {
+              "Name": "Fort.DataRegistry"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 100,
+          "ControlResistanceRegenRate": 1000,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_Constructor": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_Ninja": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_Outlander": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "Player_Hoverboard",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 1,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 1000,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'FallingDamage'",
+                "ObjectPath": "/Game/Characters/Enemies/DataTables/FallingDamage.0"
+              },
+              "RowName": "Player"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 0,
+          "ControlResistanceRegenRate": 0,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.Flesh"
+          }
+        },
+        "PlayerLoadout_AthenaPlayer_NoFire": {
+          "MaxJumpTime": 0.25,
+          "MaxStamina": 100,
+          "StaminaRegenRate": 6.25,
+          "StaminaRegenDelay": 0.5,
+          "SprintingStaminaExpenditureRate": 0,
+          "PersonalVehicleFallingDamageTableRow": "None",
+          "PersonalVehicleFallingDamageCurve": {
+            "Value": 0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            },
+            "RegistryType": {
+              "Name": "None"
+            }
+          },
+          "OverpoweredIndicatorThreshold": 0,
+          "MaximumHealth": 0,
+          "SpeedWalk": 200,
+          "SpeedRun": 410,
+          "SpeedSprint": 550,
+          "SpeedFly": 1400,
+          "SpeedRidden": 1200,
+          "SpeedCrouchedWalk": 0,
+          "SpeedCrouchedRun": 290,
+          "SpeedCrouchedSprint": 420,
+          "SpeedBackwardsMultiplier": 0.65,
+          "SpeedReloadingMultiplier": 0.7,
+          "SpeedShootingMultiplier": 0.7,
+          "SpeedDBNO": 168,
+          "SpeedClassicDBNO": 105,
+          "AccelerationStrafeMultiplierSprint": 0.5,
+          "MinAnalogWalkSpeed": 200,
+          "GroundFriction": 6,
+          "BrakingDecelerationWalking": 1000,
+          "BrakingDecelerationFalling": 0,
+          "BrakingDecelerationFlying": 2000,
+          "BrakingFrictionFactor": 2,
+          "MaxAcceleration": 750,
+          "SprintMaxAcceleration": 700,
+          "MaxAccelerationFlying": 5000,
+          "JumpZVelocity": 600,
+          "FallingDamageCurve": {
+            "Value": 1,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "Default.Movement.FallDamage.Player"
+            },
+            "RegistryType": {
+              "Name": "Fort.DataRegistry"
+            }
+          },
+          "FallHeightScaleFactor": 1,
+          "VehicleEjectDamageTable": null,
+          "HealthRegenRate": 0,
+          "HealthRegenDelay": 8,
+          "HealthRegenThreshold": 0.3,
+          "MaxShield": 0,
+          "ShieldRegenRate": 0,
+          "ShieldRegenDelay": 8,
+          "ShieldRegenThreshold": 1,
+          "MaxOvershield": 0,
+          "MaxControlResistance": 100,
+          "ControlResistanceRegenRate": 1000,
+          "ControlResistanceRegenDelay": 0.5,
+          "ControlResistanceRegenThreshold": 1,
+          "KnockbackMultiplier": 1,
+          "KnockbackThreshold": 0,
+          "Armor": 0,
+          "PawnDamagedTeamNotificationDistance": 500,
+          "bAllowChainStun": false,
+          "ControlRecoveryBehavior": "EFortControlRecoveryBehavior::DefaultControl",
+          "CurieMaterialIdentifier": {
+            "TagName": "Curie.Material.FleshNoFire"
+          }
+        }
+      }
+    }
+  ],
+  "integrity": {
+    "propertiesResponseCharacters": 22767,
+    "completeJsonParsed": true,
+    "originalPackageBytes": "unavailable from FortnitePorting MCP",
+    "originalPackageSha256": "unavailable from FortnitePorting MCP"
+  },
+  "interpretation": {
+    "targetRow": "PlayerLoadout_AthenaPlayer",
+    "relevantFields": [
+      "SpeedWalk",
+      "SpeedRun",
+      "SpeedSprint",
+      "SpeedBackwardsMultiplier",
+      "SpeedCrouchedRun",
+      "SpeedCrouchedSprint",
+      "GroundFriction",
+      "BrakingDecelerationWalking",
+      "BrakingFrictionFactor",
+      "MaxAcceleration",
+      "SprintMaxAcceleration",
+      "JumpZVelocity",
+      "MaxJumpTime"
+    ],
+    "unverified": "Native FortMovementComp_CharacterAthena execution, including application conditions for each stat and jump/gravity scaling, is not exposed by the direct component query."
+  },
+  "integrationStatus": "Complete 43.11 source row snapshot. Values are recorded as returned; use only direct source values and keep native application conditions distinct from the local mapping."
+}

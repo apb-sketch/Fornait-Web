@@ -17,12 +17,15 @@
         "stopEnergyRegenerationOnPaused": false
     },
     "locomotion": {
+        "speedWalkCmPerSec": 200,
         "runSpeedCmPerSec": 350,
+        "speedBackwardsMultiplier": 0.8,
         "sprintSpeedCmPerSec": 550,
         "jumpZVelocityCmPerSec": 550,
         "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
         "sourcePackage": "FortniteGame/Content/Athena/Balance/Movement/MovementOverrides/Ch5/DataTables/Ch5CharacterAttributes.uasset",
-        "sourceRow": "PlayerLoadout_AthenaPlayer"
+        "sourceRow": "PlayerLoadout_AthenaPlayer",
+        "sourceRecord": "ch5-character-attributes-43.11.json"
     },
     "gravity": {
         "zCmPerSecSquared": -2800,

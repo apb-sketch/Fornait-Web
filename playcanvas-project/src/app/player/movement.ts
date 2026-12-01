@@ -7,6 +7,7 @@ import { createSprintEnergy } from './sprint-energy';
 import vitals from './vitals-reference.json';
 
 const RUN_SPEED = vitals.locomotion.runSpeedCmPerSec / 100;
+const BACKWARD_SPEED_MULTIPLIER = vitals.locomotion.speedBackwardsMultiplier;
 const SPRINT_SPEED = vitals.locomotion.sprintSpeedCmPerSec / 100;
 const JUMP_SPEED = vitals.locomotion.jumpZVelocityCmPerSec / 100;
 const GRAVITY = Math.abs(vitals.gravity.zCmPerSecSquared) / 100;
@@ -53,7 +54,8 @@ export function createPlayerMovement(player: Entity, collisions: BuildCollisions
         const cos = Math.cos(radians);
         horizontalVelocity.set(x * cos - z * sin, 0, -x * sin - z * cos);
         if (x !== 0 || z !== 0) {
-            const speed = RUN_SPEED + ((SPRINT_SPEED - RUN_SPEED) * secondsSprinting) / dt;
+            const speed = (RUN_SPEED + ((SPRINT_SPEED - RUN_SPEED) * secondsSprinting) / dt) *
+                (z < 0 ? BACKWARD_SPEED_MULTIPLIER : 1);
             horizontalVelocity.normalize().mulScalar(speed);
         }
 
