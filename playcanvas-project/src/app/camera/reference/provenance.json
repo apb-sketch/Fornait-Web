@@ -3,6 +3,27 @@
   "folder": "src/app/camera/reference",
   "entries": [
     {
+      "file": "Athena_PlayerPawnCameraAnchor.json",
+      "bytes": 2297,
+      "sha256": "3533ac42a500c048a6e6b6adb9d64e9b68ad12a6361c080776a68f9e579684d9",
+      "status": "mcp_query_snapshot_with_local_transform_derivation",
+      "source": {
+        "targetBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+        "tool": "FortnitePorting MCP fortnite_get_asset_properties and fortnite_get_file_info",
+        "archivePaths": [
+          "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic_Parent.uasset",
+          "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic.uasset"
+        ],
+        "containers": [
+          "pakchunk0-WindowsClient.utoc"
+        ],
+        "originalPackageHashes": "unavailable from MCP"
+      },
+      "parameters": [
+        "Capsule-root camera anchor derives a 75 cm feet-to-pawn-root offset from the Windows 43.11 pawn CDO and the local ShoneStays foot baseline."
+      ]
+    },
+    {
       "file": "Athena_PlayerCameraModeBase.json",
       "bytes": 5372,
       "sha256": "33679ef3a95588e9f30c1bb354005fb9865b771a06c7124a29a8cf584e5c5ce4",
@@ -711,5 +732,5 @@
     }
   ],
   "childManifests": [],
-  "note": "The camera export describes a base mode. It does not establish the effective POV, absolute camera height, player sensitivity, or active mode. INI operators are kept literal. Runtime camera values are in engine/provenance.json."
+  "note": "The camera export describes a base mode. The local feet-to-pawn-root translation is recorded in Athena_PlayerPawnCameraAnchor.json. Player sensitivity and controller mode activation remain unverified. INI operators are kept literal. Runtime camera values are in engine/provenance.json."
 }

@@ -9,6 +9,7 @@ import type { AirMotion } from '../player/movement';
 import cameraSource from './reference/Athena_PlayerCameraModeBase.json';
 import creativeCameraSource from './reference/Athena_PlayerCameraModeCreative.json';
 import meleeCameraSource from './reference/Athena_PlayerCameraModeMelee.json';
+import playerCameraAnchor from './reference/Athena_PlayerPawnCameraAnchor.json';
 
 export type CameraMode = 'free' | 'player';
 export type PlayerCameraProfile = 'creative' | 'melee';
@@ -20,6 +21,7 @@ const MOUSE_SENSITIVITY = 0.15;
 const cameraDefaults = cameraSource[0].Properties!;
 const creativeCameraDefaults = creativeCameraSource[0].Properties!;
 const meleeCameraDefaults = meleeCameraSource.properties;
+const PLAYER_ROOT_TO_FEET = playerCameraAnchor.localMapping.cameraAnchorOffsetLocalUpMetres;
 const playerViewTargetOffsets = {
     creative: creativeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset,
     melee: meleeCameraDefaults.ViewTargetSpaceViewOffset.SamplePoints[0].ViewOffset
@@ -63,6 +65,8 @@ export function enableCameraMovement(
         movePlayer.face(yaw);
         camera.setEulerAngles(pitch, yaw, 0);
         cameraPivot.copy(player.getPosition());
+        // The local player origin is at the feet; Fortnite's pawn root is the capsule center.
+        cameraPivot.y += PLAYER_ROOT_TO_FEET;
         cameraPivot.addScaled(player.forward, viewTargetOffset.X / 100);
         cameraPivot.y += viewTargetOffset.Z / 100;
         cameraOffset

@@ -4,8 +4,8 @@
     "entries": [
         {
             "file": "camera.ts",
-            "bytes": 8823,
-            "sha256": "1e5ec072d1a15b219b17b4280ea00a6103201e6f9176d24d943859c4475575e9",
+            "bytes": 9138,
+            "sha256": "9333782ce43119d6ace30901fe3df077495896d20e175dbb6a9bae0f491bfe10",
             "status": "local_project_or_tooling",
             "parameters": [
                 "CameraMode",
@@ -19,7 +19,8 @@
                 "pitch clamps",
                 "Shared movement key bindings in mechanics/keys/defaults.ts.",
                 "Mouse sensitivity is adjustable as a percentage of the previous viewer gain in both camera modes.",
-                "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane."
+                "Player POV sweep includes the shoulder offset and a sphere enclosing the active near plane.",
+                "Camera target starts at the source pawn root: 75 cm above the feet-origin local player entity, derived from the Windows 43.11 capsule and mesh transforms."
             ],
             "literalConstants": {
                 "MOVE_SPEED": 4.0,
@@ -39,7 +40,8 @@
                     "up": 0.7
                 },
                 "fovDegrees": 80,
-                "fovAxis": "horizontal"
+                "fovAxis": "horizontal",
+                "localFeetToPawnRootMeters": 0.75
             }
         }
     ],
@@ -84,7 +86,16 @@
             },
             "scope": "The pickaxe-selected third-person shoulder offset now uses the mode explicitly assigned by its source actor. The camera pitch curve and native DPI scale are not reproduced yet."
         },
-        "scope": "The viewer applies the base FOV/distance, the Creative offset for build/unequipped state, and the source-assigned melee offset when the pickaxe is selected. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions. The mapping from Unreal view-target origin to the PlayCanvas entity origin remains unverified."
+        "pawnAnchor": {
+            "sourceReference": "reference/Athena_PlayerPawnCameraAnchor.json",
+            "rootComponent": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C:CollisionCylinder",
+            "capsuleHalfHeightCm": 75.0,
+            "characterMeshRelativeLocationZCm": -75.0,
+            "localPlayerEntityFootBaselineMeters": -0.0004,
+            "derivedLocalFeetToPawnRootMeters": 0.75,
+            "scope": "The camera anchor is translated from local feet origin to the source capsule-root origin before applying ViewTargetSpaceViewOffset."
+        },
+        "scope": "The viewer applies the base horizontal FOV/distance, the source-derived pawn-root camera anchor, the Creative offset for build/unequipped state, and the source-assigned melee offset when the pickaxe is selected. It still does not apply pitch-dependent CameraSpaceViewOffset curves, crouch changes, source interpolation speeds, hide-pawn behavior, inherited penetration-avoidance feelers/push-out, or camera-mode transitions."
     },
     "playerViewInput": {
         "sourceReport": {

@@ -1,0 +1,42 @@
+{
+  "sourceBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
+  "records": [
+    {
+      "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic_Parent.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "objectPath": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C",
+      "properties": {
+        "RootComponent": "/Game/Athena/PlayerPawn_Athena_Generic_Parent.Default__PlayerPawn_Athena_Generic_Parent_C:CollisionCylinder",
+        "CapsuleRadius": 32,
+        "CapsuleHalfHeight": 75
+      },
+      "originalPackageSha256": "unavailable from FortnitePorting MCP"
+    },
+    {
+      "archivePath": "FortniteGame/Content/Athena/PlayerPawn_Athena_Generic.uasset",
+      "container": "pakchunk0-WindowsClient.utoc",
+      "objectPath": "/Game/Athena/PlayerPawn_Athena_Generic.Default__PlayerPawn_Athena_Generic_C",
+      "component": "CharacterMesh0",
+      "properties": {
+        "RelativeLocation": {
+          "X": 0,
+          "Y": 0,
+          "Z": -75
+        }
+      },
+      "originalPackageSha256": "unavailable from FortnitePorting MCP"
+    }
+  ],
+  "localMapping": {
+    "playerEntityOrigin": "The PlayCanvas character entity is the feet origin. Its collision center is computed as player Y plus the capsule half-height in ../../builds/build-collisions.ts.",
+    "bodyLowestYMetres": -0.0004,
+    "sourcePawnRoot": "CollisionCylinder at the pawn root; CharacterMesh0 is located 75 cm below it.",
+    "cameraAnchorOffsetLocalUpMetres": 0.75,
+    "derivation": "Translate the local feet-origin player position upward by the verified 75 cm capsule half-height to match the source pawn root before applying the source ViewTargetSpaceViewOffset."
+  },
+  "cameraOffsetSource": {
+    "creative": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeCreative.Default__Athena_PlayerCameraModeCreative_C.ViewTargetSpaceViewOffset",
+    "melee": "/Game/Blueprints/Camera/Athena/Athena_PlayerCameraModeMelee.Default__Athena_PlayerCameraModeMelee_C.ViewTargetSpaceViewOffset"
+  },
+  "scope": "This aligns the local camera's view-target origin with the verified Windows 43.11 pawn root. It does not claim that the remaining Fortnite camera curves, smoothing, collision response, or runtime output are fully reproduced."
+}
