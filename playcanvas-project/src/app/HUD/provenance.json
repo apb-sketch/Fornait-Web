@@ -195,12 +195,13 @@
     },
     {
       "file": "player-hud.ts",
-      "bytes": 12670,
-      "sha256": "ab2f4bc56fee3f710aba43b56d59d7a6d2cd80fe233b5930ab99a94a10feda0b",
+      "bytes": 12726,
+      "sha256": "ccaa3488e656c1a95734657678c2928ddb2dbcf8b5a62a4f801ddfdc31da532e",
       "status": "local_project_or_tooling",
       "parameters": [
         "Local Player POV HUD with separate vital meters, contextual sprint visibility, and quick equipment icons. Creative mode has nine source-indexed building slots; original build icons come from 43.11 item-definition exports. Native quickbar material graph and exact viewport DPI mapping remain unavailable. Harvest/pickaxe is kept separate per source inventory components; its native on-screen slot position remains unknown.",
-        "Displays the verified Creative quickbar slot number beside each configurable local build hotkey; selecting a displayed slot changes the active build item in the local equipment state."
+        "Displays the verified Creative quickbar slot number beside each configurable local build hotkey; selecting a displayed slot changes the active build item in the local equipment state.",
+        "In pretests, the selector adds build pieces while the visible six-cell quickbar retains Pickaxe/Pulse/Striker; selecting a build piece changes the active local equipment state. The browser interaction has not been reverified after this change."
       ]
     },
     {

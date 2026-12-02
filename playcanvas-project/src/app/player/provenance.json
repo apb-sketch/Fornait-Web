@@ -43,13 +43,14 @@
     },
     {
       "file": "equipment-mode.ts",
-      "bytes": 4223,
-      "sha256": "213dbc3d127b44290466d6bf78a7817979ee6c881a7393115eabbbbc71d558b9",
+      "bytes": 4067,
+      "sha256": "ea63dc98145c883229ba4cb99313c957e021edaad0b474251b33d5de4ce45bd6",
       "status": "local_project_or_tooling",
       "parameters": [
         "Shared keyboard and HUD selection of available POV equipment. In Windows 43.11 bindings, Z/X/C/V select the source Wall/Floor/Ramp/Cone building items; F selects the pickaxe. The active editor temporarily overrides the visible status.",
         "Build item identities and original active/inactive icon assignments are cross-referenced in ../HUD/reference/fortnite-build-item-icons-43.11.json. This equips the local HUD state; the 43.11 player placement grid remains gated separately.",
-        "In main Player POV, Creative quickbar keys Digit1–Digit4 select the source-indexed Wall/Floor/Ramp/Cone slots 0–3. Existing configurable Z/X/C/V bindings remain; they take priority on a conflict. The numeric aliases are a local mapping of the serialized Creative Slot 1–4 defaults, and the source mapping-context activation graph is unavailable."
+        "In main Player POV, Creative quickbar keys Digit1–Digit4 select the source-indexed Wall/Floor/Ramp/Cone slots 0–3. Existing configurable Z/X/C/V bindings remain; they take priority on a conflict. The numeric aliases are a local mapping of the serialized Creative Slot 1–4 defaults, and the source mapping-context activation graph is unavailable.",
+        "In pretests, the Tab equipment selector and configured Z/X/C/V bindings also expose Wall/Floor/Ramp/Cone; Digit1/2 remain Pulse/Striker. This is shared local equipment selection and does not enable gated player placement."
       ]
     },
     {
