@@ -217,15 +217,15 @@
     },
     {
       "file": "build-material-families-source-43.11.json",
-      "bytes": 61316,
-      "sha256": "ce6687161b6413bcafe842e1f6737be588c54632b14b065893e217487253d4f0",
+      "bytes": 62044,
+      "sha256": "50b1ea82ef0c9c1093893f7461cf71891da76b3373d14e5bb3f3aa40fe89b8cc",
       "status": "source_evidence_and_local_conversion_record",
       "versionEvidence": {
         "targetContentGameBuild": "++Fortnite+Release-43.11-CL-60803671-Windows",
-        "method": "FortnitePorting MCP list_directory and search_files; paths and VFS containers only"
+        "method": "FortnitePorting MCP VFS/property queries, package-object inspection, asset export, and documented UEMODEL-to-GLB conversion."
       },
       "parameters": [
-        "Brick/Metal sources, UEMODEL-to-GLB conversion results/hashes, source geometry/index parity, complete Builder_2 summary, and material export limitation."
+        "Brick/Metal sources, UEMODEL-to-GLB conversion results/hashes, source geometry/index parity, complete Builder_2 summary, and material export limitation. AssetsFolder export recheck succeeded at MCP level but yielded no local Builder_2 derivative; shader graph remains unresolved."
       ]
     },
     {

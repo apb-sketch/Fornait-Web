@@ -1393,7 +1393,15 @@
       "bUseMaterialAttributes": true,
       "graphAndMaterialFunctionDependencies": "Unknown"
     },
-    "nextQuery": "Retry this documented graph gap with fortnite_get_asset_properties at maxCharacters=200000; save the returned response summary and any truncation marker before further calls.",
+    "nextQuery": "The complete 200,000-character property query still does not expose graph expressions or shader bytecode, and the AssetsFolder export probe below produced no local material derivative. Do not retry these routes without a new exporter capability or source clue; continue with an independent task.",
+    "assetsFolderExportRecheck": {
+      "method": "FortnitePorting MCP fortnite_export_asset(target=assets_folder)",
+      "objectPath": "/Game/Packages/Fortnite_UniqueMaterials_1/Builder_2.Builder_2",
+      "exportType": "Material",
+      "responseSuccess": true,
+      "assetsFolder": "C:\\Users\\Mrgaton\\AppData\\Local\\FortnitePorting\\Assets",
+      "localObservation": "After the response, the expected Game/Packages/Fortnite_UniqueMaterials_1 subdirectory was absent, so no Builder_2 derivative path or bytes/hash were available. This does not establish that the source material is absent."
+    },
     "expandedPropertyResponse": {
       "summaryFile": "Builder_2-material-query-summary-43.11.json",
       "responseCharacters": 109350,
