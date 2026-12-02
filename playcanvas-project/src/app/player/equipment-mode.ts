@@ -19,12 +19,7 @@ export function enableEquipmentMode(
     let primaryFireQueued = false;
 
     function equip(item: EquipableItem) {
-        if (
-            !isPlayerMode() ||
-            ((item === 'pulse' || item === 'striker') && !pretests) ||
-            (buildItems.includes(item as (typeof buildItems)[number]) && pretests)
-        )
-            return;
+        if (!isPlayerMode() || ((item === 'pulse' || item === 'striker') && !pretests)) return;
         input.cancel();
         selected = item;
         setPlayerCameraProfile(item === 'pickaxe' ? 'melee' : 'creative');
@@ -32,7 +27,7 @@ export function enableEquipmentMode(
 
     function onKey(event: KeyboardEvent) {
         const { code } = event;
-        const configuredBuildItem = !pretests ? buildItems.find((item) => bindings[item] === code) : undefined;
+        const configuredBuildItem = buildItems.find((item) => bindings[item] === code);
         const quickbarSlot = creativeQuickbarBuildKeys.indexOf(code as (typeof creativeQuickbarBuildKeys)[number]);
         const quickbarBuildItem = !pretests && quickbarSlot >= 0 ? buildItems[quickbarSlot] : undefined;
         const buildItem = configuredBuildItem ?? quickbarBuildItem;

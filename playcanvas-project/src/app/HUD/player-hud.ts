@@ -52,14 +52,16 @@ export function createPlayerHud(
         { name: 'Escudo', className: 'shield', value: shield, max: maxShield },
         { name: 'Vida', className: 'health', value: health, max: maxHealth }
     ] as const;
-    const availableTools = pretests ? [pickaxeTool, ...pretestTools] : [pickaxeTool, ...buildingTools];
-    const quickbarTools = pretests ? availableTools : buildingTools;
+    const availableTools = pretests
+        ? [pickaxeTool, ...pretestTools, ...buildingTools]
+        : [pickaxeTool, ...buildingTools];
+    const quickbarTools = pretests ? [pickaxeTool, ...pretestTools] : buildingTools;
     const quickbarItems: ((typeof availableTools)[number] | undefined)[] = Array.from(
         { length: pretests ? pretestSlotCount : creativeQuickbarSlotCount },
         () => undefined
     );
     if (pretests) {
-        availableTools.forEach((tool, index) => {
+        quickbarTools.forEach((tool, index) => {
             quickbarItems[index] = tool;
         });
     } else {
@@ -151,7 +153,7 @@ export function createPlayerHud(
             (selectorButtons.find(({ item }) => item === selected) ?? selectorButtons[0])?.button.focus();
         } else if (returnFocus) {
             const selected = equipment.current();
-            (slots.find(({ item }) => item === selected) ?? slots[0])?.button.focus();
+            (slots.find(({ item }) => item === selected)?.button ?? selectorTrigger).focus();
         }
     }
 
@@ -219,8 +221,7 @@ export function createPlayerHud(
         selectorTrigger.textContent = `Equipo · ${bindingLabel(bindings.inventory)}`;
         selectorButtons.forEach(({ item, button }) => button.setAttribute('aria-selected', String(selected === item)));
         updateOriginalBuildIcons?.(selected);
-        const selectedLabel =
-            slots.find(({ item }) => selected === item)?.label ?? (selected === 'pickaxe' ? pickaxeTool.label : '');
+        const selectedLabel = availableTools.find(({ item }) => selected === item)?.label ?? '';
         if (equipped.textContent !== selectedLabel) {
             equipped.textContent = selectedLabel;
             equipped.hidden = !selectedLabel;
@@ -229,9 +230,12 @@ export function createPlayerHud(
             const pressed = String(selected === item);
             if (button.getAttribute('aria-pressed') !== pressed) button.setAttribute('aria-pressed', pressed);
             const binding = bindings[action] ? bindingLabel(bindings[action]) : '';
-            const quickbarKey = !pretests && preferredQuickbarSlot !== undefined ? String(preferredQuickbarSlot + 1) : '';
+            const quickbarKey =
+                !pretests && preferredQuickbarSlot !== undefined ? String(preferredQuickbarSlot + 1) : '';
             const keyLabel = [quickbarKey, binding].filter(Boolean).join(' · ');
-            const accessibleLabel = [label, quickbarKey ? `ranura ${quickbarKey}` : '', binding].filter(Boolean).join(' · ');
+            const accessibleLabel = [label, quickbarKey ? `ranura ${quickbarKey}` : '', binding]
+                .filter(Boolean)
+                .join(' · ');
             if (key.textContent !== keyLabel) {
                 key.textContent = keyLabel;
                 button.setAttribute('aria-label', accessibleLabel);
