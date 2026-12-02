@@ -3,6 +3,7 @@ import type { AppBase } from 'playcanvas';
 /** Adds opt-in render-loop diagnostics without changing the normal game HUD. */
 export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement): void {
     if (new URLSearchParams(window.location.search).get('renderDiagnostics') !== '1') return;
+    const sceneQuery = new URLSearchParams(window.location.search).get('scene');
 
     const panel = document.createElement('section');
     panel.dataset.renderDiagnostics = 'true';
@@ -166,6 +167,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
         output.textContent = [
             `RAF ${rafCallbacks} | update ${frameUpdates} | framerender ${frameRenders} | postrender ${postRenders}`,
             `lock ${lockTarget} | page ${document.visibilityState} | WebGL lost ${contextLost} restored ${contextRestored}`,
+            `scene query ${sceneQuery ?? '(default)'}`,
             `canvas ${canvas.width}x${canvas.height} | DPR ${window.devicePixelRatio} | max RAF gap ${maxRafGapInInterval.toFixed(1)} ms`,
             `canvas-buffer sample ${pixelSampleCount} | comparisons ${pixelComparisonCount} | changed pixels ${changedPixelCount}/1024${pixelSampleError ? ` | readback error ${pixelSampleError}` : ''}`,
             `mousemove ${mouseMoveEvents} | total delta ${totalMouseMovementX}, ${totalMouseMovementY}`,
@@ -190,6 +192,7 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
         return {
             capturedAt: new Date().toISOString(),
             pagePath: window.location.pathname,
+            sceneQuery,
             browserUserAgent: navigator.userAgent,
             pageVisibility: document.visibilityState,
             pointerLock: {
@@ -228,9 +231,11 @@ export function createRenderDiagnostics(app: AppBase, canvas: HTMLCanvasElement)
                 sampleCount: pixelSampleCount,
                 comparisonCount: pixelComparisonCount,
                 changedPixelsInLatestComparison: changedPixelCount,
-                lastSampleAtRuntimeMs: lastPixelSampleAt === undefined ? null : Math.round(lastPixelSampleAt - startedAt),
+                lastSampleAtRuntimeMs:
+                    lastPixelSampleAt === undefined ? null : Math.round(lastPixelSampleAt - startedAt),
                 readbackError: pixelSampleError ?? null,
-                interpretation: 'Downsampled WebGL drawing-buffer readback only; changing samples do not prove browser compositor presentation or visible screen updates.'
+                interpretation:
+                    'Downsampled WebGL drawing-buffer readback only; changing samples do not prove browser compositor presentation or visible screen updates.'
             }
         };
     };
